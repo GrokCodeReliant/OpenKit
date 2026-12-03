@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-exp-leather-canteen">
+  <!-- Open Kit CC0 original geometry: round stitched leather water flask with a cork stopper and a looped carrying strap. Inventory icon; visual center alignment on 256 canvas (not an engine ground pivot). No fonts/scripts/external refs. -->
+  <title>icon-exp-leather-canteen</title>
+  <g transform="translate(0 8) translate(128 128) scale(0.9) translate(-128 -128)">
+  <path d="M70 92 C40 24 188 8 176 92" fill="none" stroke="#1c161e" stroke-width="20" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M70 92 C40 24 188 8 176 92" fill="none" stroke="#84502c" stroke-width="11" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M72 88 C46 30 184 16 174 88" fill="none" stroke="#f0d8a8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 5"/>
+  <path d="M104 62 H144 V82 H104 Z" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M108 28 H140 L142 62 H106 Z" fill="#c49a62" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M114 38 H134" fill="none" stroke="#8a6a3a" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M114 50 H134" fill="none" stroke="#8a6a3a" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M112 32 H120 V58 H112 Z" fill="#e6c48c" />
+  <ellipse cx="124" cy="28" rx="16" ry="5" fill="#dcb078" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <circle cx="124" cy="148" r="82" fill="#84502c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <path d="M60 156 A66 66 0 0 0 188 176 A82 82 0 0 1 60 156 Z" fill="#46281a" />
+  <circle cx="114" cy="140" r="62" fill="#b27a46" />
+  <ellipse cx="98" cy="114" rx="26" ry="16" fill="#dca86c" transform="rotate(-30 98 114)" opacity="0.8"/>
+  <circle cx="124" cy="148" r="72" fill="none" stroke="#f4e0b8" stroke-width="3" stroke-dasharray="6 6"/>
+  <circle cx="124" cy="148" r="42" fill="none" stroke="#46281a" stroke-width="4"/>
+  <circle cx="124" cy="148" r="36" fill="none" stroke="#f4e0b8" stroke-width="2.5" stroke-dasharray="5 5"/>
+  <path d="M56 86 H84 V108 H56 Z" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M162 86 H190 V108 H162 Z" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  </g>
+</svg>

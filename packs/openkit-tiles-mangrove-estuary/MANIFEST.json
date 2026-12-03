@@ -1,0 +1,311 @@
+{
+  "pack": "openkit-tiles-mangrove-estuary",
+  "family": "tiles-mangrove-estuary",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "tiling_convention": "estuary tiles on a 256x256 map square; seamless-xy estuary tiles wrap horizontally and vertically, the stilt-root fringe and stilt jetty wrap horizontally, the ebb pocket and pneumatophore knoll overlays keep alpha for any estuary ground",
+  "layout": "tiles/<name>.svg + tiles/<name>.png; sheet/CONTACT_SHEET.png; sheet/SEAM_PREVIEW.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and sit outside in files[]",
+  "items": [
+    {
+      "id": "tile-estuary-fiddler-ooze",
+      "kind": "tile",
+      "function": "seamless glistening cocoa-grey estuarine ooze flat dotted with fiddler-crab burrows and their pellet spoil, thin water-sheen films, and pale shell flecks",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-estuary-fiddler-ooze.svg",
+      "png": "tiles/tile-estuary-fiddler-ooze.png",
+      "sha256_svg": "98041170137d87f3ae4243c465574fdce0ccbc651bc5ed64b6dca724dbc7dd8d",
+      "bytes_svg": 57967,
+      "sha256_png": "447d27fb9b56f00b6f1386a2aff824644f7cadedc71588a679ebb5d28508d025",
+      "bytes_png": 30497
+    },
+    {
+      "id": "tile-estuary-oyster-cultch",
+      "kind": "tile",
+      "function": "seamless packed clumps of silvery-slate oysters with layered growth bands and pearly nacre, set in khaki estuarine sand",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-estuary-oyster-cultch.svg",
+      "png": "tiles/tile-estuary-oyster-cultch.png",
+      "sha256_svg": "c22909e9e3720a1070dd580db807af52ba8075c4406eada4f4ebeaadc06f30cb",
+      "bytes_svg": 509509,
+      "sha256_png": "31c8586b4e13f7b8b2dbad41560ce60bdb01a2fc6027914a1ba2b344690e0d07",
+      "bytes_png": 61633
+    },
+    {
+      "id": "tile-estuary-cockle-sandbar",
+      "kind": "tile",
+      "function": "seamless pale buff crushed-oyster sandbar with gentle ebb ripple ridges and scattered tan cockle fragments",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-estuary-cockle-sandbar.svg",
+      "png": "tiles/tile-estuary-cockle-sandbar.png",
+      "sha256_svg": "57c480a2905efaae01b72a4c98ac1039fa998418a1ed318d92868d6f1c2e9512",
+      "bytes_svg": 72427,
+      "sha256_png": "bee781a0d24683991c5b082d24ed4f6e3ab5150dd481c1d510a80d6f2a642160",
+      "bytes_png": 38509
+    },
+    {
+      "id": "tile-estuary-silvered-duckboard",
+      "kind": "tile",
+      "function": "seamless weathered silver-brown driftwood duckboards, long and short, staggered in running-bond rows and showing grain lines and nail heads, laid over dark ooze",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-estuary-silvered-duckboard.svg",
+      "png": "tiles/tile-estuary-silvered-duckboard.png",
+      "sha256_svg": "8f0217eb642a2db90333bbc5d4d70450e1497de2a92388667229a8c6c5c815b0",
+      "bytes_svg": 46993,
+      "sha256_png": "182d30cec8572ba60854ee2286bed7e2065d6eafc6b1a1691b178e4dac5aac2b",
+      "bytes_png": 17825
+    },
+    {
+      "id": "tile-estuary-rhizophore-bulwark",
+      "kind": "tile",
+      "function": "seamless tiered rhizophore bulwark: staggered blocks of dark root-bank mud, each faced with side-by-side pale tan arching prop-roots under an olive-emerald leaf trim",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-estuary-rhizophore-bulwark.svg",
+      "png": "tiles/tile-estuary-rhizophore-bulwark.png",
+      "sha256_svg": "d14f647865b064f50cd5b920f4980f39850a115e9a251d243d3c69ca4446fee9",
+      "bytes_svg": 168206,
+      "sha256_png": "b68ba802abc36038ddf7f352443d8d993d8c1ec0cafb9208a07e1ef6155d6c2a",
+      "bytes_png": 59589
+    },
+    {
+      "id": "tile-estuary-stiltroot-fringe",
+      "kind": "tile",
+      "function": "olive-emerald mangrove foliage over a cocoa-grey ooze bank, with pale tan stilt-roots arching down into brackish seafoam-teal water that meets the brackish-slough colour at the bottom edge; transparent top edge; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-estuary-stiltroot-fringe.svg",
+      "png": "tiles/tile-estuary-stiltroot-fringe.png",
+      "sha256_svg": "e90352e2de7c8cea16ac58f04e86a8639eaeb2021f5411106fc9246b12bc23ca",
+      "bytes_svg": 92186,
+      "sha256_png": "ba5331f8d05a7a734f199e9c4a193a7052a5e2ce9a87bce57e9d7019a29c8178",
+      "bytes_png": 36725
+    },
+    {
+      "id": "tile-estuary-levee-berms",
+      "kind": "tile",
+      "function": "seamless two-tier estuary levee: compacted ooze berm tops edged with tawny reed tufts above staggered driftwood revetment boards",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-estuary-levee-berms.svg",
+      "png": "tiles/tile-estuary-levee-berms.png",
+      "sha256_svg": "61b62873794f1dc4e49123432cad05cabd5380153976d065e377b57541699b87",
+      "bytes_svg": 59936,
+      "sha256_png": "dd20699ca5f478daa85704ff55a8a49d3c6048b52624306b0d64db80af795f37",
+      "bytes_png": 20417
+    },
+    {
+      "id": "tile-estuary-brackish-slough",
+      "kind": "tile",
+      "function": "seamless translucent seafoam-teal and olive brackish water with sunlit ripple lines, floating glossy mangrove leaves, and bright glints",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-estuary-brackish-slough.svg",
+      "png": "tiles/tile-estuary-brackish-slough.png",
+      "sha256_svg": "2a742a9553034e8db112fc8c3085d9a07c55a74aabcd0c633dc7b24014054b4c",
+      "bytes_svg": 40018,
+      "sha256_png": "774f260da4702077f8719261c175e897431ad3243789a80244efb6b4ebae01a5",
+      "bytes_png": 27773
+    },
+    {
+      "id": "tile-estuary-ooze-corner",
+      "kind": "tile",
+      "function": "rounded transparent top-left fiddler-ooze corner trimmed with a crushed-oyster sandbar lip and tiny shell bits; the right and bottom edges carry the fiddler-ooze pattern",
+      "tiling": "edge-piece",
+      "svg": "tiles/tile-estuary-ooze-corner.svg",
+      "png": "tiles/tile-estuary-ooze-corner.png",
+      "sha256_svg": "4d7ae008ebb07b45080f3605a2f7062199d6e4faaef0f376938b011db99646d7",
+      "bytes_svg": 66335,
+      "sha256_png": "58ec9c68cf1a0ec67c9748fdf84d1f27870a51efe96785f72ea1aab93da2364d",
+      "bytes_png": 33139
+    },
+    {
+      "id": "tile-estuary-ebb-pocket",
+      "kind": "tile",
+      "function": "top-down shimmering brackish ebb pocket with soft shimmer lines, ringed by darker wet ooze and pale shell clumps, on a transparent ground; a ground overlay",
+      "tiling": "overlay",
+      "svg": "tiles/tile-estuary-ebb-pocket.svg",
+      "png": "tiles/tile-estuary-ebb-pocket.png",
+      "sha256_svg": "1bfd4e4c46ccb82c34443ea6551f9f8c9e3b9b844509392bc5b1988a8577e22e",
+      "bytes_svg": 13512,
+      "sha256_png": "611911d82eee223ec1fcd7fb05e6ec899f45811b6c31ee20f6f694b18520edeb",
+      "bytes_png": 23216
+    },
+    {
+      "id": "tile-estuary-pneumatophore-knoll",
+      "kind": "tile",
+      "function": "top-down ooze hummock bristling with upright blunt pencil-like pneumatophores standing in parallel, with glossy mangrove leaf sprays, on a transparent ground; a ground overlay",
+      "tiling": "overlay",
+      "svg": "tiles/tile-estuary-pneumatophore-knoll.svg",
+      "png": "tiles/tile-estuary-pneumatophore-knoll.png",
+      "sha256_svg": "97d464544fff0107d924b5e64e52315778ecbd0fd53e920e9c096f1464c04a4e",
+      "bytes_svg": 58478,
+      "sha256_png": "8071174f6d19aac915e06b26800a40a0dc45e72a95e41931e4e8b1110418a6c8",
+      "bytes_png": 28834
+    },
+    {
+      "id": "tile-estuary-stilt-jetty",
+      "kind": "tile",
+      "function": "weathered driftwood jetty boards laid over two long stringer beams, spanning brackish teal water between cocoa-grey ooze banks, with stilt pilings and ripple halos; transparent top and bottom rows; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-estuary-stilt-jetty.svg",
+      "png": "tiles/tile-estuary-stilt-jetty.png",
+      "sha256_svg": "a25a12a930db2b0dec7f1b65a6d910b99eb76cb6cc50b87eb71902319fe59a61",
+      "bytes_svg": 70560,
+      "sha256_png": "2f72df497a1e5bd14679a18b4a4cd31d9a8b6bd49bbc1c12d5e5411dab7572db",
+      "bytes_png": 24300
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "2c76c62a254fef29d1bb51cfca8a0b3b5c4d6989025f4cab19ace27229511d82",
+      "bytes": 77
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "3af5fdb279ca08745bf0a2f0c8e1de6dfd09e974c16d850ccae7a46954f6bf5e",
+      "bytes": 2769
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "8de3ec82a409087aab13dfea871975c937a1a9e878570781536c166821a52888",
+      "bytes": 1344
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "c8d242a187b7747e54dcde6b0e3d645ef3ec878d0d245436102dc6fb760c1fa5",
+      "bytes": 6029
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "7d9528bfd889e901a13c6aa0a8404af0bbe4f8e8b240f4034c7e4e5a6e6f0e42",
+      "bytes": 402494
+    },
+    {
+      "path": "sheet/SEAM_PREVIEW.png",
+      "sha256": "42cd0398a4bda158d1e06dd9e61b8aae36b3a5902a94c9900efe3dda5ba4d63f",
+      "bytes": 452437
+    },
+    {
+      "path": "tiles/tile-estuary-brackish-slough.png",
+      "sha256": "774f260da4702077f8719261c175e897431ad3243789a80244efb6b4ebae01a5",
+      "bytes": 27773
+    },
+    {
+      "path": "tiles/tile-estuary-brackish-slough.svg",
+      "sha256": "2a742a9553034e8db112fc8c3085d9a07c55a74aabcd0c633dc7b24014054b4c",
+      "bytes": 40018
+    },
+    {
+      "path": "tiles/tile-estuary-cockle-sandbar.png",
+      "sha256": "bee781a0d24683991c5b082d24ed4f6e3ab5150dd481c1d510a80d6f2a642160",
+      "bytes": 38509
+    },
+    {
+      "path": "tiles/tile-estuary-cockle-sandbar.svg",
+      "sha256": "57c480a2905efaae01b72a4c98ac1039fa998418a1ed318d92868d6f1c2e9512",
+      "bytes": 72427
+    },
+    {
+      "path": "tiles/tile-estuary-ebb-pocket.png",
+      "sha256": "611911d82eee223ec1fcd7fb05e6ec899f45811b6c31ee20f6f694b18520edeb",
+      "bytes": 23216
+    },
+    {
+      "path": "tiles/tile-estuary-ebb-pocket.svg",
+      "sha256": "1bfd4e4c46ccb82c34443ea6551f9f8c9e3b9b844509392bc5b1988a8577e22e",
+      "bytes": 13512
+    },
+    {
+      "path": "tiles/tile-estuary-fiddler-ooze.png",
+      "sha256": "447d27fb9b56f00b6f1386a2aff824644f7cadedc71588a679ebb5d28508d025",
+      "bytes": 30497
+    },
+    {
+      "path": "tiles/tile-estuary-fiddler-ooze.svg",
+      "sha256": "98041170137d87f3ae4243c465574fdce0ccbc651bc5ed64b6dca724dbc7dd8d",
+      "bytes": 57967
+    },
+    {
+      "path": "tiles/tile-estuary-levee-berms.png",
+      "sha256": "dd20699ca5f478daa85704ff55a8a49d3c6048b52624306b0d64db80af795f37",
+      "bytes": 20417
+    },
+    {
+      "path": "tiles/tile-estuary-levee-berms.svg",
+      "sha256": "61b62873794f1dc4e49123432cad05cabd5380153976d065e377b57541699b87",
+      "bytes": 59936
+    },
+    {
+      "path": "tiles/tile-estuary-ooze-corner.png",
+      "sha256": "58ec9c68cf1a0ec67c9748fdf84d1f27870a51efe96785f72ea1aab93da2364d",
+      "bytes": 33139
+    },
+    {
+      "path": "tiles/tile-estuary-ooze-corner.svg",
+      "sha256": "4d7ae008ebb07b45080f3605a2f7062199d6e4faaef0f376938b011db99646d7",
+      "bytes": 66335
+    },
+    {
+      "path": "tiles/tile-estuary-oyster-cultch.png",
+      "sha256": "31c8586b4e13f7b8b2dbad41560ce60bdb01a2fc6027914a1ba2b344690e0d07",
+      "bytes": 61633
+    },
+    {
+      "path": "tiles/tile-estuary-oyster-cultch.svg",
+      "sha256": "c22909e9e3720a1070dd580db807af52ba8075c4406eada4f4ebeaadc06f30cb",
+      "bytes": 509509
+    },
+    {
+      "path": "tiles/tile-estuary-pneumatophore-knoll.png",
+      "sha256": "8071174f6d19aac915e06b26800a40a0dc45e72a95e41931e4e8b1110418a6c8",
+      "bytes": 28834
+    },
+    {
+      "path": "tiles/tile-estuary-pneumatophore-knoll.svg",
+      "sha256": "97d464544fff0107d924b5e64e52315778ecbd0fd53e920e9c096f1464c04a4e",
+      "bytes": 58478
+    },
+    {
+      "path": "tiles/tile-estuary-rhizophore-bulwark.png",
+      "sha256": "b68ba802abc36038ddf7f352443d8d993d8c1ec0cafb9208a07e1ef6155d6c2a",
+      "bytes": 59589
+    },
+    {
+      "path": "tiles/tile-estuary-rhizophore-bulwark.svg",
+      "sha256": "d14f647865b064f50cd5b920f4980f39850a115e9a251d243d3c69ca4446fee9",
+      "bytes": 168206
+    },
+    {
+      "path": "tiles/tile-estuary-silvered-duckboard.png",
+      "sha256": "182d30cec8572ba60854ee2286bed7e2065d6eafc6b1a1691b178e4dac5aac2b",
+      "bytes": 17825
+    },
+    {
+      "path": "tiles/tile-estuary-silvered-duckboard.svg",
+      "sha256": "8f0217eb642a2db90333bbc5d4d70450e1497de2a92388667229a8c6c5c815b0",
+      "bytes": 46993
+    },
+    {
+      "path": "tiles/tile-estuary-stilt-jetty.png",
+      "sha256": "2f72df497a1e5bd14679a18b4a4cd31d9a8b6bd49bbc1c12d5e5411dab7572db",
+      "bytes": 24300
+    },
+    {
+      "path": "tiles/tile-estuary-stilt-jetty.svg",
+      "sha256": "a25a12a930db2b0dec7f1b65a6d910b99eb76cb6cc50b87eb71902319fe59a61",
+      "bytes": 70560
+    },
+    {
+      "path": "tiles/tile-estuary-stiltroot-fringe.png",
+      "sha256": "ba5331f8d05a7a734f199e9c4a193a7052a5e2ce9a87bce57e9d7019a29c8178",
+      "bytes": 36725
+    },
+    {
+      "path": "tiles/tile-estuary-stiltroot-fringe.svg",
+      "sha256": "e90352e2de7c8cea16ac58f04e86a8639eaeb2021f5411106fc9246b12bc23ca",
+      "bytes": 92186
+    }
+  ]
+}

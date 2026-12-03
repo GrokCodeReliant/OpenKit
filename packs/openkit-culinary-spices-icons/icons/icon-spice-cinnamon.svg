@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-spice-cinnamon">
+  <!-- Open Kit CC0 original geometry: three rolled russet cinnamon bark quills lying parallel, each with a curled scroll end and a long seam. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-spice-cinnamon</title>
+  <g transform="translate(128 128) scale(0.94) translate(-128 -128)">
+  <g transform="translate(128 86) rotate(-28)">
+  <path d="M-86 -16 L86 -16 C94 -16 94 16 86 16 L-86 16 Z" fill="#ac5428" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M-82 -10 L84 -10 L84 -4 L-82 -4 Z" fill="#dc8a50" opacity="0.8"/>
+  <path d="M-76 8 L82 8" fill="none" stroke="#6e2e12" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="-86" cy="0" rx="9" ry="16" fill="#dc8a50" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M-86 -9 C-81 -9 -81 7 -86 7 C-89 7 -89 -2 -85 -2" fill="none" stroke="#6e2e12" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(128 128) rotate(-28)">
+  <path d="M-92 -16 L92 -16 C100 -16 100 16 92 16 L-92 16 Z" fill="#ac5428" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M-88 -10 L90 -10 L90 -4 L-88 -4 Z" fill="#dc8a50" opacity="0.8"/>
+  <path d="M-82 8 L88 8" fill="none" stroke="#6e2e12" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="-92" cy="0" rx="9" ry="16" fill="#dc8a50" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M-92 -9 C-87 -9 -87 7 -92 7 C-95 7 -95 -2 -91 -2" fill="none" stroke="#6e2e12" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(132 170) rotate(-28)">
+  <path d="M-80 -16 L80 -16 C88 -16 88 16 80 16 L-80 16 Z" fill="#ac5428" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M-76 -10 L78 -10 L78 -4 L-76 -4 Z" fill="#dc8a50" opacity="0.8"/>
+  <path d="M-70 8 L76 8" fill="none" stroke="#6e2e12" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="-80" cy="0" rx="9" ry="16" fill="#dc8a50" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M-80 -9 C-75 -9 -75 7 -80 7 C-83 7 -83 -2 -79 -2" fill="none" stroke="#6e2e12" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  </g>
+</svg>

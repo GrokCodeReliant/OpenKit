@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-craft-soap-dish">
+  <!-- Open Kit CC0 original geometry: slatted pale-cedar draining soap dish holding a rounded sage-green botanical soap bar with tiny white suds bubbles. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-craft-soap-dish</title>
+  <g transform="translate(0 -4) translate(128 128) scale(0.98) translate(-128 -128)">
+  <path d="M46 196 H68 V212 H46 Z" fill="#b88c50" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M188 196 H210 V212 H188 Z" fill="#b88c50" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M30 172 H226 V198 H30 Z" fill="#e0be86" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M36 178 H220 V184 H36 Z" fill="#f6dcb0" opacity="0.9"/>
+  <path d="M36 190 H220 V195 H36 Z" fill="#b88c50" opacity="0.55"/>
+  <path d="M66 142 L190 142 L226 172 L30 172 Z" fill="#1c161e" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M65.6 142.4 L190.4 142.4 L196 147 L60 147 Z" fill="#f6dcb0" />
+  <path d="M64.0 146.5 L192.0 146.5" fill="none" stroke="#b88c50" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+  <path d="M58.4 148.4 L197.6 148.4 L203.2 153 L52.8 153 Z" fill="#e0be86" />
+  <path d="M56.8 152.5 L199.2 152.5" fill="none" stroke="#b88c50" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+  <path d="M51.2 154.4 L204.8 154.4 L210.4 159 L45.6 159 Z" fill="#f6dcb0" />
+  <path d="M49.6 158.5 L206.4 158.5" fill="none" stroke="#b88c50" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+  <path d="M44 160.4 L212 160.4 L217.6 165 L38.4 165 Z" fill="#e0be86" />
+  <path d="M42.4 164.5 L213.6 164.5" fill="none" stroke="#b88c50" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+  <path d="M36.8 166.4 L219.2 166.4 L224.8 171 L31.2 171 Z" fill="#f6dcb0" />
+  <path d="M35.2 170.5 L220.8 170.5" fill="none" stroke="#b88c50" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+  <path d="M66 142 L190 142 L226 172 L30 172 Z" fill="none" stroke="#1c161e" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M78 112 Q78 84 106 84 H150 Q178 84 178 112 V136 Q178 160 150 160 H106 Q78 160 78 136 Z" fill="#88aa78" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M88 108 Q88 94 106 94 H150 Q158 94 164 98 Q150 102 106 102 Q94 102 88 112 Z" fill="#b8d4a6" opacity="0.9"/>
+  <path d="M168 116 Q172 120 170 134 Q166 150 148 152 Q166 144 168 116 Z" fill="#58784e" opacity="0.6"/>
+  <ellipse cx="104" cy="126" rx="5" ry="2.4" fill="#58784e" transform="rotate(-30 104 126)" opacity="0.75"/>
+  <ellipse cx="140" cy="112" rx="4" ry="2" fill="#58784e" transform="rotate(20 140 112)" opacity="0.75"/>
+  <ellipse cx="146" cy="138" rx="5" ry="2.4" fill="#58784e" transform="rotate(-20 146 138)" opacity="0.75"/>
+  <ellipse cx="120" cy="144" rx="4" ry="2" fill="#58784e" transform="rotate(10 120 144)" opacity="0.75"/>
+  <circle cx="184" cy="82" r="12" fill="#f2fbff" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <circle cx="180.2" cy="77.9" r="3.1" fill="#ffffff" />
+  <circle cx="206" cy="106" r="7" fill="#f2fbff" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <circle cx="203.8" cy="103.6" r="1.8" fill="#ffffff" />
+  <circle cx="166" cy="62" r="8" fill="#f2fbff" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <circle cx="163.4" cy="59.3" r="2.1" fill="#ffffff" />
+  <circle cx="72" cy="92" r="8" fill="#f2fbff" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <circle cx="69.4" cy="89.3" r="2.1" fill="#ffffff" />
+  <circle cx="194" cy="58" r="5" fill="#f2fbff" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <circle cx="192.4" cy="56.3" r="1.8" fill="#ffffff" />
+  </g>
+</svg>

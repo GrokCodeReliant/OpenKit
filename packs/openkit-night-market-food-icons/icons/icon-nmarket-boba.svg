@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-nmarket-boba">
+  <!-- Open Kit CC0 original geometry: clear domed street-stall cup of creamy milk tea with dark tapioca pearls settled at the bottom and one wide red straw. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-nmarket-boba</title>
+  <g transform="translate(0 2) translate(128 128) scale(0.92) translate(-128 -128)">
+  <path d="M140 70 L172 18 L184 25 L154 76 Z" fill="#c8302a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M146 66 L174 22" fill="none" stroke="#f06a50" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M66 96 L190 96 L172 222 C170 230 86 230 84 222 Z" fill="#fffcf4" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" fill-opacity="0.95"/>
+  <path d="M70 118 L186 118 L172 222 C170 230 86 230 84 222 Z" fill="#d8a87c" />
+  <path d="M78 122 L96 122 L94 218 L88 218 Z" fill="#f0d0b0" opacity="0.8"/>
+  <circle cx="98" cy="214" r="7" fill="#2a1812" />
+  <circle cx="96" cy="212" r="2" fill="#8a6a5a" />
+  <circle cx="116" cy="216" r="7" fill="#2a1812" />
+  <circle cx="114" cy="214" r="2" fill="#8a6a5a" />
+  <circle cx="134" cy="216" r="7" fill="#2a1812" />
+  <circle cx="132" cy="214" r="2" fill="#8a6a5a" />
+  <circle cx="152" cy="214" r="7" fill="#2a1812" />
+  <circle cx="150" cy="212" r="2" fill="#8a6a5a" />
+  <circle cx="106" cy="200" r="7" fill="#2a1812" />
+  <circle cx="104" cy="198" r="2" fill="#8a6a5a" />
+  <circle cx="126" cy="202" r="7" fill="#2a1812" />
+  <circle cx="124" cy="200" r="2" fill="#8a6a5a" />
+  <circle cx="146" cy="200" r="7" fill="#2a1812" />
+  <circle cx="144" cy="198" r="2" fill="#8a6a5a" />
+  <circle cx="162" cy="206" r="7" fill="#2a1812" />
+  <circle cx="160" cy="204" r="2" fill="#8a6a5a" />
+  <circle cx="92" cy="204" r="7" fill="#2a1812" />
+  <circle cx="90" cy="202" r="2" fill="#8a6a5a" />
+  <path d="M66 96 L190 96 L172 222 C170 230 86 230 84 222 Z" fill="none" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M56 96 C56 50 200 50 200 96 Z" fill="#fffcf4" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" fill-opacity="0.9"/>
+  <rect x="50" y="92" width="156" height="12" rx="6" fill="#f6eedc" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7"/>
+  <path d="M80 84 C84 70 100 62 118 60 C102 66 92 74 88 88 Z" fill="#ffffff" opacity="0.8"/>
+  </g>
+</svg>

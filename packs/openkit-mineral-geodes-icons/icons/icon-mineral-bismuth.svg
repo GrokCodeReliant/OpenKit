@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-mineral-bismuth">
+  <!-- Open Kit CC0 original geometry: stepped metallic bismuth hopper crystal with nested terraces shimmering in gold, magenta, cyan and violet. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-mineral-bismuth</title>
+  <g transform="translate(0 -2) translate(128 128) scale(0.98) translate(-128 -128)">
+  <path d="M28 108 L128 164 L228 108 L228 158 L128 214 L28 158 Z" fill="#7a5ae0" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M128 164 L228 108 L228 158 L128 214 Z" fill="#3ac6e0" opacity="0.75"/>
+  <path d="M28 124 L128 180 L228 124" fill="none" stroke="#f2c23a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+  <path d="M28 140 L128 196 L228 140" fill="none" stroke="#f2c23a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+  <path d="M128 47 L228 103 L128 159 L28 103 Z" fill="#2a1e3a" />
+  <path d="M128 44 L228 100 L128 156 L28 100 Z" fill="#f2c23a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  <path d="M128 60 L212 107 L128 154 L44 107 Z" fill="#2a1e3a" />
+  <path d="M128 57 L212 104 L128 151 L44 104 Z" fill="#e04aa8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  <path d="M128 72.9 L196 111 L128 149.1 L60 111 Z" fill="#2a1e3a" />
+  <path d="M128 69.9 L196 108 L128 146.1 L60 108 Z" fill="#3ac6e0" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  <path d="M128 85.9 L180 115 L128 144.1 L76 115 Z" fill="#2a1e3a" />
+  <path d="M128 82.9 L180 112 L128 141.1 L76 112 Z" fill="#f2c23a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  <path d="M128 98.8 L164 119 L128 139.2 L92 119 Z" fill="#2a1e3a" />
+  <path d="M128 95.8 L164 116 L128 136.2 L92 116 Z" fill="#e04aa8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  <path d="M128 111.8 L148 123 L128 134.2 L108 123 Z" fill="#2a1e3a" />
+  <path d="M128 108.8 L148 120 L128 131.2 L108 120 Z" fill="#3ac6e0" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  <path d="M28 108 L128 52 L228 108 L228 158 L128 214 L28 158 Z" fill="none" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  </g>
+</svg>

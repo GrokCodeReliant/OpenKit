@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-dyehouse-dyestuff-coffers">
+  <!-- Open Kit CC0 original geometry: low stained oak dyestuff coffer with three open bays heaped with indigo cakes madder root chips and dried weld blossoms. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-dyehouse-dyestuff-coffers</title>
+  <ellipse cx="128" cy="222" rx="106" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <polygon points="220,130 230,125 230,201 220,206" fill="#5a4228" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="36,130 46,125 230,125 220,130" fill="#ae8c66" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="36" y="130" width="184" height="76" rx="0" fill="#8a6a48" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="44" y="140" width="52" height="58" rx="2" fill="#ae8c66" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="62" y="150" width="16" height="5" rx="1" fill="#3e3e46" stroke="#1c161e" stroke-width="1.6" stroke-linejoin="round"/>
+  <rect x="102" y="140" width="52" height="58" rx="2" fill="#ae8c66" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="120" y="150" width="16" height="5" rx="1" fill="#3e3e46" stroke="#1c161e" stroke-width="1.6" stroke-linejoin="round"/>
+  <rect x="160" y="140" width="52" height="58" rx="2" fill="#ae8c66" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="178" y="150" width="16" height="5" rx="1" fill="#3e3e46" stroke="#1c161e" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M56 129 Q60 96 80 90 Q100 96 104 129 Z" fill="#16204a" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <polygon points="73,106 76,104 76,112 73,114" fill="#16204a" stroke="#1c161e" stroke-width="1.8" stroke-linejoin="round" />
+  <polygon points="63,106 66,104 76,104 73,106" fill="#5a6ab0" stroke="#1c161e" stroke-width="1.8" stroke-linejoin="round" />
+  <rect x="63" y="106" width="10" height="8" rx="0" fill="#2a3a7a" stroke="#1c161e" stroke-width="1.8" stroke-linejoin="round"/>
+  <polygon points="85,96 88,94 88,102 85,104" fill="#16204a" stroke="#1c161e" stroke-width="1.8" stroke-linejoin="round" />
+  <polygon points="75,96 78,94 88,94 85,96" fill="#5a6ab0" stroke="#1c161e" stroke-width="1.8" stroke-linejoin="round" />
+  <rect x="75" y="96" width="10" height="8" rx="0" fill="#2a3a7a" stroke="#1c161e" stroke-width="1.8" stroke-linejoin="round"/>
+  <polygon points="95,108 98,106 98,114 95,116" fill="#16204a" stroke="#1c161e" stroke-width="1.8" stroke-linejoin="round" />
+  <polygon points="85,108 88,106 98,106 95,108" fill="#5a6ab0" stroke="#1c161e" stroke-width="1.8" stroke-linejoin="round" />
+  <rect x="85" y="108" width="10" height="8" rx="0" fill="#2a3a7a" stroke="#1c161e" stroke-width="1.8" stroke-linejoin="round"/>
+  <polygon points="81,114 84,112 84,120 81,122" fill="#16204a" stroke="#1c161e" stroke-width="1.8" stroke-linejoin="round" />
+  <polygon points="71,114 74,112 84,112 81,114" fill="#5a6ab0" stroke="#1c161e" stroke-width="1.8" stroke-linejoin="round" />
+  <rect x="71" y="114" width="10" height="8" rx="0" fill="#2a3a7a" stroke="#1c161e" stroke-width="1.8" stroke-linejoin="round"/>
+  <polygon points="97,94 100,92 100,100 97,102" fill="#16204a" stroke="#1c161e" stroke-width="1.8" stroke-linejoin="round" />
+  <polygon points="87,94 90,92 100,92 97,94" fill="#5a6ab0" stroke="#1c161e" stroke-width="1.8" stroke-linejoin="round" />
+  <rect x="87" y="94" width="10" height="8" rx="0" fill="#2a3a7a" stroke="#1c161e" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M104 129 Q108 96 128 90 Q148 96 152 129 Z" fill="#6a1418" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <polygon points="110,116 117,112 119,117 113,119" fill="#d85a5a" stroke="#1c161e" stroke-width="1.6" stroke-linejoin="round" />
+  <polygon points="120,106 127,102 129,107 123,109" fill="#d85a5a" stroke="#1c161e" stroke-width="1.6" stroke-linejoin="round" />
+  <polygon points="132,112 139,108 141,113 135,115" fill="#d85a5a" stroke="#1c161e" stroke-width="1.6" stroke-linejoin="round" />
+  <polygon points="138,120 145,116 147,121 141,123" fill="#d85a5a" stroke="#1c161e" stroke-width="1.6" stroke-linejoin="round" />
+  <polygon points="124,120 131,116 133,121 127,123" fill="#d85a5a" stroke="#1c161e" stroke-width="1.6" stroke-linejoin="round" />
+  <polygon points="116,98 123,94 125,99 119,101" fill="#d85a5a" stroke="#1c161e" stroke-width="1.6" stroke-linejoin="round" />
+  <path d="M152 129 Q156 96 176 90 Q196 96 200 129 Z" fill="#a07c10" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="164" cy="116" rx="4" ry="3" fill="#f6d870" stroke="#1c161e" stroke-width="1.6" />
+  <ellipse cx="166" cy="119" rx="2.6" ry="1.6" fill="#8aa47a" stroke="#1c161e" stroke-width="1" />
+  <ellipse cx="176" cy="104" rx="4" ry="3" fill="#f6d870" stroke="#1c161e" stroke-width="1.6" />
+  <ellipse cx="178" cy="107" rx="2.6" ry="1.6" fill="#8aa47a" stroke="#1c161e" stroke-width="1" />
+  <ellipse cx="186" cy="114" rx="4" ry="3" fill="#f6d870" stroke="#1c161e" stroke-width="1.6" />
+  <ellipse cx="188" cy="117" rx="2.6" ry="1.6" fill="#8aa47a" stroke="#1c161e" stroke-width="1" />
+  <ellipse cx="174" cy="118" rx="4" ry="3" fill="#f6d870" stroke="#1c161e" stroke-width="1.6" />
+  <ellipse cx="176" cy="121" rx="2.6" ry="1.6" fill="#8aa47a" stroke="#1c161e" stroke-width="1" />
+  <ellipse cx="190" cy="122" rx="4" ry="3" fill="#f6d870" stroke="#1c161e" stroke-width="1.6" />
+  <ellipse cx="192" cy="125" rx="2.6" ry="1.6" fill="#8aa47a" stroke="#1c161e" stroke-width="1" />
+  <ellipse cx="168" cy="102" rx="4" ry="3" fill="#f6d870" stroke="#1c161e" stroke-width="1.6" />
+  <ellipse cx="170" cy="105" rx="2.6" ry="1.6" fill="#8aa47a" stroke="#1c161e" stroke-width="1" />
+  </g>
+</svg>

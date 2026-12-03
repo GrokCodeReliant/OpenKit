@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-sprites-props-firehouse-brigade",
+  "family": "firehouse-brigade-props",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "world-prop footing: floor-contact centre near x=128, y=216 on the untrimmed 256x256 canvas; pivot (128, 216); the soft contact shadow sits under the footing",
+  "layout": "sprites/<name>.svg + sprites/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and are listed in the checksum file",
+  "items": [
+    {
+      "id": "prop-fire-brass-hydrant",
+      "kind": "sprite",
+      "function": "cast iron crimson fire hydrant with a domed bonnet brass side nozzles a brass front port and a hanging chain",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-fire-brass-hydrant.svg",
+      "png": "sprites/prop-fire-brass-hydrant.png",
+      "sha256_svg": "239fe2cfb46e2d4302a3b46043672eb29cdaa7f61dc6639853a4c403213af6a0",
+      "bytes_svg": 4239,
+      "sha256_png": "a93fc70c66b0be98cf8edd556d080f3e801e7a119b9933c80e05f37640e94319",
+      "bytes_png": 8899
+    },
+    {
+      "id": "prop-fire-hose-carriage",
+      "kind": "sprite",
+      "function": "wheeled iron hose cart with a red flanged reel coiled with cream canvas hose a brass nozzle and a five spoke wheel",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-fire-hose-carriage.svg",
+      "png": "sprites/prop-fire-hose-carriage.png",
+      "sha256_svg": "14737a1acbd3e6dbbe34cab34b1d07f2067532e4004461fe83cca1a332464afa",
+      "bytes_svg": 5083,
+      "sha256_png": "1b0ba02d333f712d0ad013aed47b1343de49ca7efeaec7a3b13494128395c774",
+      "bytes_png": 22956
+    },
+    {
+      "id": "prop-fire-sliding-pole",
+      "kind": "sprite",
+      "function": "tall gleaming brass sliding pole rising from a round cushioned leather landing mat and a brass floor flange to a timber ceiling beam",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-fire-sliding-pole.svg",
+      "png": "sprites/prop-fire-sliding-pole.png",
+      "sha256_svg": "27a5183eedd5ca95caf2d2c14231cbeecaaa0d2711ba10e4d9eee8dbf449d1e3",
+      "bytes_svg": 3537,
+      "sha256_png": "1f8a9fa90d2d3d0c5b5d9f126e93bc2fde56c8f3b9cfa3c6d4e2739e359fb212",
+      "bytes_png": 8522
+    },
+    {
+      "id": "prop-fire-call-box",
+      "kind": "sprite",
+      "function": "freestanding red cast iron street alarm call box with a glazed door a brass pull lever and a domed brass gong bell on top",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-fire-call-box.svg",
+      "png": "sprites/prop-fire-call-box.png",
+      "sha256_svg": "7a08da79e83bf621197bed7acf1c15cd8da36a9972dc3e1b09a8b1313f7f7a24",
+      "bytes_svg": 3547,
+      "sha256_png": "73bef860cb8fa1a7610cd40607de07adc41e501ea13d7c2cf29a9c7a2a236947",
+      "bytes_png": 8147
+    },
+    {
+      "id": "prop-fire-steam-engine",
+      "kind": "sprite",
+      "function": "brigade steam fire engine with a copper boiler a brass dome and gauge an iron smokestack a brass pump chamber and two five spoke wheels",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-fire-steam-engine.svg",
+      "png": "sprites/prop-fire-steam-engine.png",
+      "sha256_svg": "e04f08a188a8e2039cb89e2fcd965b9cd30f8e521fb27e7edb13afb80924e3c4",
+      "bytes_svg": 6687,
+      "sha256_png": "16c9add52e162732de44a36738d399bd8cc2563bab1b96cb47b73e757362bebc",
+      "bytes_png": 16339
+    },
+    {
+      "id": "prop-fire-axe-panel",
+      "kind": "sprite",
+      "function": "red painted timber gabled wall panel on two feet holding a fire axe a pike pole and a pry bar in parallel upright order",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-fire-axe-panel.svg",
+      "png": "sprites/prop-fire-axe-panel.png",
+      "sha256_svg": "3905d00e4174db7915aa1991fe9e42af3ee554c5748cf1aebf1105bce3cd7b1c",
+      "bytes_svg": 2983,
+      "sha256_png": "0cab9d30675557a532bf0f9cebe37bfdf298b00ff9549f875292d6fe05911855",
+      "bytes_png": 8831
+    },
+    {
+      "id": "prop-fire-dispatch-telegraph",
+      "kind": "sprite",
+      "function": "mahogany fire dispatch telegraph console with a brass key a round dial ringed by five ruby lamps two drawers and a brass speaking tube",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-fire-dispatch-telegraph.svg",
+      "png": "sprites/prop-fire-dispatch-telegraph.png",
+      "sha256_svg": "727b2b0376e879951ff73477cbbb9410f15b23903448b87b42456251334e3935",
+      "bytes_svg": 4266,
+      "sha256_png": "7e8c755f061168763a41941b999135bd98064716ea4c29a9b8b5eb335aa7083d",
+      "bytes_png": 13226
+    },
+    {
+      "id": "prop-fire-turnout-cubby",
+      "kind": "sprite",
+      "function": "open timber turnout cubby holding a brass crested leather brigade helmet a charcoal turnout coat with cream bands and a pair of tall boots",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-fire-turnout-cubby.svg",
+      "png": "sprites/prop-fire-turnout-cubby.png",
+      "sha256_svg": "7664db9dd3eab2f998bec3df2f975eb0d1beffaec5f788d79cd7243770033ef0",
+      "bytes_svg": 4531,
+      "sha256_png": "646d04eb3463167f4236d56e8c7325f5419f018930b48fa62eeec1aa22698e43",
+      "bytes_png": 8422
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "3d5527a313d3bfd3ec016017dd4a06e84134654b21a0d979d978ef77224ecb84",
+      "bytes": 2710
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "b180873e63130b58092bd7c43e1ad6a7927b526caef2bf8ac796dd112251ac8c",
+      "bytes": 986
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "a672407b3272311f9de63318b998f87efec318736a77587e971d8dbf3007f19c",
+      "bytes": 3755
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "a26c1920e3bdc687e8954281cd7609e7e4cc9446faed9b8239160fab1ac92f84",
+      "bytes": 90377
+    },
+    {
+      "path": "sprites/prop-fire-axe-panel.png",
+      "sha256": "0cab9d30675557a532bf0f9cebe37bfdf298b00ff9549f875292d6fe05911855",
+      "bytes": 8831
+    },
+    {
+      "path": "sprites/prop-fire-axe-panel.svg",
+      "sha256": "3905d00e4174db7915aa1991fe9e42af3ee554c5748cf1aebf1105bce3cd7b1c",
+      "bytes": 2983
+    },
+    {
+      "path": "sprites/prop-fire-brass-hydrant.png",
+      "sha256": "a93fc70c66b0be98cf8edd556d080f3e801e7a119b9933c80e05f37640e94319",
+      "bytes": 8899
+    },
+    {
+      "path": "sprites/prop-fire-brass-hydrant.svg",
+      "sha256": "239fe2cfb46e2d4302a3b46043672eb29cdaa7f61dc6639853a4c403213af6a0",
+      "bytes": 4239
+    },
+    {
+      "path": "sprites/prop-fire-call-box.png",
+      "sha256": "73bef860cb8fa1a7610cd40607de07adc41e501ea13d7c2cf29a9c7a2a236947",
+      "bytes": 8147
+    },
+    {
+      "path": "sprites/prop-fire-call-box.svg",
+      "sha256": "7a08da79e83bf621197bed7acf1c15cd8da36a9972dc3e1b09a8b1313f7f7a24",
+      "bytes": 3547
+    },
+    {
+      "path": "sprites/prop-fire-dispatch-telegraph.png",
+      "sha256": "7e8c755f061168763a41941b999135bd98064716ea4c29a9b8b5eb335aa7083d",
+      "bytes": 13226
+    },
+    {
+      "path": "sprites/prop-fire-dispatch-telegraph.svg",
+      "sha256": "727b2b0376e879951ff73477cbbb9410f15b23903448b87b42456251334e3935",
+      "bytes": 4266
+    },
+    {
+      "path": "sprites/prop-fire-hose-carriage.png",
+      "sha256": "1b0ba02d333f712d0ad013aed47b1343de49ca7efeaec7a3b13494128395c774",
+      "bytes": 22956
+    },
+    {
+      "path": "sprites/prop-fire-hose-carriage.svg",
+      "sha256": "14737a1acbd3e6dbbe34cab34b1d07f2067532e4004461fe83cca1a332464afa",
+      "bytes": 5083
+    },
+    {
+      "path": "sprites/prop-fire-sliding-pole.png",
+      "sha256": "1f8a9fa90d2d3d0c5b5d9f126e93bc2fde56c8f3b9cfa3c6d4e2739e359fb212",
+      "bytes": 8522
+    },
+    {
+      "path": "sprites/prop-fire-sliding-pole.svg",
+      "sha256": "27a5183eedd5ca95caf2d2c14231cbeecaaa0d2711ba10e4d9eee8dbf449d1e3",
+      "bytes": 3537
+    },
+    {
+      "path": "sprites/prop-fire-steam-engine.png",
+      "sha256": "16c9add52e162732de44a36738d399bd8cc2563bab1b96cb47b73e757362bebc",
+      "bytes": 16339
+    },
+    {
+      "path": "sprites/prop-fire-steam-engine.svg",
+      "sha256": "e04f08a188a8e2039cb89e2fcd965b9cd30f8e521fb27e7edb13afb80924e3c4",
+      "bytes": 6687
+    },
+    {
+      "path": "sprites/prop-fire-turnout-cubby.png",
+      "sha256": "646d04eb3463167f4236d56e8c7325f5419f018930b48fa62eeec1aa22698e43",
+      "bytes": 8422
+    },
+    {
+      "path": "sprites/prop-fire-turnout-cubby.svg",
+      "sha256": "7664db9dd3eab2f998bec3df2f975eb0d1beffaec5f788d79cd7243770033ef0",
+      "bytes": 4531
+    }
+  ]
+}

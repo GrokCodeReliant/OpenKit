@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-glass-blowpipe">
+  <!-- Open Kit CC0 original geometry: long diagonal brushed-steel glassblower blowpipe with a brass mouthpiece at the upper right and a glowing molten orange-gold gather blob swelling at the lower-left tip. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-glass-blowpipe</title>
+  <g transform="translate(6 4) rotate(-34 128 128) translate(128 128) scale(0.96) translate(-128 -128)">
+  <path d="M70 128 H214" fill="none" stroke="#1c161e" stroke-width="22" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M70 128 H214" fill="none" stroke="#98a2ac" stroke-width="13" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M74 123 H212" fill="none" stroke="#f2f6fa" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.95"/>
+  <path d="M74 133 H212" fill="none" stroke="#5a636c" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" opacity="0.6"/>
+  <path d="M118 112 H126 V144 H118 Z" fill="#f0c864" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M128 112 H136 V144 H128 Z" fill="#f0c864" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M196 118 H224 L238 112 V144 L224 138 H196 Z" fill="#c8963a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M200 121 H224 L234 117 V122 L224 126 H200 Z" fill="#fff0b0" opacity="0.9"/>
+  <ellipse cx="238" cy="128" rx="6" ry="16" fill="#7a5218" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M98 128 C98 92 64 74 38 92 C16 108 16 148 38 164 C64 182 98 164 98 128 Z" fill="#ff8c10" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M84 128 C84 102 64 90 46 102 C32 114 32 142 46 154 C64 166 84 154 84 128 Z" fill="#ffc040" />
+  <path d="M70 128 C70 112 58 104 48 112 C40 120 40 136 48 144 C58 152 70 144 70 128 Z" fill="#fff2a0" opacity="0.95"/>
+  <ellipse cx="42" cy="106" rx="10" ry="5" fill="#ffffff" transform="rotate(-40 42 106)" opacity="0.95"/>
+  <path d="M78 146 C70 158 52 164 40 156 C54 166 74 162 84 140 Z" fill="#e05a00" opacity="0.55"/>
+  </g>
+</svg>

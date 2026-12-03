@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-fire-axe-panel">
+  <!-- Open Kit CC0 original geometry: red painted timber gabled wall panel on two feet holding a fire axe a pike pole and a pry bar in parallel upright order. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-fire-axe-panel</title>
+  <ellipse cx="126" cy="222" rx="94" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <rect x="68" y="176" width="28" height="30" rx="2" fill="#7a5632" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="160" y="176" width="28" height="30" rx="2" fill="#7a5632" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <polygon points="196,60 208,54 208,170 196,178" fill="#7a5632" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <path d="M60 178 L60 66 L128 34 L196 66 L196 178 Z" fill="#b08454" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M70 170 L70 72 L128 46 L186 72 L186 170 Z" fill="#c42a2a" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="74" y="76" width="4" height="90" fill="#ffffff" fill-opacity="0.25"/>
+  <rect x="87" y="92" width="8" height="76" rx="2" fill="#b08454" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <path d="M70 86 Q74 76 90 78 Q106 76 110 86 L104 100 L90 94 L76 100 Z" fill="#aeb8c6" stroke="#1c161e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <polygon points="106,86 114,90 108,94" fill="#6e7a8c" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" />
+  <rect x="125" y="84" width="6" height="84" rx="2" fill="#b08454" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <polygon points="125,84 131,84 128,62" fill="#aeb8c6" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round" />
+  <path d="M131 80 Q144 76 144 90" fill="none" stroke="#1c161e" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M131 80 Q144 76 144 90" fill="none" stroke="#aeb8c6" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="163" y="100" width="6" height="68" rx="2" fill="#6e7a8c" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round"/>
+  <path d="M156 82 L160 100 L172 100 L176 82 L170 84 L166 98 L162 84 Z" fill="#aeb8c6" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="108" y="150" width="40" height="14" rx="2" fill="#d8aa44" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <rect x="112" y="154" width="32" height="6" rx="0" fill="#9a6e1a"/>
+  <circle cx="80" cy="160" r="2.4" fill="#d8aa44" stroke="#1c161e" stroke-width="1.2"/>
+  <circle cx="176" cy="160" r="2.4" fill="#d8aa44" stroke="#1c161e" stroke-width="1.2"/>
+  </g>
+</svg>

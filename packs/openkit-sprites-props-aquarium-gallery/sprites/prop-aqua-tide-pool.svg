@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-aqua-tide-pool">
+  <!-- Open Kit CC0 original geometry: low oval cut stone touch pool basin filled with shallow turquoise water holding a pink sea anemone an orange five arm sea star and pebbles. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-aqua-tide-pool</title>
+  <ellipse cx="126" cy="222" rx="106" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4) translate(0 -4)">
+  <path d="M36 164 L36 188 A92 22 0 0 0 220 188 L220 164 Z" fill="#968e78" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M36 164 L36 188 A92 22 0 0 0 128 210 L128 186 A92 22 0 0 1 36 164 Z" fill="#c8c0a8" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" fill-opacity="0.5"/>
+  <ellipse cx="128" cy="164" rx="92" ry="32" fill="#c8c0a8" stroke="#1c161e" stroke-width="5" />
+  <ellipse cx="128" cy="164" rx="78" ry="24" fill="#968e78" stroke="#1c161e" stroke-width="4" />
+  <ellipse cx="128" cy="166" rx="74" ry="21" fill="#4fd0c8" />
+  <ellipse cx="128" cy="166" rx="74" ry="21" fill="#6ad8c4" fill-opacity="0.35"/>
+  <line x1="207.2" y1="167.6" x2="217.1" y2="168.3" stroke="#968e78" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="194.5" y1="178.4" x2="202.9" y2="181.2" stroke="#968e78" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="168.7" y1="186.4" x2="173.8" y2="190.7" stroke="#968e78" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="134.8" y1="189.9" x2="135.6" y2="194.9" stroke="#968e78" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="99.5" y1="188.3" x2="96" y2="193" stroke="#968e78" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="69.9" y1="181.9" x2="62.6" y2="185.3" stroke="#968e78" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="51.8" y1="171.9" x2="42.3" y2="173.4" stroke="#968e78" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="48.8" y1="160.4" x2="38.9" y2="159.7" stroke="#968e78" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="61.5" y1="149.6" x2="53.1" y2="146.8" stroke="#968e78" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="87.3" y1="141.6" x2="82.2" y2="137.3" stroke="#968e78" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="121.2" y1="138.1" x2="120.4" y2="133.1" stroke="#968e78" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="156.5" y1="139.7" x2="160" y2="135" stroke="#968e78" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="186.1" y1="146.1" x2="193.4" y2="142.7" stroke="#968e78" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="204.2" y1="156.1" x2="213.7" y2="154.6" stroke="#968e78" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M109 166 L115 162" fill="none" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M109 166 L115 162" fill="none" stroke="#ff6ab0" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M107.9 168.4 L113.3 165.5" fill="none" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M107.9 168.4 L113.3 165.5" fill="none" stroke="#ff6ab0" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M104.9 170.3 L108.6 168.3" fill="none" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M104.9 170.3 L108.6 168.3" fill="none" stroke="#ff6ab0" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M100.4 171.4 L101.8 169.8" fill="none" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M100.4 171.4 L101.8 169.8" fill="none" stroke="#ff6ab0" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M95.6 171.4 L94.2 169.8" fill="none" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M95.6 171.4 L94.2 169.8" fill="none" stroke="#ff6ab0" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M91.1 170.3 L87.4 168.3" fill="none" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M91.1 170.3 L87.4 168.3" fill="none" stroke="#ff6ab0" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M88.1 168.4 L82.7 165.5" fill="none" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M88.1 168.4 L82.7 165.5" fill="none" stroke="#ff6ab0" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M87 166 L81 162" fill="none" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M87 166 L81 162" fill="none" stroke="#ff6ab0" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M88.1 163.6 L82.7 158.5" fill="none" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M88.1 163.6 L82.7 158.5" fill="none" stroke="#ff6ab0" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M91.1 161.7 L87.4 155.7" fill="none" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M91.1 161.7 L87.4 155.7" fill="none" stroke="#ff6ab0" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M95.6 160.6 L94.2 154.2" fill="none" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M95.6 160.6 L94.2 154.2" fill="none" stroke="#ff6ab0" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M100.4 160.6 L101.8 154.2" fill="none" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M100.4 160.6 L101.8 154.2" fill="none" stroke="#ff6ab0" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M104.9 161.7 L108.6 155.7" fill="none" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M104.9 161.7 L108.6 155.7" fill="none" stroke="#ff6ab0" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M107.9 163.6 L113.3 158.5" fill="none" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M107.9 163.6 L113.3 158.5" fill="none" stroke="#ff6ab0" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="98" cy="166" rx="8" ry="4.4" fill="#c82a78" stroke="#1c161e" stroke-width="2.4" />
+  <ellipse cx="98" cy="166" rx="3" ry="1.8" fill="#4a0a30" />
+  <polygon points="158,154.8 162.7,162 175.1,162.6 165.6,167.5 168.6,175 158,171 147.4,175 150.4,167.5 140.9,162.6 153.3,162" fill="#ff8a2a" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" />
+  <ellipse cx="158" cy="160.4" rx="1.6" ry="1.6" fill="#ffd08a" />
+  <ellipse cx="166.6" cy="164.3" rx="1.6" ry="1.6" fill="#ffd08a" />
+  <ellipse cx="163.3" cy="170.5" rx="1.6" ry="1.6" fill="#ffd08a" />
+  <ellipse cx="152.7" cy="170.5" rx="1.6" ry="1.6" fill="#ffd08a" />
+  <ellipse cx="149.4" cy="164.3" rx="1.6" ry="1.6" fill="#ffd08a" />
+  <ellipse cx="158" cy="166" rx="3" ry="2" fill="#ffd08a" />
+  <ellipse cx="130" cy="176" rx="6" ry="3" fill="#e8e2cc" stroke="#1c161e" stroke-width="2.2" />
+  <ellipse cx="136" cy="172" rx="4" ry="2.4" fill="#e8e2cc" stroke="#1c161e" stroke-width="2.2" />
+  <ellipse cx="72" cy="168" rx="5" ry="2.6" fill="#e8e2cc" stroke="#1c161e" stroke-width="2.2" />
+  <path d="M118 158 Q128 155 138 158" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M170 176 Q180 174 188 177" fill="none" stroke="#ffffff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+</svg>

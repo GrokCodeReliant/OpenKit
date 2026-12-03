@@ -1,0 +1,391 @@
+{
+ "item_counts": {
+  "PASS": 8,
+  "FAIL": 0,
+  "denominator_items": 8
+ },
+ "atomic_checks": {
+  "per_item": 16,
+  "total": 128,
+  "global": {
+   "unique_png_hashes": true,
+   "unique_svg_hashes": true,
+   "item_count_8": true,
+   "credits_exact_line": true,
+   "license_byte_identical_cc0": true,
+   "inventory_source_line": true,
+   "mark_word_grep_word_boundary_zero": true,
+   "release_ids_absent_from_docs_and_manifest": true,
+   "readme_line1_exact": true,
+   "honest_look_line3_exact": true,
+   "docs_positive_wording_only": true,
+   "manifest_lists_every_asset_and_doc_file": true,
+   "manifest_hashes_and_sizes_match": true,
+   "sheet_png_present": true
+  }
+ },
+ "results": [
+  {
+   "name": "prop-chandler-braid-spooler",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    22,
+    58,
+    229,
+    229
+   ],
+   "margin_min": 22,
+   "footing_row": 211,
+   "coverage": {
+    "32": 0.343,
+    "48": 0.324,
+    "64": 0.326
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "b6ac509f4db0279ad6b489ddfefbbc70044af4d9fe975c7b04cf1e2e902151c3",
+   "sha256_png": "d3d5be3d64b778fb2d2d943898c06eb35220151d5f5c6c5135a1c0bc3cf1e69f"
+  },
+  {
+   "name": "prop-chandler-dipping-davit",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    22,
+    33,
+    229,
+    229
+   ],
+   "margin_min": 22,
+   "footing_row": 211,
+   "coverage": {
+    "32": 0.337,
+    "48": 0.331,
+    "64": 0.323
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "b85ea2d63b54bddd346c2fcff81397c269d43eb3cca1946e8b9b233c6aa185fb",
+   "sha256_png": "1cf08fec5b11d1c19f97880849869b791d4e35fc0630257c311af059df707b78"
+  },
+  {
+   "name": "prop-chandler-pewter-commode",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    22,
+    65,
+    229,
+    229
+   ],
+   "margin_min": 22,
+   "footing_row": 211,
+   "coverage": {
+    "32": 0.39,
+    "48": 0.396,
+    "64": 0.397
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "fe1eb88265a1935afb680befbfc9a95c0cd3738d09843726a1f794b2c328e436",
+   "sha256_png": "3d6c4b4acd08fdac86407d0771699f37763df879f29759e05c98c73cd0e98f5f"
+  },
+  {
+   "name": "prop-chandler-rushlight-nips",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    22,
+    58,
+    229,
+    229
+   ],
+   "margin_min": 22,
+   "footing_row": 211,
+   "coverage": {
+    "32": 0.157,
+    "48": 0.172,
+    "64": 0.17
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "88fff06555d2811380f0dc4f1372bf2971ca9a52cd136b990042712d816d7b70",
+   "sha256_png": "f7d4d8d048dcaf6c78910ee74ccf105aef0f136935256d724fd038dccc4aa741"
+  },
+  {
+   "name": "prop-chandler-scent-whatnot",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    30,
+    50,
+    221,
+    229
+   ],
+   "margin_min": 26,
+   "footing_row": 211,
+   "coverage": {
+    "32": 0.38,
+    "48": 0.39,
+    "64": 0.381
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "36fc220d02d99b2c9d623458db46084858051ab5b2b784bf9894253b470bcc1e",
+   "sha256_png": "3bd484a626278279810a8b5290530317db0a7bed0736faf80d3309cd379fda30"
+  },
+  {
+   "name": "prop-chandler-taper-hangers",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    26,
+    29,
+    228,
+    229
+   ],
+   "margin_min": 26,
+   "footing_row": 211,
+   "coverage": {
+    "32": 0.406,
+    "48": 0.37,
+    "64": 0.366
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "9ae95aa599ba0fb2786918a3a221c492f3e002fdd2756985ea2412d250cc6c51",
+   "sha256_png": "5e9ad4835378af848236771fb42f022e543d1ce9b774d4a9472c5dfea75f9996"
+  },
+  {
+   "name": "prop-chandler-votive-ledges",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    22,
+    47,
+    230,
+    229
+   ],
+   "margin_min": 22,
+   "footing_row": 211,
+   "coverage": {
+    "32": 0.359,
+    "48": 0.359,
+    "64": 0.362
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "088073072ff9a58946d8140b2095c4b6ffdcb003e4fefb1bfa662aa35787b9be",
+   "sha256_png": "c4aaf999ba81ce49bc4448e07e65746545c7b9cdaebbd757f3c18849cbbc8e89"
+  },
+  {
+   "name": "prop-chandler-waxcake-slatbox",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    22,
+    60,
+    229,
+    229
+   ],
+   "margin_min": 22,
+   "footing_row": 211,
+   "coverage": {
+    "32": 0.363,
+    "48": 0.361,
+    "64": 0.36
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "bca8215f1e1cc30025870086d854feb532be43d7d765ce8e30ab88590f643f2c",
+   "sha256_png": "4649cbf866da2d348e69606ff6011943194f60b285e90249155c4b6113600c87"
+  }
+ ],
+ "manifest_sha256": "bc4fff2787a4e07b817590de7291e13cf99e9cc138ecde1d9a5e95bbe0c526a0"
+}

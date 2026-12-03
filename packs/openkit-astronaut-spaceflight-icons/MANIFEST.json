@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-astronaut-spaceflight-icons",
+  "family": "astronaut-spaceflight-icons",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "inventory icon visual-center on an untrimmed 256x256 canvas",
+  "layout": "icons/<name>.svg + icons/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and carry their own listing",
+  "items": [
+    {
+      "id": "icon-space-eva-helmet",
+      "kind": "icon",
+      "function": "rounded white astronaut pressure helmet with a broad reflective gold sun visor, a dark neck ring, an orange top tab, and a side headlamp nub with a cyan lens",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-space-eva-helmet.svg",
+      "png": "icons/icon-space-eva-helmet.png",
+      "sha256_svg": "592ed736f0c47e516fb87d568c4ea87038d1da8260afa6a4aae3cf4aa1924463",
+      "bytes_svg": 2380,
+      "sha256_png": "e80cee2a026b4dae24541c36cca2dd0266cf0212303d1858e83d334de5c8b016",
+      "bytes_png": 20030
+    },
+    {
+      "id": "icon-space-fuel-cell",
+      "kind": "icon",
+      "function": "horizontal titanium and cobalt pressurized fuel canister with a glowing cyan level window, brass end caps, and a brass top valve",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-space-fuel-cell.svg",
+      "png": "icons/icon-space-fuel-cell.png",
+      "sha256_svg": "f8a54714ceb4c10449d6488df410dd515150cccc7a29bae211a446f7bee5d8d0",
+      "bytes_svg": 2198,
+      "sha256_png": "66c26218cdbd4cccb910ac6c94026b86181e5885b0aeab5aab71c1a04f20f641",
+      "bytes_png": 4169
+    },
+    {
+      "id": "icon-space-launch-capsule",
+      "kind": "icon",
+      "function": "conical white and charcoal reentry command capsule with a safety-orange escape spire tip, an orange band, a round cyan viewport, and a charcoal heat shield",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-space-launch-capsule.svg",
+      "png": "icons/icon-space-launch-capsule.png",
+      "sha256_svg": "0dec5e9cbfedcad49ecdab7cb2a0f7321f0dfe1a6e6aad4972ee32b129412188",
+      "bytes_svg": 2193,
+      "sha256_png": "9eab8eeab5e09e5f1eac1d6f5a7311ab7b24ab35a5ef066cb56604c9bb470cb2",
+      "bytes_png": 11921
+    },
+    {
+      "id": "icon-space-lunar-rover",
+      "kind": "icon",
+      "function": "compact open-frame white and gold lunar rover with two chunky mesh wheels with five spokes each, orange fenders, a front console, an orange seat, and a rear dish",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-space-lunar-rover.svg",
+      "png": "icons/icon-space-lunar-rover.png",
+      "sha256_svg": "5715dd70ae0e62a1996ea1aa490ef5261c79bb08cd8538b20964d11e78d2a6c7",
+      "bytes_svg": 4761,
+      "sha256_png": "0d5d6f5c7260e6810066504c095baa84f0c179dd28a1eb78876612a7555b849d",
+      "bytes_png": 17852
+    },
+    {
+      "id": "icon-space-orbital-probe",
+      "kind": "icon",
+      "function": "golden octagonal satellite bus with two swept cobalt solar wings marked by parallel silver busbars and a curved white dish antenna",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-space-orbital-probe.svg",
+      "png": "icons/icon-space-orbital-probe.png",
+      "sha256_svg": "4d721c75a93b3228ac65aa827dc0b4e9087cd55579cfb925ecd784905bf0be96",
+      "bytes_svg": 3261,
+      "sha256_png": "a3995b0033caa03cfe6c01634d267f348f08c674d672fa5ecc874852c6694595",
+      "bytes_png": 10455
+    },
+    {
+      "id": "icon-space-radio-dish",
+      "kind": "icon",
+      "function": "tripod-mounted white parabolic deep-space tracking dish with three converging feed struts and a gold receiver horn aimed up-right",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-space-radio-dish.svg",
+      "png": "icons/icon-space-radio-dish.png",
+      "sha256_svg": "904a4c3de015fac845a955671f6df6f602aa943a91b75b143f20a15d41ae8f85",
+      "bytes_svg": 3300,
+      "sha256_png": "d78f4def7dd8bec38af37ad4e2f86530714449fcf3a29f0a6fbd18dedb3737e1",
+      "bytes_png": 17218
+    },
+    {
+      "id": "icon-space-ringed-planet",
+      "kind": "icon",
+      "function": "banded orange gas-giant planet circled by a tilted titanium ring with a cyan inner glow and two small stars",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-space-ringed-planet.svg",
+      "png": "icons/icon-space-ringed-planet.png",
+      "sha256_svg": "8f873f7f60e4dce92c660a88709f811d0afd35bb45c57c2fa6863047c4fa4783",
+      "bytes_svg": 1870,
+      "sha256_png": "596d33b081ad838eb645cc5dbd7d1ddb9dedca51808ba8325291e591e84616e1",
+      "bytes_png": 14685
+    },
+    {
+      "id": "icon-space-thruster-pack",
+      "kind": "icon",
+      "function": "boxy ceramic-white EVA maneuvering backpack with a cobalt control panel, an orange band, and twin stubby side nozzles emitting bright cyan thruster puffs",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-space-thruster-pack.svg",
+      "png": "icons/icon-space-thruster-pack.png",
+      "sha256_svg": "96172275c16a8d07149a0a0eccfd5f576f5acf312db98da4cff2a243f161bcef",
+      "bytes_svg": 3747,
+      "sha256_png": "5fbbfd10c19e0f088286db782306a92410036ab418cc4025945caa2fb968de95",
+      "bytes_png": 11673
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "be3f250449d606dd32db65f30acb3cfb47ecd1bc348883484643b1411763e80b",
+      "bytes": 1923
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "af02b3f243a34b095b0f0dfb373509377b0022222669c81e28da6a73dbd52e80",
+      "bytes": 998
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "f3ab844b69a6b38bb51a56e68c60ffef867f415c5e7fd78e7b47c45d48d371a3",
+      "bytes": 3814
+    },
+    {
+      "path": "icons/icon-space-eva-helmet.png",
+      "sha256": "e80cee2a026b4dae24541c36cca2dd0266cf0212303d1858e83d334de5c8b016",
+      "bytes": 20030
+    },
+    {
+      "path": "icons/icon-space-eva-helmet.svg",
+      "sha256": "592ed736f0c47e516fb87d568c4ea87038d1da8260afa6a4aae3cf4aa1924463",
+      "bytes": 2380
+    },
+    {
+      "path": "icons/icon-space-fuel-cell.png",
+      "sha256": "66c26218cdbd4cccb910ac6c94026b86181e5885b0aeab5aab71c1a04f20f641",
+      "bytes": 4169
+    },
+    {
+      "path": "icons/icon-space-fuel-cell.svg",
+      "sha256": "f8a54714ceb4c10449d6488df410dd515150cccc7a29bae211a446f7bee5d8d0",
+      "bytes": 2198
+    },
+    {
+      "path": "icons/icon-space-launch-capsule.png",
+      "sha256": "9eab8eeab5e09e5f1eac1d6f5a7311ab7b24ab35a5ef066cb56604c9bb470cb2",
+      "bytes": 11921
+    },
+    {
+      "path": "icons/icon-space-launch-capsule.svg",
+      "sha256": "0dec5e9cbfedcad49ecdab7cb2a0f7321f0dfe1a6e6aad4972ee32b129412188",
+      "bytes": 2193
+    },
+    {
+      "path": "icons/icon-space-lunar-rover.png",
+      "sha256": "0d5d6f5c7260e6810066504c095baa84f0c179dd28a1eb78876612a7555b849d",
+      "bytes": 17852
+    },
+    {
+      "path": "icons/icon-space-lunar-rover.svg",
+      "sha256": "5715dd70ae0e62a1996ea1aa490ef5261c79bb08cd8538b20964d11e78d2a6c7",
+      "bytes": 4761
+    },
+    {
+      "path": "icons/icon-space-orbital-probe.png",
+      "sha256": "a3995b0033caa03cfe6c01634d267f348f08c674d672fa5ecc874852c6694595",
+      "bytes": 10455
+    },
+    {
+      "path": "icons/icon-space-orbital-probe.svg",
+      "sha256": "4d721c75a93b3228ac65aa827dc0b4e9087cd55579cfb925ecd784905bf0be96",
+      "bytes": 3261
+    },
+    {
+      "path": "icons/icon-space-radio-dish.png",
+      "sha256": "d78f4def7dd8bec38af37ad4e2f86530714449fcf3a29f0a6fbd18dedb3737e1",
+      "bytes": 17218
+    },
+    {
+      "path": "icons/icon-space-radio-dish.svg",
+      "sha256": "904a4c3de015fac845a955671f6df6f602aa943a91b75b143f20a15d41ae8f85",
+      "bytes": 3300
+    },
+    {
+      "path": "icons/icon-space-ringed-planet.png",
+      "sha256": "596d33b081ad838eb645cc5dbd7d1ddb9dedca51808ba8325291e591e84616e1",
+      "bytes": 14685
+    },
+    {
+      "path": "icons/icon-space-ringed-planet.svg",
+      "sha256": "8f873f7f60e4dce92c660a88709f811d0afd35bb45c57c2fa6863047c4fa4783",
+      "bytes": 1870
+    },
+    {
+      "path": "icons/icon-space-thruster-pack.png",
+      "sha256": "5fbbfd10c19e0f088286db782306a92410036ab418cc4025945caa2fb968de95",
+      "bytes": 11673
+    },
+    {
+      "path": "icons/icon-space-thruster-pack.svg",
+      "sha256": "96172275c16a8d07149a0a0eccfd5f576f5acf312db98da4cff2a243f161bcef",
+      "bytes": 3747
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "36b56b82fc3b2838aa0f03627b8a0997117a1e5553b289aa5e76241a1d1965e3",
+      "bytes": 172629
+    }
+  ]
+}

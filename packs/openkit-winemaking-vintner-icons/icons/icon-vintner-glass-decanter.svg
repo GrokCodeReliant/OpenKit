@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-vintner-glass-decanter">
+  <!-- Open Kit CC0 original geometry: wide-bellied clear glass wine decanter with a slender flared neck, half-filled with glowing ruby red wine and crisp white glass highlights. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-vintner-glass-decanter</title>
+  <g transform="translate(0 2) translate(128 128) scale(0.98) translate(-128 -128)">
+  <path d="M52 216 C46 170 82 150 110 124 L112 74 C112 56 96 44 92 34 H164 C160 44 144 56 144 74 L146 124 C174 150 210 170 204 216 Q128 236 52 216 Z" fill="#e2f2fa" />
+  <path d="M70 160 Q128 176 186 160 C198 180 206 198 204 216 Q128 236 52 216 C50 196 60 178 70 160 Z" fill="#a80f2c" />
+  <path d="M70 160 Q128 176 186 160 Q128 166 70 160 Z" fill="#e04058" opacity="0.0"/>
+  <ellipse cx="128" cy="166" rx="56" ry="8" fill="#e04058" opacity="0.85"/>
+  <path d="M64 178 C58 192 60 206 66 214 C62 200 64 188 72 176 Z" fill="#e04058" opacity="0.8"/>
+  <path d="M186 184 C198 198 200 208 196 216 Q186 224 170 226 C186 212 190 198 186 184 Z" fill="#5a0618" opacity="0.55"/>
+  <path d="M52 216 C46 170 82 150 110 124 L112 74 C112 56 96 44 92 34 H164 C160 44 144 56 144 74 L146 124 C174 150 210 170 204 216 Q128 236 52 216 Z" fill="none" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <path d="M118 78 H124 V122 C120 116 118 108 118 100 Z" fill="#ffffff" opacity="0.95"/>
+  <path d="M72 176 C66 188 66 200 70 208 C70 196 74 186 80 176 Z" fill="#ffffff" opacity="0.0"/>
+  <path d="M84 142 C70 152 62 166 58 184 C64 168 76 156 92 146 Z" fill="#ffffff" opacity="0.95"/>
+  <ellipse cx="190" cy="148" rx="4" ry="9" fill="#ffffff" transform="rotate(-40 190 148)" opacity="0.8"/>
+  <ellipse cx="128" cy="34" rx="36" ry="7" fill="#ffffff" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <ellipse cx="128" cy="34" rx="28" ry="4" fill="#5a0618" opacity="0.6"/>
+  </g>
+</svg>

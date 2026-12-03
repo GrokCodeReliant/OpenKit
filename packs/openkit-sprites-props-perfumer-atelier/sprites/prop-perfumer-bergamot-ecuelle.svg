@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-perfumer-bergamot-ecuelle">
+  <!-- Open Kit CC0 original geometry: honey walnut table holding a wide brass ecuelle bowl lined with fine spikes and bergamot fruit dripping golden citrus oil from a spout into a glass catch dish. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-perfumer-bergamot-ecuelle</title>
+  <ellipse cx="128" cy="222" rx="104" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <rect x="50" y="150" width="12" height="56" rx="1" fill="#684424" stroke="#1c161e" stroke-width="4.2" stroke-linejoin="round"/>
+  <rect x="186" y="150" width="12" height="56" rx="1" fill="#684424" stroke="#1c161e" stroke-width="4.2" stroke-linejoin="round"/>
+  <polygon points="210,136 220,131 220,147 210,152" fill="#684424" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="38,136 48,131 220,131 210,136" fill="#c8945e" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="38" y="136" width="172" height="16" rx="0" fill="#a0703e" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="92" y="112" width="52" height="24" rx="4" fill="#9a6e1a" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round"/>
+  <path d="M60 92 Q66 118 118 118 Q170 118 176 92 Z" fill="#d8aa44" stroke="#1c161e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="118" cy="92" rx="58" ry="12" fill="#9a6e1a" stroke="#1c161e" stroke-width="4" />
+  <path d="M74 96 L76 88 L78 96 Z" fill="#f6dc88" stroke="#1c161e" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M85 96 L87 88 L89 96 Z" fill="#f6dc88" stroke="#1c161e" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M96 96 L98 88 L100 96 Z" fill="#f6dc88" stroke="#1c161e" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M107 96 L109 88 L111 96 Z" fill="#f6dc88" stroke="#1c161e" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M118 96 L120 88 L122 96 Z" fill="#f6dc88" stroke="#1c161e" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M129 96 L131 88 L133 96 Z" fill="#f6dc88" stroke="#1c161e" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M140 96 L142 88 L144 96 Z" fill="#f6dc88" stroke="#1c161e" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M151 96 L153 88 L155 96 Z" fill="#f6dc88" stroke="#1c161e" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M162 96 L164 88 L166 96 Z" fill="#f6dc88" stroke="#1c161e" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="96" cy="84" rx="12" ry="11" fill="#e8cc48" stroke="#1c161e" stroke-width="2.8" />
+  <ellipse cx="92" cy="80" rx="4" ry="3" fill="#fff4a0" />
+  <rect x="95" y="70" width="2" height="4" rx="0" fill="#1a6644"/>
+  <ellipse cx="122" cy="80" rx="12" ry="11" fill="#e8cc48" stroke="#1c161e" stroke-width="2.8" />
+  <ellipse cx="118" cy="76" rx="4" ry="3" fill="#fff4a0" />
+  <rect x="121" y="66" width="2" height="4" rx="0" fill="#1a6644"/>
+  <ellipse cx="146" cy="85" rx="12" ry="11" fill="#e8cc48" stroke="#1c161e" stroke-width="2.8" />
+  <ellipse cx="142" cy="81" rx="4" ry="3" fill="#fff4a0" />
+  <rect x="145" y="71" width="2" height="4" rx="0" fill="#1a6644"/>
+  <path d="M176 100 L190 108 L190 112 L174 106 Z" fill="#9a6e1a" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M188 114 Q186 118 188 120 Q190 118 188 114 Z" fill="#e8cc48" stroke="#1c161e" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M176 136 L180 124 L196 124 L200 136 Z" fill="#d8eef0" stroke="#1c161e" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" fill-opacity="0.7"/>
+  <rect x="180" y="130" width="16" height="5" rx="0" fill="#e8cc48"/>
+  </g>
+</svg>

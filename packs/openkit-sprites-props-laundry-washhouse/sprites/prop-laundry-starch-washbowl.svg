@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-laundry-starch-washbowl">
+  <!-- Open Kit CC0 original geometry: compact blue enamel starching basin on a four legged painted wooden stand with milky starch and a wooden stirring paddle. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-laundry-starch-washbowl</title>
+  <ellipse cx="126" cy="222" rx="90" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <rect x="88" y="124" width="10" height="76" rx="1" fill="#3a5aa0" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <rect x="172" y="124" width="10" height="76" rx="1" fill="#3a5aa0" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <rect x="70" y="126" width="12" height="80" rx="1" fill="#6a8ed8" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round"/>
+  <rect x="154" y="126" width="12" height="80" rx="1" fill="#6a8ed8" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round"/>
+  <polygon points="182,116 192,111 192,123 182,128" fill="#c8c4b8" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round" />
+  <polygon points="62,116 72,111 192,111 182,116" fill="#ffffff" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round" />
+  <rect x="62" y="116" width="120" height="12" rx="0" fill="#f8f6f0" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round"/>
+  <path d="M66 96 L184 96 Q178 122 128 124 Q74 122 66 96 Z" fill="#6a8ed8" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round" stroke-linecap="round" />
+  <circle cx="160" cy="110" r="2.6" fill="#1c161e"/><circle cx="96" cy="114" r="2" fill="#1c161e"/>
+  <ellipse cx="125" cy="96" rx="60" ry="10" fill="#f8f6f0" stroke="#1c161e" stroke-width="4.4" />
+  <ellipse cx="125" cy="96" rx="52" ry="7" fill="#eef0f4" />
+  <path d="M138 96 L172 52 L180 56 L148 98 Z" fill="#c08a48" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 98 Q130 90 140 92 L142 98 Z" fill="#e0b070" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+</svg>

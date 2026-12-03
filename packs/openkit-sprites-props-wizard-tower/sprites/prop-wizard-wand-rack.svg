@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-wizard-wand-rack">
+  <!-- Open Kit CC0 original geometry: tiered dark walnut display stand holding three parallel carved wooden wands each tipped with a distinct gem cyan ruby and amber on curved brass cradles. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-wizard-wand-rack</title>
+  <ellipse cx="126" cy="222" rx="104" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 10)">
+  <polygon points="206,172 226,160 226,192 206,204" fill="#442a16" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="36,172 56,160 226,160 206,172" fill="#92623a" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="36" y="172" width="170" height="32" rx="0" fill="#6a4428" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="39" y="188" width="164" height="2" fill="#442a16" fill-opacity="0.6"/>
+  <rect x="38" y="175" width="166" height="2.4" fill="#ffffff" fill-opacity="0.2"/>
+  <rect x="36" y="198" width="170" height="6" rx="1" fill="#d8aa44" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <polygon points="192,142 212,130 212,160 192,172" fill="#442a16" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="50,142 70,130 212,130 192,142" fill="#92623a" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="50" y="142" width="142" height="30" rx="0" fill="#6a4428" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="53" y="157" width="136" height="2" fill="#442a16" fill-opacity="0.6"/>
+  <rect x="52" y="145" width="138" height="2.4" fill="#ffffff" fill-opacity="0.2"/>
+  <rect x="50" y="166" width="142" height="6" rx="1" fill="#d8aa44" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <polygon points="178,112 198,100 198,130 178,142" fill="#442a16" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="64,112 84,100 198,100 178,112" fill="#92623a" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="64" y="112" width="114" height="30" rx="0" fill="#6a4428" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="67" y="127" width="108" height="2" fill="#442a16" fill-opacity="0.6"/>
+  <rect x="66" y="115" width="110" height="2.4" fill="#ffffff" fill-opacity="0.2"/>
+  <rect x="64" y="136" width="114" height="6" rx="1" fill="#d8aa44" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M50 163.0 L204 163.0" fill="none" stroke="#1c161e" stroke-width="13" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M50 163.0 L204 163.0" fill="none" stroke="#92623a" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M52 161.6 L200 161.6" fill="none" stroke="#ffffff" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.4"/>
+  <rect x="48" y="157" width="14" height="12" rx="3" fill="#442a16" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round"/>
+  <rect x="62" y="157" width="4" height="12" rx="0" fill="#d8aa44" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round"/>
+  <polygon points="206,163 216,151 228,163 216,175" fill="#5af0ff" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round" />
+  <polygon points="209,163 215,155 220,162" fill="#d8fcff" fill-opacity="0.8"/>
+  <path d="M71 164.0 Q80 176.0 89 164.0" fill="none" stroke="#1c161e" stroke-width="6.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M71 164.0 Q80 176.0 89 164.0" fill="none" stroke="#d8aa44" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M165 164.0 Q174 176.0 183 164.0" fill="none" stroke="#1c161e" stroke-width="6.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M165 164.0 Q174 176.0 183 164.0" fill="none" stroke="#d8aa44" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M64 133.0 L190 133.0" fill="none" stroke="#1c161e" stroke-width="13" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M64 133.0 L190 133.0" fill="none" stroke="#92623a" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M66 131.6 L186 131.6" fill="none" stroke="#ffffff" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.4"/>
+  <rect x="62" y="127" width="14" height="12" rx="3" fill="#442a16" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round"/>
+  <rect x="76" y="127" width="4" height="12" rx="0" fill="#d8aa44" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round"/>
+  <polygon points="192,133 202,121 214,133 202,145" fill="#e02a48" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round" />
+  <polygon points="195,133 201,125 206,132" fill="#ff90a0" fill-opacity="0.8"/>
+  <path d="M85 134.0 Q94 146.0 103 134.0" fill="none" stroke="#1c161e" stroke-width="6.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M85 134.0 Q94 146.0 103 134.0" fill="none" stroke="#d8aa44" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M151 134.0 Q160 146.0 169 134.0" fill="none" stroke="#1c161e" stroke-width="6.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M151 134.0 Q160 146.0 169 134.0" fill="none" stroke="#d8aa44" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M78 103.0 L176 103.0" fill="none" stroke="#1c161e" stroke-width="13" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M78 103.0 L176 103.0" fill="none" stroke="#92623a" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M80 101.6 L172 101.6" fill="none" stroke="#ffffff" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.4"/>
+  <rect x="76" y="97" width="14" height="12" rx="3" fill="#442a16" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round"/>
+  <rect x="90" y="97" width="4" height="12" rx="0" fill="#d8aa44" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round"/>
+  <polygon points="178,103 188,91 200,103 188,115" fill="#ffb43a" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round" />
+  <polygon points="181,103 187,95 192,102" fill="#ffe8a0" fill-opacity="0.8"/>
+  <path d="M99 104.0 Q108 116.0 117 104.0" fill="none" stroke="#1c161e" stroke-width="6.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M99 104.0 Q108 116.0 117 104.0" fill="none" stroke="#d8aa44" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M137 104.0 Q146 116.0 155 104.0" fill="none" stroke="#1c161e" stroke-width="6.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M137 104.0 Q146 116.0 155 104.0" fill="none" stroke="#d8aa44" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+</svg>

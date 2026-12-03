@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-milliner-hatpin-jardiniere">
+  <!-- Open Kit CC0 original geometry: slim mahogany pedestal holding a rose glazed jardiniere with an evenly spaced fan of steel hatpins tipped with jewel and pearl heads. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-milliner-hatpin-jardiniere</title>
+  <ellipse cx="128" cy="222" rx="70" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <ellipse cx="128" cy="200" rx="34" ry="7" fill="#5a2216" stroke="#1c161e" stroke-width="4" />
+  <path d="M120 196 L122 132 L134 132 L136 196 Z" fill="#8a3a26" stroke="#1c161e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="128" cy="160" rx="10" ry="3.6" fill="#b0583a" stroke="#1c161e" stroke-width="2.4" />
+  <polygon points="160,122 166,119 166,131 160,134" fill="#5a2216" stroke="#1c161e" stroke-width="4" stroke-linejoin="round" />
+  <polygon points="96,122 102,119 166,119 160,122" fill="#b0583a" stroke="#1c161e" stroke-width="4" stroke-linejoin="round" />
+  <rect x="96" y="122" width="64" height="12" rx="0" fill="#8a3a26" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M116 92 L65.8 63" fill="none" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M116 92 L65.8 63" fill="none" stroke="#b8c0c8" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="65.8" cy="63" rx="4.4" ry="4.4" fill="#d89aa0" stroke="#1c161e" stroke-width="2" />
+  <path d="M120 92 L82.7 47.6" fill="none" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M120 92 L82.7 47.6" fill="none" stroke="#b8c0c8" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="82.7" cy="47.6" rx="4.4" ry="4.4" fill="#2e8a5a" stroke="#1c161e" stroke-width="2" />
+  <path d="M124 92 L104.2 37.5" fill="none" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M124 92 L104.2 37.5" fill="none" stroke="#b8c0c8" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="104.2" cy="37.5" rx="4.4" ry="4.4" fill="#d8aa44" stroke="#1c161e" stroke-width="2" />
+  <path d="M128 92 L128 34" fill="none" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 92 L128 34" fill="none" stroke="#b8c0c8" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="128" cy="34" rx="4.4" ry="4.4" fill="#7a3a7a" stroke="#1c161e" stroke-width="2" />
+  <path d="M132 92 L151.8 37.5" fill="none" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M132 92 L151.8 37.5" fill="none" stroke="#b8c0c8" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="151.8" cy="37.5" rx="4.4" ry="4.4" fill="#f2e8d4" stroke="#1c161e" stroke-width="2" />
+  <path d="M136 92 L173.3 47.6" fill="none" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M136 92 L173.3 47.6" fill="none" stroke="#b8c0c8" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="173.3" cy="47.6" rx="4.4" ry="4.4" fill="#2a3460" stroke="#1c161e" stroke-width="2" />
+  <path d="M140 92 L190.2 63" fill="none" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M140 92 L190.2 63" fill="none" stroke="#b8c0c8" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="190.2" cy="63" rx="4.4" ry="4.4" fill="#7a1e30" stroke="#1c161e" stroke-width="2" />
+  <path d="M106 92 Q100 108 110 122 L146 122 Q156 108 150 92 Z" fill="#d89aa0" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="128" cy="92" rx="22" ry="5" fill="#a8686e" stroke="#1c161e" stroke-width="3" />
+  <path d="M110 100 Q108 110 114 118" fill="none" stroke="#f4c4c8" stroke-width="2.4"/>
+  </g>
+</svg>

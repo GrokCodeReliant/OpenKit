@@ -1,0 +1,395 @@
+{
+ "item_counts": {
+  "PASS": 8,
+  "FAIL": 0,
+  "denominator_items": 8
+ },
+ "atomic_checks": {
+  "per_item": 16,
+  "total": 128,
+  "global": {
+   "unique_png_hashes": true,
+   "unique_svg_hashes": true,
+   "item_count_8": true,
+   "credits_exact_line": true,
+   "license_byte_identical_cc0": true,
+   "inventory_source_line": true,
+   "mark_word_grep_word_boundary_zero": true,
+   "release_ids_absent_from_docs_and_manifest": true,
+   "readme_line1_exact": true,
+   "honest_look_line3_exact": true,
+   "docs_positive_wording_only": true,
+   "manifest_lists_every_asset_and_doc_file": true,
+   "manifest_hashes_and_sizes_match": true,
+   "sheet_png_present": true
+  }
+ },
+ "results": [
+  {
+   "name": "prop-chocolatier-ballotin-shelfcase",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    35,
+    27,
+    228,
+    229
+   ],
+   "margin_min": 26,
+   "footing_row": 211,
+   "coverage": {
+    "32": 0.537,
+    "48": 0.518,
+    "64": 0.526
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "ffdc8e64e803b615e590cdfc04870437a5308e8084ce97f50f2328078a1a5c4e",
+   "sha256_png": "b324379e9687a5c9bb384507731238061c24b798de1304caeed8c0ecd630d138"
+  },
+  {
+   "name": "prop-chocolatier-bonbon-tierstand",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    48,
+    43,
+    207,
+    229
+   ],
+   "margin_min": 26,
+   "footing_row": 211,
+   "coverage": {
+    "32": 0.267,
+    "48": 0.244,
+    "64": 0.245
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "13b8c8cb203edb95e1dec47e742e7bc703f1ae8e3d3d2b6fa4613e0d19b7e5c7",
+   "sha256_png": "dbe87eaf65fe6ea0ae1c205ebe0eff6908a41add918c7df8e81bbf68a2f647a2"
+  },
+  {
+   "name": "prop-chocolatier-cacao-melanger",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    24,
+    51,
+    231,
+    229
+   ],
+   "margin_min": 24,
+   "footing_row": 211,
+   "coverage": {
+    "32": 0.275,
+    "48": 0.279,
+    "64": 0.278
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "b0878f48a830b1bc1014c6000029841a89706ef2118761dd4fe90f28514c485b",
+   "sha256_png": "87ce312ea9c06ac56d4e4df8fcaabfa2941ca66d6978ca8d98f1cd933b06ddd7"
+  },
+  {
+   "name": "prop-chocolatier-dragee-panner",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    36,
+    67,
+    219,
+    229
+   ],
+   "margin_min": 26,
+   "footing_row": 211,
+   "coverage": {
+    "32": 0.202,
+    "48": 0.203,
+    "64": 0.205
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "359c1b26222744cb4c5e5ce422227c84da402b5d7e9ebd96a4ef2028b0863569",
+   "sha256_png": "e20a2a3bf2ad10513de70a3b97f4da09ac1d9ac4ebc23c0615bac702ecd2b806"
+  },
+  {
+   "name": "prop-chocolatier-ganache-spillspire",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    48,
+    41,
+    207,
+    229
+   ],
+   "margin_min": 26,
+   "footing_row": 211,
+   "coverage": {
+    "32": 0.204,
+    "48": 0.197,
+    "64": 0.198
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "43f1f812fdcd420f516945e3573b95343c210b4dd54c88d650270eacce20c782",
+   "sha256_png": "856ebed2305fddb8c964d8b2ea72335dfbd61c3c9779e742de7aed7091ae7834"
+  },
+  {
+   "name": "prop-chocolatier-molinillo-warmer",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    44,
+    29,
+    211,
+    229
+   ],
+   "margin_min": 26,
+   "footing_row": 211,
+   "coverage": {
+    "32": 0.18,
+    "48": 0.181,
+    "64": 0.172
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "0ba40cf4ac518a71fc14457f9664d9816b3bd9700defd07d70e4e3f511e323fa",
+   "sha256_png": "36a33e81855747ed7dfe5ca175e36bfcd8fbd435524842498f90a488add62804"
+  },
+  {
+   "name": "prop-chocolatier-taffy-puller",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    36,
+    38,
+    219,
+    229
+   ],
+   "margin_min": 26,
+   "footing_row": 211,
+   "coverage": {
+    "32": 0.237,
+    "48": 0.239,
+    "64": 0.227
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "0d0f696e16b6803b974ab95103c9dfef88af630f8e49a6a6895787f45c7d411a",
+   "sha256_png": "4f88b699b168712ab121b8dff854229a55abb2399f06f42476e7e5ecaad804fd"
+  },
+  {
+   "name": "prop-chocolatier-tempering-tablestone",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    24,
+    63,
+    231,
+    229
+   ],
+   "margin_min": 24,
+   "footing_row": 211,
+   "coverage": {
+    "32": 0.233,
+    "48": 0.233,
+    "64": 0.216
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "40bc10375cf254c696b0b78d99982a4cc6b14b028bc843000fe91ea0e8c0d37a",
+   "sha256_png": "059afcfeb5330236b19da866e18af057fde3173ad1d98d4cac348105041e89db"
+  }
+ ],
+ "manifest_sha256": "24eba77704d31aebb8c9b53e0cc244a6a87c9e447733864addf6c970bd637ba6"
+}

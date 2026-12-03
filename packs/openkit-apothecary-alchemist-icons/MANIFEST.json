@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-apothecary-alchemist-icons",
+  "family": "apothecary-alchemist-icons",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "inventory icon visual-center on untrimmed 256x256 canvas; not an engine ground-plane pivot",
+  "layout": "icons/<name>.svg + icons/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and are not listed in files[]",
+  "items": [
+    {
+      "id": "icon-alch-alembic",
+      "kind": "icon",
+      "function": "copper and glass distillation alembic with a curved swan-neck condenser and a bubbling amber flask",
+      "alignment": "visual-center on untrimmed 256x256; not engine ground pivot",
+      "svg": "icons/icon-alch-alembic.svg",
+      "png": "icons/icon-alch-alembic.png",
+      "sha256_svg": "3c67b1182b8736cf87e1743c030842f01681f6ae15ca756b43e971ae48ccdb90",
+      "bytes_svg": 3571,
+      "sha256_png": "3ca8733fa4169d0bb9a1d298f1d3adcfaffdd6890a6c434b6548bedb044671f5",
+      "bytes_png": 20622
+    },
+    {
+      "id": "icon-alch-mortar-pestle",
+      "kind": "icon",
+      "function": "heavy carved grey stone mortar bowl with an angled wooden pestle and crushed green herb leaves",
+      "alignment": "visual-center on untrimmed 256x256; not engine ground pivot",
+      "svg": "icons/icon-alch-mortar-pestle.svg",
+      "png": "icons/icon-alch-mortar-pestle.png",
+      "sha256_svg": "ed0d6e50d9fa2f959a4d0e8b4a5cfcb60ca8930bbed9fab316994d6f6aef2e65",
+      "bytes_svg": 4100,
+      "sha256_png": "8b7c9affdfe62726ec52b49a81df9d2eb42da36bd0dea298b4933fb85ee104dd",
+      "bytes_png": 20652
+    },
+    {
+      "id": "icon-alch-herb-bundle",
+      "kind": "icon",
+      "function": "tied upside-down bunch of dried sage and lavender sprigs bound with twine",
+      "alignment": "visual-center on untrimmed 256x256; not engine ground pivot",
+      "svg": "icons/icon-alch-herb-bundle.svg",
+      "png": "icons/icon-alch-herb-bundle.png",
+      "sha256_svg": "b79bd5d29766a10c22510cd1415e0c5ca248612bc60993efba7665eeceb890c2",
+      "bytes_svg": 11430,
+      "sha256_png": "bb7c68bb663011cca34e06eccdf7c51938e035abb43fdb4f3adc8a332bdfd600",
+      "bytes_png": 28067
+    },
+    {
+      "id": "icon-alch-apothecary-scale",
+      "kind": "icon",
+      "function": "brass balance scale with an arched beam, suspended curved pans, and a turned base",
+      "alignment": "visual-center on untrimmed 256x256; not engine ground pivot",
+      "svg": "icons/icon-alch-apothecary-scale.svg",
+      "png": "icons/icon-alch-apothecary-scale.png",
+      "sha256_svg": "f9b22308562371fdbb0d582bae021326d932d7cb9b7d6883f34d638fe55fa860",
+      "bytes_svg": 4556,
+      "sha256_png": "f2da3ddae50f46330a0ccd44c79d7896c6375e41e4121cf57a8b4b261d32c44a",
+      "bytes_png": 20675
+    },
+    {
+      "id": "icon-alch-glass-retort",
+      "kind": "icon",
+      "function": "tilted long-neck round-bottom glass retort filled with luminous emerald liquid on a tripod ring",
+      "alignment": "visual-center on untrimmed 256x256; not engine ground pivot",
+      "svg": "icons/icon-alch-glass-retort.svg",
+      "png": "icons/icon-alch-glass-retort.png",
+      "sha256_svg": "eef4d8b7c9927bfb9192f9e365517cfdd7f70c93ec42783ac0fc772cb72ad541",
+      "bytes_svg": 3897,
+      "sha256_png": "a793f1fb5a5429de3c116764e22dcc38770a8cc56c4e73eb4e75de033e86aed9",
+      "bytes_png": 23856
+    },
+    {
+      "id": "icon-alch-vial-rack",
+      "kind": "icon",
+      "function": "wooden tabletop rack holding four corked glass vials in ruby, amber, teal, and violet",
+      "alignment": "visual-center on untrimmed 256x256; not engine ground pivot",
+      "svg": "icons/icon-alch-vial-rack.svg",
+      "png": "icons/icon-alch-vial-rack.png",
+      "sha256_svg": "37da9f20fac6788b4f300eb49e11ea9cfbbd57d7efa611e52e8073d17386ea95",
+      "bytes_svg": 5017,
+      "sha256_png": "6829d2c84338bbbe9cc02df668995e888c8ebba90a3e9b20096b80269aed247a",
+      "bytes_png": 5405
+    },
+    {
+      "id": "icon-alch-incense-burner",
+      "kind": "icon",
+      "function": "squat hammered bronze brazier bowl with a perforated dome lid and curling pale smoke wisps",
+      "alignment": "visual-center on untrimmed 256x256; not engine ground pivot",
+      "svg": "icons/icon-alch-incense-burner.svg",
+      "png": "icons/icon-alch-incense-burner.png",
+      "sha256_svg": "2a8edba05c3153b4b3602ddb150b166ae4fc75f8a328cc3f93f9c21982c2d626",
+      "bytes_svg": 6081,
+      "sha256_png": "937e66b93f2a843ed81dfc65aafbf296cfc5bdeafb3b6a5483d9e1fdae6378c7",
+      "bytes_png": 19688
+    },
+    {
+      "id": "icon-alch-dried-root-jar",
+      "kind": "icon",
+      "function": "wide-mouth glass apothecary jar with a cork stopper, a parchment tie tag, and gnarled dried roots inside",
+      "alignment": "visual-center on untrimmed 256x256; not engine ground pivot",
+      "svg": "icons/icon-alch-dried-root-jar.svg",
+      "png": "icons/icon-alch-dried-root-jar.png",
+      "sha256_svg": "84d67c12359520395d37a86a0d194c1ff0441683341cad1ed4ee3b152bb520f3",
+      "bytes_svg": 5825,
+      "sha256_png": "3c901fd4f2ea5a64c10e7c0842f4ee235bd66a92058268b306accf25af1eca8a",
+      "bytes_png": 20706
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "b1a9071457b7b8602dff3d5a78f56efa0b4ab3a88a17f425650ca83e74e7a377",
+      "bytes": 2268
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "27ba45d0cd7963c1dda3fe85f7a994e9de9521d319e976de4a511a4cda3c2a20",
+      "bytes": 1005
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "294c3ea02a42660ee9ebceaf21cc4ed750e8dfafdc4d6f7eb2e9f510ea3c056b",
+      "bytes": 2975
+    },
+    {
+      "path": "icons/icon-alch-alembic.png",
+      "sha256": "3ca8733fa4169d0bb9a1d298f1d3adcfaffdd6890a6c434b6548bedb044671f5",
+      "bytes": 20622
+    },
+    {
+      "path": "icons/icon-alch-alembic.svg",
+      "sha256": "3c67b1182b8736cf87e1743c030842f01681f6ae15ca756b43e971ae48ccdb90",
+      "bytes": 3571
+    },
+    {
+      "path": "icons/icon-alch-apothecary-scale.png",
+      "sha256": "f2da3ddae50f46330a0ccd44c79d7896c6375e41e4121cf57a8b4b261d32c44a",
+      "bytes": 20675
+    },
+    {
+      "path": "icons/icon-alch-apothecary-scale.svg",
+      "sha256": "f9b22308562371fdbb0d582bae021326d932d7cb9b7d6883f34d638fe55fa860",
+      "bytes": 4556
+    },
+    {
+      "path": "icons/icon-alch-dried-root-jar.png",
+      "sha256": "3c901fd4f2ea5a64c10e7c0842f4ee235bd66a92058268b306accf25af1eca8a",
+      "bytes": 20706
+    },
+    {
+      "path": "icons/icon-alch-dried-root-jar.svg",
+      "sha256": "84d67c12359520395d37a86a0d194c1ff0441683341cad1ed4ee3b152bb520f3",
+      "bytes": 5825
+    },
+    {
+      "path": "icons/icon-alch-glass-retort.png",
+      "sha256": "a793f1fb5a5429de3c116764e22dcc38770a8cc56c4e73eb4e75de033e86aed9",
+      "bytes": 23856
+    },
+    {
+      "path": "icons/icon-alch-glass-retort.svg",
+      "sha256": "eef4d8b7c9927bfb9192f9e365517cfdd7f70c93ec42783ac0fc772cb72ad541",
+      "bytes": 3897
+    },
+    {
+      "path": "icons/icon-alch-herb-bundle.png",
+      "sha256": "bb7c68bb663011cca34e06eccdf7c51938e035abb43fdb4f3adc8a332bdfd600",
+      "bytes": 28067
+    },
+    {
+      "path": "icons/icon-alch-herb-bundle.svg",
+      "sha256": "b79bd5d29766a10c22510cd1415e0c5ca248612bc60993efba7665eeceb890c2",
+      "bytes": 11430
+    },
+    {
+      "path": "icons/icon-alch-incense-burner.png",
+      "sha256": "937e66b93f2a843ed81dfc65aafbf296cfc5bdeafb3b6a5483d9e1fdae6378c7",
+      "bytes": 19688
+    },
+    {
+      "path": "icons/icon-alch-incense-burner.svg",
+      "sha256": "2a8edba05c3153b4b3602ddb150b166ae4fc75f8a328cc3f93f9c21982c2d626",
+      "bytes": 6081
+    },
+    {
+      "path": "icons/icon-alch-mortar-pestle.png",
+      "sha256": "8b7c9affdfe62726ec52b49a81df9d2eb42da36bd0dea298b4933fb85ee104dd",
+      "bytes": 20652
+    },
+    {
+      "path": "icons/icon-alch-mortar-pestle.svg",
+      "sha256": "ed0d6e50d9fa2f959a4d0e8b4a5cfcb60ca8930bbed9fab316994d6f6aef2e65",
+      "bytes": 4100
+    },
+    {
+      "path": "icons/icon-alch-vial-rack.png",
+      "sha256": "6829d2c84338bbbe9cc02df668995e888c8ebba90a3e9b20096b80269aed247a",
+      "bytes": 5405
+    },
+    {
+      "path": "icons/icon-alch-vial-rack.svg",
+      "sha256": "37da9f20fac6788b4f300eb49e11ea9cfbbd57d7efa611e52e8073d17386ea95",
+      "bytes": 5017
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "1eea37800f12d41ca2971b19a492944f372ad8e3a95b907625068fdf07209c53",
+      "bytes": 233070
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-winemaking-vintner-icons",
+  "family": "winemaking-vintner-icons",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "inventory icon visual-center on an untrimmed 256x256 canvas",
+  "layout": "icons/<name>.svg + icons/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and carry their own listing",
+  "items": [
+    {
+      "id": "icon-vintner-barrel-spigot",
+      "kind": "icon",
+      "function": "turned brass-and-oak cask tap spigot with a curved pouring nozzle, a small red wine droplet, and a side thumb-lever handle set at a slant",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-vintner-barrel-spigot.svg",
+      "png": "icons/icon-vintner-barrel-spigot.png",
+      "sha256_svg": "cb54eadafc871178e8c16da968300339e2158e0e58403f6dbd9480ef1d137602",
+      "bytes_svg": 3858,
+      "sha256_png": "fb8bc44f36fa48e881cf63b02ed4b9ce5494b658c28e30554461b465d39a4b22",
+      "bytes_png": 12531
+    },
+    {
+      "id": "icon-vintner-cellar-hydrometer",
+      "kind": "icon",
+      "function": "crystal glass cellar hydrometer floating in a tall jar of ruby wine with a slim scaled stem and a weighted bulb",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-vintner-cellar-hydrometer.svg",
+      "png": "icons/icon-vintner-cellar-hydrometer.png",
+      "sha256_svg": "b7541ddabfd128d4a2622540fb7a5adbd31941cbff0888edd239dd09ffb8c38e",
+      "bytes_svg": 3195,
+      "sha256_png": "3dbd80f894e8b1c9c67a5ff8986fbd06377e1c7082c0d5a4c450e5c96ea5fcaa",
+      "bytes_png": 8400
+    },
+    {
+      "id": "icon-vintner-cork-stopper",
+      "kind": "icon",
+      "function": "tapered natural pale-gold cork stopper with subtle speckled grain and a deep ruby wine stain soaking its lower third",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-vintner-cork-stopper.svg",
+      "png": "icons/icon-vintner-cork-stopper.png",
+      "sha256_svg": "6306641b8ea43f9d92dfd4bc6c69b4c1f0e36d91711b5dd445fea3de2a3351a1",
+      "bytes_svg": 4225,
+      "sha256_png": "a7665529135324e8f54660169693bb7e5baf5f01384ca402f4602bdbca16ae28",
+      "bytes_png": 14391
+    },
+    {
+      "id": "icon-vintner-corkscrew",
+      "kind": "icon",
+      "function": "angled walnut-handle helical steel corkscrew with a curved wooden grip perched at the top of a single coiled spiral worm",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-vintner-corkscrew.svg",
+      "png": "icons/icon-vintner-corkscrew.png",
+      "sha256_svg": "0a906c8636d488ec7be760b430a3f749a9c0412f44813b0bccb049843a3b421c",
+      "bytes_svg": 21399,
+      "sha256_png": "952572b0ef63f1ab2e88d2869921f1569f711e422385e24c35b633fd051b26a1",
+      "bytes_png": 20983
+    },
+    {
+      "id": "icon-vintner-glass-decanter",
+      "kind": "icon",
+      "function": "wide-bellied clear glass wine decanter with a slender flared neck, half-filled with glowing ruby red wine and crisp white glass highlights",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-vintner-glass-decanter.svg",
+      "png": "icons/icon-vintner-glass-decanter.png",
+      "sha256_svg": "505f242f555d756748be97fc180e7fcea2eedd9f2bebbc8d965ce54eb14d0dae",
+      "bytes_svg": 2085,
+      "sha256_png": "e9f9e830acc5bf7331e1ef06d9e61c2f5790cca52f681f0d5f1356ba473efe5b",
+      "bytes_png": 11190
+    },
+    {
+      "id": "icon-vintner-grape-cluster",
+      "kind": "icon",
+      "function": "lush triangular cluster of plump deep-purple wine grapes hanging from a twisted woody stem with one broad green vine leaf and a curled tendril",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-vintner-grape-cluster.svg",
+      "png": "icons/icon-vintner-grape-cluster.png",
+      "sha256_svg": "1751bc7848f74a2c143dd73f8570c0f1aad5c07aca1bad56ca9de5a93817b0a5",
+      "bytes_svg": 7678,
+      "sha256_png": "e46905663c0863295b84c2dd0d34c226802a18cc6dc9369e1bb548a6f092e881",
+      "bytes_png": 22208
+    },
+    {
+      "id": "icon-vintner-grape-crusher",
+      "kind": "icon",
+      "function": "wooden basket wine press with vertical slatted oak staves, iron bands, a central threaded screw with a hand wheel, and a tray spout for ruby juice",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-vintner-grape-crusher.svg",
+      "png": "icons/icon-vintner-grape-crusher.png",
+      "sha256_svg": "a23a5398bccd8eaf9db95049900dec93a27cac47c7ede51c8687c70f780dfdb6",
+      "bytes_svg": 4465,
+      "sha256_png": "ab51380a4160f02e0f317ee0320b4c9cefc1d3f1b86733b5aeafb727368b20ff",
+      "bytes_png": 15299
+    },
+    {
+      "id": "icon-vintner-wine-thief",
+      "kind": "icon",
+      "function": "slender crystal glass wine thief pipette with ruby wine in the lower half, a brass thumb collar at the top, and a narrow tip",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-vintner-wine-thief.svg",
+      "png": "icons/icon-vintner-wine-thief.png",
+      "sha256_svg": "96f4221306527c70bd487b109f98999def93351601abf98517a64c7a38c6967c",
+      "bytes_svg": 1948,
+      "sha256_png": "8330c2b740e1330cd7c23316f4447c074ce596f15280d7816367fb06950d8896",
+      "bytes_png": 11336
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "d28c835f42f782ff113c557bc3989c15b69f7721e5b51fa7249cbe06d10bd260",
+      "bytes": 2605
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "8f6a72c2b905bc96aaff53b488b8e7f5abb2f46d1f08dce992f0f9fb94370100",
+      "bytes": 1010
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "ec3f54d6fb2af6822940a2ece4b083c89b95d81f020a1fee30bc87c997cb2e27",
+      "bytes": 3817
+    },
+    {
+      "path": "icons/icon-vintner-barrel-spigot.png",
+      "sha256": "fb8bc44f36fa48e881cf63b02ed4b9ce5494b658c28e30554461b465d39a4b22",
+      "bytes": 12531
+    },
+    {
+      "path": "icons/icon-vintner-barrel-spigot.svg",
+      "sha256": "cb54eadafc871178e8c16da968300339e2158e0e58403f6dbd9480ef1d137602",
+      "bytes": 3858
+    },
+    {
+      "path": "icons/icon-vintner-cellar-hydrometer.png",
+      "sha256": "3dbd80f894e8b1c9c67a5ff8986fbd06377e1c7082c0d5a4c450e5c96ea5fcaa",
+      "bytes": 8400
+    },
+    {
+      "path": "icons/icon-vintner-cellar-hydrometer.svg",
+      "sha256": "b7541ddabfd128d4a2622540fb7a5adbd31941cbff0888edd239dd09ffb8c38e",
+      "bytes": 3195
+    },
+    {
+      "path": "icons/icon-vintner-cork-stopper.png",
+      "sha256": "a7665529135324e8f54660169693bb7e5baf5f01384ca402f4602bdbca16ae28",
+      "bytes": 14391
+    },
+    {
+      "path": "icons/icon-vintner-cork-stopper.svg",
+      "sha256": "6306641b8ea43f9d92dfd4bc6c69b4c1f0e36d91711b5dd445fea3de2a3351a1",
+      "bytes": 4225
+    },
+    {
+      "path": "icons/icon-vintner-corkscrew.png",
+      "sha256": "952572b0ef63f1ab2e88d2869921f1569f711e422385e24c35b633fd051b26a1",
+      "bytes": 20983
+    },
+    {
+      "path": "icons/icon-vintner-corkscrew.svg",
+      "sha256": "0a906c8636d488ec7be760b430a3f749a9c0412f44813b0bccb049843a3b421c",
+      "bytes": 21399
+    },
+    {
+      "path": "icons/icon-vintner-glass-decanter.png",
+      "sha256": "e9f9e830acc5bf7331e1ef06d9e61c2f5790cca52f681f0d5f1356ba473efe5b",
+      "bytes": 11190
+    },
+    {
+      "path": "icons/icon-vintner-glass-decanter.svg",
+      "sha256": "505f242f555d756748be97fc180e7fcea2eedd9f2bebbc8d965ce54eb14d0dae",
+      "bytes": 2085
+    },
+    {
+      "path": "icons/icon-vintner-grape-cluster.png",
+      "sha256": "e46905663c0863295b84c2dd0d34c226802a18cc6dc9369e1bb548a6f092e881",
+      "bytes": 22208
+    },
+    {
+      "path": "icons/icon-vintner-grape-cluster.svg",
+      "sha256": "1751bc7848f74a2c143dd73f8570c0f1aad5c07aca1bad56ca9de5a93817b0a5",
+      "bytes": 7678
+    },
+    {
+      "path": "icons/icon-vintner-grape-crusher.png",
+      "sha256": "ab51380a4160f02e0f317ee0320b4c9cefc1d3f1b86733b5aeafb727368b20ff",
+      "bytes": 15299
+    },
+    {
+      "path": "icons/icon-vintner-grape-crusher.svg",
+      "sha256": "a23a5398bccd8eaf9db95049900dec93a27cac47c7ede51c8687c70f780dfdb6",
+      "bytes": 4465
+    },
+    {
+      "path": "icons/icon-vintner-wine-thief.png",
+      "sha256": "8330c2b740e1330cd7c23316f4447c074ce596f15280d7816367fb06950d8896",
+      "bytes": 11336
+    },
+    {
+      "path": "icons/icon-vintner-wine-thief.svg",
+      "sha256": "96f4221306527c70bd487b109f98999def93351601abf98517a64c7a38c6967c",
+      "bytes": 1948
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "b1e4370be1e10efe53a249fd8e883eb169fbab408c4b6d35ab5ff74de99a6127",
+      "bytes": 176001
+    }
+  ]
+}

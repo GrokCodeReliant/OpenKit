@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-alpine-mountaineering-icons",
+  "family": "alpine-mountaineering-icons",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "inventory icon visual-center on an untrimmed 256x256 canvas",
+  "layout": "icons/<name>.svg + icons/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and carry their own listing",
+  "items": [
+    {
+      "id": "icon-alpine-belay-eight",
+      "kind": "icon",
+      "function": "cast-aluminum figure-eight rappel and belay descender in warm anodized crimson, a large upper loop joined to a small lower loop with a smooth pressed rim",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-alpine-belay-eight.svg",
+      "png": "icons/icon-alpine-belay-eight.png",
+      "sha256_svg": "88254cda7a641b137047c1d994fcf4a5cacc5ea9ba700e448801ad9f19caa4bf",
+      "bytes_svg": 1805,
+      "sha256_png": "d582f49271097cb51fc1fb2c7d620711ec92696dbf6af659af655cbdb1adcd53",
+      "bytes_png": 15587
+    },
+    {
+      "id": "icon-alpine-bivy-thermos",
+      "kind": "icon",
+      "function": "alpine orange-red vacuum thermos flask with a ribbed steel cup lid, a steel base cap, a cream band, and a steel side carry handle",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-alpine-bivy-thermos.svg",
+      "png": "icons/icon-alpine-bivy-thermos.png",
+      "sha256_svg": "349c1a8104b125c97f546a8b2252795a6e9f243befdc01e72151146d29b409e2",
+      "bytes_svg": 2642,
+      "sha256_png": "37d707f0f42ed11b41625efc2c4dadf4463a34c4fe5358c0394434065c4a2c84",
+      "bytes_png": 6470
+    },
+    {
+      "id": "icon-alpine-climbing-cam",
+      "kind": "icon",
+      "function": "spring-loaded four-lobe climbing cam with serrated crimson front lobes, blue rear lobes, a steel spring housing, a steel stem, and a crimson thumb loop",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-alpine-climbing-cam.svg",
+      "png": "icons/icon-alpine-climbing-cam.png",
+      "sha256_svg": "fc978e0c1b5ec19cf624cbb83eff191ff62053a6081220019d979f93841d6109",
+      "bytes_svg": 12080,
+      "sha256_png": "fe0d60f41367db699206623f0928cb78797e0e9019e9ed9d79a4062b58642687",
+      "bytes_png": 16019
+    },
+    {
+      "id": "icon-alpine-crampon",
+      "kind": "icon",
+      "function": "hinged steel boot crampon with a toe frame and a heel frame joined by a centre hinge, downward-pointing ice teeth, a forward point, and two parallel blue ankle straps",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-alpine-crampon.svg",
+      "png": "icons/icon-alpine-crampon.png",
+      "sha256_svg": "0682ee21407a0cbb9cb156e655fd3e721ff221def16e2424894576d5bb9463b8",
+      "bytes_svg": 3565,
+      "sha256_png": "714c1c691474ca5739ae5c66dea0e2a17240cbf93b61b6dbb09d46864c55876b",
+      "bytes_png": 13630
+    },
+    {
+      "id": "icon-alpine-ice-axe",
+      "kind": "icon",
+      "function": "classic alpine mountaineering ice axe with a serrated curved steel pick, a curved adze, an ash shaft with a crimson grip wrap, a steel spike, and a blue wrist leash",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-alpine-ice-axe.svg",
+      "png": "icons/icon-alpine-ice-axe.png",
+      "sha256_svg": "1521033d8b8d1e2f182a4c68e91548e42f419817b0af75cc7a31ae40841f539f",
+      "bytes_svg": 3243,
+      "sha256_png": "41904f09548f0d6392a3d6948053391471458f4bd5c0942296e461f04497cc8b",
+      "bytes_png": 14381
+    },
+    {
+      "id": "icon-alpine-ice-screw",
+      "kind": "icon",
+      "function": "hollow threaded tubular steel ice screw with a folding crank arm, a hanging eye, a crimson knob, and a toothed crown tip",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-alpine-ice-screw.svg",
+      "png": "icons/icon-alpine-ice-screw.png",
+      "sha256_svg": "7a45eda7f3e6caf548fa3c68d988ed0b2198e215048eea7225bee624dbf75dd4",
+      "bytes_svg": 4547,
+      "sha256_png": "318038d61fe28391b040973a0ba9208ba189d29c04a729cc331e3d674af31bcb",
+      "bytes_png": 17482
+    },
+    {
+      "id": "icon-alpine-snow-goggles",
+      "kind": "icon",
+      "function": "leather-rimmed glacier goggles with dark round tinted lenses, leather side shields, a nose bridge, and blue head straps with brass buckles",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-alpine-snow-goggles.svg",
+      "png": "icons/icon-alpine-snow-goggles.png",
+      "sha256_svg": "c495e1877176f6f4957ff27344975feaba73ac5b904921164dfff4ddf2c65a1b",
+      "bytes_svg": 3657,
+      "sha256_png": "290cf8205d5866365cacce655d7d17c3180ae37786a8f18a06d39e49eac3e1b4",
+      "bytes_png": 13982
+    },
+    {
+      "id": "icon-alpine-snowshoe",
+      "kind": "icon",
+      "function": "teardrop bent-ash alpine snowshoe frame with an ash tail, strictly parallel horizontal rawhide lacing, and two parallel leather binding straps with a brass buckle",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-alpine-snowshoe.svg",
+      "png": "icons/icon-alpine-snowshoe.png",
+      "sha256_svg": "a3e3a54c48da4d47bf002ae3784f23468e4773b4530c049a299af9a068323ee6",
+      "bytes_svg": 10152,
+      "sha256_png": "25cd1f66033f6f97a4c49adc1ff2908c5b2a127b15dc49b15985628485b5b6de",
+      "bytes_png": 24559
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "69e37f1344e5e422ce7c6fbdde9ee62654a1cfcab63e9851e8025e45eccc0e95",
+      "bytes": 2056
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "05b99b4c268e2f88dda90dd536bbc23a1a1a0bcd88ceca1968af33d292f7fb3c",
+      "bytes": 991
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "aaa2b971c45b5a1d43e894c30a6ad15be7df7a3d4e660939ac8887f8493f4b8d",
+      "bytes": 3837
+    },
+    {
+      "path": "icons/icon-alpine-belay-eight.png",
+      "sha256": "d582f49271097cb51fc1fb2c7d620711ec92696dbf6af659af655cbdb1adcd53",
+      "bytes": 15587
+    },
+    {
+      "path": "icons/icon-alpine-belay-eight.svg",
+      "sha256": "88254cda7a641b137047c1d994fcf4a5cacc5ea9ba700e448801ad9f19caa4bf",
+      "bytes": 1805
+    },
+    {
+      "path": "icons/icon-alpine-bivy-thermos.png",
+      "sha256": "37d707f0f42ed11b41625efc2c4dadf4463a34c4fe5358c0394434065c4a2c84",
+      "bytes": 6470
+    },
+    {
+      "path": "icons/icon-alpine-bivy-thermos.svg",
+      "sha256": "349c1a8104b125c97f546a8b2252795a6e9f243befdc01e72151146d29b409e2",
+      "bytes": 2642
+    },
+    {
+      "path": "icons/icon-alpine-climbing-cam.png",
+      "sha256": "fe0d60f41367db699206623f0928cb78797e0e9019e9ed9d79a4062b58642687",
+      "bytes": 16019
+    },
+    {
+      "path": "icons/icon-alpine-climbing-cam.svg",
+      "sha256": "fc978e0c1b5ec19cf624cbb83eff191ff62053a6081220019d979f93841d6109",
+      "bytes": 12080
+    },
+    {
+      "path": "icons/icon-alpine-crampon.png",
+      "sha256": "714c1c691474ca5739ae5c66dea0e2a17240cbf93b61b6dbb09d46864c55876b",
+      "bytes": 13630
+    },
+    {
+      "path": "icons/icon-alpine-crampon.svg",
+      "sha256": "0682ee21407a0cbb9cb156e655fd3e721ff221def16e2424894576d5bb9463b8",
+      "bytes": 3565
+    },
+    {
+      "path": "icons/icon-alpine-ice-axe.png",
+      "sha256": "41904f09548f0d6392a3d6948053391471458f4bd5c0942296e461f04497cc8b",
+      "bytes": 14381
+    },
+    {
+      "path": "icons/icon-alpine-ice-axe.svg",
+      "sha256": "1521033d8b8d1e2f182a4c68e91548e42f419817b0af75cc7a31ae40841f539f",
+      "bytes": 3243
+    },
+    {
+      "path": "icons/icon-alpine-ice-screw.png",
+      "sha256": "318038d61fe28391b040973a0ba9208ba189d29c04a729cc331e3d674af31bcb",
+      "bytes": 17482
+    },
+    {
+      "path": "icons/icon-alpine-ice-screw.svg",
+      "sha256": "7a45eda7f3e6caf548fa3c68d988ed0b2198e215048eea7225bee624dbf75dd4",
+      "bytes": 4547
+    },
+    {
+      "path": "icons/icon-alpine-snow-goggles.png",
+      "sha256": "290cf8205d5866365cacce655d7d17c3180ae37786a8f18a06d39e49eac3e1b4",
+      "bytes": 13982
+    },
+    {
+      "path": "icons/icon-alpine-snow-goggles.svg",
+      "sha256": "c495e1877176f6f4957ff27344975feaba73ac5b904921164dfff4ddf2c65a1b",
+      "bytes": 3657
+    },
+    {
+      "path": "icons/icon-alpine-snowshoe.png",
+      "sha256": "25cd1f66033f6f97a4c49adc1ff2908c5b2a127b15dc49b15985628485b5b6de",
+      "bytes": 24559
+    },
+    {
+      "path": "icons/icon-alpine-snowshoe.svg",
+      "sha256": "a3e3a54c48da4d47bf002ae3784f23468e4773b4530c049a299af9a068323ee6",
+      "bytes": 10152
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "f1db1c9d125433f41471d956de6047d3b9486a48c88a6842634b522a5eed5b54",
+      "bytes": 185723
+    }
+  ]
+}

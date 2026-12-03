@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-soapery-potash-leacher">
+  <!-- Open Kit CC0 original geometry: tapered pine trough hopper heaped with pale wood ash on a top rail and straight pine legs dripping amber lye into a grey stone crock beneath its spout. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-soapery-potash-leacher</title>
+  <ellipse cx="128" cy="222" rx="92" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <rect x="56" y="60" width="12" height="146" rx="1" fill="#a07a48" stroke="#1c161e" stroke-width="4.2" stroke-linejoin="round"/>
+  <rect x="188" y="60" width="12" height="146" rx="1" fill="#a07a48" stroke="#1c161e" stroke-width="4.2" stroke-linejoin="round"/>
+  <rect x="50" y="54" width="156" height="10" rx="1" fill="#d8b07a" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <path d="M66 64 L190 64 L146 138 L110 138 Z" fill="#d8b07a" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M82.8 82 L173.2 82" fill="none" stroke="#a07a48" stroke-width="1.8" stroke-opacity="1" stroke-linecap="round"/>
+  <path d="M93.6 100 L162.4 100" fill="none" stroke="#a07a48" stroke-width="1.8" stroke-opacity="1" stroke-linecap="round"/>
+  <path d="M104.4 118 L151.6 118" fill="none" stroke="#a07a48" stroke-width="1.8" stroke-opacity="1" stroke-linecap="round"/>
+  <path d="M72 64 Q100 44 128 46 Q156 44 184 64 Z" fill="#b8b4ac" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M96 54 Q116 48 134 50" fill="none" stroke="#dcd8d0" stroke-width="2.4" stroke-opacity="1" stroke-linecap="round"/>
+  <path d="M122 138 L134 138 L132 150 L124 150 Z" fill="#a07a48" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="128" cy="158" rx="2" ry="3" fill="#a07428" stroke="#1c161e" stroke-width="1.2" />
+  <ellipse cx="128" cy="168" rx="2" ry="3" fill="#a07428" stroke="#1c161e" stroke-width="1.2" />
+  <path d="M106 206 Q100 186 108 176 L148 176 Q156 186 150 206 Z" fill="#8a867e" stroke="#1c161e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="128" cy="176" rx="21" ry="5" fill="#24242c" stroke="#1c161e" stroke-width="3" />
+  <path d="M112 184 Q110 194 114 200" fill="none" stroke="#dcd8d0" stroke-width="2.4" stroke-opacity="1" stroke-linecap="round"/>
+  </g>
+</svg>

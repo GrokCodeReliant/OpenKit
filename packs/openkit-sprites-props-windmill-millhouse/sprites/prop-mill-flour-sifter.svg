@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-mill-flour-sifter">
+  <!-- Open Kit CC0 original geometry: tall wooden rocker cradle flour bolting sieve box on a curved rocking base with fine parallel sieve ribs on its tray and a side handle. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-mill-flour-sifter</title>
+  <ellipse cx="126" cy="222" rx="100" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 -8)">
+  <path d="M50 190 Q128 232 206 190" fill="none" stroke="#1c161e" stroke-width="20" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M50 190 Q128 232 206 190" fill="none" stroke="#745020" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="78" y="92" width="100" height="96" rx="0" fill="#b0803c" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <polygon points="178,92 194,82 194,178 178,188" fill="#745020" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="82" y="108" width="92" height="2.6" fill="#745020" fill-opacity="0.7"/>
+  <rect x="82" y="126" width="92" height="2.6" fill="#745020" fill-opacity="0.7"/>
+  <rect x="82" y="144" width="92" height="2.6" fill="#745020" fill-opacity="0.7"/>
+  <rect x="82" y="162" width="92" height="2.6" fill="#745020" fill-opacity="0.7"/>
+  <rect x="96" y="150" width="64" height="28" rx="3" fill="#f4ecd8" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <rect x="100" y="154" width="56" height="3" fill="#ffffff" fill-opacity="0.7"/>
+  <polygon points="70,92 186,92 206,66 90,66" fill="#d8b070" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="80,88 180,88 196,70 96,70" fill="#f4ecd8" stroke="#1c161e" stroke-width="3.2" stroke-linejoin="round" />
+  <path d="M90.0 88 L106.0 70" stroke="#745020" stroke-width="2" fill="none"/>
+  <path d="M100.0 88 L116.0 70" stroke="#745020" stroke-width="2" fill="none"/>
+  <path d="M110.0 88 L126.0 70" stroke="#745020" stroke-width="2" fill="none"/>
+  <path d="M120.0 88 L136.0 70" stroke="#745020" stroke-width="2" fill="none"/>
+  <path d="M130.0 88 L146.0 70" stroke="#745020" stroke-width="2" fill="none"/>
+  <path d="M140.0 88 L156.0 70" stroke="#745020" stroke-width="2" fill="none"/>
+  <path d="M150.0 88 L166.0 70" stroke="#745020" stroke-width="2" fill="none"/>
+  <path d="M160.0 88 L176.0 70" stroke="#745020" stroke-width="2" fill="none"/>
+  <path d="M170.0 88 L186.0 70" stroke="#745020" stroke-width="2" fill="none"/>
+  <rect x="70" y="88" width="118" height="8" rx="0" fill="#d8a868" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M200 88 Q222 100 218 150" fill="none" stroke="#1c161e" stroke-width="10" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M200 88 Q222 100 218 150" fill="none" stroke="#d8a868" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="218" cy="154" rx="7" ry="7" fill="#b0803c" stroke="#1c161e" stroke-width="3.6" />
+  </g>
+</svg>

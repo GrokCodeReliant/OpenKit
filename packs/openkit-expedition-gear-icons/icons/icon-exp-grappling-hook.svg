@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-exp-grappling-hook">
+  <!-- Open Kit CC0 original geometry: forged iron three-prong grappling hook with an eyelet ring and a coiled hemp rope loop. Inventory icon; visual center alignment on 256 canvas (not an engine ground pivot). No fonts/scripts/external refs. -->
+  <title>icon-exp-grappling-hook</title>
+  <g transform="translate(-4 -2) translate(128 128) scale(0.92) translate(-128 -128)">
+  <path d="M104 30 C196 18 238 120 214 176" fill="none" stroke="#1c161e" stroke-width="17" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M104 30 C196 18 238 120 214 176" fill="none" stroke="#b89a62" stroke-width="10" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M99 25 L109 32" fill="none" stroke="#8a6e3a" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M131.1 25.5 L141.1 32.5" fill="none" stroke="#8a6e3a" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M158.4 34.9 L168.4 41.9" fill="none" stroke="#8a6e3a" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M180.6 51.2 L190.6 58.2" fill="none" stroke="#8a6e3a" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M197.5 72.5 L207.5 79.5" fill="none" stroke="#8a6e3a" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M209 97 L219 104" fill="none" stroke="#8a6e3a" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M214.9 122.9 L224.9 129.9" fill="none" stroke="#8a6e3a" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M214.9 148.2 L224.9 155.2" fill="none" stroke="#8a6e3a" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M209 171 L219 178" fill="none" stroke="#8a6e3a" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="186" cy="214" rx="44" ry="20" fill="#8a6e3a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <ellipse cx="186" cy="214" rx="30" ry="10" fill="none" stroke="#8a6e3a" stroke-width="3"/>
+  <ellipse cx="186" cy="200" rx="44" ry="20" fill="#b89a62" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <ellipse cx="186" cy="200" rx="30" ry="10" fill="none" stroke="#8a6e3a" stroke-width="3"/>
+  <ellipse cx="186" cy="186" rx="44" ry="20" fill="#dcc48a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <ellipse cx="186" cy="186" rx="30" ry="10" fill="none" stroke="#8a6e3a" stroke-width="3"/>
+  <ellipse cx="186" cy="186" rx="24" ry="9" fill="#dcc48a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M92 62 H116 L112 150 H96 Z" fill="#767e88" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M98 70 H104 L102 146 H98 Z" fill="#a8b0ba" />
+  <ellipse cx="104" cy="40" rx="22" ry="22" fill="none" stroke="#1c161e" stroke-width="17"/>
+  <ellipse cx="104" cy="40" rx="22" ry="22" fill="none" stroke="#767e88" stroke-width="9"/>
+  <ellipse cx="104" cy="40" rx="17" ry="17" fill="none" stroke="#dde2e8" stroke-width="2"/>
+  <path d="M84 140 H124 L132 164 H76 Z" fill="#454c54" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M84 160 C58 164 36 140 40 90 L52 82 C54 124 66 140 92 142 Z" fill="#767e88" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M116 160 C142 164 164 140 160 90 L148 82 C146 124 134 140 108 142 Z" fill="#454c54" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M92 164 H116 L110 226 L104 232 L98 226 Z" fill="#767e88" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M99 168 H103 L102 220 L100 220 Z" fill="#dde2e8" />
+  <path d="M46 96 C48 126 62 144 84 150" fill="none" stroke="#dde2e8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+</svg>

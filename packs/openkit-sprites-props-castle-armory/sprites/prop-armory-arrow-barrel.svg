@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-armory-arrow-barrel">
+  <!-- Open Kit CC0 original geometry: iron-hooped dark oak armory barrel packed upright with a neat bundle of parallel crimson-fletched guard arrows peeking out of the open top. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-armory-arrow-barrel</title>
+  <ellipse cx="128" cy="221" rx="82" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 -6)">
+  <path d="M72 136 C60 160 60 188 74 210 A54 14 0 0 0 182 210 C196 188 196 160 184 136 Z" fill="#8a6238" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M92 140 C86 168 86 192 94 214" fill="none" stroke="#5e3e22" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.8"/>
+  <path d="M112 140 C110 168 110 192 112 214" fill="none" stroke="#5e3e22" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.8"/>
+  <path d="M144 140 C146 168 146 192 144 214" fill="none" stroke="#5e3e22" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.8"/>
+  <path d="M164 140 C170 168 170 192 162 214" fill="none" stroke="#5e3e22" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.8"/>
+  <path d="M76 142 C66 166 66 186 78 204 L84 204 C74 186 74 166 82 144 Z" fill="#ffffff" fill-opacity="0.2"/>
+  <ellipse cx="128" cy="136" rx="56" ry="15" fill="#b08454" stroke="#1c161e" stroke-width="5" />
+  <ellipse cx="128" cy="137" rx="48" ry="11" fill="#2a1c26" stroke="#1c161e" stroke-width="3" />
+  <rect x="99.8" y="54" width="4.4" height="82" rx="0" fill="#d8b878" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round"/>
+  <rect x="108.8" y="44" width="4.4" height="92" rx="0" fill="#d8b878" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round"/>
+  <rect x="117.8" y="60" width="4.4" height="76" rx="0" fill="#d8b878" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round"/>
+  <rect x="126.8" y="38" width="4.4" height="98" rx="0" fill="#d8b878" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round"/>
+  <rect x="135.8" y="56" width="4.4" height="80" rx="0" fill="#d8b878" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round"/>
+  <rect x="144.8" y="48" width="4.4" height="88" rx="0" fill="#d8b878" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round"/>
+  <rect x="153.8" y="64" width="4.4" height="72" rx="0" fill="#d8b878" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round"/>
+  <polygon points="100,56 94,48 94,68 100,76" fill="#b02a3c" stroke="#1c161e" stroke-width="2"/>
+  <polygon points="109,46 103,38 103,58 109,66" fill="#b02a3c" stroke="#1c161e" stroke-width="2"/>
+  <polygon points="118,62 112,54 112,74 118,82" fill="#b02a3c" stroke="#1c161e" stroke-width="2"/>
+  <polygon points="127,40 121,32 121,52 127,60" fill="#b02a3c" stroke="#1c161e" stroke-width="2"/>
+  <polygon points="136,58 130,50 130,70 136,78" fill="#b02a3c" stroke="#1c161e" stroke-width="2"/>
+  <polygon points="145,50 139,42 139,62 145,70" fill="#b02a3c" stroke="#1c161e" stroke-width="2"/>
+  <polygon points="154,66 148,58 148,78 154,86" fill="#b02a3c" stroke="#1c161e" stroke-width="2"/>
+  <path d="M72 136 A56 15 0 0 0 184 136" fill="none" stroke="#1c161e" stroke-width="11" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M72 136 A56 15 0 0 0 184 136" fill="none" stroke="#b08454" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M70 158 A58 13 0 0 0 186 158" fill="none" stroke="#1c161e" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M70 158 A58 13 0 0 0 186 158" fill="none" stroke="#3a3a46" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M76 159 A52 12 0 0 0 180 159" fill="none" stroke="#6a6a7a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M68 196 A60 13 0 0 0 188 196" fill="none" stroke="#1c161e" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M68 196 A60 13 0 0 0 188 196" fill="none" stroke="#3a3a46" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M74 197 A54 12 0 0 0 182 197" fill="none" stroke="#6a6a7a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+</svg>

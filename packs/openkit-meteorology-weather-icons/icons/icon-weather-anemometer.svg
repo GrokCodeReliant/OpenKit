@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-weather-anemometer">
+  <!-- Open Kit CC0 original geometry: brass cup anemometer with three arms spaced evenly around a domed hub, glossy red hemispherical wind cups, a steel spindle and a brass pedestal. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-weather-anemometer</title>
+  <g transform="translate(-4 -2) translate(128 128) scale(0.94) translate(-128 -128)">
+  <path d="M84 222 H140 L132 204 H92 Z" fill="#c8963a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M74 220 H150 V236 H74 Z" fill="#7a5218" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M80 224 H114 V232 H80 Z" fill="#f0c864" opacity="0.8"/>
+  <path d="M106 96 H118 V206 H106 Z" fill="#a0abba" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M108 100 H111 V204 H108 Z" fill="#f6f9fc" opacity="0.9"/>
+  <path d="M112 92 L70.0 46.9" fill="none" stroke="#1c161e" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M112 92 L70.0 46.9" fill="none" stroke="#c8963a" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M112 92 L196.0 92.0" fill="none" stroke="#1c161e" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M112 92 L196.0 92.0" fill="none" stroke="#c8963a" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M112 92 L70.0 137.1" fill="none" stroke="#1c161e" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M112 92 L70.0 137.1" fill="none" stroke="#c8963a" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M59.5 28.7 L62.8 27.2 L66.4 26.2 L70 25.9 L73.6 26.2 L77.2 27.2 L80.5 28.7 L83.5 30.8 L86.1 33.4 L88.2 36.4 L89.7 39.7 L90.7 43.3 L91 46.9 L90.7 50.5 L89.7 54.1 L88.2 57.4 L86.1 60.4 L83.5 63 L80.5 65.1 Z" fill="#d0302a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <ellipse cx="70" cy="46.9" rx="21" ry="7.1" fill="#8a1414" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" transform="rotate(420.0 70 46.9)" />
+  <circle cx="74.5" cy="37.4" r="3.8" fill="#ffffff" opacity="0.85"/>
+  <path d="M220 92 L219.6 96.2 L218.6 100.2 L216.8 104 L214.4 107.4 L211.4 110.4 L208 112.8 L204.2 114.6 L200.2 115.6 L196 116 L191.8 115.6 L187.8 114.6 L184 112.8 L180.6 110.4 L177.6 107.4 L175.2 104 L173.4 100.2 L172.4 96.2 L172 92 Z" fill="#d0302a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <ellipse cx="196" cy="92" rx="24" ry="8.2" fill="#8a1414" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" transform="rotate(180.0 196 92)" />
+  <circle cx="202.8" cy="101.9" r="4.3" fill="#ffffff" opacity="0.85"/>
+  <path d="M58 157.9 L54.6 155.5 L51.6 152.5 L49.2 149.1 L47.4 145.3 L46.4 141.3 L46 137.1 L46.4 132.9 L47.4 128.9 L49.2 125.1 L51.6 121.7 L54.6 118.7 L58 116.3 L61.8 114.5 L65.8 113.5 L70 113.1 L74.2 113.5 L78.2 114.5 L82 116.3 Z" fill="#d0302a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <ellipse cx="70" cy="137.1" rx="24" ry="8.2" fill="#8a1414" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" transform="rotate(300.0 70 137.1)" />
+  <circle cx="58" cy="138" r="4.3" fill="#ffffff" opacity="0.85"/>
+  <ellipse cx="112" cy="92" rx="16" ry="10" fill="#c8963a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M100 90 Q112 68 124 90 Z" fill="#f0c864" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <circle cx="108" cy="83" r="2.6" fill="#fff0b0" />
+  </g>
+</svg>

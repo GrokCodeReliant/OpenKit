@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-kite-sledge">
+  <!-- Open Kit CC0 original geometry: soft sled kite in emerald and cream sailcloth with two parallel bamboo spars, a rounded vent and a bridle running from both wing tips to one ring. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-kite-sledge</title>
+  <g transform="translate(0 -10) translate(128 128) scale(0.92) translate(-128 -128)">
+  <path d="M60 40 L196 40 C206 70 220 96 226 114 C204 122 176 140 166 214 L90 214 C80 140 52 122 30 114 C36 96 50 70 60 40 Z" fill="#fffaec" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M60 40 L100 40 L100 214 L90 214 C80 140 52 122 30 114 C36 96 50 70 60 40 Z" fill="#28a85a" />
+  <path d="M156 40 L196 40 C206 70 220 96 226 114 C204 122 176 140 166 214 L156 214 Z" fill="#28a85a" />
+  <path d="M112 150 C112 144 144 144 144 150 L144 176 C144 184 112 184 112 176 Z" fill="#1a8ab0" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M60 40 L196 40 C206 70 220 96 226 114 C204 122 176 140 166 214 L90 214 C80 140 52 122 30 114 C36 96 50 70 60 40 Z" fill="none" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M100 44 L100 210" fill="none" stroke="#1c161e" stroke-width="10" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M100 44 L100 210" fill="none" stroke="#d8b060" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M156 44 L156 210" fill="none" stroke="#1c161e" stroke-width="10" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M156 44 L156 210" fill="none" stroke="#d8b060" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M30 114 C38 180 84 228 128 238" fill="none" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M226 114 C218 180 172 228 128 238" fill="none" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  <circle cx="128" cy="240" r="5" fill="#d8aa70" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  </g>
+</svg>

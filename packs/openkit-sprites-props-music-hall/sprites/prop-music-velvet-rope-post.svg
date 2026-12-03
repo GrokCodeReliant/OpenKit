@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-music-velvet-rope-post">
+  <!-- Open Kit CC0 original geometry: pair of gilded brass stanchion posts with a drooping deep crimson velvet rope hung between them. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-music-velvet-rope-post</title>
+  <ellipse cx="126" cy="222" rx="106" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <path d="M44 196 L44 204 A22 7 0 0 0 88 204 L88 196 Z" fill="#9a6e1a" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="66" cy="196" rx="22" ry="7" fill="#d8aa44" stroke="#1c161e" stroke-width="4.6" />
+  <rect x="61" y="82" width="10" height="114" rx="2" fill="#d8aa44" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round"/>
+  <rect x="63.5" y="86" width="3" height="106" fill="#ffffff" fill-opacity="0.55"/>
+  <rect x="58" y="120" width="16" height="6" rx="2" fill="#9a6e1a" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round"/>
+  <rect x="58" y="176" width="16" height="6" rx="2" fill="#9a6e1a" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round"/>
+  <ellipse cx="66" cy="74" rx="11" ry="11" fill="#d8aa44" stroke="#1c161e" stroke-width="4.6" />
+  <ellipse cx="62" cy="70" rx="4" ry="3" fill="#ffffff" fill-opacity="0.7"/>
+  <path d="M168 196 L168 204 A22 7 0 0 0 212 204 L212 196 Z" fill="#9a6e1a" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="190" cy="196" rx="22" ry="7" fill="#d8aa44" stroke="#1c161e" stroke-width="4.6" />
+  <rect x="185" y="82" width="10" height="114" rx="2" fill="#d8aa44" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round"/>
+  <rect x="187.5" y="86" width="3" height="106" fill="#ffffff" fill-opacity="0.55"/>
+  <rect x="182" y="120" width="16" height="6" rx="2" fill="#9a6e1a" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round"/>
+  <rect x="182" y="176" width="16" height="6" rx="2" fill="#9a6e1a" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round"/>
+  <ellipse cx="190" cy="74" rx="11" ry="11" fill="#d8aa44" stroke="#1c161e" stroke-width="4.6" />
+  <ellipse cx="186" cy="70" rx="4" ry="3" fill="#ffffff" fill-opacity="0.7"/>
+  <path d="M72 86 Q128 176 184 86" fill="none" stroke="#1c161e" stroke-width="18" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M72 86 Q128 176 184 86" fill="none" stroke="#a81c34" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M74 80 Q128 168 182 80" fill="none" stroke="#d84a5a" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="64" y="86" width="8" height="22" rx="3" fill="#9a6e1a" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round"/>
+  <ellipse cx="68" cy="112" rx="5" ry="5" fill="#6a0e22" stroke="#1c161e" stroke-width="3" />
+  <rect x="184" y="86" width="8" height="22" rx="3" fill="#9a6e1a" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round"/>
+  <ellipse cx="188" cy="112" rx="5" ry="5" fill="#6a0e22" stroke="#1c161e" stroke-width="3" />
+</svg>

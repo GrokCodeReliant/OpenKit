@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-diver-jellyfish">
+  <!-- Open Kit CC0 original geometry: glowing teal-green jellyfish with a scalloped domed bell, bright spots, two frilly oral arms and four parallel wavy tentacles. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-diver-jellyfish</title>
+  <g transform="translate(128 128) scale(0.92) translate(-128 -128)">
+  <path d="M82 112 C72 140 92 168 82 196 C74 214 88 224 82 232" fill="none" stroke="#1c161e" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M82 112 C72 140 92 168 82 196 C74 214 88 224 82 232" fill="none" stroke="#7ae8d8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M104 112 C94 140 114 168 104 196 C96 214 110 224 104 232" fill="none" stroke="#1c161e" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M104 112 C94 140 114 168 104 196 C96 214 110 224 104 232" fill="none" stroke="#7ae8d8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M152 112 C142 140 162 168 152 196 C144 214 158 224 152 232" fill="none" stroke="#1c161e" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M152 112 C142 140 162 168 152 196 C144 214 158 224 152 232" fill="none" stroke="#7ae8d8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M174 112 C164 140 184 168 174 196 C166 214 180 224 174 232" fill="none" stroke="#1c161e" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M174 112 C164 140 184 168 174 196 C166 214 180 224 174 232" fill="none" stroke="#7ae8d8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M116 110 C98 140 128 170 110 210" fill="none" stroke="#1c161e" stroke-width="16" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M116 110 C98 140 128 170 110 210" fill="none" stroke="#22b0a0" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M116 110 C98 140 128 170 110 210" fill="none" stroke="#d0fff6" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+  <path d="M140 110 C158 140 128 170 146 210" fill="none" stroke="#1c161e" stroke-width="16" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M140 110 C158 140 128 170 146 210" fill="none" stroke="#22b0a0" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M140 110 C158 140 128 170 146 210" fill="none" stroke="#d0fff6" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+  <path d="M48 112 C48 52 84 26 128 26 C172 26 208 52 208 112 Q198 124 188 112 Q178 124 168 112 Q158 124 148 112 Q138 124 128 112 Q118 124 108 112 Q98 124 88 112 Q78 124 68 112 Q58 124 48 112 Z" fill="#22b0a0" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M68 96 C68 60 92 40 120 36 C96 52 86 72 86 100 Z" fill="#d0fff6" opacity="0.85"/>
+  <path d="M188 100 C190 70 176 50 156 40 C170 58 176 78 174 104 Z" fill="#0e6a64" opacity="0.45"/>
+  <ellipse cx="128" cy="78" rx="34" ry="18" fill="#7ae8d8" opacity="0.55"/>
+  <circle cx="106" cy="70" r="5" fill="#d0fff6" opacity="0.9"/>
+  <circle cx="128" cy="64" r="5" fill="#d0fff6" opacity="0.9"/>
+  <circle cx="150" cy="70" r="5" fill="#d0fff6" opacity="0.9"/>
+  </g>
+</svg>

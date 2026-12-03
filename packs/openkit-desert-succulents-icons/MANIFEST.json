@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-desert-succulents-icons",
+  "family": "desert-succulents-icons",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "inventory icon visual-center on an untrimmed 256x256 canvas",
+  "layout": "icons/<name>.svg + icons/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and carry their own listing",
+  "items": [
+    {
+      "id": "icon-cactus-agave",
+      "kind": "icon",
+      "function": "sculptural dusty blue-teal agave rosette of nine curved pointed leaves fanning outward with dark tip spines, on a sandy pebble mound",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-cactus-agave.svg",
+      "png": "icons/icon-cactus-agave.png",
+      "sha256_svg": "978041a1097c5a279605051125426e5f30ecad81e202010e89bd0273c8f51589",
+      "bytes_svg": 5568,
+      "sha256_png": "dcf816f439962dc73fc2ead286b3f907916f3b7e807dcf382f525865dbe474cc",
+      "bytes_png": 21960
+    },
+    {
+      "id": "icon-cactus-aloe",
+      "kind": "icon",
+      "function": "upright cluster of seven toothed green aloe vera leaves with pale flecks, growing in a classic terracotta pot",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-cactus-aloe.svg",
+      "png": "icons/icon-cactus-aloe.png",
+      "sha256_svg": "5b1a9bd126ec3739a08a9a119e083ce32275918f520039cd2d3f6947aca6d8a7",
+      "bytes_svg": 9539,
+      "sha256_png": "4e61f51322e77590676e9c065c30cdc002616d0729088e01cb465e2b82d2c527",
+      "bytes_png": 12690
+    },
+    {
+      "id": "icon-cactus-crassula",
+      "kind": "icon",
+      "function": "little jade tree crassula with a thick brown trunk forking into three branches of plump rose-edged jade leaves, in a sandy ochre pot",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-cactus-crassula.svg",
+      "png": "icons/icon-cactus-crassula.png",
+      "sha256_svg": "eb7ab6a48882eddd2e10d0ba271724844957d3999fad1c8c901d44dc3aa3d93e",
+      "bytes_svg": 8961,
+      "sha256_png": "16be0c6d2fba95761095a658065ef112d282d245da8ce87d68ea81a03dd58875",
+      "bytes_png": 25475
+    },
+    {
+      "id": "icon-cactus-echeveria",
+      "kind": "icon",
+      "function": "fleshy sage and jade echeveria rosette with four rings of seven rose-tipped leaves, sitting in a low terracotta dish",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-cactus-echeveria.svg",
+      "png": "icons/icon-cactus-echeveria.png",
+      "sha256_svg": "ca20033baa6109e60fd3708c1521982d4a22f9ebc97f7a2a62678c1582aa8e57",
+      "bytes_svg": 11527,
+      "sha256_png": "2d18cdd83dd3ba474e3320f5514d6598fdcb9fe5329f2fe134dc555f06412c33",
+      "bytes_png": 24245
+    },
+    {
+      "id": "icon-cactus-lithops",
+      "kind": "icon",
+      "function": "pair of plump speckled living-stone lithops split by a clean cleft, with a bright yellow daisy bloom of thirteen petals rising between them",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-cactus-lithops.svg",
+      "png": "icons/icon-cactus-lithops.png",
+      "sha256_svg": "a9cc61d689732b408af515b086c6c05007ef14b51900e7c839ff6473836b7c19",
+      "bytes_svg": 5849,
+      "sha256_png": "ab24bd365079b13dd54f8cdad5e871ae4daf2a86cf16d3a6b3bd5ca4a8f77282",
+      "bytes_png": 15865
+    },
+    {
+      "id": "icon-cactus-ocotillo",
+      "kind": "icon",
+      "function": "desert ocotillo with seven slender wavy brown stems fanning up from a sandy mound, small green leaves along one side and flame-orange flower tips",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-cactus-ocotillo.svg",
+      "png": "icons/icon-cactus-ocotillo.png",
+      "sha256_svg": "e1df5ab9fd50261197b9fcadfbcc2455d34c363b7f522e755bc188259a04f350",
+      "bytes_svg": 7685,
+      "sha256_png": "84d737271f5a1278c2c849398fb6e3182972244db6e39611eb7656fb4b249c7a",
+      "bytes_png": 24357
+    },
+    {
+      "id": "icon-cactus-saguaro",
+      "kind": "icon",
+      "function": "ribbed emerald saguaro column with a lower left arm and a higher right arm curving upward, a five-petal golden crown blossom and a sandy pebble mound",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-cactus-saguaro.svg",
+      "png": "icons/icon-cactus-saguaro.png",
+      "sha256_svg": "703506b7ce79a346b28e3b0775b68f8f44d65494f30cc7e2f7fd7ed64a51a902",
+      "bytes_svg": 4240,
+      "sha256_png": "af7bbf0a222aa3c939ab1d929987a7b012a90f2da8b832f5e34b482821637aeb",
+      "bytes_png": 7807
+    },
+    {
+      "id": "icon-cactus-senecio",
+      "kind": "icon",
+      "function": "small cream ceramic tabletop pot with cascading trails of bright lime-green string-of-pearls beads draping down its sides",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-cactus-senecio.svg",
+      "png": "icons/icon-cactus-senecio.png",
+      "sha256_svg": "b128e842aab86d7f40461f0143b2cc717442365520b593406f9e8c739ce07bf9",
+      "bytes_svg": 9158,
+      "sha256_png": "5f38687ec64a0b0939719474a7d0f0451e9c3674e41eee959623d53bcb976b05",
+      "bytes_png": 18357
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "d8d18a1ec906b169445a2fdb753b66280c2b0656e0c7fbd7e4be4f02a93554dc",
+      "bytes": 1792
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "804f5c2f729a268748d6d870e54f010ceeaa3e55faae94a2c9de01b1279d9e2b",
+      "bytes": 952
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "0a26a349fe7333e3cecc313e02d92be2a9884a6ec217aa1526dd1651cb5f0c65",
+      "bytes": 3489
+    },
+    {
+      "path": "icons/icon-cactus-agave.png",
+      "sha256": "dcf816f439962dc73fc2ead286b3f907916f3b7e807dcf382f525865dbe474cc",
+      "bytes": 21960
+    },
+    {
+      "path": "icons/icon-cactus-agave.svg",
+      "sha256": "978041a1097c5a279605051125426e5f30ecad81e202010e89bd0273c8f51589",
+      "bytes": 5568
+    },
+    {
+      "path": "icons/icon-cactus-aloe.png",
+      "sha256": "4e61f51322e77590676e9c065c30cdc002616d0729088e01cb465e2b82d2c527",
+      "bytes": 12690
+    },
+    {
+      "path": "icons/icon-cactus-aloe.svg",
+      "sha256": "5b1a9bd126ec3739a08a9a119e083ce32275918f520039cd2d3f6947aca6d8a7",
+      "bytes": 9539
+    },
+    {
+      "path": "icons/icon-cactus-crassula.png",
+      "sha256": "16be0c6d2fba95761095a658065ef112d282d245da8ce87d68ea81a03dd58875",
+      "bytes": 25475
+    },
+    {
+      "path": "icons/icon-cactus-crassula.svg",
+      "sha256": "eb7ab6a48882eddd2e10d0ba271724844957d3999fad1c8c901d44dc3aa3d93e",
+      "bytes": 8961
+    },
+    {
+      "path": "icons/icon-cactus-echeveria.png",
+      "sha256": "2d18cdd83dd3ba474e3320f5514d6598fdcb9fe5329f2fe134dc555f06412c33",
+      "bytes": 24245
+    },
+    {
+      "path": "icons/icon-cactus-echeveria.svg",
+      "sha256": "ca20033baa6109e60fd3708c1521982d4a22f9ebc97f7a2a62678c1582aa8e57",
+      "bytes": 11527
+    },
+    {
+      "path": "icons/icon-cactus-lithops.png",
+      "sha256": "ab24bd365079b13dd54f8cdad5e871ae4daf2a86cf16d3a6b3bd5ca4a8f77282",
+      "bytes": 15865
+    },
+    {
+      "path": "icons/icon-cactus-lithops.svg",
+      "sha256": "a9cc61d689732b408af515b086c6c05007ef14b51900e7c839ff6473836b7c19",
+      "bytes": 5849
+    },
+    {
+      "path": "icons/icon-cactus-ocotillo.png",
+      "sha256": "84d737271f5a1278c2c849398fb6e3182972244db6e39611eb7656fb4b249c7a",
+      "bytes": 24357
+    },
+    {
+      "path": "icons/icon-cactus-ocotillo.svg",
+      "sha256": "e1df5ab9fd50261197b9fcadfbcc2455d34c363b7f522e755bc188259a04f350",
+      "bytes": 7685
+    },
+    {
+      "path": "icons/icon-cactus-saguaro.png",
+      "sha256": "af7bbf0a222aa3c939ab1d929987a7b012a90f2da8b832f5e34b482821637aeb",
+      "bytes": 7807
+    },
+    {
+      "path": "icons/icon-cactus-saguaro.svg",
+      "sha256": "703506b7ce79a346b28e3b0775b68f8f44d65494f30cc7e2f7fd7ed64a51a902",
+      "bytes": 4240
+    },
+    {
+      "path": "icons/icon-cactus-senecio.png",
+      "sha256": "5f38687ec64a0b0939719474a7d0f0451e9c3674e41eee959623d53bcb976b05",
+      "bytes": 18357
+    },
+    {
+      "path": "icons/icon-cactus-senecio.svg",
+      "sha256": "b128e842aab86d7f40461f0143b2cc717442365520b593406f9e8c739ce07bf9",
+      "bytes": 9158
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "6942e0fb760d989196505911c6a2e6767f5ba623a5308c50cc96b9a72f3034f3",
+      "bytes": 210987
+    }
+  ]
+}

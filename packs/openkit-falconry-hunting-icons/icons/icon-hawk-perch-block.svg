@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-hawk-perch-block">
+  <!-- Open Kit CC0 original geometry: stout hourglass-turned ash-wood falconry block perch topped with a padded green turf-felt cap and a short iron ground spike below, with a brass leash swivel ring. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-hawk-perch-block</title>
+  <g transform="translate(-8 -8) translate(128 128) scale(0.94) translate(-128 -128)">
+  <path d="M114 178 H142 L134 232 Q128 240 122 232 Z" fill="#a4afbd" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M118 182 H124 L124 228 Z" fill="#d6dfe9" opacity="0.85"/>
+  <path d="M78 82 H178 C170 106 152 116 152 132 C152 148 176 160 182 178 H74 C80 160 104 148 104 132 C104 116 86 106 78 82 Z" fill="#dcb882" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M86 90 C92 106 108 116 112 128 C108 144 90 156 84 170 L90 172 C98 156 116 146 118 130 C116 116 98 104 92 90 Z" fill="#f4deb0" opacity="0.9"/>
+  <path d="M168 90 C164 106 152 116 150 130 C152 146 168 156 174 172 L168 172 C160 156 146 148 144 132 C148 118 160 106 166 90 Z" fill="#b48c58" opacity="0.5"/>
+  <path d="M90 100 Q128 107 166 100" fill="none" stroke="#b48c58" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" opacity="0.75"/>
+  <path d="M102 122 Q128 129 154 122" fill="none" stroke="#b48c58" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" opacity="0.75"/>
+  <path d="M100 156 Q128 163 156 156" fill="none" stroke="#b48c58" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" opacity="0.75"/>
+  <path d="M76 172 Q128 179 180 172" fill="none" stroke="#b48c58" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" opacity="0.75"/>
+  <path d="M66 76 C66 54 92 44 128 44 C164 44 190 54 190 76 L190 86 H66 Z" fill="#38903e" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M76 66 C80 54 98 50 118 49 C98 56 88 64 86 76 Z" fill="#70c060" opacity="0.95"/>
+  <path d="M180 70 C184 78 184 82 182 86 H170 C176 80 178 76 174 66 Z" fill="#1e5a2c" opacity="0.5"/>
+  <path d="M72 80 H184" fill="none" stroke="#70c060" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 4" opacity="0.8"/>
+  <circle cx="194" cy="126" r="14" fill="none" stroke="#1c161e" stroke-width="12"/>
+  <circle cx="194" cy="126" r="14" fill="none" stroke="#c8963a" stroke-width="6"/>
+  <path d="M186 144 H202 V166 Q202 172 194 172 Q186 172 186 166 Z" fill="#c8963a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M189 148 H193 V166 H189 Z" fill="#fff0b0" opacity="0.85"/>
+  </g>
+</svg>

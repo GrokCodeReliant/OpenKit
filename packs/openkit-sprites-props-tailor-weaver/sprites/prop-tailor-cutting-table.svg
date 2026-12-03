@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-tailor-cutting-table">
+  <!-- Open Kit CC0 original geometry: wide oak cutting table draped with a bolt of emerald wool cloth, with brass shears and a red pincushion on top. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. No fonts/scripts/external refs. -->
+  <title>prop-tailor-cutting-table</title>
+  <ellipse cx="124" cy="220" rx="100" ry="9" fill="#1c161e" fill-opacity="0.32"/>
+  <rect x="49.1" y="154" width="12" height="44" rx="0" fill="#4e2f20" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="183.1" y="154" width="12" height="44" rx="0" fill="#4e2f20" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="32" y="170" width="16" height="44" rx="0" fill="#74472f" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="176" y="170" width="16" height="44" rx="0" fill="#74472f" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="48" y="196" width="128" height="8" rx="0" fill="#4e2f20" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <polygon points="198,140 215.1,102 215.1,116 198,154" fill="#8a5e34" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="26,140 198,140 215.1,102 43.1,102" fill="#dcae70" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="26" y="140" width="172" height="14" rx="0" fill="#b8854e" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="36" y="154" width="152" height="26" rx="0" fill="#8a5e34" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="50" y="159" width="60" height="16" rx="0" fill="#b8854e" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="80" cy="167" rx="3.4" ry="3.4" fill="#d8a93c" stroke="#1c161e" stroke-width="2.4" />
+  <rect x="114" y="159" width="60" height="16" rx="0" fill="#b8854e" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="144" cy="167" rx="3.4" ry="3.4" fill="#d8a93c" stroke="#1c161e" stroke-width="2.4" />
+  <polygon points="39.8,136 177.8,136 190.4,108 52.4,108" fill="#2a9a5e" stroke="#1c161e" stroke-width="4" stroke-linejoin="round" />
+  <path d="M38 140 L176 140 L176 172 Q165 180 154 172 Q142 164 130 172 Q118 180 106 172 Q94 164 82 172 Q70 180 58 172 Q48 166 38 172 Z" fill="#2a9a5e" stroke="#1c161e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M70 144 C74 154 67 162 70 170" fill="none" stroke="#1a7a46" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M106 144 C110 154 103 162 106 170" fill="none" stroke="#1a7a46" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M142 144 C146 154 139 162 142 170" fill="none" stroke="#1a7a46" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="64.6" y="103" width="66" height="17" rx="4" fill="#14603a" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <line x1="74" y1="105" x2="74" y2="118" stroke="#0e4a2c" stroke-width="2" stroke-linecap="round"/>
+  <line x1="86" y1="105" x2="86" y2="118" stroke="#0e4a2c" stroke-width="2" stroke-linecap="round"/>
+  <line x1="98" y1="105" x2="98" y2="118" stroke="#0e4a2c" stroke-width="2" stroke-linecap="round"/>
+  <line x1="110" y1="105" x2="110" y2="118" stroke="#0e4a2c" stroke-width="2" stroke-linecap="round"/>
+  <line x1="122" y1="105" x2="122" y2="118" stroke="#0e4a2c" stroke-width="2" stroke-linecap="round"/>
+  <ellipse cx="130.6" cy="111.5" rx="6.5" ry="8.5" fill="#2fa066" stroke="#1c161e" stroke-width="3.5" />
+  <ellipse cx="130.6" cy="111.5" rx="2.6" ry="4" fill="none" stroke="#14603a" stroke-width="1.8"/>
+  <ellipse cx="141.2" cy="127" rx="16" ry="5" fill="#1c161e" fill-opacity="0.3"/>
+  <line x1="136.8" y1="118" x2="133.2" y2="112" stroke="#c8d0d8" stroke-width="1.6" stroke-linecap="round"/>
+  <ellipse cx="133.2" cy="111" rx="2" ry="2" fill="#efe0b8" stroke="#1c161e" stroke-width="1.2" />
+  <line x1="138.8" y1="118" x2="138.2" y2="109" stroke="#c8d0d8" stroke-width="1.6" stroke-linecap="round"/>
+  <ellipse cx="138.2" cy="108" rx="2" ry="2" fill="#e0a82a" stroke="#1c161e" stroke-width="1.2" />
+  <line x1="141.2" y1="118" x2="144.2" y2="111" stroke="#c8d0d8" stroke-width="1.6" stroke-linecap="round"/>
+  <ellipse cx="144.2" cy="110" rx="2" ry="2" fill="#ffffff" stroke="#1c161e" stroke-width="1.2" />
+  <line x1="143.2" y1="118" x2="149.2" y2="115" stroke="#c8d0d8" stroke-width="1.6" stroke-linecap="round"/>
+  <ellipse cx="149.2" cy="114" rx="2" ry="2" fill="#a82a3a" stroke="#1c161e" stroke-width="1.2" />
+  <path d="M126.19999999999999 124 C123.19999999999999 111 155.2 111 152.2 124 Q139.2 129 126.19999999999999 124 Z" fill="#c0262e" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="134.2" cy="118" rx="4" ry="2" fill="#ffffff" fill-opacity="0.35"/>
+  <ellipse cx="187.4" cy="132" rx="24" ry="4" fill="#1c161e" fill-opacity="0.3"/>
+  <polygon points="177.4,125 213.4,123 215.4,125 213.4,127 177.4,131" fill="#c8d0d8" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" />
+  <circle cx="171.4" cy="123" r="7" fill="none" stroke="#1c161e" stroke-width="7.5"/>
+  <circle cx="171.4" cy="123" r="7" fill="none" stroke="#d8a93c" stroke-width="3.4"/>
+  <circle cx="168.4" cy="134" r="5.5" fill="none" stroke="#1c161e" stroke-width="7.5"/>
+  <circle cx="168.4" cy="134" r="5.5" fill="none" stroke="#d8a93c" stroke-width="3.4"/>
+  <ellipse cx="183.4" cy="127" rx="2.2" ry="2.2" fill="#9a6e1a" stroke="#1c161e" stroke-width="1.2" />
+</svg>

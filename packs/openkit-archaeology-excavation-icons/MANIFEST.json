@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-archaeology-excavation-icons",
+  "family": "archaeology-excavation-icons",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "inventory icon visual-center on an untrimmed 256x256 canvas",
+  "layout": "icons/<name>.svg + icons/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and carry their own listing",
+  "items": [
+    {
+      "id": "icon-arch-core-sampler",
+      "kind": "icon",
+      "function": "stainless steel soil-core sampler tube with a curved crook handle, a red grip sleeve, a side window revealing a layered brown and ochre sediment core, and a steel cutting shoe",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-arch-core-sampler.svg",
+      "png": "icons/icon-arch-core-sampler.png",
+      "sha256_svg": "6931191389bba39d1dc5776d02240fd541a8ee6358191bf7fbef4f663829b86a",
+      "bytes_svg": 3109,
+      "sha256_png": "abde86791d7f5589730817a6d2b4932a977315e53a04cc141b99eacbe675468b",
+      "bytes_png": 6766
+    },
+    {
+      "id": "icon-arch-cuneiform-tablet",
+      "kind": "icon",
+      "function": "baked clay cuneiform tablet with a chipped corner and ruled rows of parallel wedge impressions",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-arch-cuneiform-tablet.svg",
+      "png": "icons/icon-arch-cuneiform-tablet.png",
+      "sha256_svg": "bc9dd650c2eb4d21a82f83cd2989a4a3e37bb1fe26e76ec5139f73e4349e5cf4",
+      "bytes_svg": 9270,
+      "sha256_png": "904afb1bead45612f8d1bd3fc73f1dbedfd8fa6d1b4286cbd6f70ca21bbdebfa",
+      "bytes_png": 17224
+    },
+    {
+      "id": "icon-arch-dust-blower",
+      "kind": "icon",
+      "function": "pear-shaped crimson rubber air-bulb dust blower with a brass collar and a tapered brass nozzle for cleaning delicate fossils",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-arch-dust-blower.svg",
+      "png": "icons/icon-arch-dust-blower.png",
+      "sha256_svg": "b7fe1cc77dcf2d040310d303518ecde366b1ca0212b02bcea7478b47a4ade847",
+      "bytes_svg": 1621,
+      "sha256_png": "943c76a9fa2b9cb24a92a13364045baf656ef51797a4b3095458f476a20e4885",
+      "bytes_png": 9704
+    },
+    {
+      "id": "icon-arch-pith-helmet",
+      "kind": "icon",
+      "function": "domed khaki-tan field expedition pith helmet with a wide brim, a folded puggaree band, a brass vent button, and a leather chinstrap",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-arch-pith-helmet.svg",
+      "png": "icons/icon-arch-pith-helmet.png",
+      "sha256_svg": "3f5f26253adc68f138be05ed4823e69b12dd22a798c62ff2658ed448608bbccf",
+      "bytes_svg": 2539,
+      "sha256_png": "7dc1a4f39bb6a5b31b6d3eefcf79695449d8fa46346c9d17fc71436adb760944",
+      "bytes_png": 17180
+    },
+    {
+      "id": "icon-arch-pottery-sherd",
+      "kind": "icon",
+      "function": "jagged terracotta ancient vase fragment with a cream slip band carrying a painted black geometric zigzag pattern",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-arch-pottery-sherd.svg",
+      "png": "icons/icon-arch-pottery-sherd.png",
+      "sha256_svg": "ba8266c0405d9a321f45252f91c69a631fc7e863830327dfd73b60ecd822a6ba",
+      "bytes_svg": 2426,
+      "sha256_png": "5a742d7631b287fff48b7abf4dbdd5feabd9ea82be4455cb9bfbf9c82694b989",
+      "bytes_png": 15868
+    },
+    {
+      "id": "icon-arch-sifting-pan",
+      "kind": "icon",
+      "function": "round bentwood archaeology dry-sifting pan with a copper-tacked rim, strictly parallel horizontal bronze wires, and small unearthed beads and pebbles resting on the wires",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-arch-sifting-pan.svg",
+      "png": "icons/icon-arch-sifting-pan.png",
+      "sha256_svg": "9b8bf525267f853e0e43ed9207c963d97cbe4f7374fbfa5e3c3ab3da446d59ab",
+      "bytes_svg": 7125,
+      "sha256_png": "954ced9eec4aa144b9caee6c17272ae976a27edf54259b2b88b9aff7b0388cf8",
+      "bytes_png": 24616
+    },
+    {
+      "id": "icon-arch-survey-rod",
+      "kind": "icon",
+      "function": "red-and-white alternating banded stadia ranging rod with a brass top cap and a brass pointed foot",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-arch-survey-rod.svg",
+      "png": "icons/icon-arch-survey-rod.png",
+      "sha256_svg": "41727dcc08d58c9b7c99caa1b0dfb6016a2342f9d451f585efef3e65377c7ee9",
+      "bytes_svg": 2645,
+      "sha256_png": "46af11fe72fa6a71317d07329b333f6c6ded61c0a37faf337940f86416b0cec9",
+      "bytes_png": 12770
+    },
+    {
+      "id": "icon-arch-trilobite-fossil",
+      "kind": "icon",
+      "function": "fossilized segmented trilobite with a domed head shield, genal spines, stacked thorax segments, and a tail shield, preserved in a warm ochre limestone slab",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-arch-trilobite-fossil.svg",
+      "png": "icons/icon-arch-trilobite-fossil.png",
+      "sha256_svg": "ec1b2d04c39f82ec687df1a7eed4ccfc77a3cc5e77899b7f3c2592f14e502fa2",
+      "bytes_svg": 4468,
+      "sha256_png": "2486e1d87b002f121fcec91309addcff3b43234f138d8f6fc4487af7da027e9c",
+      "bytes_png": 19786
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "2d0106480312b54a83f6c85a2ae7b4ce690a41d4e7a2a2f2fb8bb52a2fbeb807",
+      "bytes": 1914
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "59d3cada691b898c0f6caaa0bc2248bd35cba330d523de555a6c45ed2e2a71f1",
+      "bytes": 1001
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "153ec03692afac5f0d15f0f1183a2673259ed570c5891fa4d4416d88972631c1",
+      "bytes": 3708
+    },
+    {
+      "path": "icons/icon-arch-core-sampler.png",
+      "sha256": "abde86791d7f5589730817a6d2b4932a977315e53a04cc141b99eacbe675468b",
+      "bytes": 6766
+    },
+    {
+      "path": "icons/icon-arch-core-sampler.svg",
+      "sha256": "6931191389bba39d1dc5776d02240fd541a8ee6358191bf7fbef4f663829b86a",
+      "bytes": 3109
+    },
+    {
+      "path": "icons/icon-arch-cuneiform-tablet.png",
+      "sha256": "904afb1bead45612f8d1bd3fc73f1dbedfd8fa6d1b4286cbd6f70ca21bbdebfa",
+      "bytes": 17224
+    },
+    {
+      "path": "icons/icon-arch-cuneiform-tablet.svg",
+      "sha256": "bc9dd650c2eb4d21a82f83cd2989a4a3e37bb1fe26e76ec5139f73e4349e5cf4",
+      "bytes": 9270
+    },
+    {
+      "path": "icons/icon-arch-dust-blower.png",
+      "sha256": "943c76a9fa2b9cb24a92a13364045baf656ef51797a4b3095458f476a20e4885",
+      "bytes": 9704
+    },
+    {
+      "path": "icons/icon-arch-dust-blower.svg",
+      "sha256": "b7fe1cc77dcf2d040310d303518ecde366b1ca0212b02bcea7478b47a4ade847",
+      "bytes": 1621
+    },
+    {
+      "path": "icons/icon-arch-pith-helmet.png",
+      "sha256": "7dc1a4f39bb6a5b31b6d3eefcf79695449d8fa46346c9d17fc71436adb760944",
+      "bytes": 17180
+    },
+    {
+      "path": "icons/icon-arch-pith-helmet.svg",
+      "sha256": "3f5f26253adc68f138be05ed4823e69b12dd22a798c62ff2658ed448608bbccf",
+      "bytes": 2539
+    },
+    {
+      "path": "icons/icon-arch-pottery-sherd.png",
+      "sha256": "5a742d7631b287fff48b7abf4dbdd5feabd9ea82be4455cb9bfbf9c82694b989",
+      "bytes": 15868
+    },
+    {
+      "path": "icons/icon-arch-pottery-sherd.svg",
+      "sha256": "ba8266c0405d9a321f45252f91c69a631fc7e863830327dfd73b60ecd822a6ba",
+      "bytes": 2426
+    },
+    {
+      "path": "icons/icon-arch-sifting-pan.png",
+      "sha256": "954ced9eec4aa144b9caee6c17272ae976a27edf54259b2b88b9aff7b0388cf8",
+      "bytes": 24616
+    },
+    {
+      "path": "icons/icon-arch-sifting-pan.svg",
+      "sha256": "9b8bf525267f853e0e43ed9207c963d97cbe4f7374fbfa5e3c3ab3da446d59ab",
+      "bytes": 7125
+    },
+    {
+      "path": "icons/icon-arch-survey-rod.png",
+      "sha256": "46af11fe72fa6a71317d07329b333f6c6ded61c0a37faf337940f86416b0cec9",
+      "bytes": 12770
+    },
+    {
+      "path": "icons/icon-arch-survey-rod.svg",
+      "sha256": "41727dcc08d58c9b7c99caa1b0dfb6016a2342f9d451f585efef3e65377c7ee9",
+      "bytes": 2645
+    },
+    {
+      "path": "icons/icon-arch-trilobite-fossil.png",
+      "sha256": "2486e1d87b002f121fcec91309addcff3b43234f138d8f6fc4487af7da027e9c",
+      "bytes": 19786
+    },
+    {
+      "path": "icons/icon-arch-trilobite-fossil.svg",
+      "sha256": "ec1b2d04c39f82ec687df1a7eed4ccfc77a3cc5e77899b7f3c2592f14e502fa2",
+      "bytes": 4468
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "e082413565e06ee7271fa3e2a449ea990aafbc5874ff5c2bd5b0b4b14f605c7c",
+      "bytes": 211848
+    }
+  ]
+}

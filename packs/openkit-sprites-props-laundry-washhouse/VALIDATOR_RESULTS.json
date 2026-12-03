@@ -1,0 +1,394 @@
+{
+ "item_counts": {
+  "PASS": 8,
+  "FAIL": 0,
+  "denominator_items": 8
+ },
+ "atomic_checks": {
+  "per_item": 16,
+  "total": 128,
+  "global": {
+   "unique_png_hashes": true,
+   "unique_svg_hashes": true,
+   "item_count_8": true,
+   "credits_exact_line": true,
+   "license_byte_identical_cc0": true,
+   "inventory_source_line": true,
+   "mark_word_grep_word_boundary_zero": true,
+   "release_ids_absent_from_docs_and_manifest": true,
+   "readme_line1_exact": true,
+   "honest_look_line3_exact": true,
+   "docs_positive_wording_only": true,
+   "manifest_lists_every_asset_and_doc_file": true,
+   "manifest_hashes_and_sizes_match": true,
+   "sheet_png_present": true
+  }
+ },
+ "results": [
+  {
+   "name": "prop-laundry-flatiron-worktop",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    22,
+    80,
+    229,
+    229
+   ],
+   "margin_min": 22,
+   "footing_row": 211,
+   "coverage": {
+    "32": 0.211,
+    "48": 0.213,
+    "64": 0.21
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "3a80993bb19c6d0a5a801deb11271a0bdca55ca6c009b58592bb74df15edfa4b",
+   "sha256_png": "cf9d4d6dddd916bb4c59b4087befcfa516402e66aac924b67ff821438bde8085"
+  },
+  {
+   "name": "prop-laundry-linen-armoire",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    22,
+    37,
+    229,
+    229
+   ],
+   "margin_min": 22,
+   "footing_row": 210,
+   "coverage": {
+    "32": 0.502,
+    "48": 0.484,
+    "64": 0.484
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "4f1611eef5550249ccc66815c9efddb53b7c689f8883b233053f0efc69d0fb71",
+   "sha256_png": "a128c6a1ce834857a9c17da0ecb251549d4df5c9c24e7e7db38968ae08e643a6"
+  },
+  {
+   "name": "prop-laundry-lye-grater",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    22,
+    58,
+    229,
+    229
+   ],
+   "margin_min": 22,
+   "footing_row": 211,
+   "coverage": {
+    "32": 0.202,
+    "48": 0.201,
+    "64": 0.202
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "28d8996f4c9996a7b103b9c4a66d934278ff2dd69810b900be3cb5abbedd20f8",
+   "sha256_png": "585f3ac7f6b972471153699299da6351559bd05ab738ee55c5750db4c3e04083"
+  },
+  {
+   "name": "prop-laundry-mangle-wringer",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    22,
+    35,
+    229,
+    229
+   ],
+   "margin_min": 22,
+   "footing_row": 211,
+   "coverage": {
+    "32": 0.337,
+    "48": 0.315,
+    "64": 0.302
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "f6a41a9a5a470ed9007021628b5d99e0bdf060f986c0a5797a9e84bae0da0893",
+   "sha256_png": "ec998f4772482bc02a2aab0d866c9cc6b5bb9332d6b768566165674d8c23bab1"
+  },
+  {
+   "name": "prop-laundry-starch-washbowl",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    36,
+    54,
+    215,
+    229
+   ],
+   "margin_min": 26,
+   "footing_row": 211,
+   "coverage": {
+    "32": 0.207,
+    "48": 0.211,
+    "64": 0.198
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "109f7b3a14e0b37f130e3bf693dca4889c1510de125b2205eff31a10be4dd968",
+   "sha256_png": "f66ed00e907181d4acb58bb824b75e900a1fe29ae5bd99716203020086161c51"
+  },
+  {
+   "name": "prop-laundry-steaming-washpot",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    22,
+    39,
+    229,
+    229
+   ],
+   "margin_min": 22,
+   "footing_row": 211,
+   "coverage": {
+    "32": 0.338,
+    "48": 0.337,
+    "64": 0.336
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "d2e2c0065d4955f99ded03f50f6d44aae73e18a5f8796cdf15cca1929f08566d",
+   "sha256_png": "c6b59bddec7569731f5b206213367e710c0d8f71d9da00da96d236889d25aa1e"
+  },
+  {
+   "name": "prop-laundry-washboard-keeve",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    22,
+    43,
+    229,
+    229
+   ],
+   "margin_min": 22,
+   "footing_row": 211,
+   "coverage": {
+    "32": 0.319,
+    "48": 0.321,
+    "64": 0.318
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "5f3c1b83e5113957493b96d71bede505eed7114cbf684b5e85e34f0b8f648c59",
+   "sha256_png": "01744fde34302adf9c7b259285917061b64de2a65a55a32dde407af7628efd63"
+  },
+  {
+   "name": "prop-laundry-willow-pannier",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    22,
+    76,
+    229,
+    229
+   ],
+   "margin_min": 22,
+   "footing_row": 211,
+   "coverage": {
+    "32": 0.351,
+    "48": 0.344,
+    "64": 0.348
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "43384f984181f98fc17b922ed0e619e921d90c9d17249dcfb11ec5d0e1fcfd8f",
+   "sha256_png": "5f5f8211f811a3b9c35eff0aca5c4b11e1ac75df08a03b11de8aecfd119754ab"
+  }
+ ],
+ "manifest_sha256": "ccc7b65acda24f7c14d06987ce677b86a4463599d3d51ee3aedd134e7fa116c9"
+}

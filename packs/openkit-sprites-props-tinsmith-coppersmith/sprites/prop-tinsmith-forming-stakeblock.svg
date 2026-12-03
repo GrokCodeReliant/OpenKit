@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-tinsmith-forming-stakeblock">
+  <!-- Open Kit CC0 original geometry: heavy oak block holding a single row of upright soot dark iron forming stakes with mushroom beak and half moon heads. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-tinsmith-forming-stakeblock</title>
+  <ellipse cx="128" cy="222" rx="96" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <polygon points="204,148 216,142 216,200 204,206" fill="#7a5228" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="44,148 56,142 216,142 204,148" fill="#d8a468" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="44" y="148" width="160" height="58" rx="0" fill="#b07c44" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M52 162 Q120 158 196 162" fill="none" stroke="#7a5228" stroke-width="1.6" stroke-opacity="1" stroke-linecap="round"/>
+  <path d="M52 178 Q120 174 196 178" fill="none" stroke="#7a5228" stroke-width="1.6" stroke-opacity="1" stroke-linecap="round"/>
+  <path d="M52 194 Q120 190 196 194" fill="none" stroke="#7a5228" stroke-width="1.6" stroke-opacity="1" stroke-linecap="round"/>
+  <rect x="70" y="112" width="10" height="38" rx="1" fill="#24242c" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M56 114 Q56 92 75 92 Q94 92 94 114 Z" fill="#3e3e46" stroke="#1c161e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M64 108 Q66 98 76 96" fill="none" stroke="#62626e" stroke-width="2.4" stroke-opacity="1" stroke-linecap="round"/>
+  <rect x="116" y="96" width="10" height="54" rx="1" fill="#24242c" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M108 96 L134 92 L162 98 Q166 100 162 102 L134 106 L108 104 Z" fill="#3e3e46" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M114 98 L150 98" fill="none" stroke="#62626e" stroke-width="1.8" stroke-opacity="1" stroke-linecap="round"/>
+  <rect x="168" y="108" width="10" height="42" rx="1" fill="#24242c" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M152 110 Q173 80 194 110 Z" fill="#3e3e46" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M160 104 Q170 92 180 94" fill="none" stroke="#62626e" stroke-width="2" stroke-opacity="1" stroke-linecap="round"/>
+  </g>
+</svg>

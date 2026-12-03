@@ -1,0 +1,311 @@
+{
+  "pack": "openkit-tiles-redwood-canopy",
+  "family": "tiles-redwood-canopy",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "tiling_convention": "world-grid tiles on an untrimmed 256x256 canvas; seamless-xy tiles wrap on both axes, seamless-x tiles wrap on the horizontal axis, overlay tiles keep alpha for placement on any floor",
+  "layout": "tiles/<name>.svg + tiles/<name>.png; sheet/CONTACT_SHEET.png; sheet/SEAM_PREVIEW.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and sit outside in files[]",
+  "items": [
+    {
+      "id": "tile-sequoia-needle-duff",
+      "kind": "tile",
+      "function": "seamless soft rust-brown redwood needle litter combed into gentle drifts, with scattered small cones and twig bits on dark-chocolate humus",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-sequoia-needle-duff.svg",
+      "png": "tiles/tile-sequoia-needle-duff.png",
+      "sha256_svg": "b8aebd823a80a9d1ea88337fffc75f167d32dc3f53c2b293462e3fd7870af855",
+      "bytes_svg": 384522,
+      "sha256_png": "26ba5dfdb0400b5b52b3a10403eb301c43ff65bddae5ecc0d0c38368261f01df",
+      "bytes_png": 135959
+    },
+    {
+      "id": "tile-sequoia-sorrel-carpet",
+      "kind": "tile",
+      "function": "seamless dense redwood sorrel ground cover of three-part heart-shaped leaflets with small pale-pink blooms",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-sequoia-sorrel-carpet.svg",
+      "png": "tiles/tile-sequoia-sorrel-carpet.png",
+      "sha256_svg": "7adf7fa60f65aa078b59357de7d1c578f4860e603ffd2ab1f818e3028ca18447",
+      "bytes_svg": 1029015,
+      "sha256_png": "f5bf01fd733aa6eea9e5b51b1d006c123436f3d1cb879ed710f4dcecd88575cf",
+      "bytes_png": 122300
+    },
+    {
+      "id": "tile-sequoia-swordfern-understory",
+      "kind": "tile",
+      "function": "seamless arching swordfern frond sprays fanning from scattered crowns over dark humus and needle litter",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-sequoia-swordfern-understory.svg",
+      "png": "tiles/tile-sequoia-swordfern-understory.png",
+      "sha256_svg": "7229230a4a908e85455d9646e46cd456349ccd75de025d99f28cb53f167bbc10",
+      "bytes_svg": 354257,
+      "sha256_png": "22db8347b72e403886d8152b7f6b2c6da68ec244786a82390cbe7e012fdf25a3",
+      "bytes_png": 99462
+    },
+    {
+      "id": "tile-sequoia-cushion-humus",
+      "kind": "tile",
+      "function": "seamless dark humus dotted with soft sage and emerald verdure cushions with bright dew dots and a few needles",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-sequoia-cushion-humus.svg",
+      "png": "tiles/tile-sequoia-cushion-humus.png",
+      "sha256_svg": "2c316d34436ae24507113faa8c5ea38976564b2a2c0207e62905e0f852ca83bf",
+      "bytes_svg": 344507,
+      "sha256_png": "8c27ad43cdb40f1c6a89864e51ffba0894d9e08494ea35b496f468d7d665eee8",
+      "bytes_png": 77333
+    },
+    {
+      "id": "tile-sequoia-bole-cribbing",
+      "kind": "tile",
+      "function": "staggered round-ended redwood bole cribbing in horizontal layers with fibrous russet bark, topped by a soft green verdure pad along the top edge; transparent top edge; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-sequoia-bole-cribbing.svg",
+      "png": "tiles/tile-sequoia-bole-cribbing.png",
+      "sha256_svg": "9a14e89e9531f7bd36b27911b909ef8624f1af8576abb9d6f8fbdf458712afb4",
+      "bytes_svg": 150466,
+      "sha256_png": "223ae228fe6d138dc8622963b52592f0008e8ae2a7a9a5dcfa5f45e203dacbd4",
+      "bytes_png": 43947
+    },
+    {
+      "id": "tile-sequoia-tannin-shoreline",
+      "kind": "tile",
+      "function": "needle-duff rise with a dark eroded front and trailing rootlets above a verdure-flecked stony fringe, dropping into clear tea-brown tannin rill that meets the tannin-rill colour cleanly at the bottom edge; transparent top edge; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-sequoia-tannin-shoreline.svg",
+      "png": "tiles/tile-sequoia-tannin-shoreline.png",
+      "sha256_svg": "4c53f647593db6b4f43a893b862f31c036cbd8650105d427fae9d34496357afc",
+      "bytes_svg": 99885,
+      "sha256_png": "f828cde34b7a5d17941315ef1276f7761551e03ce73cfcfd278365379bbf5625",
+      "bytes_png": 28590
+    },
+    {
+      "id": "tile-sequoia-root-treads",
+      "kind": "tile",
+      "function": "seamless two-level stepped forest path with tamped humus treads, split-redwood nosings, and staggered split-redwood risers",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-sequoia-root-treads.svg",
+      "png": "tiles/tile-sequoia-root-treads.png",
+      "sha256_svg": "e3809f73459f34e36e71c43065144a06f53dce6e9dff5a22d9d0bc6cf2ad92ab",
+      "bytes_svg": 90350,
+      "sha256_png": "e3b16e39bca6bb00d411819a1caff97b1762af38d3a3a67946ce0cc85158233d",
+      "bytes_png": 20009
+    },
+    {
+      "id": "tile-sequoia-tannin-rill",
+      "kind": "tile",
+      "function": "seamless clear tea-brown tannin rill with submerged stony knobs, drifting needles, gentle ripples, and bright glints",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-sequoia-tannin-rill.svg",
+      "png": "tiles/tile-sequoia-tannin-rill.png",
+      "sha256_svg": "af3e768577b900c33d3e7d72885aa747105bcb8f6339768bd98cde04e7164e5b",
+      "bytes_svg": 130724,
+      "sha256_png": "777e4ff190d74155bbffb3638caefe2d656d6fa1db4cf72b78f309d5d4c7ad9f",
+      "bytes_png": 44484
+    },
+    {
+      "id": "tile-sequoia-duff-corner",
+      "kind": "tile",
+      "function": "rounded transparent top-left outer needle-duff corner with a sage trim; the right and bottom edges carry the needle-duff pattern",
+      "tiling": "edge-piece",
+      "svg": "tiles/tile-sequoia-duff-corner.svg",
+      "png": "tiles/tile-sequoia-duff-corner.png",
+      "sha256_svg": "05ad565d20aa3baef1fedd1ffeb49cff13d5530d91fe4bde639c8b3dcbb8d0f7",
+      "bytes_svg": 378937,
+      "sha256_png": "5a5a2bd77c63c2b5e671a81a5b19acd195c4b0bbbfe6d84fd739928f51600b0e",
+      "bytes_png": 130157
+    },
+    {
+      "id": "tile-sequoia-heartwood-rings",
+      "kind": "tile",
+      "function": "top-down cut redwood heartwood showing concentric growth rings around an off-centre pith, a fibrous russet bark border, and a single offset curved check, set in a soft green verdure surround on a transparent ground; a floor overlay",
+      "tiling": "overlay",
+      "svg": "tiles/tile-sequoia-heartwood-rings.svg",
+      "png": "tiles/tile-sequoia-heartwood-rings.png",
+      "sha256_svg": "2429bf52d35f6b84f345603290cec7e5f6f4732e1b273c5e04b212b324c8a1b3",
+      "bytes_svg": 74639,
+      "sha256_png": "aca4ec42aa96045cc6c26be374cac37c7a771cb8aab49455e815cbe56fdc99b9",
+      "bytes_png": 60099
+    },
+    {
+      "id": "tile-sequoia-fairy-circle",
+      "kind": "tile",
+      "function": "top-down spread of needle duff with seven young redwood sprouts in a circle around a soft green clearing, on a transparent ground; a floor overlay",
+      "tiling": "overlay",
+      "svg": "tiles/tile-sequoia-fairy-circle.svg",
+      "png": "tiles/tile-sequoia-fairy-circle.png",
+      "sha256_svg": "c7ebb68cbd8a9b1739aad4a0fc176707fd3b7c889fb9c02834093ad7a1814ba1",
+      "bytes_svg": 100195,
+      "sha256_png": "699bd71bdf4062a74cfd6657d6238cc012ba9970669e078b044eba6d5591684b",
+      "bytes_png": 59345
+    },
+    {
+      "id": "tile-sequoia-puncheon-footwalk",
+      "kind": "tile",
+      "function": "split-redwood puncheon footwalk with parallel vertical slats between twin pegged side rails over a tea-brown tannin runnel with verdure-flecked humus rims; transparent top and bottom margins; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-sequoia-puncheon-footwalk.svg",
+      "png": "tiles/tile-sequoia-puncheon-footwalk.png",
+      "sha256_svg": "1deb31fc4ac00ba8bef8b79616a794e08601b258fb443002704ecbc2b66522c3",
+      "bytes_svg": 96423,
+      "sha256_png": "4aa4f9ccb3367212c41f98005f76ed06f253524f8a030b5f2474be34cf2ce608",
+      "bytes_png": 26478
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "2c76c62a254fef29d1bb51cfca8a0b3b5c4d6989025f4cab19ace27229511d82",
+      "bytes": 77
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "01f26941a6e681cbf6fec9ab25080a4e46a01052208f72cab60b391a21055771",
+      "bytes": 2828
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "142ba1ea323770e2f8340f1c22248535dc7c79da3f2bc6ff7e729c7e21e5fc02",
+      "bytes": 1251
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "9d51048afe701717e7710430c944345ddc4aa77b4966e15e137567abc7478126",
+      "bytes": 5442
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "6ee7c3357fb754ec280383e883f38651fc3a78c07b8c431bbd91615a80e0908c",
+      "bytes": 803386
+    },
+    {
+      "path": "sheet/SEAM_PREVIEW.png",
+      "sha256": "b301f2c3892f86a0d13a9d9621899699dac40c0e23ce394e2a60e6f8b6fb837a",
+      "bytes": 1203406
+    },
+    {
+      "path": "tiles/tile-sequoia-bole-cribbing.png",
+      "sha256": "223ae228fe6d138dc8622963b52592f0008e8ae2a7a9a5dcfa5f45e203dacbd4",
+      "bytes": 43947
+    },
+    {
+      "path": "tiles/tile-sequoia-bole-cribbing.svg",
+      "sha256": "9a14e89e9531f7bd36b27911b909ef8624f1af8576abb9d6f8fbdf458712afb4",
+      "bytes": 150466
+    },
+    {
+      "path": "tiles/tile-sequoia-cushion-humus.png",
+      "sha256": "8c27ad43cdb40f1c6a89864e51ffba0894d9e08494ea35b496f468d7d665eee8",
+      "bytes": 77333
+    },
+    {
+      "path": "tiles/tile-sequoia-cushion-humus.svg",
+      "sha256": "2c316d34436ae24507113faa8c5ea38976564b2a2c0207e62905e0f852ca83bf",
+      "bytes": 344507
+    },
+    {
+      "path": "tiles/tile-sequoia-duff-corner.png",
+      "sha256": "5a5a2bd77c63c2b5e671a81a5b19acd195c4b0bbbfe6d84fd739928f51600b0e",
+      "bytes": 130157
+    },
+    {
+      "path": "tiles/tile-sequoia-duff-corner.svg",
+      "sha256": "05ad565d20aa3baef1fedd1ffeb49cff13d5530d91fe4bde639c8b3dcbb8d0f7",
+      "bytes": 378937
+    },
+    {
+      "path": "tiles/tile-sequoia-fairy-circle.png",
+      "sha256": "699bd71bdf4062a74cfd6657d6238cc012ba9970669e078b044eba6d5591684b",
+      "bytes": 59345
+    },
+    {
+      "path": "tiles/tile-sequoia-fairy-circle.svg",
+      "sha256": "c7ebb68cbd8a9b1739aad4a0fc176707fd3b7c889fb9c02834093ad7a1814ba1",
+      "bytes": 100195
+    },
+    {
+      "path": "tiles/tile-sequoia-heartwood-rings.png",
+      "sha256": "aca4ec42aa96045cc6c26be374cac37c7a771cb8aab49455e815cbe56fdc99b9",
+      "bytes": 60099
+    },
+    {
+      "path": "tiles/tile-sequoia-heartwood-rings.svg",
+      "sha256": "2429bf52d35f6b84f345603290cec7e5f6f4732e1b273c5e04b212b324c8a1b3",
+      "bytes": 74639
+    },
+    {
+      "path": "tiles/tile-sequoia-needle-duff.png",
+      "sha256": "26ba5dfdb0400b5b52b3a10403eb301c43ff65bddae5ecc0d0c38368261f01df",
+      "bytes": 135959
+    },
+    {
+      "path": "tiles/tile-sequoia-needle-duff.svg",
+      "sha256": "b8aebd823a80a9d1ea88337fffc75f167d32dc3f53c2b293462e3fd7870af855",
+      "bytes": 384522
+    },
+    {
+      "path": "tiles/tile-sequoia-puncheon-footwalk.png",
+      "sha256": "4aa4f9ccb3367212c41f98005f76ed06f253524f8a030b5f2474be34cf2ce608",
+      "bytes": 26478
+    },
+    {
+      "path": "tiles/tile-sequoia-puncheon-footwalk.svg",
+      "sha256": "1deb31fc4ac00ba8bef8b79616a794e08601b258fb443002704ecbc2b66522c3",
+      "bytes": 96423
+    },
+    {
+      "path": "tiles/tile-sequoia-root-treads.png",
+      "sha256": "e3b16e39bca6bb00d411819a1caff97b1762af38d3a3a67946ce0cc85158233d",
+      "bytes": 20009
+    },
+    {
+      "path": "tiles/tile-sequoia-root-treads.svg",
+      "sha256": "e3809f73459f34e36e71c43065144a06f53dce6e9dff5a22d9d0bc6cf2ad92ab",
+      "bytes": 90350
+    },
+    {
+      "path": "tiles/tile-sequoia-sorrel-carpet.png",
+      "sha256": "f5bf01fd733aa6eea9e5b51b1d006c123436f3d1cb879ed710f4dcecd88575cf",
+      "bytes": 122300
+    },
+    {
+      "path": "tiles/tile-sequoia-sorrel-carpet.svg",
+      "sha256": "7adf7fa60f65aa078b59357de7d1c578f4860e603ffd2ab1f818e3028ca18447",
+      "bytes": 1029015
+    },
+    {
+      "path": "tiles/tile-sequoia-swordfern-understory.png",
+      "sha256": "22db8347b72e403886d8152b7f6b2c6da68ec244786a82390cbe7e012fdf25a3",
+      "bytes": 99462
+    },
+    {
+      "path": "tiles/tile-sequoia-swordfern-understory.svg",
+      "sha256": "7229230a4a908e85455d9646e46cd456349ccd75de025d99f28cb53f167bbc10",
+      "bytes": 354257
+    },
+    {
+      "path": "tiles/tile-sequoia-tannin-rill.png",
+      "sha256": "777e4ff190d74155bbffb3638caefe2d656d6fa1db4cf72b78f309d5d4c7ad9f",
+      "bytes": 44484
+    },
+    {
+      "path": "tiles/tile-sequoia-tannin-rill.svg",
+      "sha256": "af3e768577b900c33d3e7d72885aa747105bcb8f6339768bd98cde04e7164e5b",
+      "bytes": 130724
+    },
+    {
+      "path": "tiles/tile-sequoia-tannin-shoreline.png",
+      "sha256": "f828cde34b7a5d17941315ef1276f7761551e03ce73cfcfd278365379bbf5625",
+      "bytes": 28590
+    },
+    {
+      "path": "tiles/tile-sequoia-tannin-shoreline.svg",
+      "sha256": "4c53f647593db6b4f43a893b862f31c036cbd8650105d427fae9d34496357afc",
+      "bytes": 99885
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-alch-glass-retort">
+  <!-- Open Kit CC0 original geometry: tilted long-neck round-bottom glass retort filled with luminous emerald liquid on a tripod ring. Inventory icon; visual center alignment on 256 canvas (not an engine ground pivot). No fonts/scripts/external refs. -->
+  <title>icon-alch-glass-retort</title>
+  <g transform="translate(-4 -2) translate(128 128) scale(0.92) translate(-128 -128)">
+  <path d="M60 182 L38 232" fill="none" stroke="#1c161e" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M60 182 L38 232" fill="none" stroke="#5a6068" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M134 182 L158 232" fill="none" stroke="#1c161e" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M134 182 L158 232" fill="none" stroke="#5a6068" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M92 192 L108 234" fill="none" stroke="#1c161e" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M92 192 L108 234" fill="none" stroke="#7a8088" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="96" cy="176" rx="54" ry="14" fill="none" stroke="#1c161e" stroke-width="15"/>
+  <ellipse cx="96" cy="176" rx="54" ry="14" fill="none" stroke="#6a7078" stroke-width="7"/>
+  <ellipse cx="96" cy="172" rx="50" ry="9" fill="none" stroke="#b0b8c0" stroke-width="2"/>
+  <path d="M126 82 C170 66 214 96 228 160" fill="none" stroke="#1c161e" stroke-width="30" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M126 82 C170 66 214 96 228 160" fill="none" stroke="#9cc4d0" stroke-width="18" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M132 74 C172 62 208 88 222 148" fill="none" stroke="#d8eef0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="231" cy="164" rx="9" ry="6" fill="#9cc4d0" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" transform="rotate(-20 231 164)" />
+  <circle cx="96" cy="124" r="54" fill="#9cc4d0" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" fill-opacity="0.85"/>
+  <path d="M45 120 A54 54 0 0 0 147 120 Q96 134 45 120 Z" fill="#2cc07a" />
+  <path d="M56 146 A54 54 0 0 0 136 150 Q96 168 56 146 Z" fill="#0f6a44" />
+  <ellipse cx="96" cy="120" rx="50" ry="8" fill="#7cf0b0" opacity="0.95"/>
+  <ellipse cx="90" cy="148" rx="26" ry="10" fill="#7cf0b0" opacity="0.7"/>
+  <circle cx="74" cy="142" r="5" fill="#d4ffe8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" />
+  <circle cx="108" cy="150" r="4" fill="#d4ffe8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" />
+  <circle cx="96" cy="134" r="3" fill="#d4ffe8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" />
+  <circle cx="118" cy="138" r="3.5" fill="#d4ffe8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" />
+  <path d="M140 98 C168 86 194 104 206 140" fill="none" stroke="#2cc07a" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" opacity="0.75"/>
+  <path d="M58 92 A44 44 0 0 1 82 74" fill="none" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" opacity="0.85"/>
+  <path d="M62 106 A40 40 0 0 1 66 98" fill="none" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+  <path d="M84 62 H108 V50 H84 Z" fill="#9cc4d0" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M80 52 Q96 38 112 52 Z" fill="#946a2c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  </g>
+</svg>

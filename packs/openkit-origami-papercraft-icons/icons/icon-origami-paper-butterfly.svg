@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-origami-paper-butterfly">
+  <!-- Open Kit CC0 original geometry: folded origami butterfly with indigo upper wings carrying gold foil facets, sakura-pink lower wings, a gold body and curled antennae. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-origami-paper-butterfly</title>
+  <g transform="translate(0 4) translate(128 128) scale(0.96) translate(-128 -128)">
+  <path d="M124 70 C118 50 108 40 96 36" fill="none" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M132 70 C138 50 148 40 160 36" fill="none" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <circle cx="96" cy="36" r="5" fill="#e0b440" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  <circle cx="160" cy="36" r="5" fill="#e0b440" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  <path d="M124 86 L28 52 L52 140 L124 128 Z" fill="#2e3a8a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M124 86 L28 52 L124 128 Z" fill="#5a6cc0" opacity="0.85"/>
+  <path d="M132 86 L228 52 L204 140 L132 128 Z" fill="#2e3a8a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M132 86 L228 52 L132 128 Z" fill="#1a2050" opacity="0.5"/>
+  <path d="M116 96 L52 74 L68 120 Z" fill="#e0b440" opacity="0.95"/>
+  <path d="M140 96 L204 74 L188 120 Z" fill="#a07818" opacity="0.95"/>
+  <path d="M124 128 L60 148 L84 206 L124 168 Z" fill="#f4a6be" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M124 128 L60 148 L124 168 Z" fill="#ffd6e2" opacity="0.85"/>
+  <path d="M132 128 L196 148 L172 206 L132 168 Z" fill="#f4a6be" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M132 128 L196 148 L132 168 Z" fill="#c86a88" opacity="0.45"/>
+  <path d="M128 66 Q140 70 138 120 Q136 176 128 196 Q120 176 118 120 Q116 70 128 66 Z" fill="#e0b440" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M124 76 Q122 120 126 180 Q120 140 121 100 Z" fill="#fff0a0" opacity="0.9"/>
+  </g>
+</svg>

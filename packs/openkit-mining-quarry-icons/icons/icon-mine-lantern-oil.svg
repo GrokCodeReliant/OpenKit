@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-mine-lantern-oil">
+  <!-- Open Kit CC0 original geometry: classic brass miner's safety oil lantern with a domed cap, a top ring, a glass globe around a warm amber flame, and vertical brass guard rods. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-mine-lantern-oil</title>
+  <g transform="translate(0 6) translate(128 128) scale(0.88) translate(-128 -128)">
+  <ellipse cx="128" cy="30" rx="18" ry="20" fill="none" stroke="#1c161e" stroke-width="16"/>
+  <ellipse cx="128" cy="30" rx="18" ry="20" fill="none" stroke="#d4aa58" stroke-width="8"/>
+  <path d="M104 66 H152 V54 H104 Z" fill="#6a4a24" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M64 108 Q70 60 128 56 Q186 60 192 108 Z" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M74 100 Q80 72 114 64 Q94 80 92 102 Z" fill="#f0d890" opacity="0.85"/>
+  <path d="M56 106 H200 V122 H56 Z" fill="#d4aa58" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M70 122 C60 150 60 190 84 206 H172 C196 190 196 150 186 122 Z" fill="#e8b050" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <ellipse cx="128" cy="166" rx="44" ry="40" fill="#f8d070" opacity="0.9"/>
+  <path d="M128 202 C100 200 102 168 128 132 C154 168 156 200 128 202 Z" fill="#f06820" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M128 200 C114 198 116 174 128 154 C140 174 142 198 128 200 Z" fill="#ffd860" />
+  <ellipse cx="128" cy="192" rx="5" ry="7" fill="#fff8d0" />
+  <path d="M82 122 V204" fill="none" stroke="#1c161e" stroke-width="10" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M82 122 V204" fill="none" stroke="#a88040" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M106 122 V204" fill="none" stroke="#1c161e" stroke-width="10" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M106 122 V204" fill="none" stroke="#a88040" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M150 122 V204" fill="none" stroke="#1c161e" stroke-width="10" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M150 122 V204" fill="none" stroke="#a88040" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M174 122 V204" fill="none" stroke="#1c161e" stroke-width="10" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M174 122 V204" fill="none" stroke="#a88040" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M100 132 V170" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+  <path d="M64 204 H192 L178 230 H78 Z" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M70 208 H186 L182 214 H74 Z" fill="#f0d890" opacity="0.8"/>
+  </g>
+</svg>

@@ -1,0 +1,400 @@
+{
+  "item_counts": {
+    "PASS": 8,
+    "FAIL": 0,
+    "denominator_items": 8
+  },
+  "atomic_checks": {
+    "per_item": 13,
+    "total": 104,
+    "global": {
+      "unique_png_hashes": true,
+      "unique_svg_hashes": true,
+      "item_count_8": true,
+      "credits_exact_line": true,
+      "manifest_lists_every_asset_and_doc_file": true,
+      "manifest_hashes_and_sizes_match": true
+    }
+  },
+  "results": [
+    {
+      "name": "icon-sea-brass-bell",
+      "status": "PASS",
+      "issues": [],
+      "checks": {
+        "svg_viewbox_0_0_256_256": true,
+        "svg_xmlns": true,
+        "svg_no_script_font_external": true,
+        "svg_dark_outline_1c161e": true,
+        "kebab_name": true,
+        "png_256x256": true,
+        "png_rgba": true,
+        "png_transparent_corners": true,
+        "png_margin_ge_16": true,
+        "png_coverage48_0.08_to_0.60": true,
+        "svg_rerender_matches_png_maxdiff_le_2": true,
+        "png_no_text_or_exif_chunks": true,
+        "visual_centre_within_24px": true
+      },
+      "bbox": [
+        43,
+        28,
+        211,
+        231
+      ],
+      "margin_min": 24,
+      "bbox_centre": [
+        127.0,
+        129.5
+      ],
+      "coverage": {
+        "32": 0.275,
+        "48": 0.266,
+        "64": 0.26
+      },
+      "rerender_maxdiff": 0,
+      "png_chunks": [
+        "IHDR",
+        "bKGD",
+        "IDAT",
+        "IDAT",
+        "IEND"
+      ],
+      "sha256_svg": "18be5e3890a575a3dc27ad5b5c311dde45c87263c4af212bd7f6b21fa0e9d0d8",
+      "sha256_png": "aef8740e3599943d287ecbd04da3ca7c77c333871f22c79b9fbcb01b11c27585"
+    },
+    {
+      "name": "icon-sea-cork-buoy",
+      "status": "PASS",
+      "issues": [],
+      "checks": {
+        "svg_viewbox_0_0_256_256": true,
+        "svg_xmlns": true,
+        "svg_no_script_font_external": true,
+        "svg_dark_outline_1c161e": true,
+        "kebab_name": true,
+        "png_256x256": true,
+        "png_rgba": true,
+        "png_transparent_corners": true,
+        "png_margin_ge_16": true,
+        "png_coverage48_0.08_to_0.60": true,
+        "svg_rerender_matches_png_maxdiff_le_2": true,
+        "png_no_text_or_exif_chunks": true,
+        "visual_centre_within_24px": true
+      },
+      "bbox": [
+        59,
+        24,
+        196,
+        226
+      ],
+      "margin_min": 24,
+      "bbox_centre": [
+        127.5,
+        125.0
+      ],
+      "coverage": {
+        "32": 0.313,
+        "48": 0.305,
+        "64": 0.302
+      },
+      "rerender_maxdiff": 0,
+      "png_chunks": [
+        "IHDR",
+        "bKGD",
+        "IDAT",
+        "IDAT",
+        "IDAT",
+        "IEND"
+      ],
+      "sha256_svg": "386279ea69a1e29e7f6764fcf6cf06774ec9b82b7b6cb48531c7231b6fec3a77",
+      "sha256_png": "c8296ca8072b3280e01d2a19ff4f9b7d38b69e0ee153802eb7755e701100fd94"
+    },
+    {
+      "name": "icon-sea-crab-pot",
+      "status": "PASS",
+      "issues": [],
+      "checks": {
+        "svg_viewbox_0_0_256_256": true,
+        "svg_xmlns": true,
+        "svg_no_script_font_external": true,
+        "svg_dark_outline_1c161e": true,
+        "kebab_name": true,
+        "png_256x256": true,
+        "png_rgba": true,
+        "png_transparent_corners": true,
+        "png_margin_ge_16": true,
+        "png_coverage48_0.08_to_0.60": true,
+        "svg_rerender_matches_png_maxdiff_le_2": true,
+        "png_no_text_or_exif_chunks": true,
+        "visual_centre_within_24px": true
+      },
+      "bbox": [
+        35,
+        45,
+        220,
+        213
+      ],
+      "margin_min": 35,
+      "bbox_centre": [
+        127.5,
+        129.0
+      ],
+      "coverage": {
+        "32": 0.344,
+        "48": 0.33,
+        "64": 0.334
+      },
+      "rerender_maxdiff": 0,
+      "png_chunks": [
+        "IHDR",
+        "bKGD",
+        "IDAT",
+        "IDAT",
+        "IDAT",
+        "IEND"
+      ],
+      "sha256_svg": "876453cd3b2134bc3ef672eb22dc6636e53f2ad7a1385b12e570b732f376e3c2",
+      "sha256_png": "6f244db9d19f8577ca0987afd8d9300031d75b6eb9b188f801a2c4b4768faeca"
+    },
+    {
+      "name": "icon-sea-message-bottle",
+      "status": "PASS",
+      "issues": [],
+      "checks": {
+        "svg_viewbox_0_0_256_256": true,
+        "svg_xmlns": true,
+        "svg_no_script_font_external": true,
+        "svg_dark_outline_1c161e": true,
+        "kebab_name": true,
+        "png_256x256": true,
+        "png_rgba": true,
+        "png_transparent_corners": true,
+        "png_margin_ge_16": true,
+        "png_coverage48_0.08_to_0.60": true,
+        "svg_rerender_matches_png_maxdiff_le_2": true,
+        "png_no_text_or_exif_chunks": true,
+        "visual_centre_within_24px": true
+      },
+      "bbox": [
+        62,
+        19,
+        198,
+        233
+      ],
+      "margin_min": 19,
+      "bbox_centre": [
+        130.0,
+        126.0
+      ],
+      "coverage": {
+        "32": 0.248,
+        "48": 0.24,
+        "64": 0.24
+      },
+      "rerender_maxdiff": 0,
+      "png_chunks": [
+        "IHDR",
+        "bKGD",
+        "IDAT",
+        "IDAT",
+        "IDAT",
+        "IEND"
+      ],
+      "sha256_svg": "de75cc1e57e8726f09c267346e23ba2726533cff8380459ecf1aba5d958f9752",
+      "sha256_png": "2a38ac47450f7dbdbad933904b9a188d4f7aa4ee90b122d98d13d24501873913"
+    },
+    {
+      "name": "icon-sea-nautilus-shell",
+      "status": "PASS",
+      "issues": [],
+      "checks": {
+        "svg_viewbox_0_0_256_256": true,
+        "svg_xmlns": true,
+        "svg_no_script_font_external": true,
+        "svg_dark_outline_1c161e": true,
+        "kebab_name": true,
+        "png_256x256": true,
+        "png_rgba": true,
+        "png_transparent_corners": true,
+        "png_margin_ge_16": true,
+        "png_coverage48_0.08_to_0.60": true,
+        "svg_rerender_matches_png_maxdiff_le_2": true,
+        "png_no_text_or_exif_chunks": true,
+        "visual_centre_within_24px": true
+      },
+      "bbox": [
+        39,
+        52,
+        225,
+        192
+      ],
+      "margin_min": 30,
+      "bbox_centre": [
+        132.0,
+        122.0
+      ],
+      "coverage": {
+        "32": 0.301,
+        "48": 0.297,
+        "64": 0.295
+      },
+      "rerender_maxdiff": 0,
+      "png_chunks": [
+        "IHDR",
+        "bKGD",
+        "IDAT",
+        "IDAT",
+        "IDAT",
+        "IDAT",
+        "IEND"
+      ],
+      "sha256_svg": "021666f9665443e543138f21680ff42db5f400f27645c304a61d4e697d467e6b",
+      "sha256_png": "5718e95592e6f3a5e77e7076d0ebf01f8f067361a65699dbdc3622d66086e03d"
+    },
+    {
+      "name": "icon-sea-rope-coil",
+      "status": "PASS",
+      "issues": [],
+      "checks": {
+        "svg_viewbox_0_0_256_256": true,
+        "svg_xmlns": true,
+        "svg_no_script_font_external": true,
+        "svg_dark_outline_1c161e": true,
+        "kebab_name": true,
+        "png_256x256": true,
+        "png_rgba": true,
+        "png_transparent_corners": true,
+        "png_margin_ge_16": true,
+        "png_coverage48_0.08_to_0.60": true,
+        "svg_rerender_matches_png_maxdiff_le_2": true,
+        "png_no_text_or_exif_chunks": true,
+        "visual_centre_within_24px": true
+      },
+      "bbox": [
+        23,
+        43,
+        233,
+        220
+      ],
+      "margin_min": 22,
+      "bbox_centre": [
+        128.0,
+        131.5
+      ],
+      "coverage": {
+        "32": 0.407,
+        "48": 0.399,
+        "64": 0.394
+      },
+      "rerender_maxdiff": 0,
+      "png_chunks": [
+        "IHDR",
+        "bKGD",
+        "IDAT",
+        "IDAT",
+        "IDAT",
+        "IDAT",
+        "IDAT",
+        "IEND"
+      ],
+      "sha256_svg": "067183fbc28320ff30037975d4782631865dd22ad55b62a92b308694d553bdf3",
+      "sha256_png": "84312c2c7eca4720a9f9125d175d4ef5b3b902bb5c594023f816657aa4226e6c"
+    },
+    {
+      "name": "icon-sea-ship-wheel",
+      "status": "PASS",
+      "issues": [],
+      "checks": {
+        "svg_viewbox_0_0_256_256": true,
+        "svg_xmlns": true,
+        "svg_no_script_font_external": true,
+        "svg_dark_outline_1c161e": true,
+        "kebab_name": true,
+        "png_256x256": true,
+        "png_rgba": true,
+        "png_transparent_corners": true,
+        "png_margin_ge_16": true,
+        "png_coverage48_0.08_to_0.60": true,
+        "svg_rerender_matches_png_maxdiff_le_2": true,
+        "png_no_text_or_exif_chunks": true,
+        "visual_centre_within_24px": true
+      },
+      "bbox": [
+        38,
+        26,
+        217,
+        229
+      ],
+      "margin_min": 26,
+      "bbox_centre": [
+        127.5,
+        127.5
+      ],
+      "coverage": {
+        "32": 0.312,
+        "48": 0.313,
+        "64": 0.306
+      },
+      "rerender_maxdiff": 0,
+      "png_chunks": [
+        "IHDR",
+        "bKGD",
+        "IDAT",
+        "IDAT",
+        "IDAT",
+        "IDAT",
+        "IEND"
+      ],
+      "sha256_svg": "3330997d89702f7e3f9e81f915c91bb51b913b91f8ef5ce69cb806599052ff29",
+      "sha256_png": "d017b0ab96cad141f152ba267af1b3a0031c815dd39bcd6e502ac98bdd1cc3ed"
+    },
+    {
+      "name": "icon-sea-wooden-oar",
+      "status": "PASS",
+      "issues": [],
+      "checks": {
+        "svg_viewbox_0_0_256_256": true,
+        "svg_xmlns": true,
+        "svg_no_script_font_external": true,
+        "svg_dark_outline_1c161e": true,
+        "kebab_name": true,
+        "png_256x256": true,
+        "png_rgba": true,
+        "png_transparent_corners": true,
+        "png_margin_ge_16": true,
+        "png_coverage48_0.08_to_0.60": true,
+        "svg_rerender_matches_png_maxdiff_le_2": true,
+        "png_no_text_or_exif_chunks": true,
+        "visual_centre_within_24px": true
+      },
+      "bbox": [
+        23,
+        33,
+        224,
+        212
+      ],
+      "margin_min": 23,
+      "bbox_centre": [
+        123.5,
+        122.5
+      ],
+      "coverage": {
+        "32": 0.185,
+        "48": 0.178,
+        "64": 0.175
+      },
+      "rerender_maxdiff": 0,
+      "png_chunks": [
+        "IHDR",
+        "bKGD",
+        "IDAT",
+        "IDAT",
+        "IEND"
+      ],
+      "sha256_svg": "226ec5537f1511f936c1eeed923c44c75e656515c48e164456f68d8e1625374b",
+      "sha256_png": "59c0ae14b32caddb5d66cdbcce399e7ebd51e2d4ea10ef4d4b961128ac930f92"
+    }
+  ],
+  "manifest_sha256": "8d11bc2121c41b2cdfe3918bf14fd65bf344ada648727d4e1fa2322cf5f150a0"
+}

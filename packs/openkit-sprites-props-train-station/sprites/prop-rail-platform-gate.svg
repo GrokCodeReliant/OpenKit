@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-rail-platform-gate">
+  <!-- Open Kit CC0 original geometry: waist high forest green platform gate with parallel vertical pickets between oak rails hung between two cast iron posts with brass ball finials. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-rail-platform-gate</title>
+  <ellipse cx="126" cy="222" rx="106" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <rect x="44" y="82" width="20" height="126" rx="2" fill="#3a3a46" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="47" y="86" width="3" height="118" fill="#ffffff" fill-opacity="0.3"/>
+  <rect x="40" y="190" width="28" height="16" rx="2" fill="#22222c" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round"/>
+  <rect x="42" y="98" width="24" height="7" rx="2" fill="#d8aa44" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round"/>
+  <ellipse cx="54" cy="74" rx="11" ry="11" fill="#d8aa44" stroke="#1c161e" stroke-width="4.4" />
+  <ellipse cx="50" cy="70" rx="4" ry="3" fill="#ffffff" fill-opacity="0.7"/>
+  <rect x="192" y="82" width="20" height="126" rx="2" fill="#3a3a46" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="195" y="86" width="3" height="118" fill="#ffffff" fill-opacity="0.3"/>
+  <rect x="188" y="190" width="28" height="16" rx="2" fill="#22222c" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round"/>
+  <rect x="190" y="98" width="24" height="7" rx="2" fill="#d8aa44" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round"/>
+  <ellipse cx="202" cy="74" rx="11" ry="11" fill="#d8aa44" stroke="#1c161e" stroke-width="4.4" />
+  <ellipse cx="198" cy="70" rx="4" ry="3" fill="#ffffff" fill-opacity="0.7"/>
+  <rect x="66" y="118" width="60" height="9" rx="0" fill="#c89860" stroke="#1c161e" stroke-width="4.2" stroke-linejoin="round"/>
+  <rect x="66" y="170" width="60" height="9" rx="0" fill="#c89860" stroke="#1c161e" stroke-width="4.2" stroke-linejoin="round"/>
+  <rect x="70.4" y="127" width="7.2" height="43" rx="0" fill="#4a8a60" stroke="#1c161e" stroke-width="3.2" stroke-linejoin="round"/>
+  <rect x="81.4" y="127" width="7.2" height="43" rx="0" fill="#4a8a60" stroke="#1c161e" stroke-width="3.2" stroke-linejoin="round"/>
+  <rect x="92.4" y="127" width="7.2" height="43" rx="0" fill="#4a8a60" stroke="#1c161e" stroke-width="3.2" stroke-linejoin="round"/>
+  <rect x="103.4" y="127" width="7.2" height="43" rx="0" fill="#4a8a60" stroke="#1c161e" stroke-width="3.2" stroke-linejoin="round"/>
+  <rect x="114.4" y="127" width="7.2" height="43" rx="0" fill="#4a8a60" stroke="#1c161e" stroke-width="3.2" stroke-linejoin="round"/>
+  <rect x="130" y="118" width="60" height="9" rx="0" fill="#c89860" stroke="#1c161e" stroke-width="4.2" stroke-linejoin="round"/>
+  <rect x="130" y="170" width="60" height="9" rx="0" fill="#c89860" stroke="#1c161e" stroke-width="4.2" stroke-linejoin="round"/>
+  <rect x="134.4" y="127" width="7.2" height="43" rx="0" fill="#4a8a60" stroke="#1c161e" stroke-width="3.2" stroke-linejoin="round"/>
+  <rect x="145.4" y="127" width="7.2" height="43" rx="0" fill="#4a8a60" stroke="#1c161e" stroke-width="3.2" stroke-linejoin="round"/>
+  <rect x="156.4" y="127" width="7.2" height="43" rx="0" fill="#4a8a60" stroke="#1c161e" stroke-width="3.2" stroke-linejoin="round"/>
+  <rect x="167.4" y="127" width="7.2" height="43" rx="0" fill="#4a8a60" stroke="#1c161e" stroke-width="3.2" stroke-linejoin="round"/>
+  <rect x="178.4" y="127" width="7.2" height="43" rx="0" fill="#4a8a60" stroke="#1c161e" stroke-width="3.2" stroke-linejoin="round"/>
+  <rect x="66" y="118" width="4" height="61" rx="0" fill="#6a4424" stroke="#1c161e" stroke-width="3.2" stroke-linejoin="round"/>
+  <rect x="186" y="118" width="4" height="61" rx="0" fill="#6a4424" stroke="#1c161e" stroke-width="3.2" stroke-linejoin="round"/>
+  <rect x="124" y="118" width="8" height="61" rx="0" fill="#6a4424" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <rect x="64" y="122" width="10" height="5" rx="1" fill="#d8aa44" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  <rect x="182" y="122" width="10" height="5" rx="1" fill="#d8aa44" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  <rect x="64" y="172" width="10" height="5" rx="1" fill="#d8aa44" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  <rect x="182" y="172" width="10" height="5" rx="1" fill="#d8aa44" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  <ellipse cx="120" cy="148" rx="3.4" ry="3.4" fill="#d8aa44" stroke="#1c161e" stroke-width="2.4" />
+  <ellipse cx="136" cy="148" rx="3.4" ry="3.4" fill="#d8aa44" stroke="#1c161e" stroke-width="2.4" />
+  <rect x="196" y="120" width="12" height="26" rx="2" fill="#f4ecd4" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="198" y="126" width="8" height="2.4" fill="#363e50"/><rect x="198" y="132" width="8" height="2.4" fill="#363e50"/><rect x="198" y="138" width="8" height="2.4" fill="#363e50"/>
+</svg>

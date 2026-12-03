@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-paint-oil-tube">
+  <!-- Open Kit CC0 original geometry: squeezable crimped-end tin artist paint tube with a bright ultramarine colour band and a dollop of cobalt paint emerging from the nozzle, its hexagonal cap resting to one side. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-paint-oil-tube</title>
+  <g transform="translate(-22 0) rotate(-20 128 128) translate(128 128) scale(0.9) translate(-128 -128)">
+  <path d="M92 100 L112 70 H144 L164 100 V196 H92 Z" fill="#a4afbd" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M98 104 H108 V192 H98 Z" fill="#f4f8fc" opacity="0.85"/>
+  <path d="M148 104 H158 V192 H148 Z" fill="#68727f" opacity="0.45"/>
+  <path d="M92 128 H164 V170 H92 Z" fill="#2a46c8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M98 132 H108 V166 H98 Z" fill="#5a7aea" opacity="0.9"/>
+  <path d="M148 132 H158 V166 H148 Z" fill="#14247a" opacity="0.5"/>
+  <path d="M92 142 H164 V146 H92 Z" fill="#a8bcff" opacity="0.0"/>
+  <path d="M112 74 H144 L152 92 H104 Z" fill="#d6dfe9" opacity="0.7"/>
+  <path d="M114 52 H142 V72 H114 Z" fill="#d6dfe9" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M116 58 H140" fill="none" stroke="#68727f" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" opacity="0.7"/>
+  <path d="M116 64 H140" fill="none" stroke="#68727f" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" opacity="0.7"/>
+  <path d="M90 190 H166 V208 H90 Z" fill="#d6dfe9" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M94 194 H162 V198 H94 Z" fill="#f4f8fc" opacity="0.9"/>
+  <path d="M96 208 H160 V228 H96 Z" fill="#a4afbd" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M104 211 V225" fill="none" stroke="#68727f" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+  <path d="M112 211 V225" fill="none" stroke="#68727f" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+  <path d="M120 211 V225" fill="none" stroke="#68727f" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+  <path d="M128 211 V225" fill="none" stroke="#68727f" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+  <path d="M136 211 V225" fill="none" stroke="#68727f" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+  <path d="M144 211 V225" fill="none" stroke="#68727f" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+  <path d="M152 211 V225" fill="none" stroke="#68727f" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+  <path d="M112 54 C106 40 118 28 128 28 C122 22 126 12 138 14 C150 18 148 30 140 38 C148 44 146 54 140 54 Z" fill="#2a46c8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M118 46 C116 38 122 32 128 32 C126 38 126 44 124 50 Z" fill="#5a7aea" opacity="0.9"/>
+  <circle cx="132" cy="20" r="3" fill="#a8bcff" />
+  </g>
+  <g transform="translate(-6 18) translate(128 128) scale(0.9) translate(-128 -128)">
+  <path d="M222 198 L211 217.1 L189 217.1 L178 198 L189 178.9 L211 178.9 Z" fill="#68727f" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M222 190 L211 209.1 L189 209.1 L178 190 L189 170.9 L211 170.9 Z" fill="#a4afbd" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M213 190 L206.5 201.3 L193.5 201.3 L187 190 L193.5 178.7 L206.5 178.7 Z" fill="#d6dfe9" opacity="0.8"/>
+  <circle cx="200" cy="190" r="7" fill="#68727f" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  </g>
+</svg>

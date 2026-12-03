@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-museum-marble-torso">
+  <!-- Open Kit CC0 original geometry: classical pale ivory marble torso with a draped hip cloth on a fluted stepped travertine pedestal. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-museum-marble-torso</title>
+  <ellipse cx="126" cy="222" rx="92" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <polygon points="190,188 206,181 206,199 190,206" fill="#bcae86" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="66,188 82,181 206,181 190,188" fill="#fff7de" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="66" y="188" width="124" height="18" rx="0" fill="#eadfc4" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <polygon points="176,152 190,146 190,182 176,188" fill="#bcae86" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="80,152 94,146 190,146 176,152" fill="#fff7de" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="80" y="152" width="96" height="36" rx="0" fill="#eadfc4" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="88" y="156" width="5" height="28" fill="#ffffff" fill-opacity="0.4"/>
+  <rect x="106" y="156" width="5" height="28" fill="#ffffff" fill-opacity="0.4"/>
+  <rect x="124" y="156" width="5" height="28" fill="#ffffff" fill-opacity="0.4"/>
+  <rect x="142" y="156" width="5" height="28" fill="#ffffff" fill-opacity="0.4"/>
+  <rect x="160" y="156" width="5" height="28" fill="#ffffff" fill-opacity="0.4"/>
+  <rect x="78" y="146" width="100" height="8" rx="2" fill="#fff7de" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round"/>
+  <path d="M84 74 Q104 56 128 60 Q152 56 172 74 Q176 96 160 112 Q156 130 168 150 L88 150 Q100 130 96 112 Q80 96 84 74 Z" fill="#f0e8d6" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <polygon points="76,78 90,68 92,100 88,92 84,100 80,92 76,98" fill="#f0e8d6" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round" />
+  <polygon points="180,78 166,68 164,100 168,92 172,100 176,92 180,98" fill="#c8bc9c" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round" />
+  <ellipse cx="128" cy="56" rx="12" ry="7" fill="#c8bc9c" stroke="#1c161e" stroke-width="4" />
+  <path d="M106 90 Q118 100 126 88" fill="none" stroke="#c8bc9c" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M130 88 Q138 100 150 90" fill="none" stroke="#c8bc9c" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M104 100 Q108 112 118 114" fill="none" stroke="#c8bc9c" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M152 100 Q148 112 138 114" fill="none" stroke="#c8bc9c" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="128" cy="118" rx="2.4" ry="2.4" fill="#c8bc9c" />
+  <path d="M88 130 Q128 118 168 128 L166 150 L90 150 Z" fill="#fffaf0" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M104 136 Q108 144 106 150" fill="none" stroke="#c8bc9c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M122 134 Q126 143 124 150" fill="none" stroke="#c8bc9c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M140 134 Q144 143 142 150" fill="none" stroke="#c8bc9c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="100" cy="90" rx="6" ry="14" fill="#ffffff" fill-opacity="0.5" transform="rotate(10 100 90)"/>
+  <path d="M150 72 Q158 84 156 100" fill="none" stroke="#b8bcc8" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+</svg>

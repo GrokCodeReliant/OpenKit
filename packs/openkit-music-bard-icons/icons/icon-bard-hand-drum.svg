@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-bard-hand-drum">
+  <!-- Open Kit CC0 original geometry: tilted medieval frame drum with a pale parchment head, a warm cedar hoop, brass jingle discs around the rim, and a tucked wooden beater. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-bard-hand-drum</title>
+  <g transform="translate(-2 -2) translate(128 128) scale(0.9) translate(-128 -128)">
+  <g transform="rotate(-22 118 124)">
+  <ellipse cx="118" cy="138" rx="82" ry="74" fill="#7a3c1a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <ellipse cx="118" cy="124" rx="82" ry="74" fill="#b8682c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <ellipse cx="118" cy="124" rx="82" ry="74" fill="none" stroke="#dc9450" stroke-width="5" stroke-dasharray="120 700" transform="rotate(200 118 124)"/>
+  <ellipse cx="118" cy="124" rx="68" ry="60" fill="#dcc890" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <ellipse cx="110" cy="116" rx="52" ry="44" fill="#f4ead0" opacity="0.85"/>
+  <ellipse cx="118" cy="124" rx="58" ry="50" fill="none" stroke="#b89c68" stroke-width="2.5" stroke-dasharray="7 6"/>
+  <path d="M138 154 Q172 132 168 98 Q184 130 146 168 Z" fill="#b89c68" opacity="0.35"/>
+  <circle cx="198.2" cy="139.4" r="10.5" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <circle cx="195.7" cy="136.9" r="4" fill="#f0d890" />
+  <circle cx="198.2" cy="139.4" r="2.4" fill="#6a4a24" />
+  <circle cx="162.7" cy="186.1" r="10.5" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <circle cx="160.2" cy="183.6" r="4" fill="#f0d890" />
+  <circle cx="162.7" cy="186.1" r="2.4" fill="#6a4a24" />
+  <circle cx="101" cy="196.4" r="10.5" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <circle cx="98.5" cy="193.9" r="4" fill="#f0d890" />
+  <circle cx="101" cy="196.4" r="2.4" fill="#6a4a24" />
+  <circle cx="49.2" cy="164.3" r="10.5" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <circle cx="46.7" cy="161.8" r="4" fill="#f0d890" />
+  <circle cx="49.2" cy="164.3" r="2.4" fill="#6a4a24" />
+  <circle cx="37.8" cy="108.6" r="10.5" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <circle cx="35.3" cy="106.1" r="4" fill="#f0d890" />
+  <circle cx="37.8" cy="108.6" r="2.4" fill="#6a4a24" />
+  <circle cx="73.3" cy="61.9" r="10.5" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <circle cx="70.8" cy="59.4" r="4" fill="#f0d890" />
+  <circle cx="73.3" cy="61.9" r="2.4" fill="#6a4a24" />
+  <circle cx="135" cy="51.6" r="10.5" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <circle cx="132.5" cy="49.1" r="4" fill="#f0d890" />
+  <circle cx="135" cy="51.6" r="2.4" fill="#6a4a24" />
+  <circle cx="186.8" cy="83.7" r="10.5" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <circle cx="184.3" cy="81.2" r="4" fill="#f0d890" />
+  <circle cx="186.8" cy="83.7" r="2.4" fill="#6a4a24" />
+  </g>
+  <path d="M168 232 L226 142" fill="none" stroke="#1c161e" stroke-width="15" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M168 232 L226 142" fill="none" stroke="#e0a050" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M171 228 L222 148" fill="none" stroke="#f8d090" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+  <circle cx="228" cy="138" r="15" fill="#b8702c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <circle cx="223" cy="133" r="4.5" fill="#f8d090" />
+  </g>
+</svg>

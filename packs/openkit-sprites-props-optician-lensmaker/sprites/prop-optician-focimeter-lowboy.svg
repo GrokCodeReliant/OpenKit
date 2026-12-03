@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-optician-focimeter-lowboy">
+  <!-- Open Kit CC0 original geometry: oiled walnut lowboy with two drawers carrying a brushed brass lens meter with an angled eyepiece a lens stage a slate foot and an amber lamp. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-optician-focimeter-lowboy</title>
+  <ellipse cx="128" cy="222" rx="84" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <rect x="64" y="176" width="12" height="30" rx="1" fill="#442814" stroke="#1c161e" stroke-width="4.2" stroke-linejoin="round"/>
+  <rect x="180" y="176" width="12" height="30" rx="1" fill="#442814" stroke="#1c161e" stroke-width="4.2" stroke-linejoin="round"/>
+  <polygon points="192,124 202,119 202,173 192,178" fill="#442814" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="56,124 66,119 202,119 192,124" fill="#94643e" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="56" y="124" width="136" height="54" rx="0" fill="#6a4228" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="66" y="134" width="54" height="34" rx="2" fill="#94643e" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round"/>
+  <ellipse cx="93" cy="151" rx="3.4" ry="3.4" fill="#d8aa44" stroke="#1c161e" stroke-width="1.6" />
+  <rect x="128" y="134" width="54" height="34" rx="2" fill="#94643e" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round"/>
+  <ellipse cx="155" cy="151" rx="3.4" ry="3.4" fill="#d8aa44" stroke="#1c161e" stroke-width="1.6" />
+  <polygon points="156,112 162,109 162,121 156,124" fill="#2e343e" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" />
+  <polygon points="96,112 102,109 162,109 156,112" fill="#727c8a" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" />
+  <rect x="96" y="112" width="60" height="12" rx="0" fill="#4a525e" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round"/>
+  <rect x="120" y="56" width="12" height="56" rx="2" fill="#d8aa44" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round"/>
+  <path d="M124 62 L124 106" fill="none" stroke="#f6dc88" stroke-width="2" stroke-opacity="1" stroke-linecap="round"/>
+  <rect x="104" y="92" width="44" height="6" rx="1" fill="#9a6e1a" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  <ellipse cx="126" cy="90" rx="12" ry="3" fill="#cfe8e4" stroke="#1c161e" stroke-width="2" />
+  <path d="M132 66 L160 46 L168 56 L140 76 Z" fill="#d8aa44" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="166" cy="50" rx="6" ry="7" fill="#2e343e" stroke="#1c161e" stroke-width="2.6" />
+  <ellipse cx="126" cy="52" rx="10" ry="6" fill="#9a6e1a" stroke="#1c161e" stroke-width="3" />
+  <rect x="108" y="70" width="12" height="14" rx="2" fill="#d89a3a" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round"/>
+  <ellipse cx="114" cy="77" rx="3" ry="3" fill="#f4c878" />
+  </g>
+</svg>

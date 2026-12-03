@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-space-eva-helmet">
+  <!-- Open Kit CC0 original geometry: rounded white astronaut pressure helmet with a broad reflective gold sun visor, a dark neck ring, an orange top tab and a side headlamp nub with a cyan lens. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-space-eva-helmet</title>
+  <g transform="translate(4 4) translate(128 128) scale(0.94) translate(-128 -128)">
+  <ellipse cx="128" cy="196" rx="66" ry="18" fill="#343a46" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <ellipse cx="128" cy="192" rx="56" ry="10" fill="#1c2028" />
+  <ellipse cx="104" cy="198" rx="18" ry="4" fill="#aab4c2" opacity="0.6"/>
+  <path d="M56 180 C40 140 44 72 84 46 C112 28 144 28 172 46 C212 72 216 140 200 180 Z" fill="#e8eef4" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M66 170 C54 130 58 84 86 60 C78 90 76 130 84 172 Z" fill="#ffffff" opacity="0.95"/>
+  <path d="M190 172 C200 132 198 90 176 62 C186 100 186 136 178 174 Z" fill="#b8c2d0" opacity="0.7"/>
+  <path d="M70 120 C70 76 98 58 128 58 C158 58 186 76 186 120 C186 152 160 170 128 170 C96 170 70 152 70 120 Z" fill="#b8c2d0" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M80 120 C80 84 102 68 128 68 C154 68 176 84 176 120 C176 146 156 160 128 160 C100 160 80 146 80 120 Z" fill="#e0a828" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M92 108 C94 88 108 76 126 74 C110 86 104 100 104 116 Z" fill="#fff4c0" opacity="0.95"/>
+  <path d="M118 150 C142 150 162 138 168 118 C168 140 152 156 128 158 Z" fill="#9a6a10" opacity="0.6"/>
+  <path d="M140 84 C152 88 160 96 164 106 L156 108 C152 98 146 92 138 90 Z" fill="#ffd860" opacity="0.9"/>
+  <path d="M36 100 H58 V128 H36 Z" fill="#7a8494" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <ellipse cx="36" cy="114" rx="6" ry="12" fill="#30d8f8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <path d="M118 36 H138 V46 H118 Z" fill="#f06a1c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  </g>
+</svg>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-luthier-gobar-bay">
+  <!-- Open Kit CC0 original geometry: beech gluing bay with a walnut ceiling board and posts pressing six parallel flexible go bars down onto a pale spruce violin top. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-luthier-gobar-bay</title>
+  <ellipse cx="126" cy="222" rx="104" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <rect x="54" y="168" width="14" height="38" rx="1" fill="#8a6440" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round"/>
+  <rect x="188" y="168" width="14" height="38" rx="1" fill="#8a6440" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round"/>
+  <polygon points="208,150 218,145 218,165 208,170" fill="#8a6440" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="40,150 50,145 218,145 208,150" fill="#e4bc8c" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="40" y="150" width="168" height="20" rx="0" fill="#c89a6a" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="46" y="52" width="12" height="98" rx="1" fill="#7a5236" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="196" y="52" width="12" height="98" rx="1" fill="#7a5236" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <polygon points="208,40 216,36 216,48 208,52" fill="#4a3020" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round" />
+  <polygon points="40,40 48,36 216,36 208,40" fill="#a07650" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round" />
+  <rect x="40" y="40" width="168" height="12" rx="0" fill="#7a5236" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round"/>
+  <g transform="translate(124 140) rotate(-90) scale(0.42 1)">
+  <path d="M0 -62 C24.8 -62 40.9 -55.8 40.9 -34.7 C40.9 -17.4 27.3 -17.4 27.3 -2.5 C27.3 12.4 49.6 9.9 49.6 32.2 C49.6 55.8 24.8 62 0 62 C-24.8 62 -49.6 55.8 -49.6 32.2 C-49.6 9.9 -27.3 12.4 -27.3 -2.5 C-27.3 -17.4 -40.9 -17.4 -40.9 -34.7 C-40.9 -55.8 -24.8 -62 0 -62 Z" fill="#ecd49c" stroke="#1c161e" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <ellipse cx="102" cy="138" rx="18" ry="3.4" fill="#fff0c8" fill-opacity="0.7"/>
+  <path d="M80 52 Q87 92 80 134" fill="none" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M80 52 Q87 92 80 134" fill="none" stroke="#f4c47c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M98 52 Q105 92 98 128" fill="none" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M98 52 Q105 92 98 128" fill="none" stroke="#f4c47c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M116 52 Q123 92 116 128" fill="none" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M116 52 Q123 92 116 128" fill="none" stroke="#f4c47c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M134 52 Q141 92 134 128" fill="none" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M134 52 Q141 92 134 128" fill="none" stroke="#f4c47c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M152 52 Q159 92 152 128" fill="none" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M152 52 Q159 92 152 128" fill="none" stroke="#f4c47c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M170 52 Q177 92 170 134" fill="none" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M170 52 Q177 92 170 134" fill="none" stroke="#f4c47c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+</svg>

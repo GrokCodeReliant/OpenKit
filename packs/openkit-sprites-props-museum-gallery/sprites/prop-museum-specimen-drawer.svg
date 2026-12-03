@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-museum-specimen-drawer">
+  <!-- Open Kit CC0 original geometry: angled mahogany specimen display case on four legs with a tilted aqua glass lid over six colourful gemstones in neat rows on emerald velvet. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-museum-specimen-drawer</title>
+  <ellipse cx="126" cy="222" rx="100" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <rect x="92" y="146" width="9" height="44" rx="1" fill="#5a2216" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <rect x="192" y="146" width="9" height="44" rx="1" fill="#5a2216" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <polygon points="184,134 206,112 206,140 184,162" fill="#5a2216" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="60" y="134" width="124" height="28" rx="0" fill="#8a3a26" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="70" y="141" width="104" height="14" rx="2" fill="#b0583a" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="122" cy="148" rx="3.4" ry="3.4" fill="#e0b040" stroke="#1c161e" stroke-width="2.4" />
+  <rect x="62" y="160" width="10" height="46" rx="1" fill="#8a3a26" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="64" y="164" width="2.6" height="38" fill="#ffffff" fill-opacity="0.3"/>
+  <rect x="170" y="160" width="10" height="46" rx="1" fill="#8a3a26" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="172" y="164" width="2.6" height="38" fill="#ffffff" fill-opacity="0.3"/>
+  <polygon points="60,134 184,134 206,112 82,112" fill="#1f7a54" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="82,112 206,112 206,104 82,104" fill="#5a2216" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round" />
+  <polygon points="90,128 94,121 102,121 106,128 102,134 94,134" fill="#d02a48" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" />
+  <polygon points="94,121 102,121 99,126 95,126" fill="#f87890" stroke="#1c161e" stroke-width="0" stroke-linejoin="round" />
+  <polygon points="120,128 124,121 132,121 136,128 132,134 124,134" fill="#2a5ac8" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" />
+  <polygon points="124,121 132,121 129,126 125,126" fill="#78a8f8" stroke="#1c161e" stroke-width="0" stroke-linejoin="round" />
+  <polygon points="150,128 154,121 162,121 166,128 162,134 154,134" fill="#e8a020" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" />
+  <polygon points="154,121 162,121 159,126 155,126" fill="#fcd870" stroke="#1c161e" stroke-width="0" stroke-linejoin="round" />
+  <polygon points="108,118 112,111 120,111 124,118 120,124 112,124" fill="#9a42c8" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" />
+  <polygon points="112,111 120,111 117,116 113,116" fill="#d09af0" stroke="#1c161e" stroke-width="0" stroke-linejoin="round" />
+  <polygon points="138,118 142,111 150,111 154,118 150,124 142,124" fill="#30b898" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" />
+  <polygon points="142,111 150,111 147,116 143,116" fill="#88f0d0" stroke="#1c161e" stroke-width="0" stroke-linejoin="round" />
+  <polygon points="168,118 172,111 180,111 184,118 180,124 172,124" fill="#e868a0" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" />
+  <polygon points="172,111 180,111 177,116 173,116" fill="#f8b8d4" stroke="#1c161e" stroke-width="0" stroke-linejoin="round" />
+  <polygon points="60,134 184,134 206,112 82,112" fill="#bfe8e4" stroke="#1c161e" stroke-width="0" stroke-linejoin="round" fill-opacity="0.3"/>
+  <polygon points="80,134 96,134 116,112 100,112" fill="#ffffff" fill-opacity="0.3"/>
+  <path d="M60 134 L184 134 L206 112" fill="none" stroke="#e0b040" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+</svg>

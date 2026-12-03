@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-forge-grindstone">
+  <!-- Open Kit CC0 original geometry: round pale-sandstone sharpening wheel mounted in a sturdy rectangular timber frame over a box water basin with a small brass side crank. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-forge-grindstone</title>
+  <ellipse cx="126" cy="221" rx="100" ry="9" fill="#1c161e" fill-opacity="0.32"/>
+  <rect x="48" y="206" width="18" height="10" rx="0" fill="#48291a" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="174" y="206" width="18" height="10" rx="0" fill="#48291a" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="48" y="62" width="14" height="100" rx="0" fill="#b8854e" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="51" y="66" width="2.6" height="92" fill="#dcae70" fill-opacity="0.8"/>
+  <rect x="178" y="62" width="14" height="100" rx="0" fill="#b8854e" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="181" y="66" width="2.6" height="92" fill="#dcae70" fill-opacity="0.8"/>
+  <rect x="48" y="56" width="152" height="14" rx="0" fill="#8a5e34" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <polygon points="200,154 222,138 222,190 200,206" fill="#48291a" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="40,154 62,138 222,138 200,154" fill="#8a5a38" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="55.9,149 197.9,149 206.1,143 64.1,143" fill="#4a7a9e" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" />
+  <polygon points="65,146 197,146 197,146 65,146" fill="#6ea4c6" stroke="#1c161e" stroke-width="0" stroke-linejoin="round" />
+  <ellipse cx="128" cy="102" rx="50" ry="50" fill="#b89c64" stroke="#1c161e" stroke-width="5" />
+  <polygon points="116,58 128,52 128,152 116,158" fill="#c8ac74" stroke="#1c161e" stroke-width="0" stroke-linejoin="round" />
+  <ellipse cx="116" cy="108" rx="50" ry="50" fill="#e2cf9e" stroke="#1c161e" stroke-width="5" />
+  <ellipse cx="116" cy="108" rx="41" ry="41" fill="none" stroke="#c8b27c" stroke-width="2.2"/>
+  <ellipse cx="116" cy="108" rx="30" ry="30" fill="none" stroke="#d2bc88" stroke-width="2"/>
+  <circle cx="90" cy="82.7" r="1.4" fill="#b89c64"/>
+  <circle cx="127.8" cy="67.4" r="1.4" fill="#b89c64"/>
+  <circle cx="113.4" cy="66.4" r="1.4" fill="#b89c64"/>
+  <circle cx="143.5" cy="113.1" r="1.4" fill="#b89c64"/>
+  <circle cx="147.4" cy="96.3" r="1.4" fill="#b89c64"/>
+  <circle cx="130.1" cy="97.9" r="1.4" fill="#b89c64"/>
+  <circle cx="95" cy="112.1" r="1.4" fill="#b89c64"/>
+  <circle cx="86" cy="99.5" r="1.4" fill="#b89c64"/>
+  <circle cx="136.4" cy="109.7" r="1.4" fill="#b89c64"/>
+  <circle cx="108.4" cy="148.8" r="1.4" fill="#b89c64"/>
+  <circle cx="117.9" cy="89.3" r="1.4" fill="#b89c64"/>
+  <circle cx="121.3" cy="90.6" r="1.4" fill="#b89c64"/>
+  <circle cx="102.8" cy="96" r="1.4" fill="#b89c64"/>
+  <circle cx="156.1" cy="108.4" r="1.4" fill="#b89c64"/>
+  <circle cx="121.2" cy="127.8" r="1.4" fill="#b89c64"/>
+  <circle cx="155.9" cy="103.6" r="1.4" fill="#b89c64"/>
+  <circle cx="105.5" cy="149.5" r="1.4" fill="#b89c64"/>
+  <circle cx="82.7" cy="99.6" r="1.4" fill="#b89c64"/>
+  <circle cx="127.8" cy="148.5" r="1.4" fill="#b89c64"/>
+  <circle cx="100.3" cy="68" r="1.4" fill="#b89c64"/>
+  <circle cx="134" cy="93.8" r="1.4" fill="#b89c64"/>
+  <circle cx="103.8" cy="122.5" r="1.4" fill="#b89c64"/>
+  <ellipse cx="96" cy="86" rx="10" ry="18" fill="#ffffff" fill-opacity="0.28" transform="rotate(35 96 86)"/>
+  <ellipse cx="116" cy="108" rx="11" ry="11" fill="#d8a93c" stroke="#1c161e" stroke-width="3.6" />
+  <ellipse cx="116" cy="108" rx="4" ry="4" fill="#9a6e1a" stroke="#1c161e" stroke-width="2" />
+  <rect x="40" y="154" width="160" height="52" rx="0" fill="#6a4328" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="43" y="172" width="154" height="2.6" fill="#48291a"/>
+  <rect x="43" y="189" width="154" height="2.6" fill="#48291a"/>
+  <rect x="43" y="158" width="154" height="2.4" fill="#ffffff" fill-opacity="0.16"/>
+  <rect x="40" y="152" width="12" height="56" rx="0" fill="#4a4e5c" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <circle cx="46" cy="163" r="2.2" fill="#8a90a0" stroke="#1c161e" stroke-width="1.2"/>
+  <circle cx="46" cy="197" r="2.2" fill="#8a90a0" stroke="#1c161e" stroke-width="1.2"/>
+  <rect x="188" y="152" width="12" height="56" rx="0" fill="#4a4e5c" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <circle cx="194" cy="163" r="2.2" fill="#8a90a0" stroke="#1c161e" stroke-width="1.2"/>
+  <circle cx="194" cy="197" r="2.2" fill="#8a90a0" stroke="#1c161e" stroke-width="1.2"/>
+  <ellipse cx="185" cy="108" rx="8" ry="8" fill="#d8a93c" stroke="#1c161e" stroke-width="3.6" />
+  <rect x="181" y="108" width="8" height="30" rx="2" fill="#d8a93c" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round"/>
+  <ellipse cx="185" cy="144" rx="7" ry="7" fill="#b8854e" stroke="#1c161e" stroke-width="3.4" />
+</svg>

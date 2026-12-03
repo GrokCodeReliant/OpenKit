@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-origami-balloon-cube">
+  <!-- Open Kit CC0 original geometry: folded paper balloon cube with a gold foil top, a vermilion side, an indigo side, single diagonal fold creases and a small inflation hole. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-origami-balloon-cube</title>
+  <g transform="translate(128 128) scale(0.92) translate(-128 -128)">
+  <path d="M44 82 L128 128 L128 226 L44 180 Z" fill="#e0402c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M44 82 L128 226 L44 180 Z" fill="#a8201a" opacity="0.5"/>
+  <path d="M128 128 L212 82 L212 180 L128 226 Z" fill="#2e3a8a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M128 128 L212 180 L128 226 Z" fill="#1a2050" opacity="0.45"/>
+  <path d="M128 36 L212 82 L128 128 L44 82 Z" fill="#e0b440" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M128 36 L212 82 L44 82 Z" fill="#fff0a0" opacity="0.9"/>
+  <path d="M44 82 L128 226" fill="none" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.45"/>
+  <path d="M128 128 L212 180" fill="none" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.45"/>
+  <path d="M44 82 L212 82" fill="none" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.35"/>
+  <ellipse cx="128" cy="82" rx="9" ry="5" fill="#a07818" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  </g>
+</svg>

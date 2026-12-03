@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-soda-spinner-seat">
+  <!-- Open Kit CC0 original geometry: tall chrome pedestal parlor spinner seat with a round cherry red vinyl cushion and a circular footrest ring. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-soda-spinner-seat</title>
+  <ellipse cx="126" cy="222" rx="70" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <ellipse cx="128" cy="198" rx="40" ry="9" fill="#7a8698" stroke="#1c161e" stroke-width="4.6" />
+  <ellipse cx="128" cy="196" rx="36" ry="6" fill="#c8d0dc" />
+  <path d="M92 158 A36 9 0 0 1 164 158" fill="none" stroke="#1c161e" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M92 158 A36 9 0 0 1 164 158" fill="none" stroke="#c8d0dc" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="120" y="92" width="16" height="106" rx="0" fill="#c8d0dc" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round"/>
+  <rect x="123" y="96" width="3" height="98" fill="#ffffff"/>
+  <path d="M92 158 A36 9 0 0 0 164 158" fill="none" stroke="#1c161e" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M92 158 A36 9 0 0 0 164 158" fill="none" stroke="#c8d0dc" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="80" y="74" width="96" height="22" rx="10" fill="#c8283a" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="84" y="92" width="88" height="8" rx="3" fill="#c8d0dc" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round"/>
+  <ellipse cx="128" cy="74" rx="48" ry="13" fill="#c8283a" stroke="#1c161e" stroke-width="5" />
+  <ellipse cx="114" cy="71" rx="22" ry="4.6" fill="#f06070"/>
+  </g>
+</svg>

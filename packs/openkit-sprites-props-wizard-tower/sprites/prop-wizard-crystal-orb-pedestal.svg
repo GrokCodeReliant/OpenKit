@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-wizard-crystal-orb-pedestal">
+  <!-- Open Kit CC0 original geometry: fluted midnight slate column pedestal crowned by a gilded three claw brass cradle holding a luminous glowing cyan crystal sphere with a swirling mist core. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-wizard-crystal-orb-pedestal</title>
+  <defs><radialGradient id="og" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#5af0ff" stop-opacity="0.7"/><stop offset="1" stop-color="#5af0ff" stop-opacity="0"/></radialGradient><radialGradient id="oc" cx="0.38" cy="0.34" r="0.7"><stop offset="0" stop-color="#e8feff"/><stop offset="0.45" stop-color="#5af0ff"/><stop offset="1" stop-color="#1a7a9a"/></radialGradient><clipPath id="fl"><rect x="106" y="124" width="44" height="76"/></clipPath></defs>
+  <ellipse cx="126" cy="222" rx="88" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <ellipse cx="128" cy="86" rx="58" ry="52" fill="url(#og)"/>
+  <ellipse cx="128" cy="208" rx="50" ry="12" fill="#262c4c" stroke="#1c161e" stroke-width="5" />
+  <ellipse cx="128" cy="203" rx="50" ry="12" fill="#454e78" stroke="#1c161e" stroke-width="5" />
+  <rect x="106" y="120" width="44" height="82" rx="0" fill="#454e78" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="108" y="124" width="4" height="76" fill="#262c4c" fill-opacity="0.55" clip-path="url(#fl)"/>
+  <rect x="116" y="124" width="4" height="76" fill="#262c4c" fill-opacity="0.55" clip-path="url(#fl)"/>
+  <rect x="124" y="124" width="4" height="76" fill="#262c4c" fill-opacity="0.55" clip-path="url(#fl)"/>
+  <rect x="132" y="124" width="4" height="76" fill="#262c4c" fill-opacity="0.55" clip-path="url(#fl)"/>
+  <rect x="140" y="124" width="4" height="76" fill="#262c4c" fill-opacity="0.55" clip-path="url(#fl)"/>
+  <rect x="148" y="124" width="4" height="76" fill="#262c4c" fill-opacity="0.55" clip-path="url(#fl)"/>
+  <rect x="109" y="124" width="3" height="76" fill="#ffffff" fill-opacity="0.25"/>
+  <ellipse cx="128" cy="126" rx="36" ry="10" fill="#262c4c" stroke="#1c161e" stroke-width="5" />
+  <ellipse cx="128" cy="122" rx="36" ry="10" fill="#d8aa44" stroke="#1c161e" stroke-width="4.4" />
+  <path d="M108 120 C92 104 94 84 110 70" fill="none" stroke="#1c161e" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M108 120 C92 104 94 84 110 70" fill="none" stroke="#d8aa44" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M108 120 C92 104 94 84 110 70" fill="none" stroke="#f6dc88" stroke-width="1.6800000000000002" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M148 120 C164 104 162 84 146 70" fill="none" stroke="#1c161e" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M148 120 C164 104 162 84 146 70" fill="none" stroke="#d8aa44" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M148 120 C164 104 162 84 146 70" fill="none" stroke="#f6dc88" stroke-width="1.6800000000000002" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="128" cy="84" rx="30" ry="30" fill="url(#oc)" stroke="#1c161e" stroke-width="5" />
+  <path d="M110 86 C108 70 134 66 140 80 C146 94 122 102 116 90 C112 82 122 76 128 82" fill="none" stroke="#d8fcff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.85"/>
+  <path d="M122 90 C126 96 136 94 136 86" fill="none" stroke="#ffffff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.6"/>
+  <ellipse cx="118" cy="70" rx="8" ry="4.4" fill="#ffffff" fill-opacity="0.7" transform="rotate(-35 118 70)"/>
+  <path d="M128 124 C126 114 126 110 136 104" fill="none" stroke="#1c161e" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 124 C126 114 126 110 136 104" fill="none" stroke="#d8aa44" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 124 C126 114 126 110 136 104" fill="none" stroke="#f6dc88" stroke-width="1.6800000000000002" stroke-linejoin="round" stroke-linecap="round" />
+</svg>

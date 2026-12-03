@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-painting-pigment-icons",
+  "family": "painting-pigment-icons",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "inventory icon visual-center on an untrimmed 256x256 canvas",
+  "layout": "icons/<name>.svg + icons/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and carry their own listing",
+  "items": [
+    {
+      "id": "icon-paint-artist-palette",
+      "kind": "icon",
+      "function": "classic kidney-shaped warm walnut painter's palette with a thumbhole and five vivid rounded paint daubs of vermilion, cadmium yellow, viridian, ultramarine, and ivory white along the outer rim",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-paint-artist-palette.svg",
+      "png": "icons/icon-paint-artist-palette.png",
+      "sha256_svg": "0b06cbdfc5ae4d01ba9026499e6d9989037be6375b96876e8011d6eaf7015b19",
+      "bytes_svg": 3902,
+      "sha256_png": "db6aace769af0b763fc98796e0b8bcf2dd0e7cc4f181e2eb623bff1fcd8fe0cf",
+      "bytes_png": 18843
+    },
+    {
+      "id": "icon-paint-brush-washer",
+      "kind": "icon",
+      "function": "cylindrical brass-and-glass studio brush-washer jar with a coiled brass brush-holder spring lip along the top rim and swirling pale-teal turpentine inside",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-paint-brush-washer.svg",
+      "png": "icons/icon-paint-brush-washer.png",
+      "sha256_svg": "0652af5092b873c543f278b7f516257dea0bbee4123b0b02181aa9501e6acc26",
+      "bytes_svg": 4600,
+      "sha256_png": "e8b18785a2c15f1c00ba1d1e5389bfbca598f75b7e625b50a16f243ffae788c1",
+      "bytes_png": 18007
+    },
+    {
+      "id": "icon-paint-charcoal-stick",
+      "kind": "icon",
+      "function": "thick faceted black willow artist's charcoal drawing stick wrapped midway in a cream paper sleeve, angled diagonally with a soft charcoal smudge arc beside the tip",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-paint-charcoal-stick.svg",
+      "png": "icons/icon-paint-charcoal-stick.png",
+      "sha256_svg": "475fda1f7e0967fabd2d7039dcb8d6512f4d6255c2bd010f2d05495dc7a9bb07",
+      "bytes_svg": 2489,
+      "sha256_png": "ec4833e242e55f49f88aa4629a55549099f919242c172223ec42955c458be3b4",
+      "bytes_png": 14800
+    },
+    {
+      "id": "icon-paint-fan-brush",
+      "kind": "icon",
+      "function": "wide-flared artist's fan blending brush with a long lacquered crimson handle, a polished brass ferrule, and a broad spread of golden hog bristles tipped in ultramarine paint",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-paint-fan-brush.svg",
+      "png": "icons/icon-paint-fan-brush.png",
+      "sha256_svg": "9a5c7fe93bbb439b87a2867d32a131d787aff827659b23860bcf45d97a283127",
+      "bytes_svg": 8330,
+      "sha256_png": "473135812832f08c3525a98d641206ada05146bcedcba71fd85325fa556a0c1e",
+      "bytes_png": 24735
+    },
+    {
+      "id": "icon-paint-oil-tube",
+      "kind": "icon",
+      "function": "squeezable crimped-end tin artist's paint tube with a bright ultramarine color band and a dollop of cobalt paint emerging from the nozzle, with its hexagonal cap resting to one side",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-paint-oil-tube.svg",
+      "png": "icons/icon-paint-oil-tube.png",
+      "sha256_svg": "95b7ad15dbeb3c1bfd908f282945da67c31be8d3aaf31797c208e0516527173b",
+      "bytes_svg": 4055,
+      "sha256_png": "6102e95bbec7fff954750b1abd7d9600b257bc808c114213b0c5ebd491111648",
+      "bytes_png": 16710
+    },
+    {
+      "id": "icon-paint-palette-knife",
+      "kind": "icon",
+      "function": "angled flexible steel artist's painting knife with a cranked neck, a brass collar, a dark walnut handle, and a smear of bright vermilion oil paint on the diamond tip",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-paint-palette-knife.svg",
+      "png": "icons/icon-paint-palette-knife.png",
+      "sha256_svg": "2a6278737fe3a7b368eab46d691e3d14b2c5130bacc4850826ee266523cfb767",
+      "bytes_svg": 2535,
+      "sha256_png": "15b307380c08391c0d627a316f13a7991ebc52285164114fad3b62e74eaf7552",
+      "bytes_png": 11575
+    },
+    {
+      "id": "icon-paint-pigment-muller",
+      "kind": "icon",
+      "function": "traditional frosted-glass flat-bottomed conical pigment muller sitting on a square grey porphyry grinding slab smeared with a bright swirl of ultramarine pigment paste",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-paint-pigment-muller.svg",
+      "png": "icons/icon-paint-pigment-muller.png",
+      "sha256_svg": "15298ad88e02e8cac0242a1c9d5e1117c391f09224db84a0556ddecdef1f08aa",
+      "bytes_svg": 3107,
+      "sha256_png": "795d51120f8532fbaaa808b9c9fbf14d0853c5af56018bac0d1c8607758975d3",
+      "bytes_png": 9768
+    },
+    {
+      "id": "icon-paint-table-easel",
+      "kind": "icon",
+      "function": "compact three-legged tabletop A-frame wooden studio easel holding a small cream linen canvas with a simple sunlit mountain-and-horizon color block study",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-paint-table-easel.svg",
+      "png": "icons/icon-paint-table-easel.png",
+      "sha256_svg": "a4001e19863661656f94d2caf7129c801ee3485e5b827f698ca18d4159405e4d",
+      "bytes_svg": 2866,
+      "sha256_png": "de740f7588b1fc665f0df5afae41bc3e8ff9931c3478305d76d1b756b340910d",
+      "bytes_png": 9271
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "05e323a70ffb87ee935435bd306956b3e4318205cc1bb5e62d0cb5c27a6236e6",
+      "bytes": 2534
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "0d136fdbb090d1c8d570fafb5ab1ecb0fe62def5a00498be54d52b2a48b8f2b4",
+      "bytes": 980
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "c89c35ba5a64e65df85cf71d675d4132977fa6a76caca0c921f39913d33ed25d",
+      "bytes": 4134
+    },
+    {
+      "path": "icons/icon-paint-artist-palette.png",
+      "sha256": "db6aace769af0b763fc98796e0b8bcf2dd0e7cc4f181e2eb623bff1fcd8fe0cf",
+      "bytes": 18843
+    },
+    {
+      "path": "icons/icon-paint-artist-palette.svg",
+      "sha256": "0b06cbdfc5ae4d01ba9026499e6d9989037be6375b96876e8011d6eaf7015b19",
+      "bytes": 3902
+    },
+    {
+      "path": "icons/icon-paint-brush-washer.png",
+      "sha256": "e8b18785a2c15f1c00ba1d1e5389bfbca598f75b7e625b50a16f243ffae788c1",
+      "bytes": 18007
+    },
+    {
+      "path": "icons/icon-paint-brush-washer.svg",
+      "sha256": "0652af5092b873c543f278b7f516257dea0bbee4123b0b02181aa9501e6acc26",
+      "bytes": 4600
+    },
+    {
+      "path": "icons/icon-paint-charcoal-stick.png",
+      "sha256": "ec4833e242e55f49f88aa4629a55549099f919242c172223ec42955c458be3b4",
+      "bytes": 14800
+    },
+    {
+      "path": "icons/icon-paint-charcoal-stick.svg",
+      "sha256": "475fda1f7e0967fabd2d7039dcb8d6512f4d6255c2bd010f2d05495dc7a9bb07",
+      "bytes": 2489
+    },
+    {
+      "path": "icons/icon-paint-fan-brush.png",
+      "sha256": "473135812832f08c3525a98d641206ada05146bcedcba71fd85325fa556a0c1e",
+      "bytes": 24735
+    },
+    {
+      "path": "icons/icon-paint-fan-brush.svg",
+      "sha256": "9a5c7fe93bbb439b87a2867d32a131d787aff827659b23860bcf45d97a283127",
+      "bytes": 8330
+    },
+    {
+      "path": "icons/icon-paint-oil-tube.png",
+      "sha256": "6102e95bbec7fff954750b1abd7d9600b257bc808c114213b0c5ebd491111648",
+      "bytes": 16710
+    },
+    {
+      "path": "icons/icon-paint-oil-tube.svg",
+      "sha256": "95b7ad15dbeb3c1bfd908f282945da67c31be8d3aaf31797c208e0516527173b",
+      "bytes": 4055
+    },
+    {
+      "path": "icons/icon-paint-palette-knife.png",
+      "sha256": "15b307380c08391c0d627a316f13a7991ebc52285164114fad3b62e74eaf7552",
+      "bytes": 11575
+    },
+    {
+      "path": "icons/icon-paint-palette-knife.svg",
+      "sha256": "2a6278737fe3a7b368eab46d691e3d14b2c5130bacc4850826ee266523cfb767",
+      "bytes": 2535
+    },
+    {
+      "path": "icons/icon-paint-pigment-muller.png",
+      "sha256": "795d51120f8532fbaaa808b9c9fbf14d0853c5af56018bac0d1c8607758975d3",
+      "bytes": 9768
+    },
+    {
+      "path": "icons/icon-paint-pigment-muller.svg",
+      "sha256": "15298ad88e02e8cac0242a1c9d5e1117c391f09224db84a0556ddecdef1f08aa",
+      "bytes": 3107
+    },
+    {
+      "path": "icons/icon-paint-table-easel.png",
+      "sha256": "de740f7588b1fc665f0df5afae41bc3e8ff9931c3478305d76d1b756b340910d",
+      "bytes": 9271
+    },
+    {
+      "path": "icons/icon-paint-table-easel.svg",
+      "sha256": "a4001e19863661656f94d2caf7129c801ee3485e5b827f698ca18d4159405e4d",
+      "bytes": 2866
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "b419b994b6973c2f21ee8dcd97839e11881dc4354b5125b5569295a4a66f948d",
+      "bytes": 181050
+    }
+  ]
+}

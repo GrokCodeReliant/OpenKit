@@ -1,0 +1,311 @@
+{
+  "pack": "openkit-tiles-tidepool-basalt",
+  "family": "tiles-tidepool-basalt",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "tiling_convention": "world-grid tiles on an untrimmed 256x256 canvas; seamless-xy tiles wrap on both axes, seamless-x tiles wrap on the horizontal axis, overlay tiles keep alpha for placement on any floor",
+  "layout": "tiles/<name>.svg + tiles/<name>.png; sheet/CONTACT_SHEET.png; sheet/SEAM_PREVIEW.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and sit outside in files[]",
+  "items": [
+    {
+      "id": "tile-basalt-hex-columns",
+      "kind": "tile",
+      "function": "seamless top-down interlocking dark-slate hexagonal columnar basalt tops with crisp pale-grey bevel facets and narrow dark joints that meet only in three-way vertices",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-basalt-hex-columns.svg",
+      "png": "tiles/tile-basalt-hex-columns.png",
+      "sha256_svg": "855aeb922a7478f4480e307e83c6a557f2518df028f33438a1d55ba0ab322c4b",
+      "bytes_svg": 164663,
+      "sha256_png": "81e3292cb917afeb1726aeb0de5d567290e939f9b07b5e4079eda262ccda5521",
+      "bytes_png": 79339
+    },
+    {
+      "id": "tile-basalt-barnacle-outcrop",
+      "kind": "tile",
+      "function": "seamless spray-worn dark volcanic coastal basalt dappled with clusters of pale ivory volcano-shaped barnacles and small limpets",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-basalt-barnacle-outcrop.svg",
+      "png": "tiles/tile-basalt-barnacle-outcrop.png",
+      "sha256_svg": "d76d786873efe2d4ecff568d5da6611254d4adb3e60612fe1390fea37b8e296e",
+      "bytes_svg": 231753,
+      "sha256_png": "a6209d019e0f8668f50a0123d449af9b03ad5ab40c09d75ee616a2f3981931bf",
+      "bytes_png": 62769
+    },
+    {
+      "id": "tile-basalt-wrack-drape",
+      "kind": "tile",
+      "function": "seamless glistening dark littoral slate draped with glossy bottle-green oarweed straps combed by tidal currents and translucent ulva sheets",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-basalt-wrack-drape.svg",
+      "png": "tiles/tile-basalt-wrack-drape.png",
+      "sha256_svg": "7baa7466d9413e7a97a1eb01ca84f58abf6955070b46dd8b3b477497101c7a43",
+      "bytes_svg": 197269,
+      "sha256_png": "e998057e5989247aa46f02658888da479f2d43307d9855dc0c82ded8dc3cea2c",
+      "bytes_png": 69625
+    },
+    {
+      "id": "tile-basalt-tidepool-shimmer",
+      "kind": "tile",
+      "function": "seamless clear emerald-turquoise tidepool showing faint dark columnar basalt tops below, sun-bright caustics, and white spume flecks",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-basalt-tidepool-shimmer.svg",
+      "png": "tiles/tile-basalt-tidepool-shimmer.png",
+      "sha256_svg": "ae7c1d8776b2b9c37f75d9c6b6e8ecbee8298c55b7c75d407cde2a693d6f4498",
+      "bytes_svg": 114921,
+      "sha256_png": "5c25512503e3ce54209b2e186fa969ad4d4cdeb28f9ad438cc58e7721436d873",
+      "bytes_png": 79225
+    },
+    {
+      "id": "tile-basalt-seawall-capstones",
+      "kind": "tile",
+      "function": "staggered dark basalt seawall layers with a green intertidal band at the foot, capped by glistening salt-spray capstones along the top edge; transparent top edge; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-basalt-seawall-capstones.svg",
+      "png": "tiles/tile-basalt-seawall-capstones.png",
+      "sha256_svg": "cc38a04eaaadcfb00312ae45305293bc93af073fb00cad8f99868ef5dcecc907",
+      "bytes_svg": 179198,
+      "sha256_png": "8d5eb72b33751a17447ef4e3fe0a8909daa7107e89b083f9866bfaa7a66ff34b",
+      "bytes_png": 22802
+    },
+    {
+      "id": "tile-basalt-ledge-plunge",
+      "kind": "tile",
+      "function": "colonnade of dark basalt columns of varied height plunging into a clear turquoise tidepool with a white spume fringe, meeting the tidepool-shimmer colour cleanly at the bottom edge; transparent top edge; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-basalt-ledge-plunge.svg",
+      "png": "tiles/tile-basalt-ledge-plunge.png",
+      "sha256_svg": "b9266722bcd004f75329adf5159620b6d7abddb11fa3e9dd4499ef13a96a9915",
+      "bytes_svg": 71138,
+      "sha256_png": "693d7b5783cfbb37d8ce6b93a4240e9076badd5d695b716cd79c5766cb16a524",
+      "bytes_png": 21920
+    },
+    {
+      "id": "tile-basalt-tidal-stairs",
+      "kind": "tile",
+      "function": "seamless two-level stepped basalt colonnade stairs with glistening flat treads, small puddles, and barnacled nosings over staggered dark volcanic risers",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-basalt-tidal-stairs.svg",
+      "png": "tiles/tile-basalt-tidal-stairs.png",
+      "sha256_svg": "35cb3447a2468ff7559b397468194a2cf7ec2201b3ef0d3fa8c3014d4e9ed7ad",
+      "bytes_svg": 124129,
+      "sha256_png": "0cd8bb496616866dae55b47e737132a7637e41ed1d8aa702cd02099ee9483393",
+      "bytes_png": 22184
+    },
+    {
+      "id": "tile-basalt-actinia-tidepool",
+      "kind": "tile",
+      "function": "seamless sun-warmed turquoise tidepool dotted with tiny jewel-pink and mint-green actinia crowns, submerged pebbles, and soft caustics",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-basalt-actinia-tidepool.svg",
+      "png": "tiles/tile-basalt-actinia-tidepool.png",
+      "sha256_svg": "4e1247d273fa55a07c3750fe819598783e62db3033ce0622340b97fcb42c6480",
+      "bytes_svg": 170502,
+      "sha256_png": "19a8e264009738bf4c555cbf53d6161359fa67a631b088de0b33770c8959a0a4",
+      "bytes_png": 62373
+    },
+    {
+      "id": "tile-basalt-hex-corner",
+      "kind": "tile",
+      "function": "rounded transparent top-left outer basalt corner with a pale-grey trim; the right and bottom edges carry the hex-columns pattern",
+      "tiling": "edge-piece",
+      "svg": "tiles/tile-basalt-hex-corner.svg",
+      "png": "tiles/tile-basalt-hex-corner.png",
+      "sha256_svg": "83f84088228bcfbc5444ca9a6ff33d03968f8a0cfe25781a00cafe391a5c3bc7",
+      "bytes_svg": 169320,
+      "sha256_png": "732c67906ee5f130b3c7b595bc5a320cf598604d5ca777bc095c6de2460d8d48",
+      "bytes_png": 78163
+    },
+    {
+      "id": "tile-basalt-actinia-crown",
+      "kind": "tile",
+      "function": "top-down tidepool hollow ringed by glistening columnar basalt tops and holding a vibrant salmon-pink six-lobed actinia with tentacle-tipped frills, on a transparent ground; a floor overlay",
+      "tiling": "overlay",
+      "svg": "tiles/tile-basalt-actinia-crown.svg",
+      "png": "tiles/tile-basalt-actinia-crown.png",
+      "sha256_svg": "c6dbeb672cc7d9dd399bed658199ef72e0f441ce2e07e5a06970bb17bfdc0abf",
+      "bytes_svg": 57148,
+      "sha256_png": "bad95d372028dbf2c7ee5099272270dde52d48bc5f19a2acb5a8cde1834dd95f",
+      "bytes_png": 40528
+    },
+    {
+      "id": "tile-basalt-rockpool-outflow",
+      "kind": "tile",
+      "function": "top-down basalt tidal outflow frame framing a dark runnel spanned by five parallel curved wrought tidal bars with bolted ends and rust flecks, on a transparent ground; a floor overlay",
+      "tiling": "overlay",
+      "svg": "tiles/tile-basalt-rockpool-outflow.svg",
+      "png": "tiles/tile-basalt-rockpool-outflow.png",
+      "sha256_svg": "61eade8951ebfa1cc7d58e8f53ca698dbfddcdd90c834631dde983df16799e22",
+      "bytes_svg": 38918,
+      "sha256_png": "3ce5e696077464a473cd7f864ccb9e81d5befb743b8ad0bc0b6ddd339443dc0d",
+      "bytes_png": 21197
+    },
+    {
+      "id": "tile-basalt-driftwood-boardway",
+      "kind": "tile",
+      "function": "bleached silver-grey driftwood boardway with parallel vertical slats between twin pegged side beams over a turquoise tidepool runnel with dark basalt rims; transparent top and bottom margins; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-basalt-driftwood-boardway.svg",
+      "png": "tiles/tile-basalt-driftwood-boardway.png",
+      "sha256_svg": "7c9f2acb8d912ccf8959ede8459519d3e31c2d4892c9ed711ad2bea2c7a4bc8f",
+      "bytes_svg": 93730,
+      "sha256_png": "b11efebb0dc0e8fd17d26d617a44060ea138af629142470451ad90157605a594",
+      "bytes_png": 27585
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "2c76c62a254fef29d1bb51cfca8a0b3b5c4d6989025f4cab19ace27229511d82",
+      "bytes": 77
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "6c02504626d66c8c9b22ae0bff83e43a5d02e095401936300f7ad23c3b14b754",
+      "bytes": 2889
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "1cacdf45064481a7f8f2a8db1dde06310c1909bbfc514f07b9b26e3ec4110bc3",
+      "bytes": 1248
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "3e5945e8b84946b696d8ddbcf6a414db10c4551b404db3aa4b1ae0d623fd372b",
+      "bytes": 5609
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "fc901c5da16d015fbea60e9fd76a800568e46fa66ccd373c30a67de58cc12a7d",
+      "bytes": 578841
+    },
+    {
+      "path": "sheet/SEAM_PREVIEW.png",
+      "sha256": "aa0d2f0770d55c54ad4aac8d1a815e11f3fac4821c492b64976f871ef042687e",
+      "bytes": 908872
+    },
+    {
+      "path": "tiles/tile-basalt-actinia-crown.png",
+      "sha256": "bad95d372028dbf2c7ee5099272270dde52d48bc5f19a2acb5a8cde1834dd95f",
+      "bytes": 40528
+    },
+    {
+      "path": "tiles/tile-basalt-actinia-crown.svg",
+      "sha256": "c6dbeb672cc7d9dd399bed658199ef72e0f441ce2e07e5a06970bb17bfdc0abf",
+      "bytes": 57148
+    },
+    {
+      "path": "tiles/tile-basalt-actinia-tidepool.png",
+      "sha256": "19a8e264009738bf4c555cbf53d6161359fa67a631b088de0b33770c8959a0a4",
+      "bytes": 62373
+    },
+    {
+      "path": "tiles/tile-basalt-actinia-tidepool.svg",
+      "sha256": "4e1247d273fa55a07c3750fe819598783e62db3033ce0622340b97fcb42c6480",
+      "bytes": 170502
+    },
+    {
+      "path": "tiles/tile-basalt-barnacle-outcrop.png",
+      "sha256": "a6209d019e0f8668f50a0123d449af9b03ad5ab40c09d75ee616a2f3981931bf",
+      "bytes": 62769
+    },
+    {
+      "path": "tiles/tile-basalt-barnacle-outcrop.svg",
+      "sha256": "d76d786873efe2d4ecff568d5da6611254d4adb3e60612fe1390fea37b8e296e",
+      "bytes": 231753
+    },
+    {
+      "path": "tiles/tile-basalt-driftwood-boardway.png",
+      "sha256": "b11efebb0dc0e8fd17d26d617a44060ea138af629142470451ad90157605a594",
+      "bytes": 27585
+    },
+    {
+      "path": "tiles/tile-basalt-driftwood-boardway.svg",
+      "sha256": "7c9f2acb8d912ccf8959ede8459519d3e31c2d4892c9ed711ad2bea2c7a4bc8f",
+      "bytes": 93730
+    },
+    {
+      "path": "tiles/tile-basalt-hex-columns.png",
+      "sha256": "81e3292cb917afeb1726aeb0de5d567290e939f9b07b5e4079eda262ccda5521",
+      "bytes": 79339
+    },
+    {
+      "path": "tiles/tile-basalt-hex-columns.svg",
+      "sha256": "855aeb922a7478f4480e307e83c6a557f2518df028f33438a1d55ba0ab322c4b",
+      "bytes": 164663
+    },
+    {
+      "path": "tiles/tile-basalt-hex-corner.png",
+      "sha256": "732c67906ee5f130b3c7b595bc5a320cf598604d5ca777bc095c6de2460d8d48",
+      "bytes": 78163
+    },
+    {
+      "path": "tiles/tile-basalt-hex-corner.svg",
+      "sha256": "83f84088228bcfbc5444ca9a6ff33d03968f8a0cfe25781a00cafe391a5c3bc7",
+      "bytes": 169320
+    },
+    {
+      "path": "tiles/tile-basalt-ledge-plunge.png",
+      "sha256": "693d7b5783cfbb37d8ce6b93a4240e9076badd5d695b716cd79c5766cb16a524",
+      "bytes": 21920
+    },
+    {
+      "path": "tiles/tile-basalt-ledge-plunge.svg",
+      "sha256": "b9266722bcd004f75329adf5159620b6d7abddb11fa3e9dd4499ef13a96a9915",
+      "bytes": 71138
+    },
+    {
+      "path": "tiles/tile-basalt-rockpool-outflow.png",
+      "sha256": "3ce5e696077464a473cd7f864ccb9e81d5befb743b8ad0bc0b6ddd339443dc0d",
+      "bytes": 21197
+    },
+    {
+      "path": "tiles/tile-basalt-rockpool-outflow.svg",
+      "sha256": "61eade8951ebfa1cc7d58e8f53ca698dbfddcdd90c834631dde983df16799e22",
+      "bytes": 38918
+    },
+    {
+      "path": "tiles/tile-basalt-seawall-capstones.png",
+      "sha256": "8d5eb72b33751a17447ef4e3fe0a8909daa7107e89b083f9866bfaa7a66ff34b",
+      "bytes": 22802
+    },
+    {
+      "path": "tiles/tile-basalt-seawall-capstones.svg",
+      "sha256": "cc38a04eaaadcfb00312ae45305293bc93af073fb00cad8f99868ef5dcecc907",
+      "bytes": 179198
+    },
+    {
+      "path": "tiles/tile-basalt-tidal-stairs.png",
+      "sha256": "0cd8bb496616866dae55b47e737132a7637e41ed1d8aa702cd02099ee9483393",
+      "bytes": 22184
+    },
+    {
+      "path": "tiles/tile-basalt-tidal-stairs.svg",
+      "sha256": "35cb3447a2468ff7559b397468194a2cf7ec2201b3ef0d3fa8c3014d4e9ed7ad",
+      "bytes": 124129
+    },
+    {
+      "path": "tiles/tile-basalt-tidepool-shimmer.png",
+      "sha256": "5c25512503e3ce54209b2e186fa969ad4d4cdeb28f9ad438cc58e7721436d873",
+      "bytes": 79225
+    },
+    {
+      "path": "tiles/tile-basalt-tidepool-shimmer.svg",
+      "sha256": "ae7c1d8776b2b9c37f75d9c6b6e8ecbee8298c55b7c75d407cde2a693d6f4498",
+      "bytes": 114921
+    },
+    {
+      "path": "tiles/tile-basalt-wrack-drape.png",
+      "sha256": "e998057e5989247aa46f02658888da479f2d43307d9855dc0c82ded8dc3cea2c",
+      "bytes": 69625
+    },
+    {
+      "path": "tiles/tile-basalt-wrack-drape.svg",
+      "sha256": "7baa7466d9413e7a97a1eb01ca84f58abf6955070b46dd8b3b477497101c7a43",
+      "bytes": 197269
+    }
+  ]
+}

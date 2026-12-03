@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-bank-teller-wicket">
+  <!-- Open Kit CC0 original geometry: ornate mahogany and green marble teller counter topped with a brass grille of vertical bars and an arched service window. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-bank-teller-wicket</title>
+  <ellipse cx="126" cy="222" rx="104" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <polygon points="208,136 224,129 224,199 208,206" fill="#5a2216" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="40,136 56,129 224,129 208,136" fill="#b0583a" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="40" y="136" width="168" height="70" rx="0" fill="#8a3a26" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="52" y="150" width="42" height="44" rx="2" fill="#5a2216" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round"/>
+  <rect x="58" y="156" width="30" height="32" rx="2" fill="#b0583a"/>
+  <rect x="106" y="150" width="42" height="44" rx="2" fill="#5a2216" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round"/>
+  <rect x="112" y="156" width="30" height="32" rx="2" fill="#b0583a"/>
+  <rect x="160" y="150" width="42" height="44" rx="2" fill="#5a2216" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round"/>
+  <rect x="166" y="156" width="30" height="32" rx="2" fill="#b0583a"/>
+  <polygon points="214,126 230,119 230,131 214,138" fill="#163a2c" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round" />
+  <polygon points="34,126 50,119 230,119 214,126" fill="#4a8a70" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round" />
+  <rect x="34" y="126" width="180" height="12" rx="0" fill="#2a5a48" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round"/>
+  <path d="M44 132 Q70 128 92 134" fill="none" stroke="#6aa88c" stroke-width="1.6" stroke-opacity="0.7" stroke-linecap="round"/>
+  <path d="M150 130 Q170 134 196 128" fill="none" stroke="#6aa88c" stroke-width="1.6" stroke-opacity="0.7" stroke-linecap="round"/>
+  <rect x="46" y="44" width="156" height="8" rx="2" fill="#d8aa44" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round"/>
+  <rect x="46" y="112" width="156" height="8" rx="2" fill="#d8aa44" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round"/>
+  <rect x="46" y="44" width="8" height="76" rx="2" fill="#d8aa44" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round"/>
+  <rect x="194" y="44" width="8" height="76" rx="2" fill="#d8aa44" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round"/>
+  <path d="M98 112 L98 100 A26 26 0 0 1 150 100 L150 112" fill="none" stroke="#1c161e" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M98 112 L98 100 A26 26 0 0 1 150 100 L150 112" fill="none" stroke="#d8aa44" stroke-width="4.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M62 52 L62 112" fill="none" stroke="#1c161e" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M62 52 L62 112" fill="none" stroke="#d8aa44" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M72 52 L72 112" fill="none" stroke="#1c161e" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M72 52 L72 112" fill="none" stroke="#d8aa44" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M82 52 L82 112" fill="none" stroke="#1c161e" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M82 52 L82 112" fill="none" stroke="#d8aa44" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M92 52 L92 112" fill="none" stroke="#1c161e" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M92 52 L92 112" fill="none" stroke="#d8aa44" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M102 52 L102 84.1" fill="none" stroke="#1c161e" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M102 52 L102 84.1" fill="none" stroke="#d8aa44" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M112 52 L112 74.9" fill="none" stroke="#1c161e" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M112 52 L112 74.9" fill="none" stroke="#d8aa44" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M122 52 L122 72.1" fill="none" stroke="#1c161e" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M122 52 L122 72.1" fill="none" stroke="#d8aa44" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M132 52 L132 73.3" fill="none" stroke="#1c161e" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M132 52 L132 73.3" fill="none" stroke="#d8aa44" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M142 52 L142 79.2" fill="none" stroke="#1c161e" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M142 52 L142 79.2" fill="none" stroke="#d8aa44" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M162 52 L162 112" fill="none" stroke="#1c161e" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M162 52 L162 112" fill="none" stroke="#d8aa44" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M172 52 L172 112" fill="none" stroke="#1c161e" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M172 52 L172 112" fill="none" stroke="#d8aa44" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M182 52 L182 112" fill="none" stroke="#1c161e" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M182 52 L182 112" fill="none" stroke="#d8aa44" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="58" cy="38" rx="5" ry="5" fill="#d8aa44" stroke="#1c161e" stroke-width="3" />
+  <ellipse cx="124" cy="38" rx="5" ry="5" fill="#d8aa44" stroke="#1c161e" stroke-width="3" />
+  <ellipse cx="190" cy="38" rx="5" ry="5" fill="#d8aa44" stroke="#1c161e" stroke-width="3" />
+  <path d="M98 44 Q124 26 150 44 Z" fill="#d8aa44" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="104" y="120" width="40" height="6" rx="2" fill="#14100f" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round"/>
+  </g>
+</svg>

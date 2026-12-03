@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-vintner-wine-thief">
+  <!-- Open Kit CC0 original geometry: slender crystal glass wine thief pipette with ruby wine in the lower half, a brass thumb collar at the top, and a narrow tip. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-vintner-wine-thief</title>
+  <g transform="translate(-10 6) rotate(26 128 128) translate(128 128) scale(0.98) translate(-128 -128)">
+  <path d="M104 34 H152 V150 C152 176 138 200 134 226 H122 C118 200 104 176 104 150 Z" fill="#e2f2fa" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <path d="M107 112 Q128 120 149 112 V150 C149 174 137 198 132 222 H124 C119 198 107 174 107 150 Z" fill="#a80f2c" />
+  <path d="M107 112 Q128 120 149 112 V120 Q128 128 107 120 Z" fill="#e04058" opacity="0.9"/>
+  <path d="M112 130 C112 160 122 190 126 218 H124 C118 196 109 170 109 146 Z" fill="#e04058" opacity="0.7"/>
+  <path d="M104 34 H152 V150 C152 176 138 200 134 226 H122 C118 200 104 176 104 150 Z" fill="none" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <path d="M112 42 H118 V140 C114 128 112 118 112 106 Z" fill="#ffffff" opacity="0.95"/>
+  <path d="M142 44 H146 V120 H142 Z" fill="#ffffff" opacity="0.6"/>
+  <path d="M98 26 H158 V44 H98 Z" fill="#c8963a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M104 30 H152 V35 H104 Z" fill="#fff0b0" opacity="0.9"/>
+  <ellipse cx="128" cy="26" rx="28" ry="7" fill="#f0c864" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <ellipse cx="128" cy="26" rx="16" ry="3.6" fill="#3a2418" />
+  <circle cx="128" cy="226" r="5" fill="#a80f2c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  </g>
+</svg>

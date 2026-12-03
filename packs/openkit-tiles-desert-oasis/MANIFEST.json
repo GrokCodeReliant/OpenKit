@@ -1,0 +1,311 @@
+{
+  "pack": "openkit-tiles-desert-oasis",
+  "family": "tiles-desert-oasis",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "tiling_convention": "world-grid tiles on an untrimmed 256x256 canvas; seamless-xy tiles wrap on both axes, seamless-x tiles wrap on the horizontal axis, overlay tiles keep alpha for placement on any floor; not inventory icons",
+  "layout": "tiles/<name>.svg + tiles/<name>.png; sheet/CONTACT_SHEET.png; sheet/SEAM_PREVIEW.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and are not listed in files[]",
+  "items": [
+    {
+      "id": "tile-desert-sand-rippled",
+      "kind": "tile",
+      "function": "seamless wind-rippled golden dune sand with ochre crest lines",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-desert-sand-rippled.svg",
+      "png": "tiles/tile-desert-sand-rippled.png",
+      "sha256_svg": "eb9a8903fa8446ebf8d27fe599031c7a42f22faf499b65da539684faefa9de66",
+      "bytes_svg": 152235,
+      "sha256_png": "2c2c13cc4a2dcd3952119d3dba02e62fb189c77c99660b0e5d0cd4a2f8af9c12",
+      "bytes_png": 51913
+    },
+    {
+      "id": "tile-desert-sand-cracked",
+      "kind": "tile",
+      "function": "seamless parched sun-baked clay pan with polygonal dry-earth cracks and pebbles",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-desert-sand-cracked.svg",
+      "png": "tiles/tile-desert-sand-cracked.png",
+      "sha256_svg": "6829e85badcf11f968a823abf959cd8a8f029f958ffe2dd7dfa37ef24af621f4",
+      "bytes_svg": 83685,
+      "sha256_png": "ddb86e4e9b5b30e8c61680832bf37d9fca244fd50748d5dd7771458a82b31f3f",
+      "bytes_png": 63850
+    },
+    {
+      "id": "tile-desert-flagstone",
+      "kind": "tile",
+      "function": "seamless sun-bleached sandstone paving slabs with drifted sand in the joints",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-desert-flagstone.svg",
+      "png": "tiles/tile-desert-flagstone.png",
+      "sha256_svg": "d92fd5227e7bd734d61b4dacaa29f39118c39879facbecae0470992a230304b1",
+      "bytes_svg": 97771,
+      "sha256_png": "50bc31223cbbbf4ed871fb9abcacc11252959bc4e1e1815b47b291e4310b7f8f",
+      "bytes_png": 40521
+    },
+    {
+      "id": "tile-desert-oasis-grass",
+      "kind": "tile",
+      "function": "seamless warm oasis grass with sandy soil patches and tall pale sedge tufts",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-desert-oasis-grass.svg",
+      "png": "tiles/tile-desert-oasis-grass.png",
+      "sha256_svg": "c2714ac481aec899823462b0c35a71fcefabd3c36f8c759b6c555e2fd53b1fb7",
+      "bytes_svg": 146231,
+      "sha256_png": "6022b9fedcc4796a5c1c3c521a3666f0d757435de0269fd18227284fe7b5ba73",
+      "bytes_png": 57462
+    },
+    {
+      "id": "tile-desert-oasis-water",
+      "kind": "tile",
+      "function": "seamless clear turquoise oasis pool water with sunlit ring ripples and glints",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-desert-oasis-water.svg",
+      "png": "tiles/tile-desert-oasis-water.png",
+      "sha256_svg": "8f942c56d153ef219020354ccb232df1e834d0a5c5c31d22c8cf1665524d5dc9",
+      "bytes_svg": 114430,
+      "sha256_png": "986efd247e70e89f0fd51927d08b8e773069600240e8269fb35d4b9931e49170",
+      "bytes_png": 57974
+    },
+    {
+      "id": "tile-desert-oasis-shore",
+      "kind": "tile",
+      "function": "sandy bank with grass patches and a sedge fringe on a transparent ground, with a wet-sand lip meeting turquoise water that settles to the oasis-water colour at the bottom edge; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-desert-oasis-shore.svg",
+      "png": "tiles/tile-desert-oasis-shore.png",
+      "sha256_svg": "50edc914f8f96a4f32ff0eca65c9ad2f1602b82ce854d122238e9d4fd90de911",
+      "bytes_svg": 101643,
+      "sha256_png": "6b4fd5e34f0c4fbfc073e27b4d1797635db7cb98709b3110ee3eeac105a10e70",
+      "bytes_png": 39263
+    },
+    {
+      "id": "tile-desert-mesa-top",
+      "kind": "tile",
+      "function": "seamless flat-topped terracotta red-rock plateau of large plates with wind-scoured fissures",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-desert-mesa-top.svg",
+      "png": "tiles/tile-desert-mesa-top.png",
+      "sha256_svg": "d478fdde2d98e6c803be4da2bd75c1a3c1b70bb1b8593867c952257956035d68",
+      "bytes_svg": 62072,
+      "sha256_png": "106610cb9897d2afd818accb4080c6c72e2e0d1ac122d38d556ba12db2e1b878",
+      "bytes_png": 49750
+    },
+    {
+      "id": "tile-desert-mesa-face",
+      "kind": "tile",
+      "function": "seamless stratified red-ochre sandstone cliff face with wind-carved ledges, sand lips, and crevices",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-desert-mesa-face.svg",
+      "png": "tiles/tile-desert-mesa-face.png",
+      "sha256_svg": "b50317d447342f44f16e0e8b26146f90c02ec2b57e2a86d98930235262e872b7",
+      "bytes_svg": 207726,
+      "sha256_png": "183e7d13e44fe78c2edbd33d93551b09d5ab454f20c08003e541dd369f802d66",
+      "bytes_png": 65475
+    },
+    {
+      "id": "tile-desert-mesa-corner",
+      "kind": "tile",
+      "function": "outer terracotta mesa corner with a rounded transparent top-left; the right and bottom edges carry the mesa-top rock",
+      "tiling": "edge-piece",
+      "svg": "tiles/tile-desert-mesa-corner.svg",
+      "png": "tiles/tile-desert-mesa-corner.png",
+      "sha256_svg": "8b659a853e56d44ba19ef9aa80890965446bf987d4dbdaf4b6d7868e8638d58f",
+      "bytes_svg": 66952,
+      "sha256_png": "d20dc09ae03bf9be000528e9d5e63875b1674f53a2d1ef8f7722ec0f5cde2479",
+      "bytes_png": 50606
+    },
+    {
+      "id": "tile-desert-palm-cluster",
+      "kind": "tile",
+      "function": "top-down date palm with nine emerald fronds and golden date clusters on a transparent ground; a floor overlay",
+      "tiling": "overlay",
+      "svg": "tiles/tile-desert-palm-cluster.svg",
+      "png": "tiles/tile-desert-palm-cluster.png",
+      "sha256_svg": "e3f063ab75a88ad24586364a24a472985643a17dd27b3cfa867676dbc7bd3dc9",
+      "bytes_svg": 128594,
+      "sha256_png": "a24e082a39d9680ebe90f2437797a75145b25b35f926d660eafe8aa442994a1f",
+      "bytes_png": 70217
+    },
+    {
+      "id": "tile-desert-cactus-rocks",
+      "kind": "tile",
+      "function": "red faceted boulders with blooming prickly-pear pads and a ribbed barrel cactus on a transparent ground; a floor overlay",
+      "tiling": "overlay",
+      "svg": "tiles/tile-desert-cactus-rocks.svg",
+      "png": "tiles/tile-desert-cactus-rocks.png",
+      "sha256_svg": "431fe21a402544088c430740b95a2cee0786145491eda5aca202449c0ebc35d1",
+      "bytes_svg": 38978,
+      "sha256_png": "e270e97b79d6cb531790601b4197a997c64bec014f0014caf151248463413f60",
+      "bytes_png": 35084
+    },
+    {
+      "id": "tile-desert-plank-walkway",
+      "kind": "tile",
+      "function": "sun-bleached timber boardwalk planks on two driftwood bearers with brown straps, over a transparent gap; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-desert-plank-walkway.svg",
+      "png": "tiles/tile-desert-plank-walkway.png",
+      "sha256_svg": "a95edaa7a5bb702dd2eaf222e08cbc2cb0671cd18b19e1cf265303a8d2708937",
+      "bytes_svg": 48774,
+      "sha256_png": "442d9d2d5cafb34b766faa27c0af5ea5c87b39f19e8c0e440dceaa4c97b6675c",
+      "bytes_png": 24873
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "2c76c62a254fef29d1bb51cfca8a0b3b5c4d6989025f4cab19ace27229511d82",
+      "bytes": 77
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "25689920685561c90a62f17df96e2bbe35e4321fbfde87a15db44d64d1026595",
+      "bytes": 4441
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "68328bf1bb18160be29d7544871eeefd38dbf4df672a85dca16f8756e6c8bfde",
+      "bytes": 1261
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "f6dba5b983b69404f3a997aa06d4e765100541ad9e69f5fab941364e26c93663",
+      "bytes": 4332
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "aa8b73ad9a8975d40a11b234469cea8c1544ca32275707ab43bf4b43a3ae9d2f",
+      "bytes": 580039
+    },
+    {
+      "path": "sheet/SEAM_PREVIEW.png",
+      "sha256": "d191cd1c45f95e19ab624eac5354dbf1efccdea3512648f941bddeeea2076654",
+      "bytes": 688517
+    },
+    {
+      "path": "tiles/tile-desert-cactus-rocks.png",
+      "sha256": "e270e97b79d6cb531790601b4197a997c64bec014f0014caf151248463413f60",
+      "bytes": 35084
+    },
+    {
+      "path": "tiles/tile-desert-cactus-rocks.svg",
+      "sha256": "431fe21a402544088c430740b95a2cee0786145491eda5aca202449c0ebc35d1",
+      "bytes": 38978
+    },
+    {
+      "path": "tiles/tile-desert-flagstone.png",
+      "sha256": "50bc31223cbbbf4ed871fb9abcacc11252959bc4e1e1815b47b291e4310b7f8f",
+      "bytes": 40521
+    },
+    {
+      "path": "tiles/tile-desert-flagstone.svg",
+      "sha256": "d92fd5227e7bd734d61b4dacaa29f39118c39879facbecae0470992a230304b1",
+      "bytes": 97771
+    },
+    {
+      "path": "tiles/tile-desert-mesa-corner.png",
+      "sha256": "d20dc09ae03bf9be000528e9d5e63875b1674f53a2d1ef8f7722ec0f5cde2479",
+      "bytes": 50606
+    },
+    {
+      "path": "tiles/tile-desert-mesa-corner.svg",
+      "sha256": "8b659a853e56d44ba19ef9aa80890965446bf987d4dbdaf4b6d7868e8638d58f",
+      "bytes": 66952
+    },
+    {
+      "path": "tiles/tile-desert-mesa-face.png",
+      "sha256": "183e7d13e44fe78c2edbd33d93551b09d5ab454f20c08003e541dd369f802d66",
+      "bytes": 65475
+    },
+    {
+      "path": "tiles/tile-desert-mesa-face.svg",
+      "sha256": "b50317d447342f44f16e0e8b26146f90c02ec2b57e2a86d98930235262e872b7",
+      "bytes": 207726
+    },
+    {
+      "path": "tiles/tile-desert-mesa-top.png",
+      "sha256": "106610cb9897d2afd818accb4080c6c72e2e0d1ac122d38d556ba12db2e1b878",
+      "bytes": 49750
+    },
+    {
+      "path": "tiles/tile-desert-mesa-top.svg",
+      "sha256": "d478fdde2d98e6c803be4da2bd75c1a3c1b70bb1b8593867c952257956035d68",
+      "bytes": 62072
+    },
+    {
+      "path": "tiles/tile-desert-oasis-grass.png",
+      "sha256": "6022b9fedcc4796a5c1c3c521a3666f0d757435de0269fd18227284fe7b5ba73",
+      "bytes": 57462
+    },
+    {
+      "path": "tiles/tile-desert-oasis-grass.svg",
+      "sha256": "c2714ac481aec899823462b0c35a71fcefabd3c36f8c759b6c555e2fd53b1fb7",
+      "bytes": 146231
+    },
+    {
+      "path": "tiles/tile-desert-oasis-shore.png",
+      "sha256": "6b4fd5e34f0c4fbfc073e27b4d1797635db7cb98709b3110ee3eeac105a10e70",
+      "bytes": 39263
+    },
+    {
+      "path": "tiles/tile-desert-oasis-shore.svg",
+      "sha256": "50edc914f8f96a4f32ff0eca65c9ad2f1602b82ce854d122238e9d4fd90de911",
+      "bytes": 101643
+    },
+    {
+      "path": "tiles/tile-desert-oasis-water.png",
+      "sha256": "986efd247e70e89f0fd51927d08b8e773069600240e8269fb35d4b9931e49170",
+      "bytes": 57974
+    },
+    {
+      "path": "tiles/tile-desert-oasis-water.svg",
+      "sha256": "8f942c56d153ef219020354ccb232df1e834d0a5c5c31d22c8cf1665524d5dc9",
+      "bytes": 114430
+    },
+    {
+      "path": "tiles/tile-desert-palm-cluster.png",
+      "sha256": "a24e082a39d9680ebe90f2437797a75145b25b35f926d660eafe8aa442994a1f",
+      "bytes": 70217
+    },
+    {
+      "path": "tiles/tile-desert-palm-cluster.svg",
+      "sha256": "e3f063ab75a88ad24586364a24a472985643a17dd27b3cfa867676dbc7bd3dc9",
+      "bytes": 128594
+    },
+    {
+      "path": "tiles/tile-desert-plank-walkway.png",
+      "sha256": "442d9d2d5cafb34b766faa27c0af5ea5c87b39f19e8c0e440dceaa4c97b6675c",
+      "bytes": 24873
+    },
+    {
+      "path": "tiles/tile-desert-plank-walkway.svg",
+      "sha256": "a95edaa7a5bb702dd2eaf222e08cbc2cb0671cd18b19e1cf265303a8d2708937",
+      "bytes": 48774
+    },
+    {
+      "path": "tiles/tile-desert-sand-cracked.png",
+      "sha256": "ddb86e4e9b5b30e8c61680832bf37d9fca244fd50748d5dd7771458a82b31f3f",
+      "bytes": 63850
+    },
+    {
+      "path": "tiles/tile-desert-sand-cracked.svg",
+      "sha256": "6829e85badcf11f968a823abf959cd8a8f029f958ffe2dd7dfa37ef24af621f4",
+      "bytes": 83685
+    },
+    {
+      "path": "tiles/tile-desert-sand-rippled.png",
+      "sha256": "2c2c13cc4a2dcd3952119d3dba02e62fb189c77c99660b0e5d0cd4a2f8af9c12",
+      "bytes": 51913
+    },
+    {
+      "path": "tiles/tile-desert-sand-rippled.svg",
+      "sha256": "eb9a8903fa8446ebf8d27fe599031c7a42f22faf499b65da539684faefa9de66",
+      "bytes": 152235
+    }
+  ]
+}

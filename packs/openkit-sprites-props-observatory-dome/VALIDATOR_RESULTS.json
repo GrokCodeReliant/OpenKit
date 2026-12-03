@@ -1,0 +1,398 @@
+{
+ "item_counts": {
+  "PASS": 8,
+  "FAIL": 0,
+  "denominator_items": 8
+ },
+ "atomic_checks": {
+  "per_item": 16,
+  "total": 128,
+  "global": {
+   "unique_png_hashes": true,
+   "unique_svg_hashes": true,
+   "item_count_8": true,
+   "credits_exact_line": true,
+   "license_byte_identical_cc0": true,
+   "inventory_source_line": true,
+   "mark_word_grep_word_boundary_zero": true,
+   "release_ids_absent_from_docs_and_manifest": true,
+   "readme_line1_exact": true,
+   "honest_look_line3_exact": true,
+   "docs_positive_wording_only": true,
+   "manifest_lists_every_asset_and_doc_file": true,
+   "manifest_hashes_and_sizes_match": true,
+   "sheet_png_present": true
+  }
+ },
+ "results": [
+  {
+   "name": "prop-obs-barometer-stand",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    36,
+    20,
+    215,
+    229
+   ],
+   "margin_min": 20,
+   "footing_row": 220,
+   "coverage": {
+    "32": 0.275,
+    "48": 0.267,
+    "64": 0.267
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "c8285239b3ce77f93be4bcb734873251bd67bf79a72b6a16699b1aecfae16209",
+   "sha256_png": "b94e9642f7e53cc84de6d395fb66170362304ab7a31c7f5d432ff93877b49624"
+  },
+  {
+   "name": "prop-obs-brass-telescope",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    26,
+    43,
+    225,
+    229
+   ],
+   "margin_min": 26,
+   "footing_row": 213,
+   "coverage": {
+    "32": 0.2,
+    "48": 0.199,
+    "64": 0.191
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "9a9604e998d51638d4406ade15ace2148c6f0183086f4ade58bcc1f8cb924d29",
+   "sha256_png": "ecd156d4c5e7b78f2f6790495c5f5e9c803fd98291585e4f64f8efd549bc1779"
+  },
+  {
+   "name": "prop-obs-dome-cupola",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    22,
+    43,
+    229,
+    229
+   ],
+   "margin_min": 22,
+   "footing_row": 211,
+   "coverage": {
+    "32": 0.339,
+    "48": 0.339,
+    "64": 0.339
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "46944e920e2cf9f0b76aae712e7cac5287e68be148f876baf4f3fadedccbe827",
+   "sha256_png": "bb9e1ce6134e0ac6534f05c6bc7828ffd276dc5d178de7f9072daca25a7c2f14"
+  },
+  {
+   "name": "prop-obs-lens-grinder",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    22,
+    43,
+    230,
+    229
+   ],
+   "margin_min": 22,
+   "footing_row": 209,
+   "coverage": {
+    "32": 0.316,
+    "48": 0.299,
+    "64": 0.291
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "13f481bb6b6951d7dadd8edbb7aecc53297218803d57499d2eadf074ef7e7db9",
+   "sha256_png": "d0813ced0d163fee37a7d9ae67de40e6698011905b46eec57e8fa9ec24ed4626"
+  },
+  {
+   "name": "prop-obs-moon-board",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    22,
+    35,
+    229,
+    229
+   ],
+   "margin_min": 22,
+   "footing_row": 213,
+   "coverage": {
+    "32": 0.419,
+    "48": 0.41,
+    "64": 0.402
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "f67ed48d3e557a5d20d99c6393db00355fa1effd8b3169261e45ec2df7975155",
+   "sha256_png": "b28207e801538896a9ee92da1c261f50cc789808427a7a582e0b28a817493a47"
+  },
+  {
+   "name": "prop-obs-regulator-clock",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    42,
+    20,
+    209,
+    229
+   ],
+   "margin_min": 20,
+   "footing_row": 222,
+   "coverage": {
+    "32": 0.247,
+    "48": 0.251,
+    "64": 0.242
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "cce75c267d9c38333f2debeae2923d74af9ca00a54c6ef8fd0849a729796b044",
+   "sha256_png": "611257184846f0e9cb6df37b9e9db98f383221435ccade1f44409766976530bd"
+  },
+  {
+   "name": "prop-obs-transit-chair",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    26,
+    37,
+    225,
+    229
+   ],
+   "margin_min": 26,
+   "footing_row": 211,
+   "coverage": {
+    "32": 0.323,
+    "48": 0.314,
+    "64": 0.313
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "846634293a3d14e87d05c2522f77bb05e5c01aa18ba2ad6696343222b8d99bee",
+   "sha256_png": "56657db86bac3418534b244502aecbb7835f846a1a3fdac0f94073c6991b661e"
+  },
+  {
+   "name": "prop-obs-weather-mast",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    26,
+    46,
+    226,
+    229
+   ],
+   "margin_min": 26,
+   "footing_row": 211,
+   "coverage": {
+    "32": 0.213,
+    "48": 0.208,
+    "64": 0.208
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "bbd3d4c59965c56063197e94933ffd1b97c646edd044c6d2a3266d550603430c",
+   "sha256_png": "df37c6daf4de993f337960c6d3f20feb724a289a291ae8af4922573346d15cda"
+  }
+ ],
+ "manifest_sha256": "7fd66e74380c135aca625190a52f6dee2e3e401eab0a138357ccbbed34692daf"
+}

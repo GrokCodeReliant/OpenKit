@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-sprites-props-perfumer-atelier",
+  "family": "perfumer-atelier-props",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "world-prop footing: floor-contact centre near x=128, y=216 on the untrimmed 256x256 canvas; pivot (128, 216); the soft contact shadow sits under the footing",
+  "layout": "sprites/<name>.svg + sprites/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and are listed in the checksum file",
+  "items": [
+    {
+      "id": "prop-perfumer-flacon-horseshoe",
+      "kind": "sprite",
+      "function": "stepped honey walnut perfumer horseshoe desk with three rising tiers of amber rose emerald lavender and bergamot glass essence flacons over a marble work top",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-perfumer-flacon-horseshoe.svg",
+      "png": "sprites/prop-perfumer-flacon-horseshoe.png",
+      "sha256_svg": "6a89a3be7d35e971402a0c7062711592bb94ee4cb5cfc0d1a4bdbe5f3ca2d050",
+      "bytes_svg": 13606,
+      "sha256_png": "1a45cb2f07b08ea8bf3ece1fbbf106fb05421e598b24cbf9f8cd48701e07fd46",
+      "bytes_png": 9797
+    },
+    {
+      "id": "prop-perfumer-enfleurage-chassis",
+      "kind": "sprite",
+      "function": "tall neat stack of honey walnut glass bottomed enfleurage chassis trays layered with white jasmine and pink rose blossoms",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-perfumer-enfleurage-chassis.svg",
+      "png": "sprites/prop-perfumer-enfleurage-chassis.png",
+      "sha256_svg": "dedec75d66f6cbfb6c12671e3972ed1fe8e0a93d69da87611b320cac76c6c597",
+      "bytes_svg": 43764,
+      "sha256_png": "b50481d3b15c4955ae4e8930d5ff1509fcb1e496f5c153720f3dfc1a4b611de3",
+      "bytes_png": 7540
+    },
+    {
+      "id": "prop-perfumer-atomizer-boutique",
+      "kind": "sprite",
+      "function": "cream and brass boutique counter with a marble top displaying three bulbous rose amber and lavender cut glass atomizers with brass squeeze bulbs and gold tassels",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-perfumer-atomizer-boutique.svg",
+      "png": "sprites/prop-perfumer-atomizer-boutique.png",
+      "sha256_svg": "ffa07fc2c74fb5ab1a55c9588795fe3084c1042ed35b5f72e4a4bd519fbc3f5f",
+      "bytes_svg": 5546,
+      "sha256_png": "d4e3ae7a4c931c66d86be59f3063db22d7da295ce8f313ed558a3ffa0ad7c350",
+      "bytes_png": 10824
+    },
+    {
+      "id": "prop-perfumer-blotter-gueridon",
+      "kind": "sprite",
+      "function": "small marble topped honey walnut gueridon with a brass fan holder of ivory scent blotter strips and two sample vials",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-perfumer-blotter-gueridon.svg",
+      "png": "sprites/prop-perfumer-blotter-gueridon.png",
+      "sha256_svg": "54e141d5c7f958668d9b2e2dc1865fe2eab2549699961ffb1e43872519e348a7",
+      "bytes_svg": 2996,
+      "sha256_png": "dab3c6f7b470ea592f3ce43c5aed2b9fba80b59423a1048ec564ce3cb25a6143",
+      "bytes_png": 11344
+    },
+    {
+      "id": "prop-perfumer-sachet-pomanders",
+      "kind": "sprite",
+      "function": "tall turned brass pomander stand with staggered hook arms hanging lavender and rose lace sachets and clove studded orange pomanders",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-perfumer-sachet-pomanders.svg",
+      "png": "sprites/prop-perfumer-sachet-pomanders.png",
+      "sha256_svg": "7d7f1a78bc24678bae07c705625ad5a74d80bff57f74b09903229349bbc4c203",
+      "bytes_svg": 4612,
+      "sha256_png": "bd49954ba197a6d175e9a6d75b990e09a5c59135937ecc1308f15e68c6298f8c",
+      "bytes_png": 11856
+    },
+    {
+      "id": "prop-perfumer-petal-trugs",
+      "kind": "sprite",
+      "function": "waist high honey walnut sorting table holding two shallow wooden trugs heaped with rose and lavender petals and a few loose blossoms",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-perfumer-petal-trugs.svg",
+      "png": "sprites/prop-perfumer-petal-trugs.png",
+      "sha256_svg": "ab337658c93ff125ce890caba5bdfa8ab47e1d7a57c187627b42fa80e548f583",
+      "bytes_svg": 13190,
+      "sha256_png": "dd66f1fa8b61aebee1c302a26c687727578f8eab99c3b5561d77f8508e5ad78a",
+      "bytes_png": 9909
+    },
+    {
+      "id": "prop-perfumer-bergamot-ecuelle",
+      "kind": "sprite",
+      "function": "honey walnut table holding a wide brass ecuelle bowl lined with fine spikes and bergamot fruit dripping golden citrus oil from a spout into a glass catch dish",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-perfumer-bergamot-ecuelle.svg",
+      "png": "sprites/prop-perfumer-bergamot-ecuelle.png",
+      "sha256_svg": "eb82645a54c17df4ac0317551096a298689df4103ec67ac9bcbc6168bf462bbe",
+      "bytes_svg": 4151,
+      "sha256_png": "966b8bde154f138db845ce0ceac04b8134ff7cc233655f056319507acfece177",
+      "bytes_png": 8888
+    },
+    {
+      "id": "prop-perfumer-benzoin-credenza",
+      "kind": "sprite",
+      "function": "upright honey walnut credenza with two single pane glass doors over drawers showing jars of amber benzoin tears grey ambergris lumps and dried iris roots",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-perfumer-benzoin-credenza.svg",
+      "png": "sprites/prop-perfumer-benzoin-credenza.png",
+      "sha256_svg": "6d38eb947d16e94052dabf803c06dad79131d26ffbacea8e6f6a1a0bd3abf765",
+      "bytes_svg": 7209,
+      "sha256_png": "e677f78c1b90bfc777e5282457dd4907c40e1801d6bf97b51b0617fd27fb9fc5",
+      "bytes_png": 9175
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "4dc0f363e56cef730a0eadf3aa7f90dcec354816e5f418cd57d4db50b3a51dab",
+      "bytes": 2468
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "46c6d4caccc083acb61a8bf797ada1a9a8b88144664e7a71f4a7062447c2cbca",
+      "bytes": 1042
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "6256660a12a0f2e124c90c38e84be52dac7f0e124b0679cabf04daa228876b7e",
+      "bytes": 3852
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "13066a584c7af054d3a1724d74f9f81c98c5c26dc596bcff79028474c46bb6a8",
+      "bytes": 82273
+    },
+    {
+      "path": "sprites/prop-perfumer-atomizer-boutique.png",
+      "sha256": "d4e3ae7a4c931c66d86be59f3063db22d7da295ce8f313ed558a3ffa0ad7c350",
+      "bytes": 10824
+    },
+    {
+      "path": "sprites/prop-perfumer-atomizer-boutique.svg",
+      "sha256": "ffa07fc2c74fb5ab1a55c9588795fe3084c1042ed35b5f72e4a4bd519fbc3f5f",
+      "bytes": 5546
+    },
+    {
+      "path": "sprites/prop-perfumer-benzoin-credenza.png",
+      "sha256": "e677f78c1b90bfc777e5282457dd4907c40e1801d6bf97b51b0617fd27fb9fc5",
+      "bytes": 9175
+    },
+    {
+      "path": "sprites/prop-perfumer-benzoin-credenza.svg",
+      "sha256": "6d38eb947d16e94052dabf803c06dad79131d26ffbacea8e6f6a1a0bd3abf765",
+      "bytes": 7209
+    },
+    {
+      "path": "sprites/prop-perfumer-bergamot-ecuelle.png",
+      "sha256": "966b8bde154f138db845ce0ceac04b8134ff7cc233655f056319507acfece177",
+      "bytes": 8888
+    },
+    {
+      "path": "sprites/prop-perfumer-bergamot-ecuelle.svg",
+      "sha256": "eb82645a54c17df4ac0317551096a298689df4103ec67ac9bcbc6168bf462bbe",
+      "bytes": 4151
+    },
+    {
+      "path": "sprites/prop-perfumer-blotter-gueridon.png",
+      "sha256": "dab3c6f7b470ea592f3ce43c5aed2b9fba80b59423a1048ec564ce3cb25a6143",
+      "bytes": 11344
+    },
+    {
+      "path": "sprites/prop-perfumer-blotter-gueridon.svg",
+      "sha256": "54e141d5c7f958668d9b2e2dc1865fe2eab2549699961ffb1e43872519e348a7",
+      "bytes": 2996
+    },
+    {
+      "path": "sprites/prop-perfumer-enfleurage-chassis.png",
+      "sha256": "b50481d3b15c4955ae4e8930d5ff1509fcb1e496f5c153720f3dfc1a4b611de3",
+      "bytes": 7540
+    },
+    {
+      "path": "sprites/prop-perfumer-enfleurage-chassis.svg",
+      "sha256": "dedec75d66f6cbfb6c12671e3972ed1fe8e0a93d69da87611b320cac76c6c597",
+      "bytes": 43764
+    },
+    {
+      "path": "sprites/prop-perfumer-flacon-horseshoe.png",
+      "sha256": "1a45cb2f07b08ea8bf3ece1fbbf106fb05421e598b24cbf9f8cd48701e07fd46",
+      "bytes": 9797
+    },
+    {
+      "path": "sprites/prop-perfumer-flacon-horseshoe.svg",
+      "sha256": "6a89a3be7d35e971402a0c7062711592bb94ee4cb5cfc0d1a4bdbe5f3ca2d050",
+      "bytes": 13606
+    },
+    {
+      "path": "sprites/prop-perfumer-petal-trugs.png",
+      "sha256": "dd66f1fa8b61aebee1c302a26c687727578f8eab99c3b5561d77f8508e5ad78a",
+      "bytes": 9909
+    },
+    {
+      "path": "sprites/prop-perfumer-petal-trugs.svg",
+      "sha256": "ab337658c93ff125ce890caba5bdfa8ab47e1d7a57c187627b42fa80e548f583",
+      "bytes": 13190
+    },
+    {
+      "path": "sprites/prop-perfumer-sachet-pomanders.png",
+      "sha256": "bd49954ba197a6d175e9a6d75b990e09a5c59135937ecc1308f15e68c6298f8c",
+      "bytes": 11856
+    },
+    {
+      "path": "sprites/prop-perfumer-sachet-pomanders.svg",
+      "sha256": "7d7f1a78bc24678bae07c705625ad5a74d80bff57f74b09903229349bbc4c203",
+      "bytes": 4612
+    }
+  ]
+}

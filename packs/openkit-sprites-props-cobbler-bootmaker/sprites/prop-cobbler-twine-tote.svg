@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-cobbler-twine-tote">
+  <!-- Open Kit CC0 original geometry: compact oak cobbler tote with a carry handle holding coiled golden waxed twine brass tack compartments and a cobbler hammer. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-cobbler-twine-tote</title>
+  <ellipse cx="126" cy="222" rx="104" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <rect x="58" y="70" width="12" height="80" rx="2" fill="#8a6a44" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round"/>
+  <rect x="188" y="70" width="12" height="80" rx="2" fill="#8a6a44" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round"/>
+  <rect x="64" y="72" width="130" height="10" rx="5" fill="#b09068" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <ellipse cx="98" cy="132" rx="24" ry="6" fill="#e8c050" stroke="#1c161e" stroke-width="2.6" />
+  <ellipse cx="98" cy="124" rx="22" ry="6" fill="#e8c050" stroke="#1c161e" stroke-width="2.6" />
+  <ellipse cx="98" cy="116" rx="19" ry="6" fill="#e8c050" stroke="#1c161e" stroke-width="2.6" />
+  <ellipse cx="98" cy="108" rx="15" ry="6" fill="#e8c050" stroke="#1c161e" stroke-width="2.6" />
+  <path d="M84 106 Q98 102 112 106" fill="none" stroke="#fbe28a" stroke-width="2"/>
+  <polygon points="208,140 218,135 218,181 208,186" fill="#5a4428" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="44,140 54,135 218,135 208,140" fill="#b09068" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="44" y="140" width="164" height="46" rx="0" fill="#8a6a44" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="130" y="132" width="64" height="10" rx="1" fill="#5a4428" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="164" y="132" width="26" height="8" rx="1" fill="#4a3a28" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round"/>
+  <ellipse cx="169" cy="135" rx="1.8" ry="1.6" fill="#d8aa44" stroke="#1c161e" stroke-width="0.8" />
+  <ellipse cx="174.4" cy="135" rx="1.8" ry="1.6" fill="#d8aa44" stroke="#1c161e" stroke-width="0.8" />
+  <ellipse cx="179.8" cy="135" rx="1.8" ry="1.6" fill="#d8aa44" stroke="#1c161e" stroke-width="0.8" />
+  <ellipse cx="185.2" cy="135" rx="1.8" ry="1.6" fill="#d8aa44" stroke="#1c161e" stroke-width="0.8" />
+  <rect x="48" y="196" width="12" height="10" rx="1" fill="#5a4428" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="192" y="196" width="12" height="10" rx="1" fill="#5a4428" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="44" y="184" width="164" height="12" rx="1" fill="#5a4428" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M132 137 L160 135" fill="none" stroke="#1c161e" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M132 137 L160 135" fill="none" stroke="#a8803e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="156" y="126" width="8" height="16" rx="2" fill="#33333a" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  </g>
+</svg>

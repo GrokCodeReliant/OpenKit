@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-bind-gold-leaf-book">
+  <!-- Open Kit CC0 original geometry: small open red-paper gilder booklet revealing a gleaming square sheet of hammered bright gold leaf resting inside with a curled corner. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-bind-gold-leaf-book</title>
+  <g transform="translate(2 -12) translate(128 128) scale(0.94) translate(-128 -128)">
+  <path d="M20 74 L124 92 V206 L20 188 Z" fill="#7a1426" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <path d="M132 92 L236 74 V188 L132 206 Z" fill="#7a1426" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <path d="M28 78 L122 94 V196 L28 180 Z" fill="#d0283c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M134 94 L228 78 V180 L134 196 Z" fill="#e03a4c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M34 90 L116 104 V110 L34 96 Z" fill="#f07a88" opacity="0.8"/>
+  <path d="M122 94 H134 V196 H122 Z" fill="#3a0a14" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M150 106 L212 98 L214 158 L158 168 Z" fill="#e0b030" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M156 112 L204 106 V116 L158 122 Z" fill="#fff6b8" opacity="0.95"/>
+  <path d="M158 138 L208 130 V134 L160 143 Z" fill="#ffe070" opacity="0.8"/>
+  <path d="M158 154 L210 146 V152 L160 161 Z" fill="#a07010" opacity="0.35"/>
+  <path d="M214 158 L190 164 L212 134 Z" fill="#a07010" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M208 148 L196 160 L210 142 Z" fill="#ffe070" opacity="0.9"/>
+  <path d="M44 112 L110 124 V176 L44 164 Z" fill="#f48a96" opacity="0.45"/>
+  <path d="M128 108 V120" fill="none" stroke="#f6ecd0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 134 V146" fill="none" stroke="#f6ecd0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 160 V172" fill="none" stroke="#f6ecd0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+</svg>

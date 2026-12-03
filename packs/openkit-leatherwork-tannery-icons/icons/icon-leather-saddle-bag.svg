@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-leather-saddle-bag">
+  <!-- Open Kit CC0 original geometry: classic curved-flap saddle-tan leather courier satchel with two parallel vertical straps, brass buckles, and a rounded gusset. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-leather-saddle-bag</title>
+  <g transform="translate(-4 2) translate(128 128) scale(0.96) translate(-128 -128)">
+  <path d="M92 60 C92 20 164 20 164 60" fill="none" stroke="#1c161e" stroke-width="16" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M92 60 C92 20 164 20 164 60" fill="none" stroke="#7a4020" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M196 84 Q226 84 228 112 L226 196 Q222 220 196 222 Z" fill="#4a2412" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M206 96 Q220 98 220 116 L218 190 Q214 206 206 210 Z" fill="#7a4020" opacity="0.9"/>
+  <path d="M40 84 H200 Q214 84 214 98 V204 Q214 222 196 222 H58 Q40 222 40 204 Z" fill="#c27a36" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <path d="M46 150 H208 V212 Q208 218 196 218 H58 Q46 218 46 206 Z" fill="#8a4a1a" opacity="0.35"/>
+  <path d="M44 100 V204 Q44 216 56 218 Q50 210 50 200 V100 Z" fill="#e8a860" opacity="0.9"/>
+  <path d="M52 208 H198" fill="none" stroke="#8a4a1a" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 6" opacity="0.9"/>
+  <path d="M38 74 Q38 62 52 62 H202 Q216 62 216 74 V128 Q196 152 128 156 Q58 152 38 128 Z" fill="#e8a860" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <path d="M46 70 H206 V76 H46 Z" fill="#f4c488" opacity="0.9"/>
+  <path d="M48 118 Q70 142 128 146 Q186 142 208 118 Q186 134 128 138 Q70 134 48 118 Z" fill="#c27a36" opacity="0.8"/>
+  <path d="M52 84 Q60 134 128 148" fill="none" stroke="#8a4a1a" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 6" opacity="0.8"/>
+  <path d="M204 84 Q196 134 128 148" fill="none" stroke="#8a4a1a" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 6" opacity="0.8"/>
+  <path d="M76 62 H100 V136 Q88 146 76 136 Z" fill="#7a4020" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M82 66 V132" fill="none" stroke="#a86434" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" opacity="0.9"/>
+  <path d="M76 140 H100 V198 H76 Z" fill="#7a4020" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M82 146 V192" fill="none" stroke="#a86434" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" opacity="0.9"/>
+  <path d="M71 128 H105 V158 H71 Z" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M78 135 H98 V151 H78 Z" fill="#2a1810" />
+  <path d="M76 126 H100 V132 H76 Z" fill="#f0d890" opacity="0.85"/>
+  <circle cx="88" cy="186" r="4" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" />
+  <path d="M156 62 H180 V136 Q168 146 156 136 Z" fill="#7a4020" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M162 66 V132" fill="none" stroke="#a86434" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" opacity="0.9"/>
+  <path d="M156 140 H180 V198 H156 Z" fill="#7a4020" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M162 146 V192" fill="none" stroke="#a86434" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" opacity="0.9"/>
+  <path d="M151 128 H185 V158 H151 Z" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M158 135 H178 V151 H158 Z" fill="#2a1810" />
+  <path d="M156 126 H180 V132 H156 Z" fill="#f0d890" opacity="0.85"/>
+  <circle cx="168" cy="186" r="4" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" />
+  </g>
+</svg>

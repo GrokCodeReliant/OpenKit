@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-apiary-langstroth-supers">
+  <!-- Open Kit CC0 original geometry: stacked cream and sage painted langstroth hive supers on a low oak stand with a sloped tin rain lid and a slotted flight entrance. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-apiary-langstroth-supers</title>
+  <ellipse cx="126" cy="222" rx="100" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <rect x="58" y="192" width="12" height="14" rx="1" fill="#6a4428" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <rect x="188" y="192" width="12" height="14" rx="1" fill="#6a4428" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <polygon points="206,180 216,175 216,189 206,194" fill="#3a2414" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round" />
+  <polygon points="48,180 58,175 216,175 206,180" fill="#8e6440" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round" />
+  <rect x="48" y="180" width="158" height="14" rx="0" fill="#6a4428" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round"/>
+  <polygon points="40,180 66,180 72,170 46,170" fill="#d09a60" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" />
+  <polygon points="196,140 208,134 208,174 196,180" fill="#c4b890" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round" />
+  <polygon points="58,140 70,134 208,134 196,140" fill="#fffae8" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round" />
+  <rect x="58" y="140" width="138" height="40" rx="0" fill="#f0e8cc" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round"/>
+  <rect x="112" y="156" width="30" height="8" rx="4" fill="#c4b890" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  <polygon points="196,110 208,104 208,134 196,140" fill="#6a8458" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round" />
+  <polygon points="58,110 70,104 208,104 196,110" fill="#d0e0b8" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round" />
+  <rect x="58" y="110" width="138" height="30" rx="0" fill="#a8bc90" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round"/>
+  <rect x="112" y="121" width="30" height="8" rx="4" fill="#6a8458" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  <polygon points="196,80 208,74 208,104 196,110" fill="#c4b890" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round" />
+  <polygon points="58,80 70,74 208,74 196,80" fill="#fffae8" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round" />
+  <rect x="58" y="80" width="138" height="30" rx="0" fill="#f0e8cc" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round"/>
+  <rect x="112" y="91" width="30" height="8" rx="4" fill="#c4b890" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  <rect x="72" y="170" width="60" height="6" rx="2" fill="#2a1a10" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round"/>
+  <polygon points="50,82 210,82 210,74 196,62 64,62 50,74" fill="#b8c0c8" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round" />
+  <rect x="54" y="76" width="152" height="3" rx="0" fill="#e8eef4"/>
+  <rect x="66" y="66" width="128" height="2.4" rx="0" fill="#7a8490"/>
+  <ellipse cx="88" cy="162" rx="3" ry="2.2" fill="#e8a828" stroke="#1c161e" stroke-width="1.4" />
+  <ellipse cx="87" cy="159.4" rx="2" ry="1.4" fill="#ffffff" fill-opacity="0.8"/>
+  <ellipse cx="104" cy="156" rx="3" ry="2.2" fill="#e8a828" stroke="#1c161e" stroke-width="1.4" />
+  <ellipse cx="103" cy="153.4" rx="2" ry="1.4" fill="#ffffff" fill-opacity="0.8"/>
+  <ellipse cx="146" cy="166" rx="3" ry="2.2" fill="#e8a828" stroke="#1c161e" stroke-width="1.4" />
+  <ellipse cx="145" cy="163.4" rx="2" ry="1.4" fill="#ffffff" fill-opacity="0.8"/>
+  </g>
+</svg>

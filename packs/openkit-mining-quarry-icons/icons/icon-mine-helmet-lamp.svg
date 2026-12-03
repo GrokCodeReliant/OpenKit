@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-mine-helmet-lamp">
+  <!-- Open Kit CC0 original geometry: sturdy boiled-leather and brass-rimmed miner's hard helmet with a glowing circular brass headlamp on the brow. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-mine-helmet-lamp</title>
+  <g transform="translate(0 4) translate(128 128) scale(0.98) translate(-128 -128)">
+  <path d="M50 156 C48 82 96 46 130 46 C170 46 208 84 206 156 Z" fill="#84502c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <path d="M60 150 C60 96 90 62 118 54 C92 80 84 116 86 150 Z" fill="#b27a46" opacity="0.9"/>
+  <path d="M168 58 C196 82 202 120 198 152 H178 C184 122 180 86 168 58 Z" fill="#46281a" opacity="0.6"/>
+  <path d="M118 46 H142 L146 150 H114 Z" fill="#46281a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M122 52 H128 L128 146 H120 Z" fill="#b27a46" opacity="0.8"/>
+  <path d="M84 142 C84 100 100 70 116 58" fill="none" stroke="#46281a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+  <path d="M176 142 C176 100 160 70 144 58" fill="none" stroke="#46281a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+  <circle cx="70" cy="128" r="4.5" fill="#d4aa58" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.5" />
+  <circle cx="186" cy="128" r="4.5" fill="#d4aa58" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.5" />
+  <circle cx="96" cy="84" r="4.5" fill="#d4aa58" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.5" />
+  <circle cx="160" cy="84" r="4.5" fill="#d4aa58" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.5" />
+  <path d="M32 156 Q128 182 224 156 L218 178 Q128 206 38 178 Z" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <path d="M40 160 Q128 184 216 160 L215 166 Q128 190 41 166 Z" fill="#f0d890" opacity="0.85"/>
+  <path d="M70 176 Q128 206 186 176 L176 198 Q128 222 80 198 Z" fill="#46281a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <circle cx="128" cy="118" r="46" fill="#ffd860" opacity="0.28"/>
+  <circle cx="128" cy="118" r="34" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <circle cx="128" cy="118" r="24" fill="#6a4a24" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <circle cx="128" cy="118" r="20" fill="#ffe070" />
+  <circle cx="128" cy="118" r="13" fill="#fff6b8" />
+  <ellipse cx="120" cy="110" rx="7" ry="4" fill="#ffffff" transform="rotate(-30 120 110)" />
+  <path d="M104 150 H152 L148 160 H108 Z" fill="#6a4a24" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M94 100 Q104 86 118 84" fill="none" stroke="#f0d890" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+</svg>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-creamery-curd-shredder">
+  <!-- Open Kit CC0 original geometry: beech curd shredder with a spruce hopper of ivory curds a toothed tin roller a side crank and a tin pail catching shredded curds below. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-creamery-curd-shredder</title>
+  <ellipse cx="128" cy="222" rx="104" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <rect x="50" y="150" width="12" height="56" rx="1" fill="#8a6440" stroke="#1c161e" stroke-width="4.2" stroke-linejoin="round"/>
+  <rect x="190" y="150" width="12" height="56" rx="1" fill="#8a6440" stroke="#1c161e" stroke-width="4.2" stroke-linejoin="round"/>
+  <path d="M106 176 L110 206 L146 206 L150 176 Z" fill="#b4bcc4" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="128" cy="176" rx="22" ry="3.4" fill="#7a828c" stroke="#1c161e" stroke-width="2.8" />
+  <path d="M112 180 L114 202" stroke="#e4eaf0" stroke-width="2.4"/>
+  <ellipse cx="122" cy="160" rx="2.4" ry="2.4" fill="#f6f0dc" stroke="#1c161e" stroke-width="1.2" />
+  <ellipse cx="130" cy="168" rx="2.4" ry="2.4" fill="#f6f0dc" stroke="#1c161e" stroke-width="1.2" />
+  <ellipse cx="126" cy="152" rx="2.4" ry="2.4" fill="#f6f0dc" stroke="#1c161e" stroke-width="1.2" />
+  <polygon points="214,136 224,131 224,147 214,152" fill="#8a6440" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="38,136 48,131 224,131 214,136" fill="#e4bc8c" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="38" y="136" width="176" height="16" rx="0" fill="#c89a6a" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="104" y="112" width="48" height="24" rx="2" fill="#a88a56" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <path d="M92 70 L164 70 L152 112 L104 112 Z" fill="#e2c48e" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="112" cy="70" rx="9" ry="5" fill="#f6f0dc" stroke="#1c161e" stroke-width="2.4" />
+  <ellipse cx="128" cy="66" rx="10" ry="5" fill="#f6f0dc" stroke="#1c161e" stroke-width="2.4" />
+  <ellipse cx="144" cy="70" rx="8" ry="5" fill="#f6f0dc" stroke="#1c161e" stroke-width="2.4" />
+  <ellipse cx="128" cy="124" rx="14" ry="8" fill="#7a828c" stroke="#1c161e" stroke-width="2.6" />
+  <ellipse cx="118" cy="122" rx="1.1" ry="1.1" fill="#e4eaf0" />
+  <ellipse cx="122" cy="126" rx="1.1" ry="1.1" fill="#e4eaf0" />
+  <ellipse cx="126" cy="122" rx="1.1" ry="1.1" fill="#e4eaf0" />
+  <ellipse cx="130" cy="126" rx="1.1" ry="1.1" fill="#e4eaf0" />
+  <ellipse cx="134" cy="122" rx="1.1" ry="1.1" fill="#e4eaf0" />
+  <ellipse cx="138" cy="126" rx="1.1" ry="1.1" fill="#e4eaf0" />
+  <ellipse cx="158" cy="92" rx="6" ry="6" fill="#7a828c" stroke="#1c161e" stroke-width="2.4" />
+  <path d="M158 92 L182 80" fill="none" stroke="#1c161e" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M158 92 L182 80" fill="none" stroke="#b4bcc4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="180" y="66" width="8" height="16" rx="3" fill="#e4bc8c" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  </g>
+</svg>

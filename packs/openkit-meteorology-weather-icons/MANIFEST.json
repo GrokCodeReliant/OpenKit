@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-meteorology-weather-icons",
+  "family": "meteorology-weather-icons",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "inventory icon visual-center on an untrimmed 256x256 canvas",
+  "layout": "icons/<name>.svg + icons/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and carry their own listing",
+  "items": [
+    {
+      "id": "icon-weather-anemometer",
+      "kind": "icon",
+      "function": "brass cup anemometer with three arms spaced evenly around a domed hub, glossy red hemispherical wind cups, a steel spindle, and a brass pedestal",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-weather-anemometer.svg",
+      "png": "icons/icon-weather-anemometer.png",
+      "sha256_svg": "545502e3d46b9d418e4959daec222bc708239f3749b4dcff9e6fb0ae18692058",
+      "bytes_svg": 3944,
+      "sha256_png": "f4a031708f423b34a86c71045a9c14f5323408758e3c4467b9e035bd4201a1ca",
+      "bytes_png": 10033
+    },
+    {
+      "id": "icon-weather-lightning-rod",
+      "kind": "icon",
+      "function": "copper-spired roof lightning arrestor finial with a copper ball, ribbed ceramic insulator rings, a copper base mount, and a crackling golden-amber electric arc beside the tip",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-weather-lightning-rod.svg",
+      "png": "icons/icon-weather-lightning-rod.png",
+      "sha256_svg": "23e629cfa805e3748694fa5fc401ef2b64e4c67d190d1a91abadb4aac0cbee0b",
+      "bytes_svg": 3235,
+      "sha256_png": "79381eb96d91bcf0c00d694e6ebaf97e2997d4a09eb5972c9d84309f410f4964",
+      "bytes_png": 11307
+    },
+    {
+      "id": "icon-weather-rain-gauge",
+      "kind": "icon",
+      "function": "clear graduated glass rainfall cylinder with a tapered brass funnel mouth, a cobalt water level inside, parallel scale ticks, and a brass foot",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-weather-rain-gauge.svg",
+      "png": "icons/icon-weather-rain-gauge.png",
+      "sha256_svg": "759af439cfc2beed46718725db69d863b9e0ed310b8d2c9526bb38ccd4ac79cb",
+      "bytes_svg": 2975,
+      "sha256_png": "e419aef3b644e0ed7d3a9f9f9261931584d12542d6f5d4f5eac6f440835be751",
+      "bytes_png": 5788
+    },
+    {
+      "id": "icon-weather-sounding-balloon",
+      "kind": "icon",
+      "function": "white latex weather sounding balloon with a tied neck, a trailing cord, and a small orange instrument box with a dark sensor window and an aerial wire",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-weather-sounding-balloon.svg",
+      "png": "icons/icon-weather-sounding-balloon.png",
+      "sha256_svg": "c71913dac011c9f9178a72a445c29e77cd9df134e612bf313137df8d39e31b89",
+      "bytes_svg": 2085,
+      "sha256_png": "e9c4210bbbc33f2128186948a6d3f89d11b7fe79e3bd43a60e9bc14f6d2d72e4",
+      "bytes_png": 9275
+    },
+    {
+      "id": "icon-weather-storm-glass",
+      "kind": "icon",
+      "function": "teardrop sealed glass storm-glass ampoule holding pale cyan crystal fronds and a crystal mound, seated in a turned walnut base",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-weather-storm-glass.svg",
+      "png": "icons/icon-weather-storm-glass.png",
+      "sha256_svg": "150fcbe482b755a978c3d8c0a3dd62ec10b73d1a04ba0f068d5e0b8017ac6cdc",
+      "bytes_svg": 4212,
+      "sha256_png": "2a5c2ee23f2f9e5f461f1fcc1b87f4fcf4f25a781cb155b17086130164b0c53c",
+      "bytes_png": 13179
+    },
+    {
+      "id": "icon-weather-thermometer",
+      "kind": "icon",
+      "function": "classic wall-mounted wooden-backed glass thermometer with a crimson bulb, a rising red column, a cream scale plate, and parallel scale ticks",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-weather-thermometer.svg",
+      "png": "icons/icon-weather-thermometer.png",
+      "sha256_svg": "f1431802572b7fbae8605f919772f5b675a3944282ef8cbd3c3fbdd9e2c51a58",
+      "bytes_svg": 3254,
+      "sha256_png": "f7c3c1176740c14ced7ef089c54e83d5ad1e203c99bab704deb4c240161458b0",
+      "bytes_png": 4997
+    },
+    {
+      "id": "icon-weather-weathervane",
+      "kind": "icon",
+      "function": "brass rooster perched on a single horizontal arrow vane atop a vertical finial pole with a ball collar and a curved scroll base",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-weather-weathervane.svg",
+      "png": "icons/icon-weather-weathervane.png",
+      "sha256_svg": "1395d62aa9a4d0ba54b3e79dd6caf55b1cca3e723408f367dae9f2882d4f811f",
+      "bytes_svg": 3910,
+      "sha256_png": "7d0e5ced188448a6fab3d404faaee8108449a4952a8728d911a446a1f0359b23",
+      "bytes_png": 15241
+    },
+    {
+      "id": "icon-weather-windsock",
+      "kind": "icon",
+      "function": "aluminum pole flying a billowing bright orange and white striped tapered windsock cone on a steel mouth ring",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-weather-windsock.svg",
+      "png": "icons/icon-weather-windsock.png",
+      "sha256_svg": "a0194e923ca4988972c42afcfc407a68ee54d0b814b01eeea5c594b0cdfe4655",
+      "bytes_svg": 5810,
+      "sha256_png": "760be5766d733e8fa3391adb48529c2f8f749e3dac2a5fa8b526d3bf9ff5c4fd",
+      "bytes_png": 7821
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "e8948a35a74af9957fd5c1d2d62623d60e92aaa10b9ef5491546af6c9d9666ec",
+      "bytes": 1968
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "a3ebafb5592bea1c93155f921131c8c3a1c5551b2997fef6795f8c3b88195ddc",
+      "bytes": 1003
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "450105c6c815907e6352bc9ae00a3e3749a9b2cf8f4e31e5b1b4a4d59f4bb5d0",
+      "bytes": 3799
+    },
+    {
+      "path": "icons/icon-weather-anemometer.png",
+      "sha256": "f4a031708f423b34a86c71045a9c14f5323408758e3c4467b9e035bd4201a1ca",
+      "bytes": 10033
+    },
+    {
+      "path": "icons/icon-weather-anemometer.svg",
+      "sha256": "545502e3d46b9d418e4959daec222bc708239f3749b4dcff9e6fb0ae18692058",
+      "bytes": 3944
+    },
+    {
+      "path": "icons/icon-weather-lightning-rod.png",
+      "sha256": "79381eb96d91bcf0c00d694e6ebaf97e2997d4a09eb5972c9d84309f410f4964",
+      "bytes": 11307
+    },
+    {
+      "path": "icons/icon-weather-lightning-rod.svg",
+      "sha256": "23e629cfa805e3748694fa5fc401ef2b64e4c67d190d1a91abadb4aac0cbee0b",
+      "bytes": 3235
+    },
+    {
+      "path": "icons/icon-weather-rain-gauge.png",
+      "sha256": "e419aef3b644e0ed7d3a9f9f9261931584d12542d6f5d4f5eac6f440835be751",
+      "bytes": 5788
+    },
+    {
+      "path": "icons/icon-weather-rain-gauge.svg",
+      "sha256": "759af439cfc2beed46718725db69d863b9e0ed310b8d2c9526bb38ccd4ac79cb",
+      "bytes": 2975
+    },
+    {
+      "path": "icons/icon-weather-sounding-balloon.png",
+      "sha256": "e9c4210bbbc33f2128186948a6d3f89d11b7fe79e3bd43a60e9bc14f6d2d72e4",
+      "bytes": 9275
+    },
+    {
+      "path": "icons/icon-weather-sounding-balloon.svg",
+      "sha256": "c71913dac011c9f9178a72a445c29e77cd9df134e612bf313137df8d39e31b89",
+      "bytes": 2085
+    },
+    {
+      "path": "icons/icon-weather-storm-glass.png",
+      "sha256": "2a5c2ee23f2f9e5f461f1fcc1b87f4fcf4f25a781cb155b17086130164b0c53c",
+      "bytes": 13179
+    },
+    {
+      "path": "icons/icon-weather-storm-glass.svg",
+      "sha256": "150fcbe482b755a978c3d8c0a3dd62ec10b73d1a04ba0f068d5e0b8017ac6cdc",
+      "bytes": 4212
+    },
+    {
+      "path": "icons/icon-weather-thermometer.png",
+      "sha256": "f7c3c1176740c14ced7ef089c54e83d5ad1e203c99bab704deb4c240161458b0",
+      "bytes": 4997
+    },
+    {
+      "path": "icons/icon-weather-thermometer.svg",
+      "sha256": "f1431802572b7fbae8605f919772f5b675a3944282ef8cbd3c3fbdd9e2c51a58",
+      "bytes": 3254
+    },
+    {
+      "path": "icons/icon-weather-weathervane.png",
+      "sha256": "7d0e5ced188448a6fab3d404faaee8108449a4952a8728d911a446a1f0359b23",
+      "bytes": 15241
+    },
+    {
+      "path": "icons/icon-weather-weathervane.svg",
+      "sha256": "1395d62aa9a4d0ba54b3e79dd6caf55b1cca3e723408f367dae9f2882d4f811f",
+      "bytes": 3910
+    },
+    {
+      "path": "icons/icon-weather-windsock.png",
+      "sha256": "760be5766d733e8fa3391adb48529c2f8f749e3dac2a5fa8b526d3bf9ff5c4fd",
+      "bytes": 7821
+    },
+    {
+      "path": "icons/icon-weather-windsock.svg",
+      "sha256": "a0194e923ca4988972c42afcfc407a68ee54d0b814b01eeea5c594b0cdfe4655",
+      "bytes": 5810
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "e45ab18eeceeb77ecbca7ca6715cb48b06d0288d8fd97426df41c94d41797314",
+      "bytes": 125832
+    }
+  ]
+}

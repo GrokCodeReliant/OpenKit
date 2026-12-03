@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-nav-star-chart">
+  <!-- Open Kit CC0 original geometry: unrolled parchment scroll with a navy celestial panel, dotted constellation curves and a wax seal on a ribbon tab. Inventory icon; visual center alignment on 256 canvas (not an engine ground pivot). No fonts/scripts/external refs. -->
+  <title>icon-nav-star-chart</title>
+  <g transform="translate(0 -2) translate(128 128) scale(0.92) translate(-128 -128)">
+  <path d="M56 52 H200 V204 H56 Z" fill="#dcc890" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M62 58 H194 V70 H62 Z" fill="#f0e4be" />
+  <path d="M70 76 H186 V176 H70 Z" fill="#233466" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M70 76 H186 V96 H70 Z" fill="#3c5090" />
+  <path d="M76 136 H180 V170 H76 Z" fill="#141c3c" />
+  <path d="M70 76 H186 V176 H70 Z" fill="none" stroke="#d4aa58" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M86 150 Q92 126 104 118 Q116 114 126 126 Q134 100 146 98 Q158 100 168 112" fill="none" stroke="#f0e4be" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1 7"/>
+  <path d="M96 90 Q106 90 118 100 Q130 118 138 150 Q150 164 164 156" fill="none" stroke="#9cc4d0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1 7"/>
+  <circle cx="86" cy="150" r="5" fill="#f0e4be" />
+  <circle cx="85" cy="149" r="2" fill="#ffffff" />
+  <circle cx="104" cy="118" r="5" fill="#f0e4be" />
+  <circle cx="103" cy="117" r="2" fill="#ffffff" />
+  <circle cx="126" cy="126" r="5" fill="#f0e4be" />
+  <circle cx="125" cy="125" r="2" fill="#ffffff" />
+  <circle cx="146" cy="98" r="5" fill="#f0e4be" />
+  <circle cx="145" cy="97" r="2" fill="#ffffff" />
+  <circle cx="168" cy="112" r="5" fill="#f0e4be" />
+  <circle cx="167" cy="111" r="2" fill="#ffffff" />
+  <circle cx="96" cy="90" r="5" fill="#f0e4be" />
+  <circle cx="95" cy="89" r="2" fill="#ffffff" />
+  <circle cx="118" cy="100" r="5" fill="#f0e4be" />
+  <circle cx="117" cy="99" r="2" fill="#ffffff" />
+  <circle cx="138" cy="150" r="5" fill="#f0e4be" />
+  <circle cx="137" cy="149" r="2" fill="#ffffff" />
+  <circle cx="164" cy="156" r="5" fill="#f0e4be" />
+  <circle cx="163" cy="155" r="2" fill="#ffffff" />
+  <circle cx="80" cy="100" r="2" fill="#c8d4f0" />
+  <circle cx="176" cy="90" r="2" fill="#c8d4f0" />
+  <circle cx="112" cy="160" r="2" fill="#c8d4f0" />
+  <circle cx="176" cy="140" r="2" fill="#c8d4f0" />
+  <circle cx="150" cy="130" r="2" fill="#c8d4f0" />
+  <path d="M44 40 H212 Q220 40 220 50 Q220 60 212 60 H44 Q36 60 36 50 Q36 40 44 40 Z" fill="#f0e4be" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M48 44 H208 V50 H48 Z" fill="#ffffff" opacity="0.55"/>
+  <ellipse cx="40" cy="50" rx="6" ry="10" fill="#b89c68" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M44 196 H212 Q220 196 220 206 Q220 216 212 216 H44 Q36 216 36 206 Q36 196 44 196 Z" fill="#dcc890" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M48 200 H208 V206 H48 Z" fill="#f0e4be" />
+  <ellipse cx="216" cy="206" rx="6" ry="10" fill="#b89c68" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M158 192 L170 232 L180 220 L192 230 L186 190 Z" fill="#7a2a34" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M164 196 L174 224 L180 216 L184 196 Z" fill="#a8404a" />
+  <circle cx="172" cy="186" r="20" fill="#8a2a32" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <circle cx="172" cy="186" r="13" fill="#a8404a" />
+  <ellipse cx="165" cy="179" rx="6" ry="4" fill="#d07880" transform="rotate(-30 165 179)" />
+  <circle cx="172" cy="186" r="13" fill="none" stroke="#1c161e" stroke-width="2"/>
+  </g>
+</svg>

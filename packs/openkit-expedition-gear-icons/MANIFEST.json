@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-expedition-gear-icons",
+  "family": "expedition-gear-icons",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "inventory icon visual-center on untrimmed 256x256 canvas; not an engine ground-plane pivot",
+  "layout": "icons/<name>.svg + icons/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and are not listed in files[]",
+  "items": [
+    {
+      "id": "icon-exp-bedroll",
+      "kind": "icon",
+      "function": "rolled olive canvas camp bedroll secured by two tan leather cinch straps with brass buckles",
+      "alignment": "visual-center on untrimmed 256x256; not engine ground pivot",
+      "svg": "icons/icon-exp-bedroll.svg",
+      "png": "icons/icon-exp-bedroll.png",
+      "sha256_svg": "e293a93fba40fc8aadca90bab26c6602ae9c2d8556a5ee3bf3217c10d47b06c1",
+      "bytes_svg": 3170,
+      "sha256_png": "c95cfe6a8a4d985d99d90dfd59fbf2b5d461f1418aef6335022b47b5dad61fdb",
+      "bytes_png": 10844
+    },
+    {
+      "id": "icon-exp-brass-lantern",
+      "kind": "icon",
+      "function": "hooded brass travel lantern with a bail handle and a warm amber flame behind glass panes",
+      "alignment": "visual-center on untrimmed 256x256; not engine ground pivot",
+      "svg": "icons/icon-exp-brass-lantern.svg",
+      "png": "icons/icon-exp-brass-lantern.png",
+      "sha256_svg": "36d0a2f51c0390ebd07419612e43b188d7ef3034f183a199b6fb98474416625e",
+      "bytes_svg": 3261,
+      "sha256_png": "fe22bfea1fc59728f4705cd771a105e18881271454abe00f482454433abf9e56",
+      "bytes_png": 12486
+    },
+    {
+      "id": "icon-exp-climbing-piton",
+      "kind": "icon",
+      "function": "forged steel wedge piton with a top eye ring and an attached curved carabiner loop",
+      "alignment": "visual-center on untrimmed 256x256; not engine ground pivot",
+      "svg": "icons/icon-exp-climbing-piton.svg",
+      "png": "icons/icon-exp-climbing-piton.png",
+      "sha256_svg": "8680b5eac0d906e3c87c78f9b599ce3383428d060b42232c0b18379c8f774b85",
+      "bytes_svg": 2663,
+      "sha256_png": "09c69294dc6d89586b0aa5b234cbcfdbd2bb0e7e994e64dfd7fad04d06deabcb",
+      "bytes_png": 15331
+    },
+    {
+      "id": "icon-exp-field-journal",
+      "kind": "icon",
+      "function": "leather-bound expedition notebook with a brass clasp, a protruding bookmark ribbon and a tucked charcoal pencil",
+      "alignment": "visual-center on untrimmed 256x256; not engine ground pivot",
+      "svg": "icons/icon-exp-field-journal.svg",
+      "png": "icons/icon-exp-field-journal.png",
+      "sha256_svg": "8c6864b99849c9dbfb08628d415cb5c08e0f7ea4a2273d69d8f618bef4c6d46a",
+      "bytes_svg": 3949,
+      "sha256_png": "c03e561712547e601b3f8daef85a3eb61d9111bbc64371eab71be5c060a5b3e4",
+      "bytes_png": 9632
+    },
+    {
+      "id": "icon-exp-grappling-hook",
+      "kind": "icon",
+      "function": "forged iron three-prong grappling hook with an eyelet ring and a coiled hemp rope loop",
+      "alignment": "visual-center on untrimmed 256x256; not engine ground pivot",
+      "svg": "icons/icon-exp-grappling-hook.svg",
+      "png": "icons/icon-exp-grappling-hook.png",
+      "sha256_svg": "46699886e0d7fc27ca8adfd7d1a7ef88993fc58c3ade951cfd45d35ff64e3483",
+      "bytes_svg": 4201,
+      "sha256_png": "e3babfbaa42c7ce8dd3163ebe67c4b4ac45f4edbb17b0eba67039b29dd300d96",
+      "bytes_png": 24819
+    },
+    {
+      "id": "icon-exp-leather-canteen",
+      "kind": "icon",
+      "function": "round stitched leather water flask with a cork stopper and a looped carrying strap",
+      "alignment": "visual-center on untrimmed 256x256; not engine ground pivot",
+      "svg": "icons/icon-exp-leather-canteen.svg",
+      "png": "icons/icon-exp-leather-canteen.png",
+      "sha256_svg": "1f4d324d2bfaac5d328383432b55bc5c4befdc5b199acddf460d900bacfaec19",
+      "bytes_svg": 2646,
+      "sha256_png": "e4b5a48fd28bdcee16e4b0c9cdbe8c9f720d46ed77d4f6a1de568b14d27c9990",
+      "bytes_png": 22220
+    },
+    {
+      "id": "icon-exp-leather-satchel",
+      "kind": "icon",
+      "function": "stitched brown leather explorer messenger bag with a brass buckle flap and a shoulder strap",
+      "alignment": "visual-center on untrimmed 256x256; not engine ground pivot",
+      "svg": "icons/icon-exp-leather-satchel.svg",
+      "png": "icons/icon-exp-leather-satchel.png",
+      "sha256_svg": "4d52f3d18699fdfdacf6be522308ef3f8ff67556493bcc7d4e3a7b5715a5ab32",
+      "bytes_svg": 2936,
+      "sha256_png": "0facce1f08c5f9d13230a3e8cf311686ce0c2b919f57c2a0aef7c2460e2e128d",
+      "bytes_png": 16333
+    },
+    {
+      "id": "icon-exp-signal-horn",
+      "kind": "icon",
+      "function": "curved ivory and brass scouting horn with a braided cord wrap",
+      "alignment": "visual-center on untrimmed 256x256; not engine ground pivot",
+      "svg": "icons/icon-exp-signal-horn.svg",
+      "png": "icons/icon-exp-signal-horn.png",
+      "sha256_svg": "7570dcace3cea0673ef1559f28e68be2b6d9ea9ccb7d07df891119cc88bcea4d",
+      "bytes_svg": 5160,
+      "sha256_png": "293eae868bc5c3f17b5801a399b6cfd54d90385cd8480fe34f82b852d6c42f0e",
+      "bytes_png": 19223
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "3a123e4829beb17073617e1678ee72ee6579d7025c29b9b9d241a84d04ef82d4",
+      "bytes": 2298
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "b6abbc9ebcd508cea62158bed44ee35e00ad01c89949628ac85150e739eb3f69",
+      "bytes": 983
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "be93ab531ab2306004d38f0df880cd95c4b641fb7b913d616a2ed6811b3df58e",
+      "bytes": 3033
+    },
+    {
+      "path": "icons/icon-exp-bedroll.png",
+      "sha256": "c95cfe6a8a4d985d99d90dfd59fbf2b5d461f1418aef6335022b47b5dad61fdb",
+      "bytes": 10844
+    },
+    {
+      "path": "icons/icon-exp-bedroll.svg",
+      "sha256": "e293a93fba40fc8aadca90bab26c6602ae9c2d8556a5ee3bf3217c10d47b06c1",
+      "bytes": 3170
+    },
+    {
+      "path": "icons/icon-exp-brass-lantern.png",
+      "sha256": "fe22bfea1fc59728f4705cd771a105e18881271454abe00f482454433abf9e56",
+      "bytes": 12486
+    },
+    {
+      "path": "icons/icon-exp-brass-lantern.svg",
+      "sha256": "36d0a2f51c0390ebd07419612e43b188d7ef3034f183a199b6fb98474416625e",
+      "bytes": 3261
+    },
+    {
+      "path": "icons/icon-exp-climbing-piton.png",
+      "sha256": "09c69294dc6d89586b0aa5b234cbcfdbd2bb0e7e994e64dfd7fad04d06deabcb",
+      "bytes": 15331
+    },
+    {
+      "path": "icons/icon-exp-climbing-piton.svg",
+      "sha256": "8680b5eac0d906e3c87c78f9b599ce3383428d060b42232c0b18379c8f774b85",
+      "bytes": 2663
+    },
+    {
+      "path": "icons/icon-exp-field-journal.png",
+      "sha256": "c03e561712547e601b3f8daef85a3eb61d9111bbc64371eab71be5c060a5b3e4",
+      "bytes": 9632
+    },
+    {
+      "path": "icons/icon-exp-field-journal.svg",
+      "sha256": "8c6864b99849c9dbfb08628d415cb5c08e0f7ea4a2273d69d8f618bef4c6d46a",
+      "bytes": 3949
+    },
+    {
+      "path": "icons/icon-exp-grappling-hook.png",
+      "sha256": "e3babfbaa42c7ce8dd3163ebe67c4b4ac45f4edbb17b0eba67039b29dd300d96",
+      "bytes": 24819
+    },
+    {
+      "path": "icons/icon-exp-grappling-hook.svg",
+      "sha256": "46699886e0d7fc27ca8adfd7d1a7ef88993fc58c3ade951cfd45d35ff64e3483",
+      "bytes": 4201
+    },
+    {
+      "path": "icons/icon-exp-leather-canteen.png",
+      "sha256": "e4b5a48fd28bdcee16e4b0c9cdbe8c9f720d46ed77d4f6a1de568b14d27c9990",
+      "bytes": 22220
+    },
+    {
+      "path": "icons/icon-exp-leather-canteen.svg",
+      "sha256": "1f4d324d2bfaac5d328383432b55bc5c4befdc5b199acddf460d900bacfaec19",
+      "bytes": 2646
+    },
+    {
+      "path": "icons/icon-exp-leather-satchel.png",
+      "sha256": "0facce1f08c5f9d13230a3e8cf311686ce0c2b919f57c2a0aef7c2460e2e128d",
+      "bytes": 16333
+    },
+    {
+      "path": "icons/icon-exp-leather-satchel.svg",
+      "sha256": "4d52f3d18699fdfdacf6be522308ef3f8ff67556493bcc7d4e3a7b5715a5ab32",
+      "bytes": 2936
+    },
+    {
+      "path": "icons/icon-exp-signal-horn.png",
+      "sha256": "293eae868bc5c3f17b5801a399b6cfd54d90385cd8480fe34f82b852d6c42f0e",
+      "bytes": 19223
+    },
+    {
+      "path": "icons/icon-exp-signal-horn.svg",
+      "sha256": "7570dcace3cea0673ef1559f28e68be2b6d9ea9ccb7d07df891119cc88bcea4d",
+      "bytes": 5160
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "c72552c6ddc99dfe6c5c70739db6c2951bdc5ab61cce443f0aae980e703bcc6c",
+      "bytes": 194507
+    }
+  ]
+}

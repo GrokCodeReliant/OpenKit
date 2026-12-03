@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-dyehouse-tenter-rails">
+  <!-- Open Kit CC0 original geometry: long stained oak tenter frame with top and bottom rails stretching a length of madder crimson cloth on rows of iron tenterhooks. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-dyehouse-tenter-rails</title>
+  <ellipse cx="128" cy="222" rx="106" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <rect x="22" y="196" width="28" height="10" rx="3" fill="#5a4228" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <rect x="30" y="66" width="12" height="132" rx="1" fill="#8a6a48" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round"/>
+  <rect x="206" y="196" width="28" height="10" rx="3" fill="#5a4228" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <rect x="214" y="66" width="12" height="132" rx="1" fill="#8a6a48" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round"/>
+  <rect x="42" y="76" width="172" height="9" rx="1" fill="#5a4228" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <rect x="42" y="166" width="172" height="9" rx="1" fill="#5a4228" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <path d="M50 85 Q128 92 206 85 L206 166 L50 166 Z" fill="#a82a2e" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M54 110 Q128 114 202 110" fill="none" stroke="#d85a5a" stroke-width="2.4" stroke-opacity="0.7"/>
+  <path d="M54 130 Q128 134 202 130" fill="none" stroke="#d85a5a" stroke-width="2.4" stroke-opacity="0.7"/>
+  <path d="M54 150 Q128 154 202 150" fill="none" stroke="#d85a5a" stroke-width="2.4" stroke-opacity="0.7"/>
+  <ellipse cx="56" cy="87.4" rx="1.6" ry="1.6" fill="#66666e" />
+  <ellipse cx="56" cy="163" rx="1.6" ry="1.6" fill="#66666e" />
+  <ellipse cx="68" cy="88.1" rx="1.6" ry="1.6" fill="#66666e" />
+  <ellipse cx="68" cy="163" rx="1.6" ry="1.6" fill="#66666e" />
+  <ellipse cx="80" cy="88.7" rx="1.6" ry="1.6" fill="#66666e" />
+  <ellipse cx="80" cy="163" rx="1.6" ry="1.6" fill="#66666e" />
+  <ellipse cx="92" cy="89.2" rx="1.6" ry="1.6" fill="#66666e" />
+  <ellipse cx="92" cy="163" rx="1.6" ry="1.6" fill="#66666e" />
+  <ellipse cx="104" cy="89.7" rx="1.6" ry="1.6" fill="#66666e" />
+  <ellipse cx="104" cy="163" rx="1.6" ry="1.6" fill="#66666e" />
+  <ellipse cx="116" cy="89.9" rx="1.6" ry="1.6" fill="#66666e" />
+  <ellipse cx="116" cy="163" rx="1.6" ry="1.6" fill="#66666e" />
+  <ellipse cx="128" cy="90" rx="1.6" ry="1.6" fill="#66666e" />
+  <ellipse cx="128" cy="163" rx="1.6" ry="1.6" fill="#66666e" />
+  <ellipse cx="140" cy="89.9" rx="1.6" ry="1.6" fill="#66666e" />
+  <ellipse cx="140" cy="163" rx="1.6" ry="1.6" fill="#66666e" />
+  <ellipse cx="152" cy="89.7" rx="1.6" ry="1.6" fill="#66666e" />
+  <ellipse cx="152" cy="163" rx="1.6" ry="1.6" fill="#66666e" />
+  <ellipse cx="164" cy="89.2" rx="1.6" ry="1.6" fill="#66666e" />
+  <ellipse cx="164" cy="163" rx="1.6" ry="1.6" fill="#66666e" />
+  <ellipse cx="176" cy="88.7" rx="1.6" ry="1.6" fill="#66666e" />
+  <ellipse cx="176" cy="163" rx="1.6" ry="1.6" fill="#66666e" />
+  <ellipse cx="188" cy="88.1" rx="1.6" ry="1.6" fill="#66666e" />
+  <ellipse cx="188" cy="163" rx="1.6" ry="1.6" fill="#66666e" />
+  <ellipse cx="200" cy="87.4" rx="1.6" ry="1.6" fill="#66666e" />
+  <ellipse cx="200" cy="163" rx="1.6" ry="1.6" fill="#66666e" />
+  </g>
+</svg>

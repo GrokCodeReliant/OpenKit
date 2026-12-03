@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-mineral-labradorite">
+  <!-- Open Kit CC0 original geometry: polished dark slate labradorite stone flashing parallel bands of electric-blue, teal and gold sheen. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-mineral-labradorite</title>
+  <g transform="translate(4 -14) translate(128 128) scale(0.98) translate(-128 -128)">
+  <path d="M218.6 129.5 Q227.8 150 220.9 171.6 Q214.1 193.3 187.4 206.4 Q160.7 219.6 128.3 218.9 Q95.9 218.3 71.3 204.6 Q46.7 190.9 33.5 170.4 Q20.3 150 30.6 128.1 Q40.8 106.1 68.3 93.8 Q95.8 81.4 128 81.5 Q160.2 81.5 184.8 95.3 Q209.5 109 218.6 129.5 Z" fill="#2a2e38" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M216.9 118.1 Q225.9 138 219.1 159 Q212.4 180.1 186.2 192.9 Q160 205.7 128.3 205 Q96.6 204.4 72.4 191.1 Q48.3 177.7 35.4 157.9 Q22.4 138 32.4 116.7 Q42.4 95.3 69.4 83.3 Q96.4 71.3 128 71.4 Q159.5 71.4 183.7 84.8 Q207.9 98.2 216.9 118.1 Z" fill="#3e4452" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M60 150 C96 96 150 176 196 112" fill="none" stroke="#2ab4ff" stroke-width="16" stroke-linejoin="round" stroke-linecap="round" opacity="0.9"/>
+  <path d="M60 168 C96 114 150 194 196 130" fill="none" stroke="#52e0e0" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" opacity="0.9"/>
+  <path d="M60 182 C96 128 150 208 196 144" fill="none" stroke="#ffc83a" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" opacity="0.9"/>
+  <path d="M60 134 C96 80 150 160 196 96" fill="none" stroke="#3a6aff" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" opacity="0.9"/>
+  <ellipse cx="80" cy="102" rx="18" ry="7" fill="#ffffff" transform="rotate(-25 80 102)" opacity="0.35"/>
+  </g>
+</svg>

@@ -1,0 +1,520 @@
+{
+ "item_counts": {
+  "PASS": 12,
+  "FAIL": 0,
+  "denominator_items": 12
+ },
+ "atomic_checks": {
+  "total": 158,
+  "global": {
+   "unique_png_hashes": true,
+   "unique_svg_hashes": true,
+   "item_count_12": true,
+   "credits_exact_line": true,
+   "inventory_source_line_exact": true,
+   "license_byte_identical_cc0": true,
+   "manifest_lists_every_asset_and_doc_file": true,
+   "manifest_hashes_and_sizes_match": true,
+   "mark_word_grep_word_boundary_zero": true,
+   "no_batch_ids_in_docs_manifest_svgs": true,
+   "readme_first_line_exact": true,
+   "docs_positive_wording_zero_negations": true,
+   "contact_sheet_present_4x3": true,
+   "seam_preview_present": true
+  }
+ },
+ "sheet_sizes_px": {
+  "CONTACT_SHEET": [
+   1158,
+   966
+  ],
+  "SEAM_PREVIEW": [
+   1652,
+   1720
+  ]
+ },
+ "max_seam_ratio_to_interior_p90": 0.89,
+ "results": [
+  {
+   "name": "tile-jungle-ferny-floor",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 2.74,
+     "interior_median": 4.15,
+     "interior_p90": 6.52,
+     "ratio_to_p90": 0.42
+    },
+    "y": {
+     "joint": 3.81,
+     "interior_median": 4.08,
+     "interior_p90": 6.35,
+     "ratio_to_p90": 0.6
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "f66fad14ebb0a864f9f593f65b784852b5be5715fd2c3e96cefd3fe0a71f648c",
+   "sha256_png": "f5c88113c70629069a22350cbbdc00ec88ea853f97bf767c7bceab39534f3eb2"
+  },
+  {
+   "name": "tile-jungle-wet-mud",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 2.71,
+     "interior_median": 1.96,
+     "interior_p90": 3.03,
+     "ratio_to_p90": 0.89
+    },
+    "y": {
+     "joint": 6.04,
+     "interior_median": 3.99,
+     "interior_p90": 7.3,
+     "ratio_to_p90": 0.83
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "323765a58a3ee44735baec9876eb392c63faa41aadeb7de85565022c24538048",
+   "sha256_png": "52f51a4866b3c5fea81a972413e050de365dad4b078239572c452b80c123e586"
+  },
+  {
+   "name": "tile-jungle-moss-pavers",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 1.74,
+     "interior_median": 1.74,
+     "interior_p90": 9.83,
+     "ratio_to_p90": 0.18
+    },
+    "y": {
+     "joint": 0.51,
+     "interior_median": 0.75,
+     "interior_p90": 17.96,
+     "ratio_to_p90": 0.03
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "a81ce91a5c3c8e85e6561bba81e4fac212b9b425a66e69617e6dadfbc6930b05",
+   "sha256_png": "e623732a8b7148d9a3331ba6f955651a982d5bf625e1dcde9c1a544ecfa211ad"
+  },
+  {
+   "name": "tile-jungle-fallen-fronds",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 2.96,
+     "interior_median": 3.02,
+     "interior_p90": 4.52,
+     "ratio_to_p90": 0.66
+    },
+    "y": {
+     "joint": 2.21,
+     "interior_median": 2.6,
+     "interior_p90": 4.34,
+     "ratio_to_p90": 0.51
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "1990055528c826ae4308b63932b2003bd40c654b0171b333ae53604e7676dd9b",
+   "sha256_png": "6096b7d68a4f8ca760f3c89bd05aa49279a123ecc4e7582b42b98a98c892cfd6"
+  },
+  {
+   "name": "tile-jungle-lagoon-water",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 0.52,
+     "interior_median": 1.87,
+     "interior_p90": 2.95,
+     "ratio_to_p90": 0.18
+    },
+    "y": {
+     "joint": 4.81,
+     "interior_median": 3.53,
+     "interior_p90": 7.85,
+     "ratio_to_p90": 0.61
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "b52da59f75b72919bdc2edac9fc13e8decf4aaa9661000dfa9f1d42441ae5a82",
+   "sha256_png": "029a077899d0a0f169de19ced30894c3e3e150336393e8fec8b86f88e298bc1e"
+  },
+  {
+   "name": "tile-jungle-lagoon-bank",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_corners": true,
+    "png_bottom_row_opaque": true,
+    "png_bottom_edge_near_lagoon_water_colour": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "bbox": [
+    0,
+    34,
+    255,
+    255
+   ],
+   "transparent_fraction": 0.212,
+   "bottom_edge_mean_rgb": [
+    43.0,
+    168.0,
+    144.0
+   ],
+   "seam": {
+    "x": {
+     "joint": 0.44,
+     "interior_median": 1.67,
+     "interior_p90": 3.56,
+     "ratio_to_p90": 0.12
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "873c388d52c1dcc0931779d3f3a5a04287b940e680af968327b9560945a4bcf8",
+   "sha256_png": "05ada16140a8e159ff5a028f416a3bb5e177f1932667d01692a522744ee31db4"
+  },
+  {
+   "name": "tile-jungle-temple-stone",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 1.28,
+     "interior_median": 2.3,
+     "interior_p90": 9.8,
+     "ratio_to_p90": 0.13
+    },
+    "y": {
+     "joint": 0.56,
+     "interior_median": 1.51,
+     "interior_p90": 18.19,
+     "ratio_to_p90": 0.03
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "4fd1c33ea451856a7ed17be4a3edc44e433b279a20c52c8733cf16fd9651f447",
+   "sha256_png": "a28afaed6aedcd995c7fd13a846dec57d9fc4918c9bca987041d71e93d9b3dd6"
+  },
+  {
+   "name": "tile-jungle-vine-wall",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 0.58,
+     "interior_median": 4.2,
+     "interior_p90": 11.2,
+     "ratio_to_p90": 0.05
+    },
+    "y": {
+     "joint": 1.61,
+     "interior_median": 3.61,
+     "interior_p90": 6.89,
+     "ratio_to_p90": 0.23
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "1a2ad5a96b7ef9cd2a409ffbbb675670bc7b8a569253920b33740ff3d1978c6a",
+   "sha256_png": "63df34a00539b0a47a242003cba1a1cb53ea113d713fc1060c9a6a11b4b2f65e"
+  },
+  {
+   "name": "tile-jungle-temple-corner",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_left_corner": true,
+    "png_right_and_bottom_edges_opaque": true,
+    "png_right_edge_matches_temple_stone": true,
+    "png_bottom_edge_matches_temple_stone": true
+   },
+   "bbox": [
+    0,
+    0,
+    255,
+    255
+   ],
+   "transparent_fraction": 0.056,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "72b06107188740e8c22a009121ae9fb45e0be58821c659a0b72aba848d552878",
+   "sha256_png": "7a17abe628cd6cbc0badc743e38be399a4e33253202b8068bdac9c685dc4c84f"
+  },
+  {
+   "name": "tile-jungle-hibiscus-bush",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_8": true
+   },
+   "bbox": [
+    26,
+    52,
+    235,
+    231
+   ],
+   "transparent_fraction": 0.59,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "1563dc0272e718d63af5d931f0ca40c628dff272f7eeb491c07c45c958691349",
+   "sha256_png": "8ec9cc18e6e09da110deb914db5be42355fb81cde7c8e57da39ec2465db3f14b"
+  },
+  {
+   "name": "tile-jungle-giant-monstera",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_8": true
+   },
+   "bbox": [
+    32,
+    44,
+    231,
+    242
+   ],
+   "transparent_fraction": 0.638,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "e58e1eb31f2624cbc163184e69e8498231010d59cb1321dd73717d65a064131f",
+   "sha256_png": "a715d983357675dec3a29ce46378793c5cc824b6c9cd6baf7d26d6a58c0c3a58"
+  },
+  {
+   "name": "tile-jungle-log-bridge",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "bbox": [
+    0,
+    38,
+    255,
+    223
+   ],
+   "transparent_fraction": 0.373,
+   "seam": {
+    "x": {
+     "joint": 1.61,
+     "interior_median": 5.26,
+     "interior_p90": 8.17,
+     "ratio_to_p90": 0.2
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "aeabc541b15fea9c595c2e03e0849d56c556ec31e0490102cb3e7d3c39324a86",
+   "sha256_png": "200a43929c2d82d9ce20b67b4e6858b128db12ccb8c225e7da46c90cc0158134"
+  }
+ ],
+ "manifest_sha256": "9cf7ff3e7a1dc1f9f07a6509ecd855b26216318347897ee17a8fda4b57aa6c65"
+}

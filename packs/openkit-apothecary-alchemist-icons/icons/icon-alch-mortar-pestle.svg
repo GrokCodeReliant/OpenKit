@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-alch-mortar-pestle">
+  <!-- Open Kit CC0 original geometry: heavy carved grey stone mortar bowl with an angled wooden pestle and crushed green herb leaves. Inventory icon; visual center alignment on 256 canvas (not an engine ground pivot). No fonts/scripts/external refs. -->
+  <title>icon-alch-mortar-pestle</title>
+  <g transform="translate(-14 10) translate(128 128) scale(0.8) translate(-128 -128)">
+  <path d="M44 120 Q44 214 128 216 Q212 214 212 120 Z" fill="#8a8480" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <path d="M52 132 Q56 196 100 208 Q70 190 66 132 Z" fill="#b8b2a8" />
+  <path d="M170 140 Q210 160 190 196 Q206 178 206 140 Z" fill="#6a6560" />
+  <path d="M48 160 Q128 190 208 160" fill="none" stroke="#6a6560" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M52 172 Q128 202 204 172" fill="none" stroke="#b8b2a8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M84 212 Q128 232 172 212 L168 228 Q128 244 88 228 Z" fill="#6a6560" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <ellipse cx="128" cy="120" rx="86" ry="28" fill="#b8b2a8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <ellipse cx="128" cy="124" rx="70" ry="20" fill="#6a6560" />
+  <path d="M52 110 Q128 90 204 110" fill="none" stroke="#e8e2d8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M126.3 135.6 Q104.8 112.8 73.7 116.4 Q95.2 139.2 126.3 135.6 Z" fill="#86a888" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <path d="M126.3 135.6 L73.7 116.4" fill="none" stroke="#5a7660" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128.6 137.2 Q158.4 140.2 179.4 118.8 Q149.6 115.8 128.6 137.2 Z" fill="#b4cdb0" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <path d="M128.6 137.2 L179.4 118.8" fill="none" stroke="#5a7660" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M133.9 135.6 Q138.2 109.6 118.1 92.4 Q113.8 118.4 133.9 135.6 Z" fill="#5ea05a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <path d="M133.9 135.6 L118.1 92.4" fill="none" stroke="#5a7660" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M105.9 111.5 Q84.6 108.6 70.1 124.5 Q91.4 127.4 105.9 111.5 Z" fill="#b4cdb0" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <path d="M105.9 111.5 L70.1 124.5" fill="none" stroke="#5a7660" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M155.8 130.6 Q175.7 122.4 180.2 101.4 Q160.3 109.6 155.8 130.6 Z" fill="#86a888" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <path d="M155.8 130.6 L180.2 101.4" fill="none" stroke="#5a7660" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M111.3 127 Q126.4 138.9 144.7 133 Q129.6 121.1 111.3 127 Z" fill="#4a8a50" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <path d="M111.3 127 L144.7 133" fill="none" stroke="#5a7660" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <circle cx="116" cy="134" r="4" fill="#5a7660" />
+  <circle cx="142" cy="138" r="3" fill="#5a7660" />
+  <g transform="rotate(38 140 120)">
+  <path d="M118 -20 H162 Q166 -20 166 -14 V86 Q166 104 140 108 Q114 104 114 86 V-14 Q114 -20 118 -20 Z" fill="#8a5a38" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <path d="M122 -10 H132 V92 Q122 88 122 84 Z" fill="#c48a58" />
+  <path d="M150 -10 H160 V84 Q158 94 150 98 Z" fill="#5e3a24" />
+  <path d="M112 -4 H168 V10 H112 Z" fill="#8a5a38" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  </g>
+  </g>
+</svg>

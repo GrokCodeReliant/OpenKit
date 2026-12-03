@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-scribe-rolled-map">
+  <!-- Open Kit CC0 original geometry: partially unrolled warm cream parchment chart tied with a single crimson ribbon band, showing a tiny curved coastline line and three mountain peaks. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-scribe-rolled-map</title>
+  <g transform="translate(128 128) scale(0.96) translate(-128 -128)">
+  <path d="M80 62 Q150 48 224 64 L226 196 Q150 212 82 196 Z" fill="#f0e0b4" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M214 204 L226 196 L224 150 Q214 170 198 176 Q206 192 214 204 Z" fill="#c8b080" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M88 70 Q150 58 216 72 V80 Q150 68 88 78 Z" fill="#faf2d4" opacity="0.9"/>
+  <path d="M96 150 C116 136 120 112 146 112 C168 112 166 90 192 86 C206 84 214 92 216 102" fill="none" stroke="#0c1230" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M96 150 C116 136 120 112 146 112 C168 112 166 90 192 86 C206 84 214 92 216 102" fill="none" stroke="#1c2a66" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M96 164 C118 152 128 128 150 126 C176 124 176 104 204 100" fill="none" stroke="#4a66b8" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5" opacity="0.9"/>
+  <path d="M108 190 L134 146 L160 190 Z" fill="#8a6a44" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M134 146 L160 190 L136 190 Z" fill="#5e4428" opacity="0.7"/>
+  <path d="M125.2 161 L134 146 L142.8 161 L138 157.4 L131 162.7 Z" fill="#fffaf0" />
+  <path d="M134 190 L164 134 L194 190 Z" fill="#8a6a44" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M164 134 L194 190 L166 190 Z" fill="#5e4428" opacity="0.7"/>
+  <path d="M153.8 153 L164 134 L174.2 153 L168 148.6 L161 155.3 Z" fill="#fffaf0" />
+  <path d="M172 190 L196 152 L220 190 Z" fill="#8a6a44" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M196 152 L220 190 L198 190 Z" fill="#5e4428" opacity="0.7"/>
+  <path d="M187.8 164.9 L196 152 L204.2 164.9 L200 161.9 L193 166.4 Z" fill="#fffaf0" />
+  <path d="M38 58 H96 V204 H38 Z" fill="#f0e0b4" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M46 60 H62 V202 H46 Z" fill="#faf2d4" opacity="0.95"/>
+  <path d="M84 60 H94 V202 H84 Z" fill="#c8b080" opacity="0.75"/>
+  <ellipse cx="67" cy="58" rx="29" ry="11" fill="#faf2d4" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <ellipse cx="67" cy="58" rx="18" ry="6" fill="#c8b080" />
+  <ellipse cx="67" cy="58" rx="8" ry="2.6" fill="#f0e0b4" />
+  <ellipse cx="67" cy="204" rx="29" ry="11" fill="#f0e0b4" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M34 118 Q67 132 100 118 V142 Q67 156 34 142 Z" fill="#c42438" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M40 122 Q67 134 94 122 V128 Q67 140 40 128 Z" fill="#ee5a6a" opacity="0.9"/>
+  <path d="M84 140 Q92 164 80 190 L92 188 Q108 160 100 138 Z" fill="#c42438" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  </g>
+</svg>

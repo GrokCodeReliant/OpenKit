@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-light-fog-vent-chimney">
+  <!-- Open Kit CC0 original geometry: squat tapering stone fog house chimney vent in courses of grey slate with an arched barred vent opening and a verdigris copper cap hood. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-light-fog-vent-chimney</title>
+  <defs><clipPath id="fc"><path d="M72 206 L88 70 L168 70 L184 206 Z"/></clipPath><clipPath id="vo"><path d="M108 196 L108 160 Q108 138 128 138 Q148 138 148 160 L148 196 Z"/></clipPath></defs>
+  <ellipse cx="126" cy="222" rx="98" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(128 206) scale(0.95) translate(-128 -206)">
+  <path d="M72 206 L88 70 L168 70 L184 206 Z" fill="#5a6478" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="60" y="84" width="140" height="2.6" fill="#363e50" clip-path="url(#fc)"/>
+  <rect x="76" y="86.6" width="2.6" height="13.4" fill="#363e50" clip-path="url(#fc)"/>
+  <rect x="104" y="86.6" width="2.6" height="13.4" fill="#363e50" clip-path="url(#fc)"/>
+  <rect x="132" y="86.6" width="2.6" height="13.4" fill="#363e50" clip-path="url(#fc)"/>
+  <rect x="160" y="86.6" width="2.6" height="13.4" fill="#363e50" clip-path="url(#fc)"/>
+  <rect x="188" y="86.6" width="2.6" height="13.4" fill="#363e50" clip-path="url(#fc)"/>
+  <rect x="60" y="100" width="140" height="2.6" fill="#363e50" clip-path="url(#fc)"/>
+  <rect x="90" y="102.6" width="2.6" height="13.4" fill="#363e50" clip-path="url(#fc)"/>
+  <rect x="118" y="102.6" width="2.6" height="13.4" fill="#363e50" clip-path="url(#fc)"/>
+  <rect x="146" y="102.6" width="2.6" height="13.4" fill="#363e50" clip-path="url(#fc)"/>
+  <rect x="174" y="102.6" width="2.6" height="13.4" fill="#363e50" clip-path="url(#fc)"/>
+  <rect x="60" y="116" width="140" height="2.6" fill="#363e50" clip-path="url(#fc)"/>
+  <rect x="76" y="118.6" width="2.6" height="13.4" fill="#363e50" clip-path="url(#fc)"/>
+  <rect x="104" y="118.6" width="2.6" height="13.4" fill="#363e50" clip-path="url(#fc)"/>
+  <rect x="132" y="118.6" width="2.6" height="13.4" fill="#363e50" clip-path="url(#fc)"/>
+  <rect x="160" y="118.6" width="2.6" height="13.4" fill="#363e50" clip-path="url(#fc)"/>
+  <rect x="188" y="118.6" width="2.6" height="13.4" fill="#363e50" clip-path="url(#fc)"/>
+  <rect x="60" y="132" width="140" height="2.6" fill="#363e50" clip-path="url(#fc)"/>
+  <rect x="90" y="134.6" width="2.6" height="13.4" fill="#363e50" clip-path="url(#fc)"/>
+  <rect x="118" y="134.6" width="2.6" height="13.4" fill="#363e50" clip-path="url(#fc)"/>
+  <rect x="146" y="134.6" width="2.6" height="13.4" fill="#363e50" clip-path="url(#fc)"/>
+  <rect x="174" y="134.6" width="2.6" height="13.4" fill="#363e50" clip-path="url(#fc)"/>
+  <rect x="60" y="148" width="140" height="2.6" fill="#363e50" clip-path="url(#fc)"/>
+  <rect x="76" y="150.6" width="2.6" height="13.4" fill="#363e50" clip-path="url(#fc)"/>
+  <rect x="104" y="150.6" width="2.6" height="13.4" fill="#363e50" clip-path="url(#fc)"/>
+  <rect x="132" y="150.6" width="2.6" height="13.4" fill="#363e50" clip-path="url(#fc)"/>
+  <rect x="160" y="150.6" width="2.6" height="13.4" fill="#363e50" clip-path="url(#fc)"/>
+  <rect x="188" y="150.6" width="2.6" height="13.4" fill="#363e50" clip-path="url(#fc)"/>
+  <rect x="60" y="164" width="140" height="2.6" fill="#363e50" clip-path="url(#fc)"/>
+  <rect x="90" y="166.6" width="2.6" height="13.4" fill="#363e50" clip-path="url(#fc)"/>
+  <rect x="118" y="166.6" width="2.6" height="13.4" fill="#363e50" clip-path="url(#fc)"/>
+  <rect x="146" y="166.6" width="2.6" height="13.4" fill="#363e50" clip-path="url(#fc)"/>
+  <rect x="174" y="166.6" width="2.6" height="13.4" fill="#363e50" clip-path="url(#fc)"/>
+  <rect x="60" y="180" width="140" height="2.6" fill="#363e50" clip-path="url(#fc)"/>
+  <rect x="76" y="182.6" width="2.6" height="13.4" fill="#363e50" clip-path="url(#fc)"/>
+  <rect x="104" y="182.6" width="2.6" height="13.4" fill="#363e50" clip-path="url(#fc)"/>
+  <rect x="132" y="182.6" width="2.6" height="13.4" fill="#363e50" clip-path="url(#fc)"/>
+  <rect x="160" y="182.6" width="2.6" height="13.4" fill="#363e50" clip-path="url(#fc)"/>
+  <rect x="188" y="182.6" width="2.6" height="13.4" fill="#363e50" clip-path="url(#fc)"/>
+  <rect x="60" y="196" width="140" height="2.6" fill="#363e50" clip-path="url(#fc)"/>
+  <rect x="90" y="198.6" width="2.6" height="13.4" fill="#363e50" clip-path="url(#fc)"/>
+  <rect x="118" y="198.6" width="2.6" height="13.4" fill="#363e50" clip-path="url(#fc)"/>
+  <rect x="146" y="198.6" width="2.6" height="13.4" fill="#363e50" clip-path="url(#fc)"/>
+  <rect x="174" y="198.6" width="2.6" height="13.4" fill="#363e50" clip-path="url(#fc)"/>
+  <path d="M92 80 L80 200" stroke="#ffffff" stroke-opacity="0.2" stroke-width="5" clip-path="url(#fc)"/>
+  <path d="M72 206 L88 70 L168 70 L184 206 Z" fill="none" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="64" y="196" width="128" height="12" rx="2" fill="#363e50" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round"/>
+  <path d="M108 196 L108 160 Q108 138 128 138 Q148 138 148 160 L148 196 Z" fill="#14100f" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="112.0" y="136" width="4" height="62" fill="#6a6a7a" clip-path="url(#vo)"/>
+  <rect x="121.4" y="136" width="4" height="62" fill="#6a6a7a" clip-path="url(#vo)"/>
+  <rect x="130.8" y="136" width="4" height="62" fill="#6a6a7a" clip-path="url(#vo)"/>
+  <rect x="140.2" y="136" width="4" height="62" fill="#6a6a7a" clip-path="url(#vo)"/>
+  <rect x="80" y="60" width="96" height="14" rx="3" fill="#3a3a46" stroke="#1c161e" stroke-width="4.8" stroke-linejoin="round"/>
+  <path d="M70 62 L128 18 L186 62 Z" fill="#4aa898" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M88 56 L122 28" stroke="#8ad8c8" stroke-width="4" stroke-linecap="round" stroke-opacity="0.8"/>
+  <path d="M168 44 C178 36 164 28 174 18" fill="none" stroke="#ffffff" stroke-opacity="0.7" stroke-width="4.2" stroke-linecap="round"/>
+  </g>
+</svg>

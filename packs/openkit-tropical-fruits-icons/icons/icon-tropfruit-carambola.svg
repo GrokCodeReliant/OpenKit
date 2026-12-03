@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-tropfruit-carambola">
+  <!-- Open Kit CC0 original geometry: crisp five-point golden carambola slice with a glossy amber rim, a pale gold core and five seeds around the center. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-tropfruit-carambola</title>
+  <g transform="translate(0 4) translate(128 128) scale(1.1) translate(-128 -128)">
+  <path d="M111 53.5 Q128 22 145 53.5 Q162.1 85.1 197.4 91.5 Q232.6 98 207.9 124 Q183.2 149.9 187.9 185.5 Q192.7 221 160.3 205.5 Q128 190 95.7 205.5 Q63.3 221 68.1 185.5 Q72.8 149.9 48.1 124 Q23.4 98 58.6 91.5 Q93.9 85.1 111 53.5 Z" fill="#e89a1e" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M113.3 63.8 Q128 36 142.7 63.8 Q157.4 91.5 188.3 96.9 Q219.3 102.3 197.4 124.9 Q175.6 147.5 180 178.6 Q184.4 209.7 156.2 195.8 Q128 182 99.8 195.8 Q71.6 209.7 76 178.6 Q80.4 147.5 58.6 124.9 Q36.7 102.3 67.7 96.9 Q98.6 91.5 113.3 63.8 Z" fill="#ffbe2a" />
+  <path d="M117.4 82.4 Q128 62 138.6 82.4 Q149.2 102.9 171.9 106.6 Q194.6 110.4 178.4 126.7 Q162.2 143.1 165.7 165.9 Q169.1 188.6 148.6 178.3 Q128 168 107.4 178.3 Q86.9 188.6 90.3 165.9 Q93.8 143.1 77.6 126.7 Q61.4 110.4 84.1 106.6 Q106.8 102.9 117.4 82.4 Z" fill="#ffe27a" />
+  <g transform="translate(128 132) rotate(0)">
+  <ellipse cx="0" cy="-20" rx="4.6" ry="9" fill="#6a4426" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5" />
+  <ellipse cx="-1.2" cy="-23" rx="1.4" ry="3" fill="#c89a6a" />
+  </g>
+  <g transform="translate(128 132) rotate(72)">
+  <ellipse cx="0" cy="-20" rx="4.6" ry="9" fill="#6a4426" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5" />
+  <ellipse cx="-1.2" cy="-23" rx="1.4" ry="3" fill="#c89a6a" />
+  </g>
+  <g transform="translate(128 132) rotate(144)">
+  <ellipse cx="0" cy="-20" rx="4.6" ry="9" fill="#6a4426" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5" />
+  <ellipse cx="-1.2" cy="-23" rx="1.4" ry="3" fill="#c89a6a" />
+  </g>
+  <g transform="translate(128 132) rotate(216)">
+  <ellipse cx="0" cy="-20" rx="4.6" ry="9" fill="#6a4426" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5" />
+  <ellipse cx="-1.2" cy="-23" rx="1.4" ry="3" fill="#c89a6a" />
+  </g>
+  <g transform="translate(128 132) rotate(288)">
+  <ellipse cx="0" cy="-20" rx="4.6" ry="9" fill="#6a4426" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5" />
+  <ellipse cx="-1.2" cy="-23" rx="1.4" ry="3" fill="#c89a6a" />
+  </g>
+  <ellipse cx="104" cy="104" rx="12" ry="6" fill="#ffffff" transform="rotate(-30 104 104)" opacity="0.6"/>
+  </g>
+</svg>

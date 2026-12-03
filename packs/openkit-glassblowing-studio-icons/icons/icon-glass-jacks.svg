@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-glass-jacks">
+  <!-- Open Kit CC0 original geometry: classic U-shaped spring-steel glassblowing jacks with two parallel curved steel blades joined by a springy U-bend strap at one end. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-glass-jacks</title>
+  <g transform="translate(-2 2) rotate(-14 128 128) translate(128 128) scale(0.84) translate(-128 -128)">
+  <path d="M232 100 C190 86 140 84 98 86 H76 C24 86 24 170 76 170 H98 C140 172 190 170 232 156" fill="none" stroke="#1c161e" stroke-width="28" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M232 100 C190 86 140 84 98 86 H76 C24 86 24 170 76 170 H98 C140 172 190 170 232 156" fill="none" stroke="#98a2ac" stroke-width="17" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M228 96 C190 82 140 80 98 82 H76 C32 82 30 100 34 112" fill="none" stroke="#f2f6fa" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.9"/>
+  <path d="M228 160 C190 174 140 176 98 174 H76" fill="none" stroke="#5a636c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity="0.5"/>
+  <path d="M112 70 L180 74 V100 L112 98 Z" fill="#a04a28" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M118 76 L176 80 V86 L118 83 Z" fill="#d07848" opacity="0.85"/>
+  <path d="M112 158 L180 162 V188 L112 188 Z" fill="#a04a28" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M118 164 L176 167 V173 L118 171 Z" fill="#d07848" opacity="0.85"/>
+  <circle cx="52" cy="128" r="9" fill="#c8963a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <circle cx="50" cy="126" r="2.8" fill="#fff0b0" />
+  <path d="M214 96 L240 102 V114 L214 108 Z" fill="#c8d0d8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M214 148 L240 154 V166 L214 160 Z" fill="#c8d0d8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  </g>
+</svg>

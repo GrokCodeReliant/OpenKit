@@ -1,0 +1,311 @@
+{
+  "pack": "openkit-tiles-amber-mine",
+  "family": "tiles-amber-mine",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "tiling_convention": "world-grid tiles on an untrimmed 256x256 canvas; seamless-xy tiles wrap on both axes, seamless-x tiles wrap on the horizontal axis, overlay tiles keep alpha for placement on any floor",
+  "layout": "tiles/<name>.svg + tiles/<name>.png; sheet/CONTACT_SHEET.png; sheet/SEAM_PREVIEW.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and sit outside in files[]",
+  "items": [
+    {
+      "id": "tile-amber-shale-courses",
+      "kind": "tile",
+      "function": "seamless dark charcoal-brown lignite shale courses in strict staggered running bond with thin radiant honey-resin joints and fine laminations",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-amber-shale-courses.svg",
+      "png": "tiles/tile-amber-shale-courses.png",
+      "sha256_svg": "55e0ffcd37271d492247abc9e4f0029d173d670c91730fe1c30542f7f212d62a",
+      "bytes_svg": 58354,
+      "sha256_png": "5774978e2b7ee1777df041fdf859d7d5a3ea86b2e6e17252e417ca1dab9df173",
+      "bytes_png": 16182
+    },
+    {
+      "id": "tile-amber-resin-vein",
+      "kind": "tile",
+      "function": "seamless raw dark shale floor traversed by meandering translucent gold-honey resin veins that branch only in three-way junctions",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-amber-resin-vein.svg",
+      "png": "tiles/tile-amber-resin-vein.png",
+      "sha256_svg": "394eba3bb59d3df4d00d05cd023f52a88d7ab24a388963ca604952b810dc9bfc",
+      "bytes_svg": 95825,
+      "sha256_png": "97f6b84e9f932082b15b817c1b875b0267b40ed54fb132d3487b89bfe13e5f8c",
+      "bytes_png": 53259
+    },
+    {
+      "id": "tile-amber-lignite-chippings",
+      "kind": "tile",
+      "function": "seamless compacted dark-brown gallery floor of angular lignite chippings flecked with bright gold resin chips and ochre fines",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-amber-lignite-chippings.svg",
+      "png": "tiles/tile-amber-lignite-chippings.png",
+      "sha256_svg": "5d53b3d03140deec81dcd76f5c344204ada803e3961757d284bcf884d28af8fc",
+      "bytes_svg": 246303,
+      "sha256_png": "18751d2c452e27754277999cc4fddf1801fc88e94144174a3901470ee55b33c3",
+      "bytes_png": 51301
+    },
+    {
+      "id": "tile-amber-honey-banding",
+      "kind": "tile",
+      "function": "seamless banded sedimentary floor of warm ochre marl layers and fossilised honey-resin ripples",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-amber-honey-banding.svg",
+      "png": "tiles/tile-amber-honey-banding.png",
+      "sha256_svg": "5decb9a3733f918f51b7191646d8c4a5991d86d8a5ed0b7b0511d041b1409f08",
+      "bytes_svg": 199847,
+      "sha256_png": "ba380b3fa10f295660b124c023faf903504312fdb7e180717847a43f63ea3961",
+      "bytes_png": 30094
+    },
+    {
+      "id": "tile-amber-gallery-shoring",
+      "kind": "tile",
+      "function": "seamless staggered dark-shale gallery coursework with warm resin pockets under a bold bolted lumber crown beam on each level",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-amber-gallery-shoring.svg",
+      "png": "tiles/tile-amber-gallery-shoring.png",
+      "sha256_svg": "b1287db07936186bb516e9f65c6d7e7d3d608d0cd21d5201da7749a3cab44621",
+      "bytes_svg": 93062,
+      "sha256_png": "90a7e9fad3d8eac0d7c050956502bad315c5d5527da78042c5b6b93596aa201d",
+      "bytes_png": 21551
+    },
+    {
+      "id": "tile-amber-seep-overhang",
+      "kind": "tile",
+      "function": "dark lignite gallery ledge with an overhang front and hanging resin beads that meets the sap-mere colour cleanly at the bottom edge; transparent top edge; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-amber-seep-overhang.svg",
+      "png": "tiles/tile-amber-seep-overhang.png",
+      "sha256_svg": "df8874ad7c71b2de819f40f1674ed42846f75f3e1752de2f88e55a1a05832be6",
+      "bytes_svg": 37380,
+      "sha256_png": "57f545676b9f6f85099bd2765a3e4b53befa0315e5c5a3a1622ded7cc7c8e7ba",
+      "bytes_png": 11664
+    },
+    {
+      "id": "tile-amber-excavation-benches",
+      "kind": "tile",
+      "function": "seamless two-level stepped benching with ochre treads over staggered dark-shale courses and oozing gold resin runs",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-amber-excavation-benches.svg",
+      "png": "tiles/tile-amber-excavation-benches.png",
+      "sha256_svg": "a96866a1e20b2c3832e45bf72f75fe7d11af62baf344bbce92ebbfcc05a6ed71",
+      "bytes_svg": 84698,
+      "sha256_png": "5ed9455b049fb601b3f5d74d6adacfad4f89b7776f764ad600c60c83ccb5d4d5",
+      "bytes_png": 16596
+    },
+    {
+      "id": "tile-amber-sap-mere",
+      "kind": "tile",
+      "function": "seamless translucent honey-gold liquid resin with swirling gold currents and trapped air bubbles",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-amber-sap-mere.svg",
+      "png": "tiles/tile-amber-sap-mere.png",
+      "sha256_svg": "0bab3831c24d35970b4a0348dfa045cf81526b820da9870adfdd9dc5e804c217",
+      "bytes_svg": 55652,
+      "sha256_png": "3da1addbc55d8b51dd9113bbca7c1d56b65e670e9e351e2a85493b587714fa0d",
+      "bytes_png": 33073
+    },
+    {
+      "id": "tile-amber-shale-corner",
+      "kind": "tile",
+      "function": "rounded transparent top-left outer shale corner with a honey-resin trim; the right and bottom edges carry the shale-courses pattern",
+      "tiling": "edge-piece",
+      "svg": "tiles/tile-amber-shale-corner.svg",
+      "png": "tiles/tile-amber-shale-corner.png",
+      "sha256_svg": "c1130b82956901b44d14d0f5d9ede127d79b598405812cecb57e363c3b15cb35",
+      "bytes_svg": 68550,
+      "sha256_png": "2b62b19a1550e039ad0c831a65fe678bdb08d23cf8871f4c0118cdbd366b5d71",
+      "bytes_png": 20208
+    },
+    {
+      "id": "tile-amber-fossil-nodule",
+      "kind": "tile",
+      "function": "top-down gold resin nodule set in a dark shale matrix with a delicate trapped prehistoric frond frond inside on a transparent ground; a floor overlay",
+      "tiling": "overlay",
+      "svg": "tiles/tile-amber-fossil-nodule.svg",
+      "png": "tiles/tile-amber-fossil-nodule.png",
+      "sha256_svg": "64b7a14c1d3ce545dc71faa5d8b4bbe1f623260119d040b8b7d56112235a01d9",
+      "bytes_svg": 23880,
+      "sha256_png": "0f9fd30ce1662c3735225928dfc7d41d8098a59a83e7eb0f0f83f4b09161fbeb",
+      "bytes_png": 25258
+    },
+    {
+      "id": "tile-amber-geode-collar",
+      "kind": "tile",
+      "function": "top-down octagonal dark-shale collar with bolts framing a radiant gold prism of five radial facets on a transparent ground; a floor overlay",
+      "tiling": "overlay",
+      "svg": "tiles/tile-amber-geode-collar.svg",
+      "png": "tiles/tile-amber-geode-collar.png",
+      "sha256_svg": "ae7760ee1ab7770d6e4ee3c7101fea5f2634adb55d6dc32b7498e41b18d34c9b",
+      "bytes_svg": 11293,
+      "sha256_png": "12b2c0c8fd0e6de4992139f680d3f3979fb4fad136894d049efbd5cc4aaf75fa",
+      "bytes_png": 17239
+    },
+    {
+      "id": "tile-amber-sap-trestle",
+      "kind": "tile",
+      "function": "seasoned lumber trestle with parallel vertical boards between twin bolted side beams over a transparent gap; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-amber-sap-trestle.svg",
+      "png": "tiles/tile-amber-sap-trestle.png",
+      "sha256_svg": "ddacc6d674acb4fcca1c215a6c94fe7880af8ec03fe092c04050fc956dc1c46f",
+      "bytes_svg": 48151,
+      "sha256_png": "8031b98058ea86c1716144bff38617f018e891eb8e4e36b9fc3cb440099049a5",
+      "bytes_png": 14579
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "2c76c62a254fef29d1bb51cfca8a0b3b5c4d6989025f4cab19ace27229511d82",
+      "bytes": 77
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "d120d017d055770e1e2c7dc06c8ccb927f25a4a438f429437619ff7e817b81c7",
+      "bytes": 2867
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "51da8b7316ac7199b2df5c005f2672b746654a8323b0c39ccc39c675e9d7081b",
+      "bytes": 1203
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "cfe93ef7f5012ec5ef4851818440763f08963e6ace713fdf38c294c826499a0b",
+      "bytes": 5065
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "8bba193b56eff2c499730e1ecae9e0b1e8b3709ac918ac35c7822a34fb075e42",
+      "bytes": 314988
+    },
+    {
+      "path": "sheet/SEAM_PREVIEW.png",
+      "sha256": "4bba3b0d7911729aa16ce85bb89fe1268fa71ec783a69798b5ef6572f44d2712",
+      "bytes": 440473
+    },
+    {
+      "path": "tiles/tile-amber-excavation-benches.png",
+      "sha256": "5ed9455b049fb601b3f5d74d6adacfad4f89b7776f764ad600c60c83ccb5d4d5",
+      "bytes": 16596
+    },
+    {
+      "path": "tiles/tile-amber-excavation-benches.svg",
+      "sha256": "a96866a1e20b2c3832e45bf72f75fe7d11af62baf344bbce92ebbfcc05a6ed71",
+      "bytes": 84698
+    },
+    {
+      "path": "tiles/tile-amber-fossil-nodule.png",
+      "sha256": "0f9fd30ce1662c3735225928dfc7d41d8098a59a83e7eb0f0f83f4b09161fbeb",
+      "bytes": 25258
+    },
+    {
+      "path": "tiles/tile-amber-fossil-nodule.svg",
+      "sha256": "64b7a14c1d3ce545dc71faa5d8b4bbe1f623260119d040b8b7d56112235a01d9",
+      "bytes": 23880
+    },
+    {
+      "path": "tiles/tile-amber-gallery-shoring.png",
+      "sha256": "90a7e9fad3d8eac0d7c050956502bad315c5d5527da78042c5b6b93596aa201d",
+      "bytes": 21551
+    },
+    {
+      "path": "tiles/tile-amber-gallery-shoring.svg",
+      "sha256": "b1287db07936186bb516e9f65c6d7e7d3d608d0cd21d5201da7749a3cab44621",
+      "bytes": 93062
+    },
+    {
+      "path": "tiles/tile-amber-geode-collar.png",
+      "sha256": "12b2c0c8fd0e6de4992139f680d3f3979fb4fad136894d049efbd5cc4aaf75fa",
+      "bytes": 17239
+    },
+    {
+      "path": "tiles/tile-amber-geode-collar.svg",
+      "sha256": "ae7760ee1ab7770d6e4ee3c7101fea5f2634adb55d6dc32b7498e41b18d34c9b",
+      "bytes": 11293
+    },
+    {
+      "path": "tiles/tile-amber-honey-banding.png",
+      "sha256": "ba380b3fa10f295660b124c023faf903504312fdb7e180717847a43f63ea3961",
+      "bytes": 30094
+    },
+    {
+      "path": "tiles/tile-amber-honey-banding.svg",
+      "sha256": "5decb9a3733f918f51b7191646d8c4a5991d86d8a5ed0b7b0511d041b1409f08",
+      "bytes": 199847
+    },
+    {
+      "path": "tiles/tile-amber-lignite-chippings.png",
+      "sha256": "18751d2c452e27754277999cc4fddf1801fc88e94144174a3901470ee55b33c3",
+      "bytes": 51301
+    },
+    {
+      "path": "tiles/tile-amber-lignite-chippings.svg",
+      "sha256": "5d53b3d03140deec81dcd76f5c344204ada803e3961757d284bcf884d28af8fc",
+      "bytes": 246303
+    },
+    {
+      "path": "tiles/tile-amber-resin-vein.png",
+      "sha256": "97f6b84e9f932082b15b817c1b875b0267b40ed54fb132d3487b89bfe13e5f8c",
+      "bytes": 53259
+    },
+    {
+      "path": "tiles/tile-amber-resin-vein.svg",
+      "sha256": "394eba3bb59d3df4d00d05cd023f52a88d7ab24a388963ca604952b810dc9bfc",
+      "bytes": 95825
+    },
+    {
+      "path": "tiles/tile-amber-sap-mere.png",
+      "sha256": "3da1addbc55d8b51dd9113bbca7c1d56b65e670e9e351e2a85493b587714fa0d",
+      "bytes": 33073
+    },
+    {
+      "path": "tiles/tile-amber-sap-mere.svg",
+      "sha256": "0bab3831c24d35970b4a0348dfa045cf81526b820da9870adfdd9dc5e804c217",
+      "bytes": 55652
+    },
+    {
+      "path": "tiles/tile-amber-sap-trestle.png",
+      "sha256": "8031b98058ea86c1716144bff38617f018e891eb8e4e36b9fc3cb440099049a5",
+      "bytes": 14579
+    },
+    {
+      "path": "tiles/tile-amber-sap-trestle.svg",
+      "sha256": "ddacc6d674acb4fcca1c215a6c94fe7880af8ec03fe092c04050fc956dc1c46f",
+      "bytes": 48151
+    },
+    {
+      "path": "tiles/tile-amber-seep-overhang.png",
+      "sha256": "57f545676b9f6f85099bd2765a3e4b53befa0315e5c5a3a1622ded7cc7c8e7ba",
+      "bytes": 11664
+    },
+    {
+      "path": "tiles/tile-amber-seep-overhang.svg",
+      "sha256": "df8874ad7c71b2de819f40f1674ed42846f75f3e1752de2f88e55a1a05832be6",
+      "bytes": 37380
+    },
+    {
+      "path": "tiles/tile-amber-shale-corner.png",
+      "sha256": "2b62b19a1550e039ad0c831a65fe678bdb08d23cf8871f4c0118cdbd366b5d71",
+      "bytes": 20208
+    },
+    {
+      "path": "tiles/tile-amber-shale-corner.svg",
+      "sha256": "c1130b82956901b44d14d0f5d9ede127d79b598405812cecb57e363c3b15cb35",
+      "bytes": 68550
+    },
+    {
+      "path": "tiles/tile-amber-shale-courses.png",
+      "sha256": "5774978e2b7ee1777df041fdf859d7d5a3ea86b2e6e17252e417ca1dab9df173",
+      "bytes": 16182
+    },
+    {
+      "path": "tiles/tile-amber-shale-courses.svg",
+      "sha256": "55e0ffcd37271d492247abc9e4f0029d173d670c91730fe1c30542f7f212d62a",
+      "bytes": 58354
+    }
+  ]
+}

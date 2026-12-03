@@ -1,0 +1,398 @@
+{
+ "item_counts": {
+  "PASS": 8,
+  "FAIL": 0,
+  "denominator_items": 8
+ },
+ "atomic_checks": {
+  "per_item": 13,
+  "total": 104,
+  "global": {
+   "unique_png_hashes": true,
+   "unique_svg_hashes": true,
+   "item_count_8": true,
+   "credits_exact_line": true,
+   "readme_line1_exact": true,
+   "negation_words_zero": true,
+   "no_batch_ids_or_internal_names": true,
+   "manifest_lists_every_asset_and_doc_file": true,
+   "manifest_hashes_and_sizes_match": true
+  }
+ },
+ "results": [
+  {
+   "name": "icon-cactus-agave",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    26,
+    43,
+    229,
+    206
+   ],
+   "margin_min": 26,
+   "bbox_centre": [
+    127.5,
+    124.5
+   ],
+   "coverage": {
+    "32": 0.314,
+    "48": 0.307,
+    "64": 0.299
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "978041a1097c5a279605051125426e5f30ecad81e202010e89bd0273c8f51589",
+   "sha256_png": "dcf816f439962dc73fc2ead286b3f907916f3b7e807dcf382f525865dbe474cc"
+  },
+  {
+   "name": "icon-cactus-aloe",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    55,
+    41,
+    203,
+    228
+   ],
+   "margin_min": 27,
+   "bbox_centre": [
+    129.0,
+    134.5
+   ],
+   "coverage": {
+    "32": 0.302,
+    "48": 0.29,
+    "64": 0.288
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "5b1a9bd126ec3739a08a9a119e083ce32275918f520039cd2d3f6947aca6d8a7",
+   "sha256_png": "4e61f51322e77590676e9c065c30cdc002616d0729088e01cb465e2b82d2c527"
+  },
+  {
+   "name": "icon-cactus-crassula",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    50,
+    39,
+    205,
+    228
+   ],
+   "margin_min": 27,
+   "bbox_centre": [
+    127.5,
+    133.5
+   ],
+   "coverage": {
+    "32": 0.29,
+    "48": 0.284,
+    "64": 0.272
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "eb7ab6a48882eddd2e10d0ba271724844957d3999fad1c8c901d44dc3aa3d93e",
+   "sha256_png": "16be0c6d2fba95761095a658065ef112d282d245da8ce87d68ea81a03dd58875"
+  },
+  {
+   "name": "icon-cactus-echeveria",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    24,
+    55,
+    231,
+    202
+   ],
+   "margin_min": 24,
+   "bbox_centre": [
+    127.5,
+    128.5
+   ],
+   "coverage": {
+    "32": 0.339,
+    "48": 0.324,
+    "64": 0.322
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "ca20033baa6109e60fd3708c1521982d4a22f9ebc97f7a2a62678c1582aa8e57",
+   "sha256_png": "2d18cdd83dd3ba474e3320f5514d6598fdcb9fe5329f2fe134dc555f06412c33"
+  },
+  {
+   "name": "icon-cactus-lithops",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    32,
+    49,
+    223,
+    208
+   ],
+   "margin_min": 32,
+   "bbox_centre": [
+    127.5,
+    128.5
+   ],
+   "coverage": {
+    "32": 0.324,
+    "48": 0.329,
+    "64": 0.326
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "a9cc61d689732b408af515b086c6c05007ef14b51900e7c839ff6473836b7c19",
+   "sha256_png": "ab24bd365079b13dd54f8cdad5e871ae4daf2a86cf16d3a6b3bd5ca4a8f77282"
+  },
+  {
+   "name": "icon-cactus-ocotillo",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    32,
+    44,
+    224,
+    216
+   ],
+   "margin_min": 31,
+   "bbox_centre": [
+    128.0,
+    130.0
+   ],
+   "coverage": {
+    "32": 0.221,
+    "48": 0.201,
+    "64": 0.191
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "e1df5ab9fd50261197b9fcadfbcc2455d34c363b7f522e755bc188259a04f350",
+   "sha256_png": "84d737271f5a1278c2c849398fb6e3182972244db6e39611eb7656fb4b249c7a"
+  },
+  {
+   "name": "icon-cactus-saguaro",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    59,
+    23,
+    196,
+    223
+   ],
+   "margin_min": 23,
+   "bbox_centre": [
+    127.5,
+    123.0
+   ],
+   "coverage": {
+    "32": 0.269,
+    "48": 0.264,
+    "64": 0.259
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "703506b7ce79a346b28e3b0775b68f8f44d65494f30cc7e2f7fd7ed64a51a902",
+   "sha256_png": "af7bbf0a222aa3c939ab1d929987a7b012a90f2da8b832f5e34b482821637aeb"
+  },
+  {
+   "name": "icon-cactus-senecio",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    25,
+    40,
+    230,
+    215
+   ],
+   "margin_min": 25,
+   "bbox_centre": [
+    127.5,
+    127.5
+   ],
+   "coverage": {
+    "32": 0.306,
+    "48": 0.287,
+    "64": 0.287
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "b128e842aab86d7f40461f0143b2cc717442365520b593406f9e8c739ce07bf9",
+   "sha256_png": "5f38687ec64a0b0939719474a7d0f0451e9c3674e41eee959623d53bcb976b05"
+  }
+ ],
+ "manifest_sha256": "9a4d8dc32605f9f033161b7aa58144eacbab74cf9a7d1d26abe4f4f6530f22e7"
+}

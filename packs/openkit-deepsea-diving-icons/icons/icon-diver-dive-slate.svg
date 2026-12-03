@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-diver-dive-slate">
+  <!-- Open Kit CC0 original geometry: grey underwater writing slate in a riveted brass frame with chalky notes and tally strokes and a brass pencil tied on a cord. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-diver-dive-slate</title>
+  <g transform="translate(4 -2) translate(128 128) scale(0.94) translate(-128 -128)">
+  <path d="M168 60 C196 52 212 70 206 92" fill="none" stroke="#1c161e" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M168 60 C196 52 212 70 206 92" fill="none" stroke="#f6ecd2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M198 94 H214 V200 H198 Z" fill="#f0c864" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M198 200 H214 L206 222 Z" fill="#e8c890" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M203 212 H209 L206 222 Z" fill="#202833" />
+  <path d="M198 94 H214 V106 H198 Z" fill="#c8963a" />
+  <path d="M201 108 H205 V198 H201 Z" fill="#fff0b0" opacity="0.8"/>
+  <path d="M44 40 H182 Q192 40 192 50 V214 Q192 224 182 224 H44 Q34 224 34 214 V50 Q34 40 44 40 Z" fill="#c8963a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M40 46 H120 V54 H40 Z" fill="#fff0b0" opacity="0.8"/>
+  <path d="M52 58 H174 V206 H52 Z" fill="#66707e" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M56 62 H96 V202 H56 Z" fill="#929cab" opacity="0.35"/>
+  <circle cx="42" cy="48" r="4" fill="#7a5218" />
+  <circle cx="184" cy="48" r="4" fill="#7a5218" />
+  <circle cx="42" cy="216" r="4" fill="#7a5218" />
+  <circle cx="184" cy="216" r="4" fill="#7a5218" />
+  <circle cx="113" cy="48" r="5" fill="#202833" />
+  <path d="M66 84 H150" fill="none" stroke="#e8eef4" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" opacity="0.9"/>
+  <path d="M66 106 H142" fill="none" stroke="#e8eef4" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" opacity="0.9"/>
+  <path d="M66 128 H134" fill="none" stroke="#e8eef4" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" opacity="0.9"/>
+  <path d="M70 152 L74 180" fill="none" stroke="#e8eef4" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" opacity="0.9"/>
+  <path d="M82 152 L86 180" fill="none" stroke="#e8eef4" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" opacity="0.9"/>
+  <path d="M94 152 L98 180" fill="none" stroke="#e8eef4" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" opacity="0.9"/>
+  <path d="M106 152 L110 180" fill="none" stroke="#e8eef4" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" opacity="0.9"/>
+  <circle cx="140" cy="168" r="13" fill="none" stroke="#e8eef4" stroke-width="4" opacity="0.9"/>
+  </g>
+</svg>

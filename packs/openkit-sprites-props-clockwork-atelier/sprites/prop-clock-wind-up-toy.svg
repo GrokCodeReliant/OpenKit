@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-clock-wind-up-toy">
+  <!-- Open Kit CC0 original geometry: tin wind up toy knight automaton with a ruby tunic a steel helmet plume a raised blade and a brass winding key standing on a wheeled brass base. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-clock-wind-up-toy</title>
+  <ellipse cx="126" cy="222" rx="92" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 -4)">
+  <rect x="70" y="190" width="116" height="12" rx="3" fill="#d8aa44" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round"/>
+  <ellipse cx="88" cy="204" rx="11" ry="11" fill="#223a5c" stroke="#1c161e" stroke-width="4.4" />
+  <ellipse cx="88" cy="204" rx="5" ry="5" fill="#d8aa44" stroke="#1c161e" stroke-width="2.6" />
+  <ellipse cx="168" cy="204" rx="11" ry="11" fill="#223a5c" stroke="#1c161e" stroke-width="4.4" />
+  <ellipse cx="168" cy="204" rx="5" ry="5" fill="#d8aa44" stroke="#1c161e" stroke-width="2.6" />
+  <rect x="108" y="156" width="16" height="36" rx="3" fill="#3a5a8a" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round"/>
+  <rect x="132" y="156" width="16" height="36" rx="3" fill="#3a5a8a" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round"/>
+  <rect x="100" y="186" width="32" height="8" rx="2" fill="#9a6e1a" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round"/>
+  <path d="M94 104 L162 104 L168 160 L88 160 Z" fill="#c8203c" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="100" y="108" width="6" height="46" fill="#ffffff" fill-opacity="0.25"/>
+  <ellipse cx="128" cy="116" rx="4.4" ry="4.4" fill="#d8aa44" stroke="#1c161e" stroke-width="2.8" />
+  <ellipse cx="128" cy="130" rx="4.4" ry="4.4" fill="#d8aa44" stroke="#1c161e" stroke-width="2.8" />
+  <ellipse cx="128" cy="144" rx="4.4" ry="4.4" fill="#d8aa44" stroke="#1c161e" stroke-width="2.8" />
+  <rect x="88" y="154" width="80" height="8" rx="2" fill="#d8aa44" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <path d="M96 108 Q76 112 74 140" fill="none" stroke="#1c161e" stroke-width="14" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M96 108 Q76 112 74 140" fill="none" stroke="#c8203c" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="74" cy="144" rx="7" ry="7" fill="#f6efd8" stroke="#1c161e" stroke-width="3.2" />
+  <path d="M160 108 Q180 100 182 80" fill="none" stroke="#1c161e" stroke-width="14" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M160 108 Q180 100 182 80" fill="none" stroke="#c8203c" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="183" cy="75" rx="7" ry="7" fill="#f6efd8" stroke="#1c161e" stroke-width="3.2" />
+  <path d="M183 72 L206 28" fill="none" stroke="#1c161e" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M183 72 L206 28" fill="none" stroke="#6a8ab8" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="172" y="68" width="22" height="6" rx="2" fill="#d8aa44" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="128" cy="80" rx="22" ry="22" fill="#f6efd8" stroke="#1c161e" stroke-width="4.8" />
+  <circle cx="120" cy="80" r="2.4" fill="#1c161e"/><circle cx="136" cy="80" r="2.4" fill="#1c161e"/><path d="M118 90 Q128 97 138 90" fill="none" stroke="#1c161e" stroke-width="2.4" stroke-linecap="round"/><circle cx="114" cy="86" r="3.6" fill="#f05a74" fill-opacity="0.6"/><circle cx="142" cy="86" r="3.6" fill="#f05a74" fill-opacity="0.6"/>
+  <path d="M104 74 C104 48 152 48 152 74 L146 70 L110 70 Z" fill="#3a5a8a" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M124 52 C122 34 138 28 142 36 C138 36 134 44 134 52 Z" fill="#c8203c" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M168 130 L190 130" fill="none" stroke="#1c161e" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M168 130 L190 130" fill="none" stroke="#d8aa44" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="196" cy="118" rx="6" ry="12" fill="#d8aa44" stroke="#1c161e" stroke-width="3.4" />
+  <ellipse cx="196" cy="144" rx="6" ry="12" fill="#d8aa44" stroke="#1c161e" stroke-width="3.4" />
+  </g>
+</svg>

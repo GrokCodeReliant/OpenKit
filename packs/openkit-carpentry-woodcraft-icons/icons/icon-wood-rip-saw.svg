@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-wood-rip-saw">
+  <!-- Open Kit CC0 original geometry: diagonal carpenter hand saw with a carved walnut pistol-grip handle, brass rivets, and a tapered steel blade with bold serrated teeth. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-wood-rip-saw</title>
+  <g transform="translate(8 4) rotate(-36 128 128) translate(128 128) scale(0.92) translate(-128 -128)">
+  <path d="M100 90 L242 96.1 L248 108 L242 115.6 L243 117.4 L240 130 L228 120.4 L225 133 L213 123.4 L210 136 L198 126.4 L195 139 L183 129.4 L180 142 L168 132.4 L165 145 L153 135.4 L150 148 L138 138.4 L135 151 L123 141.4 L120 154 L100 146 Z" fill="#8e98a4" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M120 94 L236 99 L236 104 L120 104 Z" fill="#f2f6fa" opacity="0.8"/>
+  <path d="M120 124 L232 108 L232 112 L120 130 Z" fill="#5a626c" opacity="0.35"/>
+  <path d="M22 104 Q22 82 46 82 H104 V150 Q104 180 70 180 Q30 180 24 142 Z M50 108 H80 Q90 108 90 120 V136 Q90 150 78 150 Q54 150 50 130 Z" fill="#5e3a24" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" fill-rule="evenodd"/>
+  <path d="M30 100 Q30 90 46 90 H98 V98 H46 Q36 98 36 106 Z" fill="#8a5a38" opacity="0.85"/>
+  <path d="M32 130 Q36 168 68 172 Q50 166 40 130 Z" fill="#3a2418" opacity="0.6"/>
+  <circle cx="112" cy="104" r="7" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <circle cx="110.5" cy="102.5" r="2.2" fill="#f0d890" />
+  <circle cx="112" cy="130" r="7" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <circle cx="110.5" cy="128.5" r="2.2" fill="#f0d890" />
+  <circle cx="130" cy="117" r="7" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <circle cx="128.5" cy="115.5" r="2.2" fill="#f0d890" />
+  </g>
+</svg>

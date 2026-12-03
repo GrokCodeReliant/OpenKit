@@ -1,0 +1,394 @@
+{
+ "item_counts": {
+  "PASS": 8,
+  "FAIL": 0,
+  "denominator_items": 8
+ },
+ "atomic_checks": {
+  "per_item": 13,
+  "total": 104,
+  "global": {
+   "unique_png_hashes": true,
+   "unique_svg_hashes": true,
+   "item_count_8": true,
+   "credits_exact_line": true,
+   "readme_line1_exact": true,
+   "negation_words_zero": true,
+   "no_batch_ids_or_internal_names": true,
+   "manifest_lists_every_asset_and_doc_file": true,
+   "manifest_hashes_and_sizes_match": true
+  }
+ },
+ "results": [
+  {
+   "name": "icon-origami-balloon-cube",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    46,
+    39,
+    209,
+    222
+   ],
+   "margin_min": 33,
+   "bbox_centre": [
+    127.5,
+    130.5
+   ],
+   "coverage": {
+    "32": 0.354,
+    "48": 0.365,
+    "64": 0.36
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "5f32aeeb78e5deced413b864577867d6b35f2c57798e01c1c73873a62458b700",
+   "sha256_png": "e0d0795e8d92f9818593ca6cc796b1a357bbd9f9c0e346eb4982937ae2c8e04c"
+  },
+  {
+   "name": "icon-origami-lotus-fold",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    24,
+    57,
+    231,
+    220
+   ],
+   "margin_min": 24,
+   "bbox_centre": [
+    127.5,
+    138.5
+   ],
+   "coverage": {
+    "32": 0.303,
+    "48": 0.295,
+    "64": 0.293
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "807bf84e409e37d416ea407b9a9429032a2e06a3d15c3be41082eaf8a382d750",
+   "sha256_png": "34fa9d80f1c7944cb871efd17310ae3a0fa0c3c0cb203c1ad71b5b642ab7ad0e"
+  },
+  {
+   "name": "icon-origami-paper-boat",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    23,
+    37,
+    232,
+    224
+   ],
+   "margin_min": 23,
+   "bbox_centre": [
+    127.5,
+    130.5
+   ],
+   "coverage": {
+    "32": 0.295,
+    "48": 0.294,
+    "64": 0.286
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "a2c39584489802f716c6dad953951dc795cc413a854dc4e5b22a613eac45a6dd",
+   "sha256_png": "c97d7cf59171fb4a46aa342ee037473940b8895d8b38c458313811d40d4c65bc"
+  },
+  {
+   "name": "icon-origami-paper-butterfly",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    27,
+    37,
+    228,
+    211
+   ],
+   "margin_min": 27,
+   "bbox_centre": [
+    127.5,
+    124.0
+   ],
+   "coverage": {
+    "32": 0.338,
+    "48": 0.327,
+    "64": 0.323
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "148476dc54f7c1c4244279d1f98b375f44c2a21121fef7604a2c5ff27e109d41",
+   "sha256_png": "de5317d0c0cef54d99ff6ec3646a2e0c57a9a0f254a0823eabb9d07450d0a188"
+  },
+  {
+   "name": "icon-origami-paper-crane",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    24,
+    45,
+    230,
+    202
+   ],
+   "margin_min": 24,
+   "bbox_centre": [
+    127.0,
+    123.5
+   ],
+   "coverage": {
+    "32": 0.205,
+    "48": 0.201,
+    "64": 0.196
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "7438a29b625800b93967f6f45bfee96055167962d4b29c2823f39dad1582b9ff",
+   "sha256_png": "a850994aa6584a47af0849e0f799aaa618367a81c36186bc082d1eb793b199e4"
+  },
+  {
+   "name": "icon-origami-paper-fox",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    39,
+    28,
+    216,
+    220
+   ],
+   "margin_min": 28,
+   "bbox_centre": [
+    127.5,
+    124.0
+   ],
+   "coverage": {
+    "32": 0.279,
+    "48": 0.273,
+    "64": 0.269
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "e7fc7700c35bd00f0a90a93d6b2183c790ecbd35588c99545775ba5eb9e61dea",
+   "sha256_png": "578985e762033106223068ee9cf1ff85c374adae90779f61417fb7e2d00886b2"
+  },
+  {
+   "name": "icon-origami-paper-frog",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    32,
+    53,
+    223,
+    209
+   ],
+   "margin_min": 32,
+   "bbox_centre": [
+    127.5,
+    131.0
+   ],
+   "coverage": {
+    "32": 0.277,
+    "48": 0.265,
+    "64": 0.263
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "30cc44819cb26438eeac8f2dec65e441c211849f1b5380d3daa7c75c357bce43",
+   "sha256_png": "4b82b236b0ece849a0403067b116b0b546269fe9dfc4cf678325e34d814f7fa1"
+  },
+  {
+   "name": "icon-origami-pinwheel",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    52,
+    29,
+    206,
+    237
+   ],
+   "margin_min": 18,
+   "bbox_centre": [
+    129.0,
+    133.0
+   ],
+   "coverage": {
+    "32": 0.219,
+    "48": 0.213,
+    "64": 0.208
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "a884bad5ae57c37032fa2e58a7a6bbb2a37dee68aa5d1ddc5faccdd3ed3c0a36",
+   "sha256_png": "48ca6f41467ccd1f68459f799a3b8136f3cb2926422479c44aba157502c7b420"
+  }
+ ],
+ "manifest_sha256": "2b41881d031cdcf559e2cc3248289f1611772bcd61f2c4c6368161852d476fa8"
+}

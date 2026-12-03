@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-barber-shoeshine-dais">
+  <!-- Open Kit CC0 original geometry: stepped mahogany shoeshine platform with an elevated tufted leather seat and two raised brass shoe rests. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-barber-shoeshine-dais</title>
+  <ellipse cx="126" cy="222" rx="100" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <polygon points="206,172 224,164 224,198 206,206" fill="#5a2216" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="50,172 68,164 224,164 206,172" fill="#b0583a" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="50" y="172" width="156" height="34" rx="0" fill="#8a3a26" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="58" y="184" width="140" height="10" rx="2" fill="#5a2216" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <polygon points="184,150 200,143 200,165 184,172" fill="#5a2216" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="72,150 88,143 200,143 184,150" fill="#b0583a" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="72" y="150" width="112" height="22" rx="0" fill="#b0583a" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="96" y="100" width="10" height="52" rx="2" fill="#5a3a24" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="150" y="100" width="10" height="52" rx="2" fill="#5a3a24" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="92" y="52" width="72" height="38" rx="10" fill="#7a1a24" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <ellipse cx="110" cy="66" rx="2.8" ry="2.8" fill="#480c14" stroke="#1c161e" stroke-width="1.8" />
+  <ellipse cx="128" cy="66" rx="2.8" ry="2.8" fill="#480c14" stroke="#1c161e" stroke-width="1.8" />
+  <ellipse cx="146" cy="66" rx="2.8" ry="2.8" fill="#480c14" stroke="#1c161e" stroke-width="1.8" />
+  <ellipse cx="119" cy="78" rx="2.8" ry="2.8" fill="#480c14" stroke="#1c161e" stroke-width="1.8" />
+  <ellipse cx="137" cy="78" rx="2.8" ry="2.8" fill="#480c14" stroke="#1c161e" stroke-width="1.8" />
+  <rect x="88" y="88" width="80" height="16" rx="6" fill="#7a1a24" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round"/>
+  <rect x="92" y="92" width="72" height="4" rx="0" fill="#a8404a"/>
+  <rect x="72" y="128" width="8" height="24" rx="2" fill="#9a6e1a" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round"/>
+  <polygon points="62,124 88,118 92,128 66,134" fill="#d8aa44" stroke="#1c161e" stroke-width="4.2" stroke-linejoin="round" />
+  <path d="M68 128 Q78 124 86 124" fill="none" stroke="#f6dc88" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="180" y="128" width="8" height="24" rx="2" fill="#9a6e1a" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round"/>
+  <polygon points="170,124 196,118 200,128 174,134" fill="#d8aa44" stroke="#1c161e" stroke-width="4.2" stroke-linejoin="round" />
+  <path d="M176 128 Q186 124 194 124" fill="none" stroke="#f6dc88" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+</svg>

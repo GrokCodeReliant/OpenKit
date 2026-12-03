@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-exp-field-journal">
+  <!-- Open Kit CC0 original geometry: leather-bound expedition notebook with a brass clasp, a protruding bookmark ribbon and a tucked charcoal pencil. Inventory icon; visual center alignment on 256 canvas (not an engine ground pivot). No fonts/scripts/external refs. -->
+  <title>icon-exp-field-journal</title>
+  <g transform="translate(-2 10) translate(128 128) scale(0.74) translate(-128 -128)">
+  <g transform="rotate(24 190 56)">
+  <path d="M178 -6 H202 V70 H178 Z" fill="#2a2a30" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M183 0 H189 V66 H183 Z" fill="#5a5a64" />
+  <path d="M176 -18 H204 V-4 H176 Z" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M176 -34 H204 V-18 H176 Z" fill="#d88080" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  </g>
+  <path d="M70 44 H206 V222 H70 Z" fill="#e6d6b0" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M200 54 V216" fill="none" stroke="#b8a47c" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M76 214 H200" fill="none" stroke="#b8a47c" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M54 36 H192 V214 H54 Z" fill="#84502c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <path d="M62 44 H100 V206 H62 Z" fill="#b27a46" />
+  <path d="M176 44 H188 V206 H176 Z" fill="#46281a" />
+  <path d="M40 36 H76 V214 H40 Z" fill="#46281a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <path d="M44 70 H72" fill="none" stroke="#dca86c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M44 110 H72" fill="none" stroke="#dca86c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M44 150 H72" fill="none" stroke="#dca86c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M44 190 H72" fill="none" stroke="#dca86c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M90 52 H180 V198 H90 Z" fill="none" stroke="#f0d8a8" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+  <path d="M104 70 H166 V112 H104 Z" fill="#46281a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M110 76 H160 V106 H110 Z" fill="none" stroke="#e8c890" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 4"/>
+  <path d="M96 142 H198 V166 H96 Z" fill="#46281a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M100 146 H196 V152 H100 Z" fill="#84502c" />
+  <path d="M84 136 H118 V172 H84 Z" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M90 142 H112 V166 H90 Z" fill="#d4aa58" />
+  <circle cx="101" cy="154" r="4" fill="#6a4a24" />
+  <path d="M54 36 H72 L54 54 Z" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M192 36 H174 L192 54 Z" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M54 214 H72 L54 196 Z" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M192 214 H174 L192 196 Z" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M132 212 H152 V244 L142 236 L132 244 Z" fill="#b02a38" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M136 214 H142 V238 L136 242 Z" fill="#e05a68" />
+  </g>
+</svg>

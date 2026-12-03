@@ -1,0 +1,399 @@
+{
+ "item_counts": {
+  "PASS": 8,
+  "FAIL": 0,
+  "denominator_items": 8
+ },
+ "atomic_checks": {
+  "per_item": 16,
+  "total": 128,
+  "global": {
+   "unique_png_hashes": true,
+   "unique_svg_hashes": true,
+   "item_count_8": true,
+   "credits_exact_line": true,
+   "license_byte_identical_cc0": true,
+   "inventory_source_line": true,
+   "mark_word_grep_word_boundary_zero": true,
+   "release_ids_absent_from_docs_and_manifest": true,
+   "readme_line1_exact": true,
+   "honest_look_line3_exact": true,
+   "docs_positive_wording_only": true,
+   "manifest_lists_every_asset_and_doc_file": true,
+   "manifest_hashes_and_sizes_match": true,
+   "sheet_png_present": true
+  }
+ },
+ "results": [
+  {
+   "name": "prop-music-chamber-organ",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    20,
+    34,
+    231,
+    229
+   ],
+   "margin_min": 20,
+   "footing_row": 213,
+   "coverage": {
+    "32": 0.42,
+    "48": 0.416,
+    "64": 0.42
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "b8324229079d33e460ddbe7c18f135da2cc698b29899c5c9ff4497ddb65c4062",
+   "sha256_png": "05b2087220604a993f88e5c0a58744ed3a9a29600a89458d54e1041a40513e81"
+  },
+  {
+   "name": "prop-music-gong-frame",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    20,
+    28,
+    231,
+    229
+   ],
+   "margin_min": 20,
+   "footing_row": 209,
+   "coverage": {
+    "32": 0.384,
+    "48": 0.378,
+    "64": 0.378
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "508fe41576ab0a31eb48bc8b3ee7c5185c73acd6f4e1fd742b00d73d1c9003a1",
+   "sha256_png": "c337868eb522fba3b86c5f4ebdcbd53dff344d5e982a022f78231b26b68372fd"
+  },
+  {
+   "name": "prop-music-gramophone",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    26,
+    36,
+    232,
+    229
+   ],
+   "margin_min": 23,
+   "footing_row": 210,
+   "coverage": {
+    "32": 0.274,
+    "48": 0.273,
+    "64": 0.272
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "2dc4c2701a9735e0ffd7378c59eed8f5becbefd9a0c7f40f189e1f3afafb7fe8",
+   "sha256_png": "b10d2f2137d660f3c6bc07a5de8b9b86c6615b2e9f9c11cb05fb460980bbefa6"
+  },
+  {
+   "name": "prop-music-harpsichord",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    20,
+    38,
+    233,
+    229
+   ],
+   "margin_min": 20,
+   "footing_row": 211,
+   "coverage": {
+    "32": 0.347,
+    "48": 0.359,
+    "64": 0.353
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "ed2f94ac190721aa77f9608091c1780e8e40fe25f214145896996ea41709d748",
+   "sha256_png": "25d86fcafcaa4d0dd5f100e0cec49bdc5adfe13c7dd3679613fe4a0906152967"
+  },
+  {
+   "name": "prop-music-sheet-stand",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    26,
+    27,
+    225,
+    229
+   ],
+   "margin_min": 26,
+   "footing_row": 213,
+   "coverage": {
+    "32": 0.324,
+    "48": 0.311,
+    "64": 0.31
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "f41bc01d32c88a4d01877c360b29f9e789f7bd68f3fa80e52f08c6e201e0be85",
+   "sha256_png": "0bb8e121915531e48c6373f6354d0f9e51e631500ac7c5511913be18855c8dec"
+  },
+  {
+   "name": "prop-music-stage-footlight",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    20,
+    55,
+    235,
+    229
+   ],
+   "margin_min": 20,
+   "footing_row": 213,
+   "coverage": {
+    "32": 0.37,
+    "48": 0.382,
+    "64": 0.374
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "8d5e3565641709523d6fa80a9cf0e63ab94c7196b67ea171d84f04aaae5d6ce3",
+   "sha256_png": "6c3ba71889978d1fc68c67eb75ff9d5118e55e5d5c779f2f75e80d0ee494d8fc"
+  },
+  {
+   "name": "prop-music-upright-bass",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    26,
+    25,
+    225,
+    229
+   ],
+   "margin_min": 25,
+   "footing_row": 209,
+   "coverage": {
+    "32": 0.243,
+    "48": 0.234,
+    "64": 0.231
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "14154e268e67da6f5222ed0ca790f7d3db22001e0db3b3023abd08b57074bd9d",
+   "sha256_png": "cb4515450f38dc51b255ae6b138f10616846931d89df269862886852052cc791"
+  },
+  {
+   "name": "prop-music-velvet-rope-post",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    20,
+    60,
+    231,
+    229
+   ],
+   "margin_min": 20,
+   "footing_row": 212,
+   "coverage": {
+    "32": 0.184,
+    "48": 0.181,
+    "64": 0.189
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "6c790112dfe73b3e106036fdb8ee6586e75c7a5d8093579a3b1495003ddc3791",
+   "sha256_png": "9e5fb092a17f6e215e77f9090c4ede36ca8bd0c276721678f1b1673591b06a95"
+  }
+ ],
+ "manifest_sha256": "c2c1b3d6ab50c503c3d2ca10702b8b7db3056902b073031143699684d39dafdd"
+}

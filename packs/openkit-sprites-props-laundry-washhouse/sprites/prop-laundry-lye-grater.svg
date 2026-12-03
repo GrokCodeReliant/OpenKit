@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-laundry-lye-grater">
+  <!-- Open Kit CC0 original geometry: low ash lye soap grating stand with a tin grater a catch tray pale cream soap blocks soap shavings and a copper dipper. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-laundry-lye-grater</title>
+  <ellipse cx="126" cy="222" rx="104" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <rect x="52" y="152" width="12" height="54" rx="1" fill="#8a7a5c" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="188" y="152" width="12" height="54" rx="1" fill="#8a7a5c" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <polygon points="208,138 218,133 218,149 208,154" fill="#8a7a5c" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="40,138 50,133 218,133 208,138" fill="#e4d8bc" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="40" y="138" width="168" height="16" rx="0" fill="#c8b89a" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="74" y="126" width="64" height="12" rx="2" fill="#c08a48" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <polygon points="84,126 100,62 116,62 104,126" fill="#8a8e96" stroke="#1c161e" stroke-width="4.2" stroke-linejoin="round" />
+  <rect x="100" y="70" width="6" height="1.8" rx="0" fill="#34363c"/>
+  <rect x="101.4" y="76.4" width="6" height="1.8" rx="0" fill="#34363c"/>
+  <rect x="96.8" y="82.8" width="6" height="1.8" rx="0" fill="#34363c"/>
+  <rect x="98.2" y="89.2" width="6" height="1.8" rx="0" fill="#34363c"/>
+  <rect x="93.6" y="95.6" width="6" height="1.8" rx="0" fill="#34363c"/>
+  <rect x="95" y="102" width="6" height="1.8" rx="0" fill="#34363c"/>
+  <rect x="90.4" y="108.4" width="6" height="1.8" rx="0" fill="#34363c"/>
+  <rect x="91.8" y="114.8" width="6" height="1.8" rx="0" fill="#34363c"/>
+  <rect x="87.2" y="121.2" width="6" height="1.8" rx="0" fill="#34363c"/>
+  <rect x="94" y="56" width="28" height="8" rx="2" fill="#8a7a5c" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round"/>
+  <polygon points="70,112 75,109 75,131 70,134" fill="#c8c4b8" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" />
+  <polygon points="46,112 51,109 75,109 70,112" fill="#ffffff" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" />
+  <rect x="46" y="112" width="24" height="22" rx="0" fill="#f8f6f0" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round"/>
+  <polygon points="72,94 77,91 77,109 72,112" fill="#c8c4b8" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" />
+  <polygon points="54,94 59,91 77,91 72,94" fill="#ffffff" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" />
+  <rect x="54" y="94" width="18" height="18" rx="0" fill="#f8f6f0" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round"/>
+  <path d="M80 122 q3 -5 7 0" fill="none" stroke="#c8c4b8" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M90 120 q3 -5 7 0" fill="none" stroke="#c8c4b8" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M120 122 q3 -5 7 0" fill="none" stroke="#c8c4b8" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M132 120 q3 -5 7 0" fill="none" stroke="#c8c4b8" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M100 136 q3 -5 7 0" fill="none" stroke="#c8c4b8" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="170" cy="128" rx="16" ry="7" fill="#c87840" stroke="#1c161e" stroke-width="3.6" />
+  <path d="M154 126 Q170 140 186 126" fill="#c87840" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M184 126 L212 104" fill="none" stroke="#1c161e" stroke-width="7.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M184 126 L212 104" fill="none" stroke="#7a4220" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+</svg>

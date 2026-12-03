@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-cobbler-last-shelving">
+  <!-- Open Kit CC0 original geometry: narrow oak workshop shelving holding two level rows of carved beechwood shoe lasts. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-cobbler-last-shelving</title>
+  <ellipse cx="126" cy="222" rx="96" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <rect x="60" y="48" width="136" height="152" rx="0" fill="#5a4428"/>
+  <rect x="48" y="40" width="12" height="166" rx="1" fill="#8a6a44" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round"/>
+  <rect x="50" y="44" width="3" height="158" fill="#ffffff" fill-opacity="0.25"/>
+  <rect x="196" y="40" width="12" height="166" rx="1" fill="#8a6a44" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round"/>
+  <rect x="198" y="44" width="3" height="158" fill="#ffffff" fill-opacity="0.25"/>
+  <polygon points="212,32 220,28 220,38 212,42" fill="#5a4428" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round" />
+  <polygon points="42,32 50,28 220,28 212,32" fill="#b09068" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round" />
+  <rect x="42" y="32" width="170" height="10" rx="0" fill="#8a6a44" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round"/>
+  <path d="M64 110 L64 90 Q64 80 72 80 L78 80 Q84 80 84 88 Q86 96 98 98 Q106 100 106 106 L106 110 Z" fill="#e0b47a" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M68 88 Q68 83 74 83" fill="none" stroke="#f4d4a4" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M132 110 L132 90 Q132 80 140 80 L146 80 Q152 80 152 88 Q154 96 166 98 Q174 100 174 106 L174 110 Z" fill="#e0b47a" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M136 88 Q136 83 142 83" fill="none" stroke="#f4d4a4" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="60" y="110" width="136" height="8" rx="1" fill="#b09068" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M64 186 L64 166 Q64 156 72 156 L78 156 Q84 156 84 164 Q86 172 98 174 Q106 176 106 182 L106 186 Z" fill="#e0b47a" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M68 164 Q68 159 74 159" fill="none" stroke="#f4d4a4" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M132 186 L132 166 Q132 156 140 156 L146 156 Q152 156 152 164 Q154 172 166 174 Q174 176 174 182 L174 186 Z" fill="#e0b47a" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M136 164 Q136 159 142 159" fill="none" stroke="#f4d4a4" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="60" y="186" width="136" height="8" rx="1" fill="#b09068" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  </g>
+</svg>

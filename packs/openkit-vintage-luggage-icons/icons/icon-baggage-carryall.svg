@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-baggage-carryall">
+  <!-- Open Kit CC0 original geometry: soft sage and ochre striped wool carryall with a wooden top frame, a brass clasp, a leather base and two nested loop handles. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-baggage-carryall</title>
+  <g transform="translate(0 -6) translate(128 128) scale(1.06) translate(-128 -128)">
+  <path d="M90 94 C90 34 166 34 166 94" fill="none" stroke="#000" stroke-width="15" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M90 94 C90 34 166 34 166 94" fill="none" stroke="#6a2e14" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M104 94 C104 52 152 52 152 94" fill="none" stroke="#000" stroke-width="15" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M104 94 C104 52 152 52 152 94" fill="none" stroke="#a04a1e" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M60 100 L196 100 C212 140 222 184 214 214 L42 214 C34 184 44 140 60 100 Z" fill="#8aa478" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M59 106 L77 106 L69 210 L47 210 Z" fill="#d0a040" />
+  <path d="M89 106 L107 106 L104 210 L82 210 Z" fill="#b8cca4" />
+  <path d="M119 106 L137 106 L139 210 L117 210 Z" fill="#d0a040" />
+  <path d="M149 106 L167 106 L174 210 L152 210 Z" fill="#b8cca4" />
+  <path d="M179 106 L197 106 L209 210 L187 210 Z" fill="#d0a040" />
+  <path d="M60 100 L196 100 C212 140 222 184 214 214 L42 214 C34 184 44 140 60 100 Z" fill="none" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M55 92 L201 92 Q206 92 206 97 L206 103 Q206 108 201 108 L55 108 Q50 108 50 103 L50 97 Q50 92 55 92 Z" fill="#8a5a2e" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M58 97 L198 97" fill="none" stroke="#b0804a" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M122 88 L134 88 Q138 88 138 92 L138 108 Q138 112 134 112 L122 112 Q118 112 118 108 L118 92 Q118 88 122 88 Z" fill="#e0b040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  <circle cx="128" cy="100" r="3" fill="#a8781e" />
+  <path d="M45 206 L211 206 Q216 206 216 211 L216 215 Q216 220 211 220 L45 220 Q40 220 40 215 L40 211 Q40 206 45 206 Z" fill="#a04a1e" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  </g>
+</svg>

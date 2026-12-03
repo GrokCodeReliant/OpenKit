@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-clay-tile-mosaic">
+  <!-- Open Kit CC0 original geometry: angled glossy square glazed ceramic tile in turquoise and cream bearing a raised golden six-petal rosette medallion. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-clay-tile-mosaic</title>
+  <g transform="translate(0 14) translate(128 128) scale(0.96) translate(-128 -128)">
+  <path d="M24 108 L128 170 L128 194 L24 132 Z" fill="#d8caa0" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M128 170 L232 108 L232 132 L128 194 Z" fill="#b8a878" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M30 114 L124 176 L124 182 L30 120 Z" fill="#fffaec" opacity="0.8"/>
+  <path d="M24 108 L128 46 L232 108 L128 170 Z" fill="#f6eed2" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M44.8 108 L128 58.4 L211.2 108 L128 157.6 Z" fill="#0c7a86" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <path d="M53.1 108 L128 63.4 L202.9 108 L128 152.6 Z" fill="#26b4ba" />
+  <path d="M53.1 108 L128 63.4 L202.9 108 L128 152.6 Z" fill="none" stroke="#86e4de" stroke-width="2.5" opacity="0.9"/>
+  <path d="M66 104 L108 72 L124 70 L76 112 Z" fill="#86e4de" opacity="0.75"/>
+  <ellipse cx="128" cy="113" rx="54" ry="24" fill="#0c7a86" opacity="0.6"/>
+  <g transform="translate(128 106) scale(1 0.5)">
+  <ellipse cx="31.1" cy="18" rx="27.3" ry="16.1" fill="#f2b824" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" transform="rotate(29.999999999999996 31.1 18)" />
+  <ellipse cx="0" cy="36" rx="27.3" ry="16.1" fill="#f2b824" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" transform="rotate(90.0 0 36)" />
+  <ellipse cx="-31.1" cy="18" rx="27.3" ry="16.1" fill="#f2b824" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" transform="rotate(150.0 -31.1 18)" />
+  <ellipse cx="-31.1" cy="-18" rx="27.3" ry="16.1" fill="#f2b824" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" transform="rotate(210.00000000000003 -31.1 -18)" />
+  <ellipse cx="-0" cy="-36" rx="27.3" ry="16.1" fill="#f2b824" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" transform="rotate(270.0 -0 -36)" />
+  <ellipse cx="31.1" cy="-18" rx="27.3" ry="16.1" fill="#f2b824" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" transform="rotate(330.0 31.1 -18)" />
+  <ellipse cx="35.4" cy="20.5" rx="12.4" ry="4.3" fill="#ffe27a" transform="rotate(29.999999999999996 35.4 20.5)" opacity="0.85"/>
+  <ellipse cx="0" cy="40.9" rx="12.4" ry="4.3" fill="#ffe27a" transform="rotate(90.0 0 40.9)" opacity="0.85"/>
+  <ellipse cx="-35.4" cy="20.5" rx="12.4" ry="4.3" fill="#ffe27a" transform="rotate(150.0 -35.4 20.5)" opacity="0.85"/>
+  <ellipse cx="-35.4" cy="-20.5" rx="12.4" ry="4.3" fill="#ffe27a" transform="rotate(210.00000000000003 -35.4 -20.5)" opacity="0.85"/>
+  <ellipse cx="-0" cy="-40.9" rx="12.4" ry="4.3" fill="#ffe27a" transform="rotate(270.0 -0 -40.9)" opacity="0.85"/>
+  <ellipse cx="35.4" cy="-20.5" rx="12.4" ry="4.3" fill="#ffe27a" transform="rotate(330.0 35.4 -20.5)" opacity="0.85"/>
+  <circle cx="0" cy="0" r="16.1" fill="#c88a10" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <circle cx="-4.3" cy="-5" r="5" fill="#ffffff" opacity="0.85"/>
+  </g>
+  </g>
+</svg>

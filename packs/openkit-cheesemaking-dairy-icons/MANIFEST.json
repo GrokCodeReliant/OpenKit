@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-cheesemaking-dairy-icons",
+  "family": "cheesemaking-dairy-icons",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "inventory icon visual-center on an untrimmed 256x256 canvas",
+  "layout": "icons/<name>.svg + icons/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and carry their own listing",
+  "items": [
+    {
+      "id": "icon-dairy-butter-paddle",
+      "kind": "icon",
+      "function": "carved beechwood butter-working paddle with a broad blade of parallel grooved ridges, a smear of fresh golden butter, and a short turned handle",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-dairy-butter-paddle.svg",
+      "png": "icons/icon-dairy-butter-paddle.png",
+      "sha256_svg": "261e1dea0ca54a11ead164980bfd45a325d4bfdb3b3093bc2c0edf4c28936575",
+      "bytes_svg": 3112,
+      "sha256_png": "1df6d259d39447f5fa9c9882ac5e8360f1215d4a7cce0ae713dcbb74a0546b42",
+      "bytes_png": 19563
+    },
+    {
+      "id": "icon-dairy-cheese-press",
+      "kind": "icon",
+      "function": "compact wooden screw-press frame with two posts, a top beam, a threaded screw, a horizontal platen, a turned domed top knob, and a round cheese mold hoop beneath",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-dairy-cheese-press.svg",
+      "png": "icons/icon-dairy-cheese-press.png",
+      "sha256_svg": "ed42dc2ead7e53e00c0181482e5360e37927548edf5df49f95b7642ccf07567b",
+      "bytes_svg": 3643,
+      "sha256_png": "d2c9ff7442ac3ba7a3827fefc6391bca95622673344f38220d1e616ae2c43918",
+      "bytes_png": 5783
+    },
+    {
+      "id": "icon-dairy-cheese-trier",
+      "kind": "icon",
+      "function": "steel half-pipe cheese trier with a turned beech handle, a pointed channel blade, and a golden cheese plug resting in the channel",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-dairy-cheese-trier.svg",
+      "png": "icons/icon-dairy-cheese-trier.png",
+      "sha256_svg": "f26d9f5a4b4ba2af9f08569202a5ce23e2d1ccb653296b547a62de894559945e",
+      "bytes_svg": 2067,
+      "sha256_png": "21cb310e94b08577e64b2b02bbc147a2d094ed6e1333092b74cc3facdab97cb7",
+      "bytes_png": 10610
+    },
+    {
+      "id": "icon-dairy-cheese-vat",
+      "kind": "icon",
+      "function": "wide stainless-steel cheesemaker's vat with two loop handles, a brass spigot, a surface of creamy curd cubes in white whey, and a dairy thermometer leaning inside",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-dairy-cheese-vat.svg",
+      "png": "icons/icon-dairy-cheese-vat.png",
+      "sha256_svg": "09533a7cdb8e259e98c0ad8d57d623098d02df88d953cc1daa87840f080da486",
+      "bytes_svg": 4323,
+      "sha256_png": "c7f2cdb653c12a0691351367f32486b29b8a8a023313aaaf742ccbce5d130a2a",
+      "bytes_png": 14792
+    },
+    {
+      "id": "icon-dairy-cheese-wheel",
+      "kind": "icon",
+      "function": "wax-rinded golden cheese wheel with one triangular wedge sliced out, showing the creamy interior with round eyes",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-dairy-cheese-wheel.svg",
+      "png": "icons/icon-dairy-cheese-wheel.png",
+      "sha256_svg": "792826a7aae1a060aec14d8729d4cdb6d069362f7170afea590793fa577a9bdf",
+      "bytes_svg": 6789,
+      "sha256_png": "54ecfe042f1da9afdb73d5c24eaa1450dad9959f3cb4a4937c09cda566c3e9f8",
+      "bytes_png": 13519
+    },
+    {
+      "id": "icon-dairy-milk-churn",
+      "kind": "icon",
+      "function": "tall tin and steel creamery milk can with a tapered neck, a fitted domed lid, two curved side handles, and a painted blue band",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-dairy-milk-churn.svg",
+      "png": "icons/icon-dairy-milk-churn.png",
+      "sha256_svg": "c5895905cc94719135c785a64a509f5d8f26fff42e569106b89531edcbbbc4a8",
+      "bytes_svg": 3253,
+      "sha256_png": "c2a5e80f1df36d0bae2c6c5db4459119d53d19f565fad70ef2c8e6018ba17aeb",
+      "bytes_png": 11761
+    },
+    {
+      "id": "icon-dairy-milking-stool",
+      "kind": "icon",
+      "function": "round beechwood three-legged milking stool with a thick grained seat and three splayed turned legs",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-dairy-milking-stool.svg",
+      "png": "icons/icon-dairy-milking-stool.png",
+      "sha256_svg": "86adfda645e197addceba97ccd4609a4dba4fa306235deb4c5a34c6ded5a3162",
+      "bytes_svg": 2767,
+      "sha256_png": "601db0eeaf6f1ea9cc786da6a0308e20ed321b9e7ecc6ccd3e0e5981c7cd8966",
+      "bytes_png": 15896
+    },
+    {
+      "id": "icon-dairy-rennet-jug",
+      "kind": "icon",
+      "function": "stoneware cream-glazed jug with a dark brown dipped shoulder, a strap handle, and a cork stopper",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-dairy-rennet-jug.svg",
+      "png": "icons/icon-dairy-rennet-jug.png",
+      "sha256_svg": "cb98ff427977b3425109bf2235d4e24a07aa1b834e56d472914f5d0b3cd66e8d",
+      "bytes_svg": 2585,
+      "sha256_png": "60a62ba70e6aee6ffacb4e854ceeddfe8762ea66a88795be8edd418fd7867da0",
+      "bytes_png": 9403
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "f25b999fc96b0907b6e491f68b98a64193c916148e1c8bdbcba3fa8e0fc3e8bc",
+      "bytes": 2065
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "fabe451590acd75ee7c206901438ec066204ccf72e51226234cdb8fba70b9b8c",
+      "bytes": 985
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "189549846c1512fe7627361665a82e70152383fe9f21a13799aeed7e7524e297",
+      "bytes": 3751
+    },
+    {
+      "path": "icons/icon-dairy-butter-paddle.png",
+      "sha256": "1df6d259d39447f5fa9c9882ac5e8360f1215d4a7cce0ae713dcbb74a0546b42",
+      "bytes": 19563
+    },
+    {
+      "path": "icons/icon-dairy-butter-paddle.svg",
+      "sha256": "261e1dea0ca54a11ead164980bfd45a325d4bfdb3b3093bc2c0edf4c28936575",
+      "bytes": 3112
+    },
+    {
+      "path": "icons/icon-dairy-cheese-press.png",
+      "sha256": "d2c9ff7442ac3ba7a3827fefc6391bca95622673344f38220d1e616ae2c43918",
+      "bytes": 5783
+    },
+    {
+      "path": "icons/icon-dairy-cheese-press.svg",
+      "sha256": "ed42dc2ead7e53e00c0181482e5360e37927548edf5df49f95b7642ccf07567b",
+      "bytes": 3643
+    },
+    {
+      "path": "icons/icon-dairy-cheese-trier.png",
+      "sha256": "21cb310e94b08577e64b2b02bbc147a2d094ed6e1333092b74cc3facdab97cb7",
+      "bytes": 10610
+    },
+    {
+      "path": "icons/icon-dairy-cheese-trier.svg",
+      "sha256": "f26d9f5a4b4ba2af9f08569202a5ce23e2d1ccb653296b547a62de894559945e",
+      "bytes": 2067
+    },
+    {
+      "path": "icons/icon-dairy-cheese-vat.png",
+      "sha256": "c7f2cdb653c12a0691351367f32486b29b8a8a023313aaaf742ccbce5d130a2a",
+      "bytes": 14792
+    },
+    {
+      "path": "icons/icon-dairy-cheese-vat.svg",
+      "sha256": "09533a7cdb8e259e98c0ad8d57d623098d02df88d953cc1daa87840f080da486",
+      "bytes": 4323
+    },
+    {
+      "path": "icons/icon-dairy-cheese-wheel.png",
+      "sha256": "54ecfe042f1da9afdb73d5c24eaa1450dad9959f3cb4a4937c09cda566c3e9f8",
+      "bytes": 13519
+    },
+    {
+      "path": "icons/icon-dairy-cheese-wheel.svg",
+      "sha256": "792826a7aae1a060aec14d8729d4cdb6d069362f7170afea590793fa577a9bdf",
+      "bytes": 6789
+    },
+    {
+      "path": "icons/icon-dairy-milk-churn.png",
+      "sha256": "c2a5e80f1df36d0bae2c6c5db4459119d53d19f565fad70ef2c8e6018ba17aeb",
+      "bytes": 11761
+    },
+    {
+      "path": "icons/icon-dairy-milk-churn.svg",
+      "sha256": "c5895905cc94719135c785a64a509f5d8f26fff42e569106b89531edcbbbc4a8",
+      "bytes": 3253
+    },
+    {
+      "path": "icons/icon-dairy-milking-stool.png",
+      "sha256": "601db0eeaf6f1ea9cc786da6a0308e20ed321b9e7ecc6ccd3e0e5981c7cd8966",
+      "bytes": 15896
+    },
+    {
+      "path": "icons/icon-dairy-milking-stool.svg",
+      "sha256": "86adfda645e197addceba97ccd4609a4dba4fa306235deb4c5a34c6ded5a3162",
+      "bytes": 2767
+    },
+    {
+      "path": "icons/icon-dairy-rennet-jug.png",
+      "sha256": "60a62ba70e6aee6ffacb4e854ceeddfe8762ea66a88795be8edd418fd7867da0",
+      "bytes": 9403
+    },
+    {
+      "path": "icons/icon-dairy-rennet-jug.svg",
+      "sha256": "cb98ff427977b3425109bf2235d4e24a07aa1b834e56d472914f5d0b3cd66e8d",
+      "bytes": 2585
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "57bca4aeee451dc5eb0c655ed8b9db100bb52551a2ca5d0b849288886f11a501",
+      "bytes": 162399
+    }
+  ]
+}

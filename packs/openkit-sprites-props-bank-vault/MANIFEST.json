@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-sprites-props-bank-vault",
+  "family": "bank-vault-props",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "world-prop footing: floor-contact centre near x=128, y=216 on the untrimmed 256x256 canvas; pivot (128, 216); the soft contact shadow sits under the footing",
+  "layout": "sprites/<name>.svg + sprites/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and are listed in the checksum file",
+  "items": [
+    {
+      "id": "prop-bank-vault-portal",
+      "kind": "sprite",
+      "function": "heavy circular riveted steel vault door in a dark green marble wall block with a five spoke brass locking wheel and steel hinge cylinders",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-bank-vault-portal.svg",
+      "png": "sprites/prop-bank-vault-portal.png",
+      "sha256_svg": "1ea9b313405c5835e5c3c09fc137fa58c74c7d201b2f625ba74ea4365537d5a5",
+      "bytes_svg": 7583,
+      "sha256_png": "d51f8d9c3653f8e229e823c7d4e8e79bc18ac421634c3642de89ed588c4ac780",
+      "bytes_png": 26420
+    },
+    {
+      "id": "prop-bank-teller-wicket",
+      "kind": "sprite",
+      "function": "ornate mahogany and green marble teller counter topped with a brass grille of vertical bars and an arched service window",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-bank-teller-wicket.svg",
+      "png": "sprites/prop-bank-teller-wicket.png",
+      "sha256_svg": "45d1cb0c58df69875a9ae9a1d21308eb070c647f0d43d21958797041d386c9e0",
+      "bytes_svg": 6640,
+      "sha256_png": "0aa4e7e6aab1b49f8d320cf17bb98a10aefe57d3847c2bb34ccfad88b3f369fd",
+      "bytes_png": 8217
+    },
+    {
+      "id": "prop-bank-iron-strongbox",
+      "kind": "sprite",
+      "function": "sturdy upright cast iron floor safe on brass claw feet with gold pinstripe trim brass rivets a round brass dial knob and a lever handle",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-bank-iron-strongbox.svg",
+      "png": "sprites/prop-bank-iron-strongbox.png",
+      "sha256_svg": "bb52e1d799060d14362731a093b32cd649aad8f319765adf4088908f7d5062e9",
+      "bytes_svg": 3722,
+      "sha256_png": "0f72f3bc444dbac76d6ef5ffaff789d5ec21bd1cc95fdb1cd262b522f30a4469",
+      "bytes_png": 8184
+    },
+    {
+      "id": "prop-bank-bullion-dolly",
+      "kind": "sprite",
+      "function": "steel hand truck dolly with a five spoke wheel carrying a gleaming pyramid of six trapezoidal cast gold ingots",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-bank-bullion-dolly.svg",
+      "png": "sprites/prop-bank-bullion-dolly.png",
+      "sha256_svg": "6cea712613f00d7669061e9ffb2c1476fa7bc9e897d12d9249d7a92c3334aef2",
+      "bytes_svg": 4305,
+      "sha256_png": "6ef070da30e19cb1048f474ac1ca3da58fb20aeb319add5bcabe412a3d284391",
+      "bytes_png": 7544
+    },
+    {
+      "id": "prop-bank-deposit-tier",
+      "kind": "sprite",
+      "function": "tall riveted brass and gunmetal safe deposit cabinet with staggered rows of small brass box fronts each with a keyhole and label slot",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-bank-deposit-tier.svg",
+      "png": "sprites/prop-bank-deposit-tier.png",
+      "sha256_svg": "c65b5a3eba3ec9cc13ed400ed6970b084163a606605c8445ca1aa9a14c0e8395",
+      "bytes_svg": 10086,
+      "sha256_png": "4fe0ce912dd16c09f5ec4d5da5fdfcfe27e58da0fed5996c53dc6db30978770c",
+      "bytes_png": 7748
+    },
+    {
+      "id": "prop-bank-stock-ticker",
+      "kind": "sprite",
+      "function": "brass stock ticker under a glass bell dome on a turned mahogany pedestal with a curling cream paper tape",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-bank-stock-ticker.svg",
+      "png": "sprites/prop-bank-stock-ticker.png",
+      "sha256_svg": "4eeb22774eaea00a742954d707896562b59e5e1e75cfd874bb8db727b782c0ea",
+      "bytes_svg": 3139,
+      "sha256_png": "b5799009021465b78c4ab8092d3866f60b399d4728fa617a0fc01970c33872dd",
+      "bytes_png": 13406
+    },
+    {
+      "id": "prop-bank-coin-tally",
+      "kind": "sprite",
+      "function": "green marble topped mahogany coin tally table holding golden coin stacks a brass scoop tray of loose coins and a leather bound register book",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-bank-coin-tally.svg",
+      "png": "sprites/prop-bank-coin-tally.png",
+      "sha256_svg": "194811412c6ff9e51b1bf73469b3c5f6dec78be047901718bc18cc1db557beb6",
+      "bytes_svg": 4549,
+      "sha256_png": "3f9c90c7f7281400ca8c1aee3cc630739fb1722f5b380e18133050b496bb08ad",
+      "bytes_png": 5978
+    },
+    {
+      "id": "prop-bank-assay-balance",
+      "kind": "sprite",
+      "function": "heavy pedestal assay balance on a green marble plinth with a brass beam and two suspended shallow weighing pans one holding a gold nugget",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-bank-assay-balance.svg",
+      "png": "sprites/prop-bank-assay-balance.png",
+      "sha256_svg": "56076bab2473cb94cd95c3cef29e0b6af80fa2df1a3b8ec800aa55d12e369565",
+      "bytes_svg": 3751,
+      "sha256_png": "26db1035ffc46f1f857f9e5e125909dc8fa4d23a617a3e299e80315c0b24d5d4",
+      "bytes_png": 7964
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "1b6964c45857db318690d3aa29501167af462e0f895e582a3cd5e71fabc711c3",
+      "bytes": 2744
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "51aa0d8ced3ca3646d86e407d79d4b90f22caca62c7ed57127fa0b60409a8b42",
+      "bytes": 959
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "e95f766d74bda9de7038ae2126dce3983ea23ab6af5f248033c3d97077a1858b",
+      "bytes": 3750
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "bc1d6933b01975b9c5f18c6f8b3f8dd83af4574364aaa15bf10ea4bcebb8010f",
+      "bytes": 82967
+    },
+    {
+      "path": "sprites/prop-bank-assay-balance.png",
+      "sha256": "26db1035ffc46f1f857f9e5e125909dc8fa4d23a617a3e299e80315c0b24d5d4",
+      "bytes": 7964
+    },
+    {
+      "path": "sprites/prop-bank-assay-balance.svg",
+      "sha256": "56076bab2473cb94cd95c3cef29e0b6af80fa2df1a3b8ec800aa55d12e369565",
+      "bytes": 3751
+    },
+    {
+      "path": "sprites/prop-bank-bullion-dolly.png",
+      "sha256": "6ef070da30e19cb1048f474ac1ca3da58fb20aeb319add5bcabe412a3d284391",
+      "bytes": 7544
+    },
+    {
+      "path": "sprites/prop-bank-bullion-dolly.svg",
+      "sha256": "6cea712613f00d7669061e9ffb2c1476fa7bc9e897d12d9249d7a92c3334aef2",
+      "bytes": 4305
+    },
+    {
+      "path": "sprites/prop-bank-coin-tally.png",
+      "sha256": "3f9c90c7f7281400ca8c1aee3cc630739fb1722f5b380e18133050b496bb08ad",
+      "bytes": 5978
+    },
+    {
+      "path": "sprites/prop-bank-coin-tally.svg",
+      "sha256": "194811412c6ff9e51b1bf73469b3c5f6dec78be047901718bc18cc1db557beb6",
+      "bytes": 4549
+    },
+    {
+      "path": "sprites/prop-bank-deposit-tier.png",
+      "sha256": "4fe0ce912dd16c09f5ec4d5da5fdfcfe27e58da0fed5996c53dc6db30978770c",
+      "bytes": 7748
+    },
+    {
+      "path": "sprites/prop-bank-deposit-tier.svg",
+      "sha256": "c65b5a3eba3ec9cc13ed400ed6970b084163a606605c8445ca1aa9a14c0e8395",
+      "bytes": 10086
+    },
+    {
+      "path": "sprites/prop-bank-iron-strongbox.png",
+      "sha256": "0f72f3bc444dbac76d6ef5ffaff789d5ec21bd1cc95fdb1cd262b522f30a4469",
+      "bytes": 8184
+    },
+    {
+      "path": "sprites/prop-bank-iron-strongbox.svg",
+      "sha256": "bb52e1d799060d14362731a093b32cd649aad8f319765adf4088908f7d5062e9",
+      "bytes": 3722
+    },
+    {
+      "path": "sprites/prop-bank-stock-ticker.png",
+      "sha256": "b5799009021465b78c4ab8092d3866f60b399d4728fa617a0fc01970c33872dd",
+      "bytes": 13406
+    },
+    {
+      "path": "sprites/prop-bank-stock-ticker.svg",
+      "sha256": "4eeb22774eaea00a742954d707896562b59e5e1e75cfd874bb8db727b782c0ea",
+      "bytes": 3139
+    },
+    {
+      "path": "sprites/prop-bank-teller-wicket.png",
+      "sha256": "0aa4e7e6aab1b49f8d320cf17bb98a10aefe57d3847c2bb34ccfad88b3f369fd",
+      "bytes": 8217
+    },
+    {
+      "path": "sprites/prop-bank-teller-wicket.svg",
+      "sha256": "45d1cb0c58df69875a9ae9a1d21308eb070c647f0d43d21958797041d386c9e0",
+      "bytes": 6640
+    },
+    {
+      "path": "sprites/prop-bank-vault-portal.png",
+      "sha256": "d51f8d9c3653f8e229e823c7d4e8e79bc18ac421634c3642de89ed588c4ac780",
+      "bytes": 26420
+    },
+    {
+      "path": "sprites/prop-bank-vault-portal.svg",
+      "sha256": "1ea9b313405c5835e5c3c09fc137fa58c74c7d201b2f625ba74ea4365537d5a5",
+      "bytes": 7583
+    }
+  ]
+}

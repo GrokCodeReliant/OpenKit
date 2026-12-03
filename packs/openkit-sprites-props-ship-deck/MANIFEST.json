@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-sprites-props-ship-deck",
+  "family": "ship-deck-props",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "world-prop footing: floor-contact centre near x=128, y=216 on the untrimmed 256x256 canvas; pivot (128, 216); the soft contact shadow sits under the footing",
+  "layout": "sprites/<name>.svg + sprites/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and are listed in the checksum file",
+  "items": [
+    {
+      "id": "prop-deck-galley-cookstove",
+      "kind": "sprite",
+      "function": "black iron galley cookstove with a glowing firebox door, a brass kettle on its top plate and a tall chimney pipe",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-deck-galley-cookstove.svg",
+      "png": "sprites/prop-deck-galley-cookstove.png",
+      "sha256_svg": "ca92182645cf4f0ea0dfe07b04696e9c1ed2a46f618526c1fcab4861cf9f8dc7",
+      "bytes_svg": 3879,
+      "sha256_png": "f0555fd942bc354f3ba49a14b5d097c1eddb3e35bff5750aa9e94138d53f2f37",
+      "bytes_png": 8401
+    },
+    {
+      "id": "prop-deck-cannon",
+      "kind": "sprite",
+      "function": "black iron deck cannon on a wooden truck carriage with solid disc wheels and a small stack of three round shot",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-deck-cannon.svg",
+      "png": "sprites/prop-deck-cannon.png",
+      "sha256_svg": "f8b073e0298e0fe0ed2f92e3f99500267c971b7da544095e8a65c4340d9798b8",
+      "bytes_svg": 3105,
+      "sha256_png": "1cd60d4c4f1ee0a873c0d3c924476dea9a1d44d431f7df03084c6c15af530144",
+      "bytes_png": 10196
+    },
+    {
+      "id": "prop-deck-rope-capstan",
+      "kind": "sprite",
+      "function": "drum shaped wooden capstan with parallel vertical whelps and a few coils of tarred hemp rope",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-deck-rope-capstan.svg",
+      "png": "sprites/prop-deck-rope-capstan.png",
+      "sha256_svg": "0f0a994e90b5510b63f6d916103471299206805b5071618e49c9290cd6753953",
+      "bytes_svg": 4906,
+      "sha256_png": "4af27660e7d91ba466b85fdabe08bdf0e3fc66bf0349612f8497c8641822208a",
+      "bytes_png": 13384
+    },
+    {
+      "id": "prop-deck-pinrail",
+      "kind": "sprite",
+      "function": "short belaying pinrail plank on timber stanchions holding a row of parallel upright turned belaying pins each with a hanging rope coil",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-deck-pinrail.svg",
+      "png": "sprites/prop-deck-pinrail.png",
+      "sha256_svg": "6cd16ac7a1f7f00bb05f9a1de32e0f33145b0c1e4fce72eb5e5c7b7a3f5a8b5f",
+      "bytes_svg": 6852,
+      "sha256_png": "ac7dcf5b78e614e5bd57fa46770b1884661b92cb7be46fe0358cc79a6829b973",
+      "bytes_png": 6439
+    },
+    {
+      "id": "prop-deck-bow-rail",
+      "kind": "sprite",
+      "function": "curved bow rail of turned pine balusters between a teak top rail and a deck sill with two brass capped corner posts",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-deck-bow-rail.svg",
+      "png": "sprites/prop-deck-bow-rail.png",
+      "sha256_svg": "bf34de27955c76d1777b6c4e9ed47f14f862c99ea959eeff83aa154d3ce1e469",
+      "bytes_svg": 4168,
+      "sha256_png": "5943494dcbf0346fe20bb224bb3593800730cace7b5d2b7dace0923ec15bbf14",
+      "bytes_png": 10540
+    },
+    {
+      "id": "prop-deck-cargo-hatch",
+      "kind": "sprite",
+      "function": "raised square deck hatch coaming with parallel pine slats and two brass ring pulls",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-deck-cargo-hatch.svg",
+      "png": "sprites/prop-deck-cargo-hatch.png",
+      "sha256_svg": "6cf827d9806dd05e79ffd8127165fdbd621dc942a5c0f5fedf555637c8ca6aa5",
+      "bytes_svg": 3308,
+      "sha256_png": "7807a4278f024144679dbea7daa3a15bbd73dcd32aa028fcb953299266f81a13",
+      "bytes_png": 4765
+    },
+    {
+      "id": "prop-deck-binnacle",
+      "kind": "sprite",
+      "function": "turned teak binnacle stand with a domed brass compass housing and two round side spheres",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-deck-binnacle.svg",
+      "png": "sprites/prop-deck-binnacle.png",
+      "sha256_svg": "6d2bd1624c2f794b7d4e368279a6231626f8c6bef8935f63694665188b69d9bc",
+      "bytes_svg": 2921,
+      "sha256_png": "a1df400e99d5a1ee4b4e56cf361831b9a3f1dc7a9b8e1fb2d27dd33d75a89403",
+      "bytes_png": 12873
+    },
+    {
+      "id": "prop-deck-fire-bucket",
+      "kind": "sprite",
+      "function": "navy painted leather fire bucket with an ochre band beside an upright rope deck swab",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-deck-fire-bucket.svg",
+      "png": "sprites/prop-deck-fire-bucket.png",
+      "sha256_svg": "475d7d671583f72c7dfba2a01fd2e104866315dd37ceef8d09773c5d1b2fe30d",
+      "bytes_svg": 4725,
+      "sha256_png": "32a86abc3e6da3b7dfc78827111bdb713cf31215d60992f1b90c014185e70d9c",
+      "bytes_png": 12777
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "adb59000ec76b4965903819a907c0fc18b5e8c7c640ab3c2acfefc7811833a1b",
+      "bytes": 3454
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "dc662c43babda7f14403a1819aecfb3ef7ab20c92e319fc8f9efa252c03cae2b",
+      "bytes": 935
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "963eaf8fcaddee4b387bed46d22037947cb1774183b01632e6a37c2fb8086760",
+      "bytes": 3600
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "4bea58134aa7d21f4b53aac26a71fb6087dc9d95387f8992b85c035afedb54ab",
+      "bytes": 75466
+    },
+    {
+      "path": "sprites/prop-deck-binnacle.png",
+      "sha256": "a1df400e99d5a1ee4b4e56cf361831b9a3f1dc7a9b8e1fb2d27dd33d75a89403",
+      "bytes": 12873
+    },
+    {
+      "path": "sprites/prop-deck-binnacle.svg",
+      "sha256": "6d2bd1624c2f794b7d4e368279a6231626f8c6bef8935f63694665188b69d9bc",
+      "bytes": 2921
+    },
+    {
+      "path": "sprites/prop-deck-bow-rail.png",
+      "sha256": "5943494dcbf0346fe20bb224bb3593800730cace7b5d2b7dace0923ec15bbf14",
+      "bytes": 10540
+    },
+    {
+      "path": "sprites/prop-deck-bow-rail.svg",
+      "sha256": "bf34de27955c76d1777b6c4e9ed47f14f862c99ea959eeff83aa154d3ce1e469",
+      "bytes": 4168
+    },
+    {
+      "path": "sprites/prop-deck-cannon.png",
+      "sha256": "1cd60d4c4f1ee0a873c0d3c924476dea9a1d44d431f7df03084c6c15af530144",
+      "bytes": 10196
+    },
+    {
+      "path": "sprites/prop-deck-cannon.svg",
+      "sha256": "f8b073e0298e0fe0ed2f92e3f99500267c971b7da544095e8a65c4340d9798b8",
+      "bytes": 3105
+    },
+    {
+      "path": "sprites/prop-deck-cargo-hatch.png",
+      "sha256": "7807a4278f024144679dbea7daa3a15bbd73dcd32aa028fcb953299266f81a13",
+      "bytes": 4765
+    },
+    {
+      "path": "sprites/prop-deck-cargo-hatch.svg",
+      "sha256": "6cf827d9806dd05e79ffd8127165fdbd621dc942a5c0f5fedf555637c8ca6aa5",
+      "bytes": 3308
+    },
+    {
+      "path": "sprites/prop-deck-fire-bucket.png",
+      "sha256": "32a86abc3e6da3b7dfc78827111bdb713cf31215d60992f1b90c014185e70d9c",
+      "bytes": 12777
+    },
+    {
+      "path": "sprites/prop-deck-fire-bucket.svg",
+      "sha256": "475d7d671583f72c7dfba2a01fd2e104866315dd37ceef8d09773c5d1b2fe30d",
+      "bytes": 4725
+    },
+    {
+      "path": "sprites/prop-deck-galley-cookstove.png",
+      "sha256": "f0555fd942bc354f3ba49a14b5d097c1eddb3e35bff5750aa9e94138d53f2f37",
+      "bytes": 8401
+    },
+    {
+      "path": "sprites/prop-deck-galley-cookstove.svg",
+      "sha256": "ca92182645cf4f0ea0dfe07b04696e9c1ed2a46f618526c1fcab4861cf9f8dc7",
+      "bytes": 3879
+    },
+    {
+      "path": "sprites/prop-deck-pinrail.png",
+      "sha256": "ac7dcf5b78e614e5bd57fa46770b1884661b92cb7be46fe0358cc79a6829b973",
+      "bytes": 6439
+    },
+    {
+      "path": "sprites/prop-deck-pinrail.svg",
+      "sha256": "6cd16ac7a1f7f00bb05f9a1de32e0f33145b0c1e4fce72eb5e5c7b7a3f5a8b5f",
+      "bytes": 6852
+    },
+    {
+      "path": "sprites/prop-deck-rope-capstan.png",
+      "sha256": "4af27660e7d91ba466b85fdabe08bdf0e3fc66bf0349612f8497c8641822208a",
+      "bytes": 13384
+    },
+    {
+      "path": "sprites/prop-deck-rope-capstan.svg",
+      "sha256": "0f0a994e90b5510b63f6d916103471299206805b5071618e49c9290cd6753953",
+      "bytes": 4906
+    }
+  ]
+}

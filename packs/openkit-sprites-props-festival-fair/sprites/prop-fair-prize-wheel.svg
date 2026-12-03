@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-fair-prize-wheel">
+  <!-- Open Kit CC0 original geometry: upright painted wooden prize wheel with six alternating coloured wedges and a brass hub with a pointer flap on an oak A stand. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-fair-prize-wheel</title>
+  <ellipse cx="126" cy="222" rx="100" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 6)">
+  <path d="M112 134 L70 206" fill="none" stroke="#1c161e" stroke-width="20" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M112 134 L70 206" fill="none" stroke="#c88a4a" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M144 134 L186 206" fill="none" stroke="#1c161e" stroke-width="20" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M144 134 L186 206" fill="none" stroke="#c88a4a" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="80" y="184" width="96" height="9" rx="0" fill="#8a5a28" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <ellipse cx="70" cy="208" rx="12" ry="4" fill="#8a5a28" stroke="#1c161e" stroke-width="4" />
+  <ellipse cx="186" cy="208" rx="12" ry="4" fill="#8a5a28" stroke="#1c161e" stroke-width="4" />
+  <polygon points="128,98 187.9,114 185.3,121.7 181.7,129 177.2,135.7 171.8,141.8 165.7,147.2 159,151.7 151.7,155.3 144,157.9" fill="#c8283c" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round" />
+  <polygon points="128,98 144,157.9 136.1,159.5 128,160 119.9,159.5 112,157.9 104.3,155.3 97,151.7 90.3,147.2 84.2,141.8" fill="#f8eed4" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round" />
+  <polygon points="128,98 84.2,141.8 78.8,135.7 74.3,129 70.7,121.7 68.1,114 66.5,106.1 66,98 66.5,89.9 68.1,82" fill="#1f9a9a" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round" />
+  <polygon points="128,98 68.1,82 70.7,74.3 74.3,67 78.8,60.3 84.2,54.2 90.3,48.8 97,44.3 104.3,40.7 112,38.1" fill="#f8eed4" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round" />
+  <polygon points="128,98 112,38.1 119.9,36.5 128,36 136.1,36.5 144,38.1 151.7,40.7 159,44.3 165.7,48.8 171.8,54.2" fill="#f0b82a" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round" />
+  <polygon points="128,98 171.8,54.2 177.2,60.3 181.7,67 185.3,74.3 187.9,82 189.5,89.9 190,98 189.5,106.1 187.9,114" fill="#7a2a66" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round" />
+  <circle cx="128" cy="98" r="66" fill="none" stroke="#1c161e" stroke-width="13"/><circle cx="128" cy="98" r="66" fill="none" stroke="#c88a4a" stroke-width="7"/><circle cx="128" cy="98" r="63.5" fill="none" stroke="#e8b274" stroke-width="1.6"/>
+  <circle cx="191.8" cy="115.1" r="4.4" fill="#d8aa44" stroke="#1c161e" stroke-width="2.4"/>
+  <circle cx="145.1" cy="161.8" r="4.4" fill="#d8aa44" stroke="#1c161e" stroke-width="2.4"/>
+  <circle cx="81.3" cy="144.7" r="4.4" fill="#d8aa44" stroke="#1c161e" stroke-width="2.4"/>
+  <circle cx="64.2" cy="80.9" r="4.4" fill="#d8aa44" stroke="#1c161e" stroke-width="2.4"/>
+  <circle cx="110.9" cy="34.2" r="4.4" fill="#d8aa44" stroke="#1c161e" stroke-width="2.4"/>
+  <circle cx="174.7" cy="51.3" r="4.4" fill="#d8aa44" stroke="#1c161e" stroke-width="2.4"/>
+  <ellipse cx="128" cy="98" rx="12" ry="12" fill="#d8aa44" stroke="#1c161e" stroke-width="4.4" />
+  <ellipse cx="125" cy="94" rx="4" ry="3" fill="#ffffff" fill-opacity="0.7"/>
+  <polygon points="119,22 137,22 128,52" fill="#f0b82a" stroke="#1c161e" stroke-width="4" stroke-linejoin="round" />
+  <ellipse cx="128" cy="22" rx="8" ry="7" fill="#d8aa44" stroke="#1c161e" stroke-width="3.6" />
+  </g>
+</svg>

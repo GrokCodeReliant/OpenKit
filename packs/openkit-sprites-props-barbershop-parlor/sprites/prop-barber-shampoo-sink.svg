@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-barber-shampoo-sink">
+  <!-- Open Kit CC0 original geometry: white porcelain fluted pedestal washbasin with a curved brass gooseneck faucet a plain drain and a ceramic soap dish. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-barber-shampoo-sink</title>
+  <ellipse cx="126" cy="222" rx="82" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <ellipse cx="128" cy="198" rx="44" ry="9" fill="#c4c4bc" stroke="#1c161e" stroke-width="4.6" />
+  <ellipse cx="128" cy="196" rx="38" ry="7" fill="#f4f4ee" />
+  <path d="M106 190 L112 128 L144 128 L150 190 Z" fill="#f4f4ee" stroke="#1c161e" stroke-width="4.8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M116 132 L114.6 188" stroke="#c4c4bc" stroke-width="2.6" fill="none"/>
+  <path d="M124 132 L123.5 188" stroke="#c4c4bc" stroke-width="2.6" fill="none"/>
+  <path d="M132 132 L132.5 188" stroke="#c4c4bc" stroke-width="2.6" fill="none"/>
+  <path d="M140 132 L141.4 188" stroke="#c4c4bc" stroke-width="2.6" fill="none"/>
+  <path d="M80 100 Q80 132 128 134 Q176 132 176 100 Z" fill="#f4f4ee" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M88 108 Q92 124 112 130" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+  <ellipse cx="128" cy="100" rx="50" ry="18" fill="#f4f4ee" stroke="#1c161e" stroke-width="5" />
+  <ellipse cx="128" cy="102" rx="40" ry="13" fill="#98a8b8" stroke="#1c161e" stroke-width="3.4" />
+  <ellipse cx="128" cy="104" rx="5" ry="2.4" fill="#14100f" />
+  <rect x="120" y="74" width="16" height="26" rx="3" fill="#d8aa44" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <path d="M128 76 L128 52 Q128 38 144 38 Q156 38 156 54 L156 68" fill="none" stroke="#1c161e" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 76 L128 52 Q128 38 144 38 Q156 38 156 54 L156 68" fill="none" stroke="#d8aa44" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M130 50 Q130 42 142 42" fill="none" stroke="#f6dc88" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="152" y="66" width="8" height="8" rx="2" fill="#9a6e1a" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  <ellipse cx="106" cy="90" rx="5" ry="5" fill="#d8aa44" stroke="#1c161e" stroke-width="3" />
+  <ellipse cx="150" cy="90" rx="5" ry="5" fill="#d8aa44" stroke="#1c161e" stroke-width="3" />
+  <path d="M160 114 L192 114 L190 122 Q176 128 162 122 Z" fill="#f4f4ee" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="176" cy="112" rx="9" ry="5" fill="#f8c8d0" stroke="#1c161e" stroke-width="2.6" />
+  </g>
+</svg>

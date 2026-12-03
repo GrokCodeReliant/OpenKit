@@ -1,0 +1,532 @@
+{
+ "item_counts": {
+  "PASS": 12,
+  "FAIL": 0,
+  "denominator_items": 12
+ },
+ "atomic_checks": {
+  "total": 170,
+  "global": {
+   "unique_png_hashes": true,
+   "unique_svg_hashes": true,
+   "item_count_12": true,
+   "credits_exact_line": true,
+   "inventory_source_line_exact": true,
+   "license_byte_identical_cc0": true,
+   "manifest_lists_every_asset_and_doc_file": true,
+   "manifest_hashes_and_sizes_match": true,
+   "mark_word_grep_word_boundary_zero": true,
+   "no_batch_ids_in_docs_manifest_svgs": true,
+   "readme_first_line_exact": true,
+   "docs_positive_wording_zero_negations": true,
+   "contact_sheet_present_4x3": true,
+   "seam_preview_present": true
+  }
+ },
+ "sheet_sizes_px": {
+  "CONTACT_SHEET": [
+   1158,
+   966
+  ],
+  "SEAM_PREVIEW": [
+   1652,
+   1720
+  ]
+ },
+ "max_seam_ratio_to_interior_p90": 0.99,
+ "results": [
+  {
+   "name": "tile-vineyard-red-loam",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 2.64,
+     "interior_median": 1.56,
+     "interior_p90": 2.85,
+     "ratio_to_p90": 0.93
+    },
+    "y": {
+     "joint": 3.23,
+     "interior_median": 3.95,
+     "interior_p90": 6.63,
+     "ratio_to_p90": 0.49
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "cded7b9b804e741946efd9008fd98bc3ffd235c694dc72ec9d9ac46c5c1c5f99",
+   "sha256_png": "765f7ed57aa8e4110ef8640f621a54895cae5141506b59363d7d98eed6c6f86a"
+  },
+  {
+   "name": "tile-vineyard-travertine-flagstone",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 0.64,
+     "interior_median": 0.46,
+     "interior_p90": 7.14,
+     "ratio_to_p90": 0.09
+    },
+    "y": {
+     "joint": 1.11,
+     "interior_median": 0.71,
+     "interior_p90": 5.0,
+     "ratio_to_p90": 0.22
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "d1ab80507efc371f4b20f99e6d47e4dad5957d0c0b3c1e979b003b8a41c41014",
+   "sha256_png": "92df936b92edbdb7f94a90b92441c9b0291da92f6a187cad7aa5401b75bd4971"
+  },
+  {
+   "name": "tile-vineyard-gravel-lane",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 3.72,
+     "interior_median": 3.56,
+     "interior_p90": 4.9,
+     "ratio_to_p90": 0.76
+    },
+    "y": {
+     "joint": 5.0,
+     "interior_median": 3.84,
+     "interior_p90": 5.06,
+     "ratio_to_p90": 0.99
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "3aba152ce31da45547a230c9445bee0570679f8098a4e7488a491333fae954ae",
+   "sha256_png": "c933f8511f0153be7a08ca310a67cfce768783ac8fcaddc86fff7577f7f842b1"
+  },
+  {
+   "name": "tile-vineyard-sienna-patio",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 2.11,
+     "interior_median": 2.25,
+     "interior_p90": 15.13,
+     "ratio_to_p90": 0.14
+    },
+    "y": {
+     "joint": 1.67,
+     "interior_median": 1.26,
+     "interior_p90": 24.36,
+     "ratio_to_p90": 0.07
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "34627dff4a9b920598c8652d4fe671c357dd06404d5cfeee5b51b07f4c907d48",
+   "sha256_png": "26d0abe79afdfd0eab1266d6e311138fe59726fb62ab066c9b2657885d7b52d6"
+  },
+  {
+   "name": "tile-vineyard-canal-water",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 1.0,
+     "interior_median": 1.27,
+     "interior_p90": 2.1,
+     "ratio_to_p90": 0.47
+    },
+    "y": {
+     "joint": 3.91,
+     "interior_median": 4.53,
+     "interior_p90": 10.87,
+     "ratio_to_p90": 0.36
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "98a894027f4bc29d972be3b1de266ea3f37adf778b2d6b06972e2e23c7b492ef",
+   "sha256_png": "e169234a3fa38cb10b150641a60ad5d27f7e74aaf177867654fdf7f225c422a2"
+  },
+  {
+   "name": "tile-vineyard-canal-bank",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_corners": true,
+    "png_bottom_row_opaque": true,
+    "png_bottom_edge_near_canal_water_colour": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "bbox": [
+    0,
+    47,
+    255,
+    255
+   ],
+   "transparent_fraction": 0.218,
+   "bottom_edge_mean_rgb": [
+    54.0,
+    171.0,
+    170.0
+   ],
+   "seam": {
+    "x": {
+     "joint": 3.33,
+     "interior_median": 2.44,
+     "interior_p90": 6.45,
+     "ratio_to_p90": 0.52
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "3e5af786f8dd522f485e7b5d6a61b918000f7ec3b1164674ebd41426dd5d2c28",
+   "sha256_png": "d63ab533c2c35d26a00f8ab9d3e4c7d8d6b18b36a1cb5265e824b8c28ae37fd3"
+  },
+  {
+   "name": "tile-vineyard-retaining-wall",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 2.43,
+     "interior_median": 2.91,
+     "interior_p90": 7.72,
+     "ratio_to_p90": 0.31
+    },
+    "y": {
+     "joint": 1.54,
+     "interior_median": 2.73,
+     "interior_p90": 13.5,
+     "ratio_to_p90": 0.11
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "0fbe08bb86b771fcbdbbd90655d4788bb853d0dda3f2196e213d6218cca341cd",
+   "sha256_png": "25f1c215450e0675ca3030aee244b22cb9e7ddd81353d487ff79fe14a2a18e90"
+  },
+  {
+   "name": "tile-vineyard-trellis-canopy",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 2.85,
+     "interior_median": 4.94,
+     "interior_p90": 17.37,
+     "ratio_to_p90": 0.16
+    },
+    "y": {
+     "joint": 3.27,
+     "interior_median": 3.36,
+     "interior_p90": 4.66,
+     "ratio_to_p90": 0.7
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "b2b543bb9ef1560b0bee8c57ea09b1daace93d8129cef5ea93cb607770f081c9",
+   "sha256_png": "7a50cc5aa3b10b1d1ec286937b135d269db96dddb76ee2dd8f374a8d001f7fff"
+  },
+  {
+   "name": "tile-vineyard-patio-corner",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_left_corner": true,
+    "png_right_and_bottom_edges_opaque": true,
+    "png_right_edge_matches_sienna_patio": true,
+    "png_bottom_edge_matches_sienna_patio": true
+   },
+   "bbox": [
+    0,
+    0,
+    255,
+    255
+   ],
+   "transparent_fraction": 0.062,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "ca34bd9392e181b9395bf508f3871be82ab7c74810297ec1257456684dcbd540",
+   "sha256_png": "a578c02fd0e730ee1ccd975092ef635816260826b111d1f58d2a99940a78c4cb"
+  },
+  {
+   "name": "tile-vineyard-grape-arbor",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_8": true
+   },
+   "bbox": [
+    32,
+    30,
+    237,
+    228
+   ],
+   "transparent_fraction": 0.54,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "24364623393110a8852e0e7f80edd090c1f552707d0799b60e84514953f3e6d7",
+   "sha256_png": "c86db7aa9ec2412ec53a81d1d73d25d04ce9bbab511a3a08c7f51dcdc283ea77"
+  },
+  {
+   "name": "tile-vineyard-cypress-tree",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_8": true
+   },
+   "bbox": [
+    47,
+    42,
+    222,
+    220
+   ],
+   "transparent_fraction": 0.666,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "b4587e68d6552f737969651da52721a73fdae3180fe5b39abc42511e9b28c69c",
+   "sha256_png": "8a5627d54098acc02ec90b62fd0cbee55d90916c56e839593622eed0821b836b"
+  },
+  {
+   "name": "tile-vineyard-arch-bridge",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "bbox": [
+    0,
+    43,
+    255,
+    216
+   ],
+   "transparent_fraction": 0.32,
+   "seam": {
+    "x": {
+     "joint": 0.17,
+     "interior_median": 0.15,
+     "interior_p90": 8.83,
+     "ratio_to_p90": 0.02
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "040db110c0bab161b997d24d1bc1de557a54781e37cca5cea8c33c2c6c287d99",
+   "sha256_png": "1ab7056fd889315caf241fc3570fa879d5013a16ac76526a69321129f7f2d9e1"
+  }
+ ],
+ "manifest_sha256": "e13516c3881497e574bfc8a0057b1ab182aabdb83fc7b8c9509487351f6c310b"
+}

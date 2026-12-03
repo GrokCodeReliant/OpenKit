@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-tea-house-icons",
+  "family": "tea-house-icons",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "inventory icon visual-center on an untrimmed 256x256 canvas",
+  "layout": "icons/<name>.svg + icons/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and carry their own listing",
+  "items": [
+    {
+      "id": "icon-tea-camellia-blossom",
+      "kind": "icon",
+      "function": "seasonal red camellia blossom with five rounded petals, a golden stamen centre, two glossy dark-green leaves, and a short stem",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-tea-camellia-blossom.svg",
+      "png": "icons/icon-tea-camellia-blossom.png",
+      "sha256_svg": "a7f244878d974198e75cd21e03adc907358fcaa31ee5d11aa7a79f339c1e1989",
+      "bytes_svg": 3873,
+      "sha256_png": "713d3398e3e5fb8ae51d3d87952a764b3c7d3d8e4f810784659f865ab6344e28",
+      "bytes_png": 15561
+    },
+    {
+      "id": "icon-tea-celadon-cup",
+      "kind": "icon",
+      "function": "handleless pale-jade crackle-glazed stoneware teacup with a raku foot, green tea at the brim, and two curling steam wisps",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-tea-celadon-cup.svg",
+      "png": "icons/icon-tea-celadon-cup.png",
+      "sha256_svg": "85263263acfc2f44ab83206c78bdb9cedddaf9faa91e56a863f8a20cc1358bff",
+      "bytes_svg": 2384,
+      "sha256_png": "2caa73e39b48f84dc8118b489f8799372f9d43591be2dd03bf1a0a3c1d42f1ca",
+      "bytes_png": 11013
+    },
+    {
+      "id": "icon-tea-dora-gong",
+      "kind": "icon",
+      "function": "bronze tea-house gong with a raised central boss hanging on cinnabar cords from a straight black lacquer beam on two wooden posts",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-tea-dora-gong.svg",
+      "png": "icons/icon-tea-dora-gong.png",
+      "sha256_svg": "6f33138f67d04a99e1681e7622a2326f85f8e6985d7649a65d53cef8189c29c3",
+      "bytes_svg": 2276,
+      "sha256_png": "5df90e4f78bb1dae759d9fa040977e662d7eb6c2b6222a32dd48f632d10b5b14",
+      "bytes_png": 11435
+    },
+    {
+      "id": "icon-tea-floor-cushion",
+      "kind": "icon",
+      "function": "plump square jade-green floor cushion seen at an angle with a round centre tuft and three hanging brass tassels",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-tea-floor-cushion.svg",
+      "png": "icons/icon-tea-floor-cushion.png",
+      "sha256_svg": "a9db8f987c5f4079828c4ed08daddd34d20e69c15bc39b7af777b75d73b80031",
+      "bytes_svg": 2473,
+      "sha256_png": "616914ebccfad4577eb8547144c5f1110c2e9caa8786bdeb9604b24f11045325",
+      "bytes_png": 12486
+    },
+    {
+      "id": "icon-tea-fresh-leaf-bud",
+      "kind": "icon",
+      "function": "fresh tea shoot with a pale tender bud and two bright green leaves with veined midribs on a slender stem",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-tea-fresh-leaf-bud.svg",
+      "png": "icons/icon-tea-fresh-leaf-bud.png",
+      "sha256_svg": "da57169464ab6392864cf4d12502172424bb83d201ff156bc0257e6038d131cf",
+      "bytes_svg": 4087,
+      "sha256_png": "e583c955b8f7a60b191275202e9bfe929a973ca7eac8e6e15f380168d87d931a",
+      "bytes_png": 14790
+    },
+    {
+      "id": "icon-tea-jubako-box",
+      "kind": "icon",
+      "function": "three-tier lacquered sweets box with alternating black and cinnabar tiers, brass band seams, and a round brass lid crest",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-tea-jubako-box.svg",
+      "png": "icons/icon-tea-jubako-box.png",
+      "sha256_svg": "6577f1297541b66331c744b9af105812c2fcd74cfdcd7d6ef2ca18124882dab3",
+      "bytes_svg": 2109,
+      "sha256_png": "59534e37c241933f12ba39b23ff7d1d53a8be8488d5892a659e52bdadf20272e",
+      "bytes_png": 8971
+    },
+    {
+      "id": "icon-tea-silk-fukusa",
+      "kind": "icon",
+      "function": "neatly folded cinnabar silk tea-purifying cloth with a soft rolled fold, layered edges, a gold-thread seam, and a brass tassel",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-tea-silk-fukusa.svg",
+      "png": "icons/icon-tea-silk-fukusa.png",
+      "sha256_svg": "df0b5a91399222167f9d868b423f3835b45b8a2f135dd516d6a2e4e5ad456249",
+      "bytes_svg": 2350,
+      "sha256_png": "63df492a941e7d22dda9e589c997469f9ffe8bc7e1b8c5cb991698f051ee26c1",
+      "bytes_png": 9182
+    },
+    {
+      "id": "icon-tea-wagashi-sweet",
+      "kind": "icon",
+      "function": "pale sakura-pink flower-shaped tea sweet with a golden centre on a black lacquer plate with a brass rim, beside a slim bamboo pick",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-tea-wagashi-sweet.svg",
+      "png": "icons/icon-tea-wagashi-sweet.png",
+      "sha256_svg": "b65b4bee885cf6cc27334dbafdf08ab1606f4c487a0db1f0839eb4e29fda85ba",
+      "bytes_svg": 2753,
+      "sha256_png": "030c828c23d850077e2360e6768c86b16d758a80be485eeeb41f39e5d2a0fdda",
+      "bytes_png": 16091
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "5f0ce4c6d7b0b1f73b36f1bc0156cce877892129e2b15d4e1c3c4b44bd48c804",
+      "bytes": 2230
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "55147af255e66b2e74dc4e16117334431b2464b3d76ab89ca2e1dc963179ffb3",
+      "bytes": 938
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "c48b475132e09311e280c54000a64f8c3473795d326b0c1e7794b9abd05dbb2c",
+      "bytes": 3580
+    },
+    {
+      "path": "icons/icon-tea-camellia-blossom.png",
+      "sha256": "713d3398e3e5fb8ae51d3d87952a764b3c7d3d8e4f810784659f865ab6344e28",
+      "bytes": 15561
+    },
+    {
+      "path": "icons/icon-tea-camellia-blossom.svg",
+      "sha256": "a7f244878d974198e75cd21e03adc907358fcaa31ee5d11aa7a79f339c1e1989",
+      "bytes": 3873
+    },
+    {
+      "path": "icons/icon-tea-celadon-cup.png",
+      "sha256": "2caa73e39b48f84dc8118b489f8799372f9d43591be2dd03bf1a0a3c1d42f1ca",
+      "bytes": 11013
+    },
+    {
+      "path": "icons/icon-tea-celadon-cup.svg",
+      "sha256": "85263263acfc2f44ab83206c78bdb9cedddaf9faa91e56a863f8a20cc1358bff",
+      "bytes": 2384
+    },
+    {
+      "path": "icons/icon-tea-dora-gong.png",
+      "sha256": "5df90e4f78bb1dae759d9fa040977e662d7eb6c2b6222a32dd48f632d10b5b14",
+      "bytes": 11435
+    },
+    {
+      "path": "icons/icon-tea-dora-gong.svg",
+      "sha256": "6f33138f67d04a99e1681e7622a2326f85f8e6985d7649a65d53cef8189c29c3",
+      "bytes": 2276
+    },
+    {
+      "path": "icons/icon-tea-floor-cushion.png",
+      "sha256": "616914ebccfad4577eb8547144c5f1110c2e9caa8786bdeb9604b24f11045325",
+      "bytes": 12486
+    },
+    {
+      "path": "icons/icon-tea-floor-cushion.svg",
+      "sha256": "a9db8f987c5f4079828c4ed08daddd34d20e69c15bc39b7af777b75d73b80031",
+      "bytes": 2473
+    },
+    {
+      "path": "icons/icon-tea-fresh-leaf-bud.png",
+      "sha256": "e583c955b8f7a60b191275202e9bfe929a973ca7eac8e6e15f380168d87d931a",
+      "bytes": 14790
+    },
+    {
+      "path": "icons/icon-tea-fresh-leaf-bud.svg",
+      "sha256": "da57169464ab6392864cf4d12502172424bb83d201ff156bc0257e6038d131cf",
+      "bytes": 4087
+    },
+    {
+      "path": "icons/icon-tea-jubako-box.png",
+      "sha256": "59534e37c241933f12ba39b23ff7d1d53a8be8488d5892a659e52bdadf20272e",
+      "bytes": 8971
+    },
+    {
+      "path": "icons/icon-tea-jubako-box.svg",
+      "sha256": "6577f1297541b66331c744b9af105812c2fcd74cfdcd7d6ef2ca18124882dab3",
+      "bytes": 2109
+    },
+    {
+      "path": "icons/icon-tea-silk-fukusa.png",
+      "sha256": "63df492a941e7d22dda9e589c997469f9ffe8bc7e1b8c5cb991698f051ee26c1",
+      "bytes": 9182
+    },
+    {
+      "path": "icons/icon-tea-silk-fukusa.svg",
+      "sha256": "df0b5a91399222167f9d868b423f3835b45b8a2f135dd516d6a2e4e5ad456249",
+      "bytes": 2350
+    },
+    {
+      "path": "icons/icon-tea-wagashi-sweet.png",
+      "sha256": "030c828c23d850077e2360e6768c86b16d758a80be485eeeb41f39e5d2a0fdda",
+      "bytes": 16091
+    },
+    {
+      "path": "icons/icon-tea-wagashi-sweet.svg",
+      "sha256": "b65b4bee885cf6cc27334dbafdf08ab1606f4c487a0db1f0839eb4e29fda85ba",
+      "bytes": 2753
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "870ddb0a1a083fc0ecaa90b111e70d59614c4fdf59e3881ef64c437644980a33",
+      "bytes": 163703
+    }
+  ]
+}

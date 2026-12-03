@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-sprites-props-museum-gallery",
+  "family": "museum-gallery-props",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "world-prop footing: floor-contact centre near x=128, y=216 on the untrimmed 256x256 canvas; pivot (128, 216); the soft contact shadow sits under the footing",
+  "layout": "sprites/<name>.svg + sprites/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and are listed in the checksum file",
+  "items": [
+    {
+      "id": "prop-museum-fossil-mount",
+      "kind": "sprite",
+      "function": "prehistoric horned dinosaur skull fossil on a charcoal steel armature over a stepped walnut plinth with a plain brass placard plate",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-museum-fossil-mount.svg",
+      "png": "sprites/prop-museum-fossil-mount.png",
+      "sha256_svg": "ae63fb0be9f5bb82fdec1dea499e0fda635d48708f753b4007fbf5d4c242a1ed",
+      "bytes_svg": 5882,
+      "sha256_png": "eda17bc3978dc1fbedacacc7d6b5c3c6c5ee87ddfab4fadaa62f351c90380944",
+      "bytes_png": 20656
+    },
+    {
+      "id": "prop-museum-glass-vitrine",
+      "kind": "sprite",
+      "function": "tall four post walnut and aqua glass museum vitrine holding a golden ceremonial goblet on a burgundy velvet cushion",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-museum-glass-vitrine.svg",
+      "png": "sprites/prop-museum-glass-vitrine.png",
+      "sha256_svg": "5cc15aa6ecff8b221aec8f9e277f34e2575026bb674aea0cc826cb5239598e34",
+      "bytes_svg": 4976,
+      "sha256_png": "837b6b68eb84f2c86d9dc797c2a9c887d8280b2f1fbdbacf687544c13a38ec1e",
+      "bytes_png": 13182
+    },
+    {
+      "id": "prop-museum-ammonite-slab",
+      "kind": "sprite",
+      "function": "large spiral golden ochre fossil ammonite shell set into a cut grey limestone slab on twin angled brass feet",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-museum-ammonite-slab.svg",
+      "png": "sprites/prop-museum-ammonite-slab.png",
+      "sha256_svg": "441dd2d1e8bb594b28c73d0e7bb0d4b0130b139df623dee10290edbe5b82da4c",
+      "bytes_svg": 5087,
+      "sha256_png": "a87fb41e1fbf79797f65d3ab573e24469579ab01a1e062f74c8d2d5124ab688a",
+      "bytes_png": 18473
+    },
+    {
+      "id": "prop-museum-marble-torso",
+      "kind": "sprite",
+      "function": "classical pale ivory marble torso with a draped hip cloth on a fluted stepped travertine pedestal",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-museum-marble-torso.svg",
+      "png": "sprites/prop-museum-marble-torso.png",
+      "sha256_svg": "6f40a517e5509412ad09f18c0e570c3d1d4216a0271516b59ba7439b418e4d58",
+      "bytes_svg": 3906,
+      "sha256_png": "73703f38a02d1ef8be4016597dc674f23cc88ed8b19ee17d61f05f877f3fe576",
+      "bytes_png": 10668
+    },
+    {
+      "id": "prop-museum-specimen-drawer",
+      "kind": "sprite",
+      "function": "angled mahogany specimen display case on four legs with a tilted aqua glass lid over six colourful gemstones in neat rows on emerald velvet",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-museum-specimen-drawer.svg",
+      "png": "sprites/prop-museum-specimen-drawer.png",
+      "sha256_svg": "cd4dbc667f4db36921fba01a168a22e14663bbd2492f963a7883ca057497d2f5",
+      "bytes_svg": 4054,
+      "sha256_png": "285dc0249da6af95081426a5ae0d853700f5b4f5b8f0bfedf4d58f9ef1372966",
+      "bytes_png": 6166
+    },
+    {
+      "id": "prop-museum-rosetta-stele",
+      "kind": "sprite",
+      "function": "tall arched dark basalt stele tablet on a heavy travertine base carved with parallel horizontal bands of abstract bars and dots",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-museum-rosetta-stele.svg",
+      "png": "sprites/prop-museum-rosetta-stele.png",
+      "sha256_svg": "8a8ec3e508fb51d97fed437f0afec491c53b1ba0d00dade053dd788c98db7c3b",
+      "bytes_svg": 3585,
+      "sha256_png": "e5311dff8cf38c3ccd36d8ef31e1d5007ab8b8a50be601cffc17c08cd1ec9cde",
+      "bytes_png": 6945
+    },
+    {
+      "id": "prop-museum-audio-kiosk",
+      "kind": "sprite",
+      "function": "freestanding mahogany and brass audio guide kiosk with a slanted screen head a speaker slotted column a hanging handset and headphones",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-museum-audio-kiosk.svg",
+      "png": "sprites/prop-museum-audio-kiosk.png",
+      "sha256_svg": "ad6a1157637a8b65ab0ab2059c589c66e372f6551a600ca1e9a2fea0edd0aeca",
+      "bytes_svg": 4854,
+      "sha256_png": "9fea2021512262ec066e68bc3e06a04910e5fa4fc3969f8880b338be60ffcdab",
+      "bytes_png": 9938
+    },
+    {
+      "id": "prop-museum-iron-meteorite",
+      "kind": "sprite",
+      "function": "pitted dark iron nickel meteorite cradled in a three prong brass display mount atop a fluted cream travertine column",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-museum-iron-meteorite.svg",
+      "png": "sprites/prop-museum-iron-meteorite.png",
+      "sha256_svg": "1e2caafca1f3a22082eb5703b525961ae654d78b0a969eafe399c4394906f848",
+      "bytes_svg": 4546,
+      "sha256_png": "6435d06db84329adb80be38cd6d4e8d403ab1c3bd03fc6697e939a340b27153f",
+      "bytes_png": 10496
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "e288a6b9c4192df5f6acbf2212b6258af9d32beb1c654906ef7b33ffefc03fe8",
+      "bytes": 2750
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "ce308b9a778b119afef20e47d46c756dcc57446b8236f3c4aaea65b11505f86b",
+      "bytes": 995
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "23c8649d5d5c0ea9892c6c9543317fc5395dd2b3dcb4a1840a0e25ca665bf552",
+      "bytes": 3880
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "7721adbcc66dc2226d72cbbf036cb8183a8bf1844a22ea4f07a0ce4e4b218283",
+      "bytes": 91041
+    },
+    {
+      "path": "sprites/prop-museum-ammonite-slab.png",
+      "sha256": "a87fb41e1fbf79797f65d3ab573e24469579ab01a1e062f74c8d2d5124ab688a",
+      "bytes": 18473
+    },
+    {
+      "path": "sprites/prop-museum-ammonite-slab.svg",
+      "sha256": "441dd2d1e8bb594b28c73d0e7bb0d4b0130b139df623dee10290edbe5b82da4c",
+      "bytes": 5087
+    },
+    {
+      "path": "sprites/prop-museum-audio-kiosk.png",
+      "sha256": "9fea2021512262ec066e68bc3e06a04910e5fa4fc3969f8880b338be60ffcdab",
+      "bytes": 9938
+    },
+    {
+      "path": "sprites/prop-museum-audio-kiosk.svg",
+      "sha256": "ad6a1157637a8b65ab0ab2059c589c66e372f6551a600ca1e9a2fea0edd0aeca",
+      "bytes": 4854
+    },
+    {
+      "path": "sprites/prop-museum-fossil-mount.png",
+      "sha256": "eda17bc3978dc1fbedacacc7d6b5c3c6c5ee87ddfab4fadaa62f351c90380944",
+      "bytes": 20656
+    },
+    {
+      "path": "sprites/prop-museum-fossil-mount.svg",
+      "sha256": "ae63fb0be9f5bb82fdec1dea499e0fda635d48708f753b4007fbf5d4c242a1ed",
+      "bytes": 5882
+    },
+    {
+      "path": "sprites/prop-museum-glass-vitrine.png",
+      "sha256": "837b6b68eb84f2c86d9dc797c2a9c887d8280b2f1fbdbacf687544c13a38ec1e",
+      "bytes": 13182
+    },
+    {
+      "path": "sprites/prop-museum-glass-vitrine.svg",
+      "sha256": "5cc15aa6ecff8b221aec8f9e277f34e2575026bb674aea0cc826cb5239598e34",
+      "bytes": 4976
+    },
+    {
+      "path": "sprites/prop-museum-iron-meteorite.png",
+      "sha256": "6435d06db84329adb80be38cd6d4e8d403ab1c3bd03fc6697e939a340b27153f",
+      "bytes": 10496
+    },
+    {
+      "path": "sprites/prop-museum-iron-meteorite.svg",
+      "sha256": "1e2caafca1f3a22082eb5703b525961ae654d78b0a969eafe399c4394906f848",
+      "bytes": 4546
+    },
+    {
+      "path": "sprites/prop-museum-marble-torso.png",
+      "sha256": "73703f38a02d1ef8be4016597dc674f23cc88ed8b19ee17d61f05f877f3fe576",
+      "bytes": 10668
+    },
+    {
+      "path": "sprites/prop-museum-marble-torso.svg",
+      "sha256": "6f40a517e5509412ad09f18c0e570c3d1d4216a0271516b59ba7439b418e4d58",
+      "bytes": 3906
+    },
+    {
+      "path": "sprites/prop-museum-rosetta-stele.png",
+      "sha256": "e5311dff8cf38c3ccd36d8ef31e1d5007ab8b8a50be601cffc17c08cd1ec9cde",
+      "bytes": 6945
+    },
+    {
+      "path": "sprites/prop-museum-rosetta-stele.svg",
+      "sha256": "8a8ec3e508fb51d97fed437f0afec491c53b1ba0d00dade053dd788c98db7c3b",
+      "bytes": 3585
+    },
+    {
+      "path": "sprites/prop-museum-specimen-drawer.png",
+      "sha256": "285dc0249da6af95081426a5ae0d853700f5b4f5b8f0bfedf4d58f9ef1372966",
+      "bytes": 6166
+    },
+    {
+      "path": "sprites/prop-museum-specimen-drawer.svg",
+      "sha256": "cd4dbc667f4db36921fba01a168a22e14663bbd2492f963a7883ca057497d2f5",
+      "bytes": 4054
+    }
+  ]
+}

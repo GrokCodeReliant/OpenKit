@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-stage-costume-gantry">
+  <!-- Open Kit CC0 original geometry: rolling brass costume gantry on casters hanging a crimson velvet cape a golden doublet with a plumed hat and a teal silk tunic. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-stage-costume-gantry</title>
+  <ellipse cx="126" cy="222" rx="98" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4) translate(0 -5)">
+  <rect x="50" y="62" width="10" height="138" rx="2" fill="#d8aa44" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round"/>
+  <rect x="52" y="66" width="2.6" height="130" fill="#ffffff" fill-opacity="0.5"/>
+  <rect x="38" y="196" width="34" height="8" rx="3" fill="#9a6e1a" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <ellipse cx="44" cy="208" rx="5" ry="5" fill="#3a3a46" stroke="#1c161e" stroke-width="3" />
+  <ellipse cx="66" cy="208" rx="5" ry="5" fill="#3a3a46" stroke="#1c161e" stroke-width="3" />
+  <rect x="190" y="62" width="10" height="138" rx="2" fill="#d8aa44" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round"/>
+  <rect x="192" y="66" width="2.6" height="130" fill="#ffffff" fill-opacity="0.5"/>
+  <rect x="178" y="196" width="34" height="8" rx="3" fill="#9a6e1a" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <ellipse cx="184" cy="208" rx="5" ry="5" fill="#3a3a46" stroke="#1c161e" stroke-width="3" />
+  <ellipse cx="206" cy="208" rx="5" ry="5" fill="#3a3a46" stroke="#1c161e" stroke-width="3" />
+  <rect x="44" y="56" width="162" height="10" rx="4" fill="#d8aa44" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round"/>
+  <rect x="48" y="58" width="150" height="3" fill="#ffffff" fill-opacity="0.5"/>
+  <rect x="60" y="186" width="130" height="6" rx="2" fill="#9a6e1a" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round"/>
+  <path d="M88 66 L88 74" fill="none" stroke="#1c161e" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M88 66 L88 74" fill="none" stroke="#d8aa44" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M132 66 L132 74" fill="none" stroke="#1c161e" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M132 66 L132 74" fill="none" stroke="#d8aa44" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M176 66 L176 74" fill="none" stroke="#1c161e" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M176 66 L176 74" fill="none" stroke="#d8aa44" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M70 76 L106 76 L112 176 Q96 184 82 176 Q72 184 62 176 Z" fill="#b81c2c" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M76 82 L73.84 172" fill="none" stroke="#6e0e1a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M88 82 L88.0 172" fill="none" stroke="#6e0e1a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M100 82 L102.16 172" fill="none" stroke="#6e0e1a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="70" y="74" width="36" height="6" rx="2" fill="#d8aa44" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="88" cy="78" rx="3" ry="3" fill="#f6dc88" stroke="#1c161e" stroke-width="1.6" />
+  <path d="M118 80 L150 80 L158 98 L154 164 L114 164 L110 98 Z" fill="#c89a2a" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <polygon points="126,80 142,80 134,96" fill="#e8dcb8" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" />
+  <ellipse cx="134" cy="108" rx="2.4" ry="2.4" fill="#9a6e1a" stroke="#1c161e" stroke-width="1.8" />
+  <ellipse cx="134" cy="122" rx="2.4" ry="2.4" fill="#9a6e1a" stroke="#1c161e" stroke-width="1.8" />
+  <ellipse cx="134" cy="136" rx="2.4" ry="2.4" fill="#9a6e1a" stroke="#1c161e" stroke-width="1.8" />
+  <ellipse cx="134" cy="150" rx="2.4" ry="2.4" fill="#9a6e1a" stroke="#1c161e" stroke-width="1.8" />
+  <path d="M118 100 Q104 120 108 146" fill="none" stroke="#c89a2a" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M124 170 Q134 188 146 170 Z" fill="#2a2a3a" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M138 172 Q160 176 156 190 Q146 186 140 178" fill="#b81c2c" stroke="#1c161e" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M164 80 L188 80 L196 94 L192 168 L160 168 L156 94 Z" fill="#2a9a8a" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M162 84 Q176 96 190 84" fill="none" stroke="#6ad8c4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="166" y="100" width="4" height="62" fill="#ffffff" fill-opacity="0.35"/>
+  </g>
+</svg>

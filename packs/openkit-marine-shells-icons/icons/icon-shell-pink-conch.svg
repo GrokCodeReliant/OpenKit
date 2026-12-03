@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-shell-pink-conch">
+  <!-- Open Kit CC0 original geometry: flared queen conch shell with a glossy rose-pink lip, a knobby cream spire and soft rust bands. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-shell-pink-conch</title>
+  <g transform="translate(-16 -6) translate(128 128) scale(0.92) translate(-128 -128)">
+  <path d="M54 40 C70 36 96 50 120 64 C160 70 196 92 214 132 C226 164 214 206 180 224 C150 236 126 222 116 200 C96 170 84 132 74 104 C64 82 50 60 54 40 Z" fill="#ecdcb8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M64 52 C80 54 100 66 116 80 C100 78 84 70 72 66 Z" fill="#fff6e2" />
+  <circle cx="78" cy="62" r="9" fill="#fff6e2" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <circle cx="100" cy="72" r="11" fill="#fff6e2" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <circle cx="126" cy="78" r="12" fill="#fff6e2" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <circle cx="152" cy="86" r="11" fill="#fff6e2" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M90 116 C120 104 160 108 196 128 L198 140 C162 120 122 116 94 128 Z" fill="#a8521e" opacity="0.55"/>
+  <path d="M104 160 C130 150 166 154 200 172 L198 182 C164 166 132 162 108 172 Z" fill="#a8521e" opacity="0.45"/>
+  <path d="M150 96 C190 100 236 128 238 170 C240 206 214 236 176 232 C188 210 186 180 174 160 C166 140 160 118 150 96 Z" fill="#f08aa4" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M168 112 C200 122 224 146 226 174 C214 152 194 132 170 124 Z" fill="#ffeef2" opacity="0.9"/>
+  <path d="M156 110 C168 140 180 180 176 222 C170 186 164 150 152 122 Z" fill="#b84a6a" opacity="0.8"/>
+  </g>
+</svg>

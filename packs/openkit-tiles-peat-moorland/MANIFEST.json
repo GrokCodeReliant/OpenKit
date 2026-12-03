@@ -1,0 +1,311 @@
+{
+  "pack": "openkit-tiles-peat-moorland",
+  "family": "tiles-peat-moorland",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "tiling_convention": "world-grid tiles on an untrimmed 256x256 canvas; seamless-xy tiles wrap on both axes, seamless-x tiles wrap on the horizontal axis, overlay tiles keep alpha for placement on any floor",
+  "layout": "tiles/<name>.svg + tiles/<name>.png; sheet/CONTACT_SHEET.png; sheet/SEAM_PREVIEW.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and sit outside in files[]",
+  "items": [
+    {
+      "id": "tile-moor-ling-sward",
+      "kind": "tile",
+      "function": "seamless dark umber moor sod scattered with low dusky-plum ling clumps and khaki-brown moor bents fans",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-moor-ling-sward.svg",
+      "png": "tiles/tile-moor-ling-sward.png",
+      "sha256_svg": "38791a96c2e25572b2e5d76d3e5b3b580a0a769248614e99b427a96dec5654ee",
+      "bytes_svg": 113631,
+      "sha256_png": "86992dc07cd2cb0082f79d38b70163f7a59bdc6ab6d5eb69d83123b0719198ab",
+      "bytes_png": 41651
+    },
+    {
+      "id": "tile-moor-cottongrass-sedge",
+      "kind": "tile",
+      "function": "seamless soaked khaki-rust sphagnum dotted with sedge fans and nodding white cottongrass plumes",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-moor-cottongrass-sedge.svg",
+      "png": "tiles/tile-moor-cottongrass-sedge.png",
+      "sha256_svg": "7651d112e2a7298585f9a472cfcd0df81b9d77a10e876b179f0235f163bfa68e",
+      "bytes_svg": 97716,
+      "sha256_png": "425eab849f3fef00dd294d9ed18548d48bea168f440fb7163d9a4c08a27d2a71",
+      "bytes_png": 41788
+    },
+    {
+      "id": "tile-moor-turbary-sods",
+      "kind": "tile",
+      "function": "seamless stacked dark brown hand-cut sods in staggered horizontal bands, each with a fibrous top skin and spade marks",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-moor-turbary-sods.svg",
+      "png": "tiles/tile-moor-turbary-sods.png",
+      "sha256_svg": "8b4de2ab12e34a508b5f57f66ff958d995d215f5ce83010f834831debaa71719",
+      "bytes_svg": 56778,
+      "sha256_png": "21abc54dd063dbd65b84f4215adf8b13f2e3554a501ad7fb3c97038adb1d6a46",
+      "bytes_png": 18120
+    },
+    {
+      "id": "tile-moor-grus-spread",
+      "kind": "tile",
+      "function": "seamless highland grus of weathered grey granite chips over brown-grey fines, with sparse moor bents",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-moor-grus-spread.svg",
+      "png": "tiles/tile-moor-grus-spread.png",
+      "sha256_svg": "f81d83aefd78f9b925ff7fdde906e94a544396b4d3bf3a548ba0e216b5b947ac",
+      "bytes_svg": 84122,
+      "sha256_png": "22e8406a6b5e5f7ab747f96f8445987503bcb34b60ed566c949406834bbbe211",
+      "bytes_png": 48298
+    },
+    {
+      "id": "tile-moor-drystone-dyke",
+      "kind": "tile",
+      "function": "seamless cool grey granite drystone dyke in staggered stretcher bands with pinners and pale crottle flecks",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-moor-drystone-dyke.svg",
+      "png": "tiles/tile-moor-drystone-dyke.png",
+      "sha256_svg": "902e1c93a7f79febf4f14971d1544c5d2514e7d79f98e09ca0534c22629c2998",
+      "bytes_svg": 65161,
+      "sha256_png": "6a2cd990d044a7162789317e0e0eb4c924cf1ae57c775da0549bb612e0cca29b",
+      "bytes_png": 36900
+    },
+    {
+      "id": "tile-moor-burn-brae",
+      "kind": "tile",
+      "function": "overhanging ling and umber sod brae above dark tea-brown burn, meeting the tea-burn colour cleanly at the bottom edge; transparent top edge; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-moor-burn-brae.svg",
+      "png": "tiles/tile-moor-burn-brae.png",
+      "sha256_svg": "acdcd8c629aa59a1cc152cd79f26ea0303066259f2f37c9fd85ff9276ce1dc01",
+      "bytes_svg": 115896,
+      "sha256_png": "dd7711afd4a9e10211a3786d09ed7598623f45d476d4dd8d20c6d830f3c55041",
+      "bytes_png": 27814
+    },
+    {
+      "id": "tile-moor-hagg-risers",
+      "kind": "tile",
+      "function": "seamless two-level stepped umber sod landings with ling and moor bents, over staggered grey granite risers",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-moor-hagg-risers.svg",
+      "png": "tiles/tile-moor-hagg-risers.png",
+      "sha256_svg": "8cc39b635f7047bdf9d821394b025bdb671fbbb1092ef4a17fb77c5419b4eee6",
+      "bytes_svg": 93811,
+      "sha256_png": "6649a4348a6a40b494ea54e27f581c12d9ecf4856b65cff738dd975e446c055a",
+      "bytes_png": 37906
+    },
+    {
+      "id": "tile-moor-tea-burn",
+      "kind": "tile",
+      "function": "seamless peat-stained tea-brown highland burn with pale foam flecks, gentle current lines, and gilt sheen",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-moor-tea-burn.svg",
+      "png": "tiles/tile-moor-tea-burn.png",
+      "sha256_svg": "c00c17f24885beef1f81ea057ef4bb6d9883d206dec51ac5aca819fff2e2bede",
+      "bytes_svg": 51010,
+      "sha256_png": "b83dc38a42fa3e4c15b4e701f2a24e268cb0835bc74927602bc1fdbb7da0bacc",
+      "bytes_png": 31819
+    },
+    {
+      "id": "tile-moor-ling-corner",
+      "kind": "tile",
+      "function": "rounded transparent top-left outer ling corner with a rust-brown trim; the right and bottom edges carry the ling-sward pattern",
+      "tiling": "edge-piece",
+      "svg": "tiles/tile-moor-ling-corner.svg",
+      "png": "tiles/tile-moor-ling-corner.png",
+      "sha256_svg": "a940ab74d73c231d44db5e3076d8a3416fb8b4a3ed3ed95243ca615e6e35f4ed",
+      "bytes_svg": 126155,
+      "sha256_png": "e133d3e434a56d2e33b0c5e514b72bb087fd834f5225675fb03b6a20d50194eb",
+      "bytes_png": 42507
+    },
+    {
+      "id": "tile-moor-mire-flush",
+      "kind": "tile",
+      "function": "top-down oval dark peaty flush girdled by khaki-rust sphagnum and cottongrass tufts, with a pale overcast sheen, on a transparent ground; a floor overlay",
+      "tiling": "overlay",
+      "svg": "tiles/tile-moor-mire-flush.svg",
+      "png": "tiles/tile-moor-mire-flush.png",
+      "sha256_svg": "457d3a6fad4857f40868e240ae0e844b962d37fa43f3bb118f694b1e3d920433",
+      "bytes_svg": 44036,
+      "sha256_png": "465006f6241d84b9a4c813094d00e7d3c2dbd5f425d2c8a19df1921f9c3aec03",
+      "bytes_png": 27551
+    },
+    {
+      "id": "tile-moor-tor-clitter",
+      "kind": "tile",
+      "function": "top-down rounded weathered grey granite tor group with bedding joints, loose clitter, and a ling girdle, on a transparent ground; a floor overlay",
+      "tiling": "overlay",
+      "svg": "tiles/tile-moor-tor-clitter.svg",
+      "png": "tiles/tile-moor-tor-clitter.png",
+      "sha256_svg": "02b3f6952560bdfbe0690c999c3e845c3b354d843615a3763d5d315603c8137e",
+      "bytes_svg": 78122,
+      "sha256_png": "e2bd4aaa0ed4a32ec9903ed38bf6498add2452fe8d21870a86f40d4b649e75d0",
+      "bytes_png": 37891
+    },
+    {
+      "id": "tile-moor-clapper-causey",
+      "kind": "tile",
+      "function": "paired rough-hewn grey granite clapper flags in staggered runs above the tea-brown burn, with ling-topped sod banks; transparent top and bottom margins; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-moor-clapper-causey.svg",
+      "png": "tiles/tile-moor-clapper-causey.png",
+      "sha256_svg": "21abbde3b69079d5e9ed683767db30679e37c36d49fc3b1b8b51c02fdab0e530",
+      "bytes_svg": 108101,
+      "sha256_png": "3a86e4cdf24048574cd7ab4bb54e092cf6ea2abbc0b3aba7d45c5abb32566ed3",
+      "bytes_png": 27338
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "2c76c62a254fef29d1bb51cfca8a0b3b5c4d6989025f4cab19ace27229511d82",
+      "bytes": 77
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "06b10a3d1c45579d740fb6bece5821fd1bede044baa4141dccb54d3d06763dce",
+      "bytes": 2646
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "52eb8c1bc00b58e23daa401db53ef5995bbcdec96629ba7d1b4e3500e934151a",
+      "bytes": 1185
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "178e1f3eb07ee49cbb195b24d60f411e6bd05fc918e961ffae5b69a08483dc4b",
+      "bytes": 4892
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "d090d2ec752dc27630ed930d5f7ba4a477f64454a4572fc934f3876589afdadd",
+      "bytes": 408521
+    },
+    {
+      "path": "sheet/SEAM_PREVIEW.png",
+      "sha256": "dc9f9b661a0c50cffa472e3bac8ab3a45e5f52c67cdf1bbd1248a7eafeacdefd",
+      "bytes": 491437
+    },
+    {
+      "path": "tiles/tile-moor-burn-brae.png",
+      "sha256": "dd7711afd4a9e10211a3786d09ed7598623f45d476d4dd8d20c6d830f3c55041",
+      "bytes": 27814
+    },
+    {
+      "path": "tiles/tile-moor-burn-brae.svg",
+      "sha256": "acdcd8c629aa59a1cc152cd79f26ea0303066259f2f37c9fd85ff9276ce1dc01",
+      "bytes": 115896
+    },
+    {
+      "path": "tiles/tile-moor-clapper-causey.png",
+      "sha256": "3a86e4cdf24048574cd7ab4bb54e092cf6ea2abbc0b3aba7d45c5abb32566ed3",
+      "bytes": 27338
+    },
+    {
+      "path": "tiles/tile-moor-clapper-causey.svg",
+      "sha256": "21abbde3b69079d5e9ed683767db30679e37c36d49fc3b1b8b51c02fdab0e530",
+      "bytes": 108101
+    },
+    {
+      "path": "tiles/tile-moor-cottongrass-sedge.png",
+      "sha256": "425eab849f3fef00dd294d9ed18548d48bea168f440fb7163d9a4c08a27d2a71",
+      "bytes": 41788
+    },
+    {
+      "path": "tiles/tile-moor-cottongrass-sedge.svg",
+      "sha256": "7651d112e2a7298585f9a472cfcd0df81b9d77a10e876b179f0235f163bfa68e",
+      "bytes": 97716
+    },
+    {
+      "path": "tiles/tile-moor-drystone-dyke.png",
+      "sha256": "6a2cd990d044a7162789317e0e0eb4c924cf1ae57c775da0549bb612e0cca29b",
+      "bytes": 36900
+    },
+    {
+      "path": "tiles/tile-moor-drystone-dyke.svg",
+      "sha256": "902e1c93a7f79febf4f14971d1544c5d2514e7d79f98e09ca0534c22629c2998",
+      "bytes": 65161
+    },
+    {
+      "path": "tiles/tile-moor-grus-spread.png",
+      "sha256": "22e8406a6b5e5f7ab747f96f8445987503bcb34b60ed566c949406834bbbe211",
+      "bytes": 48298
+    },
+    {
+      "path": "tiles/tile-moor-grus-spread.svg",
+      "sha256": "f81d83aefd78f9b925ff7fdde906e94a544396b4d3bf3a548ba0e216b5b947ac",
+      "bytes": 84122
+    },
+    {
+      "path": "tiles/tile-moor-hagg-risers.png",
+      "sha256": "6649a4348a6a40b494ea54e27f581c12d9ecf4856b65cff738dd975e446c055a",
+      "bytes": 37906
+    },
+    {
+      "path": "tiles/tile-moor-hagg-risers.svg",
+      "sha256": "8cc39b635f7047bdf9d821394b025bdb671fbbb1092ef4a17fb77c5419b4eee6",
+      "bytes": 93811
+    },
+    {
+      "path": "tiles/tile-moor-ling-corner.png",
+      "sha256": "e133d3e434a56d2e33b0c5e514b72bb087fd834f5225675fb03b6a20d50194eb",
+      "bytes": 42507
+    },
+    {
+      "path": "tiles/tile-moor-ling-corner.svg",
+      "sha256": "a940ab74d73c231d44db5e3076d8a3416fb8b4a3ed3ed95243ca615e6e35f4ed",
+      "bytes": 126155
+    },
+    {
+      "path": "tiles/tile-moor-ling-sward.png",
+      "sha256": "86992dc07cd2cb0082f79d38b70163f7a59bdc6ab6d5eb69d83123b0719198ab",
+      "bytes": 41651
+    },
+    {
+      "path": "tiles/tile-moor-ling-sward.svg",
+      "sha256": "38791a96c2e25572b2e5d76d3e5b3b580a0a769248614e99b427a96dec5654ee",
+      "bytes": 113631
+    },
+    {
+      "path": "tiles/tile-moor-mire-flush.png",
+      "sha256": "465006f6241d84b9a4c813094d00e7d3c2dbd5f425d2c8a19df1921f9c3aec03",
+      "bytes": 27551
+    },
+    {
+      "path": "tiles/tile-moor-mire-flush.svg",
+      "sha256": "457d3a6fad4857f40868e240ae0e844b962d37fa43f3bb118f694b1e3d920433",
+      "bytes": 44036
+    },
+    {
+      "path": "tiles/tile-moor-tea-burn.png",
+      "sha256": "b83dc38a42fa3e4c15b4e701f2a24e268cb0835bc74927602bc1fdbb7da0bacc",
+      "bytes": 31819
+    },
+    {
+      "path": "tiles/tile-moor-tea-burn.svg",
+      "sha256": "c00c17f24885beef1f81ea057ef4bb6d9883d206dec51ac5aca819fff2e2bede",
+      "bytes": 51010
+    },
+    {
+      "path": "tiles/tile-moor-tor-clitter.png",
+      "sha256": "e2bd4aaa0ed4a32ec9903ed38bf6498add2452fe8d21870a86f40d4b649e75d0",
+      "bytes": 37891
+    },
+    {
+      "path": "tiles/tile-moor-tor-clitter.svg",
+      "sha256": "02b3f6952560bdfbe0690c999c3e845c3b354d843615a3763d5d315603c8137e",
+      "bytes": 78122
+    },
+    {
+      "path": "tiles/tile-moor-turbary-sods.png",
+      "sha256": "21abc54dd063dbd65b84f4215adf8b13f2e3554a501ad7fb3c97038adb1d6a46",
+      "bytes": 18120
+    },
+    {
+      "path": "tiles/tile-moor-turbary-sods.svg",
+      "sha256": "8b4de2ab12e34a508b5f57f66ff958d995d215f5ce83010f834831debaa71719",
+      "bytes": 56778
+    }
+  ]
+}

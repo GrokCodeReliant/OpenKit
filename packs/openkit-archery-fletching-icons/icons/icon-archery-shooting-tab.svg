@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-archery-shooting-tab">
+  <!-- Open Kit CC0 original geometry: classic curved chestnut leather archer finger shooting tab with a finger loop strap and a brass button rivet. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-archery-shooting-tab</title>
+  <g transform="translate(6 0) rotate(8 128 128) translate(128 128) scale(0.98) translate(-128 -128)">
+  <ellipse cx="58" cy="70" rx="17" ry="30" fill="none" transform="rotate(-38 58 70)" stroke="#1c161e" stroke-width="20"/>
+  <ellipse cx="58" cy="70" rx="17" ry="30" fill="none" transform="rotate(-38 58 70)" stroke="#4a2412" stroke-width="11"/>
+  <ellipse cx="56" cy="68" rx="17" ry="30" fill="none" transform="rotate(-38 56 68)" stroke="#b87238" stroke-width="2.5" stroke-dasharray="60 700" opacity="0.9"/>
+  <path d="M76 34 H170 Q198 34 198 62 V150 Q198 206 130 230 Q62 206 62 150 V62 Q62 34 76 34 Z" fill="#8a4a22" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <path d="M70 62 Q70 42 82 42 H98 Q80 60 80 120 Q80 170 104 206 Q70 184 70 140 Z" fill="#b87238" opacity="0.85"/>
+  <path d="M84 54 H176 Q186 54 186 66 V140 Q186 184 130 206 Q74 184 74 140 V66 Q74 54 84 54 Z" fill="#c88a4c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M84 62 H168 V70 H84 Z" fill="#e2aa6c" opacity="0.9"/>
+  <path d="M92 132 Q130 150 168 132" fill="none" stroke="#4a2412" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M92 132 Q130 150 168 132" fill="none" stroke="#a8683a" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M90 66 H170 Q176 66 176 72 V140 Q176 176 130 196 Q84 176 84 140 V72 Q84 66 90 66 Z" fill="none" stroke="#4a2412" stroke-width="2.6" stroke-dasharray="7 6" opacity="0.9"/>
+  <circle cx="130" cy="92" r="14" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <circle cx="130" cy="92" r="7" fill="#d4aa58" />
+  <circle cx="126" cy="88" r="2.8" fill="#f0d890" />
+  </g>
+</svg>

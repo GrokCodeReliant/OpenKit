@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-origami-pinwheel">
+  <!-- Open Kit CC0 original geometry: five-bladed multicolour paper pinwheel in vermilion, gold, jade, indigo and sakura pink with a gold centre brad on a slim bamboo dowel. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-origami-pinwheel</title>
+  <g transform="translate(10 4) translate(128 128) scale(0.88) translate(-128 -128)">
+  <path d="M114 110 L124 110 L150 244 L140 244 Z" fill="#c8a050" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M120 116 L144 240" fill="none" stroke="#ecd08a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" opacity="0.9"/>
+  <path d="M118 104 L118 16 L168.9 72.2 Z" fill="#e0402c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M118 16 L168.9 72.2 L118 55.6 Z" fill="#a8201a" opacity="0.6"/>
+  <path d="M118 104 L201.7 76.8 L164 142.6 Z" fill="#e0b440" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M201.7 76.8 L164 142.6 L164 89 Z" fill="#a07818" opacity="0.6"/>
+  <path d="M118 104 L169.7 175.2 L95.5 159.6 Z" fill="#34a070" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M169.7 175.2 L95.5 159.6 L146.4 143.2 Z" fill="#1e6a48" opacity="0.6"/>
+  <path d="M118 104 L66.3 175.2 L58.1 99.8 Z" fill="#2e3a8a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M66.3 175.2 L58.1 99.8 L89.6 143.2 Z" fill="#1a2050" opacity="0.6"/>
+  <path d="M118 104 L34.3 76.8 L103.5 45.8 Z" fill="#f4a6be" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M34.3 76.8 L103.5 45.8 L72 89 Z" fill="#c86a88" opacity="0.6"/>
+  <circle cx="118" cy="104" r="10" fill="#e0b440" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <circle cx="115" cy="101" r="3" fill="#fff0a0" />
+  </g>
+</svg>

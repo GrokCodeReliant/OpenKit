@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-glass-glory-furnace">
+  <!-- Open Kit CC0 original geometry: round firebrick glory hole reheating furnace with a steel banded drum a glowing molten amber port a steel flue and a staggered firebrick plinth. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-glass-glory-furnace</title>
+  <ellipse cx="126" cy="222" rx="104" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <polygon points="210,158 222,152 222,200 210,206" fill="#7a3018" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="40,158 52,152 222,152 210,158" fill="#d87a4e" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="40" y="158" width="170" height="48" rx="0" fill="#7a3018" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="43" y="161" width="164" height="42" rx="0" fill="#7a3018"/>
+  <rect x="44" y="162" width="22" height="10" fill="#b8542e"/>
+  <rect x="68" y="162" width="22" height="10" fill="#b8542e"/>
+  <rect x="92" y="162" width="22" height="10" fill="#b8542e"/>
+  <rect x="116" y="162" width="22" height="10" fill="#b8542e"/>
+  <rect x="140" y="162" width="22" height="10" fill="#b8542e"/>
+  <rect x="164" y="162" width="22" height="10" fill="#b8542e"/>
+  <rect x="188" y="162" width="18" height="10" fill="#b8542e"/>
+  <rect x="44" y="174" width="10" height="10" fill="#b8542e"/>
+  <rect x="56" y="174" width="22" height="10" fill="#b8542e"/>
+  <rect x="80" y="174" width="22" height="10" fill="#b8542e"/>
+  <rect x="104" y="174" width="22" height="10" fill="#b8542e"/>
+  <rect x="128" y="174" width="22" height="10" fill="#b8542e"/>
+  <rect x="152" y="174" width="22" height="10" fill="#b8542e"/>
+  <rect x="176" y="174" width="22" height="10" fill="#b8542e"/>
+  <rect x="200" y="174" width="6" height="10" fill="#b8542e"/>
+  <rect x="44" y="186" width="22" height="10" fill="#b8542e"/>
+  <rect x="68" y="186" width="22" height="10" fill="#b8542e"/>
+  <rect x="92" y="186" width="22" height="10" fill="#b8542e"/>
+  <rect x="116" y="186" width="22" height="10" fill="#b8542e"/>
+  <rect x="140" y="186" width="22" height="10" fill="#b8542e"/>
+  <rect x="164" y="186" width="22" height="10" fill="#b8542e"/>
+  <rect x="188" y="186" width="18" height="10" fill="#b8542e"/>
+  <rect x="40" y="158" width="170" height="48" rx="0" fill="none" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="160" y="22" width="18" height="70" rx="2" fill="#3c4250" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round"/>
+  <rect x="156" y="22" width="26" height="8" rx="2" fill="#22262e" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <rect x="112" y="58" width="68" height="96" rx="0" fill="#b8542e" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="136" y="58" width="7" height="96" rx="0" fill="#3c4250" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="160" y="58" width="7" height="96" rx="0" fill="#3c4250" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="180" cy="106" rx="14" ry="48" fill="#7a3018" stroke="#1c161e" stroke-width="5" />
+  <ellipse cx="116" cy="106" rx="58" ry="52" fill="#b8542e" stroke="#1c161e" stroke-width="5" />
+  <ellipse cx="116" cy="106" rx="50" ry="44" fill="#3c4250" stroke="#1c161e" stroke-width="3.6" />
+  <ellipse cx="116" cy="106" rx="42" ry="37" fill="#ecdcc0" stroke="#1c161e" stroke-width="3.4" />
+  <circle cx="116" cy="106" r="30" fill="#e06010" fill-opacity="0.35"/>
+  <ellipse cx="116" cy="106" rx="22" ry="22" fill="#e06010" stroke="#1c161e" stroke-width="4" />
+  <circle cx="116" cy="106" r="20" fill="#e06010" fill-opacity="1"/>
+  <circle cx="116" cy="106" r="14.4" fill="#ffb030" fill-opacity="1"/>
+  <circle cx="116" cy="106" r="8.4" fill="#fff0a0" fill-opacity="1"/>
+  <circle cx="116" cy="66" r="2.2" fill="#6a7484" stroke="#1c161e" stroke-width="1.2"/>
+  <circle cx="155.8" cy="86" r="2.2" fill="#6a7484" stroke="#1c161e" stroke-width="1.2"/>
+  <circle cx="155.8" cy="126" r="2.2" fill="#6a7484" stroke="#1c161e" stroke-width="1.2"/>
+  <circle cx="116" cy="146" r="2.2" fill="#6a7484" stroke="#1c161e" stroke-width="1.2"/>
+  <circle cx="76.2" cy="126" r="2.2" fill="#6a7484" stroke="#1c161e" stroke-width="1.2"/>
+  <circle cx="76.2" cy="86" r="2.2" fill="#6a7484" stroke="#1c161e" stroke-width="1.2"/>
+  </g>
+</svg>

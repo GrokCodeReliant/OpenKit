@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-deepsea-abyssal-icons",
+  "family": "deepsea-abyssal-icons",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "inventory icon visual-center on an untrimmed 256x256 canvas",
+  "layout": "icons/<name>.svg + icons/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and carry their own listing",
+  "items": [
+    {
+      "id": "icon-abyss-anglerfish",
+      "kind": "icon",
+      "function": "round deep-indigo anglerfish with jagged pale teeth, a fan tail and an arched lure stalk holding a glowing gold bulb in a cyan halo",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-abyss-anglerfish.svg",
+      "png": "icons/icon-abyss-anglerfish.png",
+      "sha256_svg": "6fb1c74b5d85e1209454eec5f6e72a0f0b950f575eec52f7af5926fbcbc2572c",
+      "bytes_svg": 3178,
+      "sha256_png": "5f257394081dc66f06116f90d91b4925bfb0f4c8568f3fc1a94c6919c089dc34",
+      "bytes_png": 18414
+    },
+    {
+      "id": "icon-abyss-barreleye",
+      "kind": "icon",
+      "function": "sleek slate-blue barreleye fish with a clear domed head revealing two glowing seafoam tubular eyes that gaze upward",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-abyss-barreleye.svg",
+      "png": "icons/icon-abyss-barreleye.png",
+      "sha256_svg": "574d5d91b8da6bbd692478805d0aea76f1600066fc4b7043ac16e5259ac065e9",
+      "bytes_svg": 2301,
+      "sha256_png": "9515f7d2c78714b1ebecc225dfefd4042e86a5f9936f9119d4e50d134be8b190",
+      "bytes_png": 12272
+    },
+    {
+      "id": "icon-abyss-clione",
+      "kind": "icon",
+      "function": "luminous translucent ice-blue clione with a glowing coral-orange core, two upswept wing-like parapodia and small cyan head tips",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-abyss-clione.svg",
+      "png": "icons/icon-abyss-clione.png",
+      "sha256_svg": "a3744d62217adc23bf3706478e390568767febaf510168eab044de1e6978170b",
+      "bytes_svg": 1879,
+      "sha256_png": "f303daabf541037c0a438baea5b621f27ec0413533dae4cc2a004a81022088ff",
+      "bytes_png": 15287
+    },
+    {
+      "id": "icon-abyss-ctenophore",
+      "kind": "icon",
+      "function": "translucent ice-blue oval comb jelly with four rows of iridescent cyan, magenta and gold comb plates and two trailing pink filaments",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-abyss-ctenophore.svg",
+      "png": "icons/icon-abyss-ctenophore.png",
+      "sha256_svg": "03e32732f6ecd0469287ba13917ab643a6dbc022437a8e5e6bfdc6c6f81a5282",
+      "bytes_svg": 5682,
+      "sha256_png": "564bae2ca91f562e026425fce7b118d5ce870cde3931d92b0b258fd8528a9db0",
+      "bytes_png": 13673
+    },
+    {
+      "id": "icon-abyss-gulper",
+      "kind": "icon",
+      "function": "gulper eel with an enormous violet pouch jaw open wide, a tiny head and a long whip tail curling to a glowing magenta tip",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-abyss-gulper.svg",
+      "png": "icons/icon-abyss-gulper.png",
+      "sha256_svg": "f775b6ee04cfaf539d0fa9a1019328ca9e73a24801e43d346bc6efee29952860",
+      "bytes_svg": 2119,
+      "sha256_png": "26229d04a76f14eafec4aa93bc07c919e627a12be3c8948d1ae967eb4b284f6a",
+      "bytes_png": 15427
+    },
+    {
+      "id": "icon-abyss-isopod",
+      "kind": "icon",
+      "function": "giant slate-lavender deep-sea isopod with seven parallel armoured plates, dark compound eyes, short legs and two antennae swept back along its sides",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-abyss-isopod.svg",
+      "png": "icons/icon-abyss-isopod.png",
+      "sha256_svg": "fde660cf2dbf29f80b34f432525550b61f08e447e3f6e6a2903a9eff3c1389d2",
+      "bytes_svg": 4775,
+      "sha256_png": "6ffc2f5b57b2ab51ee6c2ef98be4309eea39b3627b436e02b248b184d2a30af2",
+      "bytes_png": 25465
+    },
+    {
+      "id": "icon-abyss-riftia",
+      "kind": "icon",
+      "function": "cluster of three pale parchment giant tube worms rising from a dark vent rock with a cyan shimmer, each crowned with a crimson feathery plume",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-abyss-riftia.svg",
+      "png": "icons/icon-abyss-riftia.png",
+      "sha256_svg": "88e3ffdadd423a782088e8ff783cc5b3a1bd74a792af811cfd60b894daa1de64",
+      "bytes_svg": 4344,
+      "sha256_png": "61b0337811cc9d0dd1c2d43dff517202008f69463bfeb44f86187b380f7abac9",
+      "bytes_png": 17279
+    },
+    {
+      "id": "icon-abyss-sponge",
+      "kind": "icon",
+      "function": "tall pale-cyan flower basket glass sponge with vertical fluted ribs, rows of oval pores, a frilled rim and fine root strands",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-abyss-sponge.svg",
+      "png": "icons/icon-abyss-sponge.png",
+      "sha256_svg": "8a7415ce684a52ef703552b4683488d9d6b9bb6e667c2b21f50f437d7031a4dc",
+      "bytes_svg": 4177,
+      "sha256_png": "dd1703efe6ebfe19f75826061b66cad6a498d9c4c43adb153e85c77bcb5707b5",
+      "bytes_png": 12827
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "54bb810a4d9e66ed71fc4c55d7d3608b9fedcdbae8e4bf23a0ea9da55737062b",
+      "bytes": 1820
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "a4dee8f50b366c5ad8b016b2507ed9e65f2fd31d6be879a7bb12ab0dbef5a3c1",
+      "bytes": 942
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "906099bc234fb77a6d7d4d70624b6f43a4004333aa682446fb7abf74c5f84100",
+      "bytes": 3511
+    },
+    {
+      "path": "icons/icon-abyss-anglerfish.png",
+      "sha256": "5f257394081dc66f06116f90d91b4925bfb0f4c8568f3fc1a94c6919c089dc34",
+      "bytes": 18414
+    },
+    {
+      "path": "icons/icon-abyss-anglerfish.svg",
+      "sha256": "6fb1c74b5d85e1209454eec5f6e72a0f0b950f575eec52f7af5926fbcbc2572c",
+      "bytes": 3178
+    },
+    {
+      "path": "icons/icon-abyss-barreleye.png",
+      "sha256": "9515f7d2c78714b1ebecc225dfefd4042e86a5f9936f9119d4e50d134be8b190",
+      "bytes": 12272
+    },
+    {
+      "path": "icons/icon-abyss-barreleye.svg",
+      "sha256": "574d5d91b8da6bbd692478805d0aea76f1600066fc4b7043ac16e5259ac065e9",
+      "bytes": 2301
+    },
+    {
+      "path": "icons/icon-abyss-clione.png",
+      "sha256": "f303daabf541037c0a438baea5b621f27ec0413533dae4cc2a004a81022088ff",
+      "bytes": 15287
+    },
+    {
+      "path": "icons/icon-abyss-clione.svg",
+      "sha256": "a3744d62217adc23bf3706478e390568767febaf510168eab044de1e6978170b",
+      "bytes": 1879
+    },
+    {
+      "path": "icons/icon-abyss-ctenophore.png",
+      "sha256": "564bae2ca91f562e026425fce7b118d5ce870cde3931d92b0b258fd8528a9db0",
+      "bytes": 13673
+    },
+    {
+      "path": "icons/icon-abyss-ctenophore.svg",
+      "sha256": "03e32732f6ecd0469287ba13917ab643a6dbc022437a8e5e6bfdc6c6f81a5282",
+      "bytes": 5682
+    },
+    {
+      "path": "icons/icon-abyss-gulper.png",
+      "sha256": "26229d04a76f14eafec4aa93bc07c919e627a12be3c8948d1ae967eb4b284f6a",
+      "bytes": 15427
+    },
+    {
+      "path": "icons/icon-abyss-gulper.svg",
+      "sha256": "f775b6ee04cfaf539d0fa9a1019328ca9e73a24801e43d346bc6efee29952860",
+      "bytes": 2119
+    },
+    {
+      "path": "icons/icon-abyss-isopod.png",
+      "sha256": "6ffc2f5b57b2ab51ee6c2ef98be4309eea39b3627b436e02b248b184d2a30af2",
+      "bytes": 25465
+    },
+    {
+      "path": "icons/icon-abyss-isopod.svg",
+      "sha256": "fde660cf2dbf29f80b34f432525550b61f08e447e3f6e6a2903a9eff3c1389d2",
+      "bytes": 4775
+    },
+    {
+      "path": "icons/icon-abyss-riftia.png",
+      "sha256": "61b0337811cc9d0dd1c2d43dff517202008f69463bfeb44f86187b380f7abac9",
+      "bytes": 17279
+    },
+    {
+      "path": "icons/icon-abyss-riftia.svg",
+      "sha256": "88e3ffdadd423a782088e8ff783cc5b3a1bd74a792af811cfd60b894daa1de64",
+      "bytes": 4344
+    },
+    {
+      "path": "icons/icon-abyss-sponge.png",
+      "sha256": "dd1703efe6ebfe19f75826061b66cad6a498d9c4c43adb153e85c77bcb5707b5",
+      "bytes": 12827
+    },
+    {
+      "path": "icons/icon-abyss-sponge.svg",
+      "sha256": "8a7415ce684a52ef703552b4683488d9d6b9bb6e667c2b21f50f437d7031a4dc",
+      "bytes": 4177
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "dfd2c83444b10e5867633f12d851ada4895f257276e372dd6a612a46de3873b6",
+      "bytes": 191031
+    }
+  ]
+}

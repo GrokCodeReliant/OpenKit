@@ -1,0 +1,393 @@
+{
+ "item_counts": {
+  "PASS": 8,
+  "FAIL": 0,
+  "denominator_items": 8
+ },
+ "atomic_checks": {
+  "per_item": 13,
+  "total": 104,
+  "global": {
+   "unique_png_hashes": true,
+   "unique_svg_hashes": true,
+   "item_count_8": true,
+   "credits_exact_line": true,
+   "readme_line1_exact": true,
+   "negation_words_zero": true,
+   "no_batch_ids_or_internal_names": true,
+   "manifest_lists_every_asset_and_doc_file": true,
+   "manifest_hashes_and_sizes_match": true
+  }
+ },
+ "results": [
+  {
+   "name": "icon-dairy-butter-paddle",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    48,
+    30,
+    201,
+    229
+   ],
+   "margin_min": 26,
+   "bbox_centre": [
+    124.5,
+    129.5
+   ],
+   "coverage": {
+    "32": 0.299,
+    "48": 0.292,
+    "64": 0.291
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "261e1dea0ca54a11ead164980bfd45a325d4bfdb3b3093bc2c0edf4c28936575",
+   "sha256_png": "1df6d259d39447f5fa9c9882ac5e8360f1215d4a7cce0ae713dcbb74a0546b42"
+  },
+  {
+   "name": "icon-dairy-cheese-press",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    33,
+    18,
+    222,
+    230
+   ],
+   "margin_min": 18,
+   "bbox_centre": [
+    127.5,
+    124.0
+   ],
+   "coverage": {
+    "32": 0.479,
+    "48": 0.464,
+    "64": 0.471
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "ed42dc2ead7e53e00c0181482e5360e37927548edf5df49f95b7642ccf07567b",
+   "sha256_png": "d2c9ff7442ac3ba7a3827fefc6391bca95622673344f38220d1e616ae2c43918"
+  },
+  {
+   "name": "icon-dairy-cheese-trier",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    27,
+    69,
+    234,
+    179
+   ],
+   "margin_min": 21,
+   "bbox_centre": [
+    130.5,
+    124.0
+   ],
+   "coverage": {
+    "32": 0.142,
+    "48": 0.139,
+    "64": 0.136
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "f26d9f5a4b4ba2af9f08569202a5ce23e2d1ccb653296b547a62de894559945e",
+   "sha256_png": "21cb310e94b08577e64b2b02bbc147a2d094ed6e1333092b74cc3facdab97cb7"
+  },
+  {
+   "name": "icon-dairy-cheese-vat",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    20,
+    47,
+    231,
+    212
+   ],
+   "margin_min": 20,
+   "bbox_centre": [
+    125.5,
+    129.5
+   ],
+   "coverage": {
+    "32": 0.356,
+    "48": 0.347,
+    "64": 0.337
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "09533a7cdb8e259e98c0ad8d57d623098d02df88d953cc1daa87840f080da486",
+   "sha256_png": "c7f2cdb653c12a0691351367f32486b29b8a8a023313aaaf742ccbce5d130a2a"
+  },
+  {
+   "name": "icon-dairy-cheese-wheel",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    35,
+    51,
+    216,
+    206
+   ],
+   "margin_min": 35,
+   "bbox_centre": [
+    125.5,
+    128.5
+   ],
+   "coverage": {
+    "32": 0.384,
+    "48": 0.38,
+    "64": 0.37
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "792826a7aae1a060aec14d8729d4cdb6d069362f7170afea590793fa577a9bdf",
+   "sha256_png": "54ecfe042f1da9afdb73d5c24eaa1450dad9959f3cb4a4937c09cda566c3e9f8"
+  },
+  {
+   "name": "icon-dairy-milk-churn",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    50,
+    31,
+    205,
+    228
+   ],
+   "margin_min": 27,
+   "bbox_centre": [
+    127.5,
+    129.5
+   ],
+   "coverage": {
+    "32": 0.293,
+    "48": 0.288,
+    "64": 0.291
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "c5895905cc94719135c785a64a509f5d8f26fff42e569106b89531edcbbbc4a8",
+   "sha256_png": "c2a5e80f1df36d0bae2c6c5db4459119d53d19f565fad70ef2c8e6018ba17aeb"
+  },
+  {
+   "name": "icon-dairy-milking-stool",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    34,
+    38,
+    221,
+    217
+   ],
+   "margin_min": 34,
+   "bbox_centre": [
+    127.5,
+    127.5
+   ],
+   "coverage": {
+    "32": 0.296,
+    "48": 0.289,
+    "64": 0.284
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "86adfda645e197addceba97ccd4609a4dba4fa306235deb4c5a34c6ded5a3162",
+   "sha256_png": "601db0eeaf6f1ea9cc786da6a0308e20ed321b9e7ecc6ccd3e0e5981c7cd8966"
+  },
+  {
+   "name": "icon-dairy-rennet-jug",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    60,
+    30,
+    197,
+    230
+   ],
+   "margin_min": 25,
+   "bbox_centre": [
+    128.5,
+    130.0
+   ],
+   "coverage": {
+    "32": 0.346,
+    "48": 0.335,
+    "64": 0.333
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "cb98ff427977b3425109bf2235d4e24a07aa1b834e56d472914f5d0b3cd66e8d",
+   "sha256_png": "60a62ba70e6aee6ffacb4e854ceeddfe8762ea66a88795be8edd418fd7867da0"
+  }
+ ],
+ "manifest_sha256": "2693255a133f84a0c3c9f64cbb115b00a43290bedb059f431b8c9a99a99e606f"
+}

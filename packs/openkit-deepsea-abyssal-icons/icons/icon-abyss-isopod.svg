@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-abyss-isopod">
+  <!-- Open Kit CC0 original geometry: giant slate-lavender deep-sea isopod with seven parallel armoured plates, dark compound eyes, short legs and two antennae swept back along its sides. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-abyss-isopod</title>
+  <g transform="translate(-8 6) translate(128 128) scale(0.96) translate(-128 -128)">
+  <g transform="translate(128 132) rotate(16)">
+  <path d="M-50 -54 L-66 -44" fill="none" stroke="#1c161e" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M50 -54 L66 -44" fill="none" stroke="#1c161e" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M-50 -36 L-66 -26" fill="none" stroke="#1c161e" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M50 -36 L66 -26" fill="none" stroke="#1c161e" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M-50 -18 L-66 -8" fill="none" stroke="#1c161e" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M50 -18 L66 -8" fill="none" stroke="#1c161e" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M-50 0 L-66 10" fill="none" stroke="#1c161e" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M50 0 L66 10" fill="none" stroke="#1c161e" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M-50 18 L-66 28" fill="none" stroke="#1c161e" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M50 18 L66 28" fill="none" stroke="#1c161e" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M-50 36 L-66 46" fill="none" stroke="#1c161e" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M50 36 L66 46" fill="none" stroke="#1c161e" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M-50 54 L-66 64" fill="none" stroke="#1c161e" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M50 54 L66 64" fill="none" stroke="#1c161e" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M0 -96 C40 -96 58 -60 58 -10 C58 40 40 82 0 92 C-40 82 -58 40 -58 -10 C-58 -60 -40 -96 0 -96 Z" fill="#6a5aa0" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M-47 -60 C-23.5 -70 23.5 -70 47 -60 L47 -54 C23.5 -64 -23.5 -64 -47 -54 Z" fill="#a090d8" opacity="0.75"/>
+  <path d="M-47 -54 C-23.5 -64 23.5 -64 47 -54" fill="none" stroke="#3e3266" stroke-width="2.6"/>
+  <path d="M-50 -42 C-25.0 -52 25.0 -52 50 -42 L50 -36 C25.0 -46 -25.0 -46 -50 -36 Z" fill="#a090d8" opacity="0.75"/>
+  <path d="M-50 -36 C-25.0 -46 25.0 -46 50 -36" fill="none" stroke="#3e3266" stroke-width="2.6"/>
+  <path d="M-53 -24 C-26.5 -34 26.5 -34 53 -24 L53 -18 C26.5 -28 -26.5 -28 -53 -18 Z" fill="#a090d8" opacity="0.75"/>
+  <path d="M-53 -18 C-26.5 -28 26.5 -28 53 -18" fill="none" stroke="#3e3266" stroke-width="2.6"/>
+  <path d="M-56 -6 C-28.0 -16 28.0 -16 56 -6 L56 0 C28.0 -10 -28.0 -10 -56 0 Z" fill="#a090d8" opacity="0.75"/>
+  <path d="M-56 0 C-28.0 -10 28.0 -10 56 0" fill="none" stroke="#3e3266" stroke-width="2.6"/>
+  <path d="M-53 12 C-26.5 2 26.5 2 53 12 L53 18 C26.5 8 -26.5 8 -53 18 Z" fill="#a090d8" opacity="0.75"/>
+  <path d="M-53 18 C-26.5 8 26.5 8 53 18" fill="none" stroke="#3e3266" stroke-width="2.6"/>
+  <path d="M-50 30 C-25.0 20 25.0 20 50 30 L50 36 C25.0 26 -25.0 26 -50 36 Z" fill="#a090d8" opacity="0.75"/>
+  <path d="M-50 36 C-25.0 26 25.0 26 50 36" fill="none" stroke="#3e3266" stroke-width="2.6"/>
+  <path d="M-47 48 C-23.5 38 23.5 38 47 48 L47 54 C23.5 44 -23.5 44 -47 54 Z" fill="#a090d8" opacity="0.75"/>
+  <path d="M-47 54 C-23.5 44 23.5 44 47 54" fill="none" stroke="#3e3266" stroke-width="2.6"/>
+  <ellipse cx="-22" cy="-80" rx="9" ry="6" fill="#1a1640" />
+  <ellipse cx="22" cy="-80" rx="9" ry="6" fill="#1a1640" />
+  <path d="M-26 76 C-14 94 14 94 26 76 C14 84 -14 84 -26 76 Z" fill="#3e3266" />
+  <path d="M-14 -94 C-40 -112 -76 -100 -86 -60" fill="none" stroke="#1c161e" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M-14 -94 C-40 -112 -76 -100 -86 -60" fill="none" stroke="#a090d8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M14 -94 C40 -112 76 -100 86 -60" fill="none" stroke="#1c161e" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M14 -94 C40 -112 76 -100 86 -60" fill="none" stroke="#a090d8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  </g>
+</svg>

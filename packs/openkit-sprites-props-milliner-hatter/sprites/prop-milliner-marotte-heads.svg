@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-milliner-marotte-heads">
+  <!-- Open Kit CC0 original geometry: long mahogany bench with three cream papier mache milliner heads on turned stems wearing a navy cloche a straw boater and a burgundy pillbox with an emerald plume. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-milliner-marotte-heads</title>
+  <ellipse cx="128" cy="222" rx="104" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <rect x="48" y="168" width="12" height="38" rx="1" fill="#5a2216" stroke="#1c161e" stroke-width="4.2" stroke-linejoin="round"/>
+  <rect x="192" y="168" width="12" height="38" rx="1" fill="#5a2216" stroke="#1c161e" stroke-width="4.2" stroke-linejoin="round"/>
+  <polygon points="216,154 226,149 226,165 216,170" fill="#5a2216" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="36,154 46,149 226,149 216,154" fill="#b0583a" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="36" y="154" width="180" height="16" rx="0" fill="#8a3a26" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="69" y="118" width="6" height="36" rx="1" fill="#5a2216" stroke="#1c161e" stroke-width="2.2" stroke-linejoin="round"/>
+  <ellipse cx="72" cy="154" rx="12" ry="3" fill="#b0583a" stroke="#1c161e" stroke-width="2.2" />
+  <path d="M66 118 L67 108 L77 108 L78 118 Z" fill="#f2e8d4" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="72" cy="94" rx="14" ry="18" fill="#f2e8d4" stroke="#1c161e" stroke-width="3" />
+  <ellipse cx="67" cy="88" rx="4" ry="6" fill="#fffaf0"/>
+  <ellipse cx="72" cy="86" rx="21.1" ry="4.1" fill="#181e3e" stroke="#1c161e" stroke-width="2.6" />
+  <path d="M55 86 Q55 61.5 72 61.5 Q89 61.5 89 86 Z" fill="#2a3460" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="56" y="79.2" width="32" height="3.4" rx="0" fill="#d89aa0"/>
+  <path d="M61.1 81.9 Q59.8 69.7 68.6 65.6" fill="none" stroke="#5a6490" stroke-width="2"/>
+  <rect x="125" y="100" width="6" height="54" rx="1" fill="#5a2216" stroke="#1c161e" stroke-width="2.2" stroke-linejoin="round"/>
+  <ellipse cx="128" cy="154" rx="12" ry="3" fill="#b0583a" stroke="#1c161e" stroke-width="2.2" />
+  <path d="M122 100 L123 90 L133 90 L134 100 Z" fill="#f2e8d4" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="128" cy="76" rx="14" ry="18" fill="#f2e8d4" stroke="#1c161e" stroke-width="3" />
+  <ellipse cx="123" cy="70" rx="4" ry="6" fill="#fffaf0"/>
+  <ellipse cx="128" cy="68" rx="32.2" ry="8.3" fill="#ecd8a0" stroke="#1c161e" stroke-width="3" />
+  <path d="M110.3 68 L111.4 52.4 L144.6 52.4 L145.7 68 Z" fill="#ecd8a0" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="110.8" y="61.8" width="34.3" height="5.2" rx="0" fill="#7a1e30"/>
+  <ellipse cx="128" cy="52.4" rx="16.6" ry="3.6" fill="#fff2c8" stroke="#1c161e" stroke-width="2.4" />
+  <rect x="181" y="126" width="6" height="28" rx="1" fill="#5a2216" stroke="#1c161e" stroke-width="2.2" stroke-linejoin="round"/>
+  <ellipse cx="184" cy="154" rx="12" ry="3" fill="#b0583a" stroke="#1c161e" stroke-width="2.2" />
+  <path d="M178 126 L179 116 L189 116 L190 126 Z" fill="#f2e8d4" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="184" cy="102" rx="14" ry="18" fill="#f2e8d4" stroke="#1c161e" stroke-width="3" />
+  <ellipse cx="179" cy="96" rx="4" ry="6" fill="#fffaf0"/>
+  <path d="M171 88 L171 77.6 L197 77.6 L197 88 Z" fill="#7a1e30" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="184" cy="77.6" rx="13" ry="2.6" fill="#a84a5a" stroke="#1c161e" stroke-width="2.4" />
+  <ellipse cx="184" cy="88" rx="13" ry="2.6" fill="#4a0e1c" stroke="#1c161e" stroke-width="2.4" />
+  <path d="M192 76 Q206 54 200 40 Q190 56 188 74 Z" fill="#2e8a5a" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+</svg>

@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-sprites-props-chandler-candlemaker",
+  "family": "chandler-candlemaker-props",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "world-prop footing: floor-contact centre near x=128, y=216 on the untrimmed 256x256 canvas; pivot (128, 216); the soft contact shadow sits under the footing",
+  "layout": "sprites/<name>.svg + sprites/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and are listed in the checksum file",
+  "items": [
+    {
+      "id": "prop-chandler-dipping-davit",
+      "kind": "sprite",
+      "function": "tall copper jacketed wax dipping vat on three iron legs beneath an oak davit arm lowering a dipping hoop of parallel hanging tapers",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-chandler-dipping-davit.svg",
+      "png": "sprites/prop-chandler-dipping-davit.png",
+      "sha256_svg": "b85ea2d63b54bddd346c2fcff81397c269d43eb3cca1946e8b9b233c6aa185fb",
+      "bytes_svg": 4244,
+      "sha256_png": "1cf08fec5b11d1c19f97880849869b791d4e35fc0630257c311af059df707b78",
+      "bytes_png": 9955
+    },
+    {
+      "id": "prop-chandler-taper-hangers",
+      "kind": "sprite",
+      "function": "freestanding oak twin post taper hangers holding two level dowel rows of hand dipped golden and cream taper candles hanging parallel",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-chandler-taper-hangers.svg",
+      "png": "sprites/prop-chandler-taper-hangers.png",
+      "sha256_svg": "9ae95aa599ba0fb2786918a3a221c492f3e002fdd2756985ea2412d250cc6c51",
+      "bytes_svg": 6930,
+      "sha256_png": "5e9ad4835378af848236771fb42f022e543d1ce9b774d4a9472c5dfea75f9996",
+      "bytes_png": 4707
+    },
+    {
+      "id": "prop-chandler-pewter-commode",
+      "kind": "sprite",
+      "function": "sturdy oak commode with two rows of upright pewter candle pouring tubes on top and a wide lower drawer with brass pulls",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-chandler-pewter-commode.svg",
+      "png": "sprites/prop-chandler-pewter-commode.png",
+      "sha256_svg": "fe1eb88265a1935afb680befbfc9a95c0cd3738d09843726a1f794b2c328e436",
+      "bytes_svg": 6316,
+      "sha256_png": "3d6c4b4acd08fdac86407d0771699f37763df879f29759e05c98c73cd0e98f5f",
+      "bytes_png": 4217
+    },
+    {
+      "id": "prop-chandler-braid-spooler",
+      "kind": "sprite",
+      "function": "upright oak braid spooler with brass finials holding a large wound spool of cream braided cotton wick with a loose hanging end and closed brass shears on the base",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-chandler-braid-spooler.svg",
+      "png": "sprites/prop-chandler-braid-spooler.png",
+      "sha256_svg": "b6ac509f4db0279ad6b489ddfefbbc70044af4d9fe975c7b04cf1e2e902151c3",
+      "bytes_svg": 4475,
+      "sha256_png": "d3d5be3d64b778fb2d2d943898c06eb35220151d5f5c6c5135a1c0bc3cf1e69f",
+      "bytes_png": 7244
+    },
+    {
+      "id": "prop-chandler-rushlight-nips",
+      "kind": "sprite",
+      "function": "low iron rushlight grease pan of cream tallow with soaking rushes beside an iron rushlight nip on an oak block holding a lit rush",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-chandler-rushlight-nips.svg",
+      "png": "sprites/prop-chandler-rushlight-nips.png",
+      "sha256_svg": "88fff06555d2811380f0dc4f1372bf2971ca9a52cd136b990042712d816d7b70",
+      "bytes_svg": 3197,
+      "sha256_png": "f7d4d8d048dcaf6c78910ee74ccf105aef0f136935256d724fd038dccc4aa741",
+      "bytes_png": 6268
+    },
+    {
+      "id": "prop-chandler-waxcake-slatbox",
+      "kind": "sprite",
+      "function": "slatted pine workshop slatbox heaped with thick golden beeswax cakes and a steel drawknife resting on the top cake",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-chandler-waxcake-slatbox.svg",
+      "png": "sprites/prop-chandler-waxcake-slatbox.png",
+      "sha256_svg": "bca8215f1e1cc30025870086d854feb532be43d7d765ce8e30ab88590f643f2c",
+      "bytes_svg": 3700,
+      "sha256_png": "4649cbf866da2d348e69606ff6011943194f60b285e90249155c4b6113600c87",
+      "bytes_png": 4508
+    },
+    {
+      "id": "prop-chandler-scent-whatnot",
+      "kind": "sprite",
+      "function": "open two tier pine whatnot holding stoppered amber sage and lavender scent oil flasks and tied dried herb bundles",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-chandler-scent-whatnot.svg",
+      "png": "sprites/prop-chandler-scent-whatnot.png",
+      "sha256_svg": "36fc220d02d99b2c9d623458db46084858051ab5b2b784bf9894253b470bcc1e",
+      "bytes_svg": 4022,
+      "sha256_png": "3bd484a626278279810a8b5290530317db0a7bed0736faf80d3309cd379fda30",
+      "bytes_png": 7009
+    },
+    {
+      "id": "prop-chandler-votive-ledges",
+      "kind": "sprite",
+      "function": "stepped oak counter with three ledges displaying ribbed golden ivory and berry pillar candles glowing votive jars and a linen tied bundle of tapers",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-chandler-votive-ledges.svg",
+      "png": "sprites/prop-chandler-votive-ledges.png",
+      "sha256_svg": "088073072ff9a58946d8140b2095c4b6ffdcb003e4fefb1bfa662aa35787b9be",
+      "bytes_svg": 5922,
+      "sha256_png": "c4aaf999ba81ce49bc4448e07e65746545c7b9cdaebbd757f3c18849cbbc8e89",
+      "bytes_png": 7366
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "3a32b8d4942a884bb4f4edae2b12fa20523a8c68a1934ce65a5f7e7c794e1f83",
+      "bytes": 2679
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "98c5fd415614dc778c03444f3552aae8870165c788f62ac8c3efa88cf67bd3a5",
+      "bytes": 1040
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "00b371768e60c74528ab49ca80f05fe1731a91c809baa716421fd8fb801daa81",
+      "bytes": 3741
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "1487754472c9c68b3884c99807f5720e912fff14a7a40dee0911b39348b985ac",
+      "bytes": 51137
+    },
+    {
+      "path": "sprites/prop-chandler-braid-spooler.png",
+      "sha256": "d3d5be3d64b778fb2d2d943898c06eb35220151d5f5c6c5135a1c0bc3cf1e69f",
+      "bytes": 7244
+    },
+    {
+      "path": "sprites/prop-chandler-braid-spooler.svg",
+      "sha256": "b6ac509f4db0279ad6b489ddfefbbc70044af4d9fe975c7b04cf1e2e902151c3",
+      "bytes": 4475
+    },
+    {
+      "path": "sprites/prop-chandler-dipping-davit.png",
+      "sha256": "1cf08fec5b11d1c19f97880849869b791d4e35fc0630257c311af059df707b78",
+      "bytes": 9955
+    },
+    {
+      "path": "sprites/prop-chandler-dipping-davit.svg",
+      "sha256": "b85ea2d63b54bddd346c2fcff81397c269d43eb3cca1946e8b9b233c6aa185fb",
+      "bytes": 4244
+    },
+    {
+      "path": "sprites/prop-chandler-pewter-commode.png",
+      "sha256": "3d6c4b4acd08fdac86407d0771699f37763df879f29759e05c98c73cd0e98f5f",
+      "bytes": 4217
+    },
+    {
+      "path": "sprites/prop-chandler-pewter-commode.svg",
+      "sha256": "fe1eb88265a1935afb680befbfc9a95c0cd3738d09843726a1f794b2c328e436",
+      "bytes": 6316
+    },
+    {
+      "path": "sprites/prop-chandler-rushlight-nips.png",
+      "sha256": "f7d4d8d048dcaf6c78910ee74ccf105aef0f136935256d724fd038dccc4aa741",
+      "bytes": 6268
+    },
+    {
+      "path": "sprites/prop-chandler-rushlight-nips.svg",
+      "sha256": "88fff06555d2811380f0dc4f1372bf2971ca9a52cd136b990042712d816d7b70",
+      "bytes": 3197
+    },
+    {
+      "path": "sprites/prop-chandler-scent-whatnot.png",
+      "sha256": "3bd484a626278279810a8b5290530317db0a7bed0736faf80d3309cd379fda30",
+      "bytes": 7009
+    },
+    {
+      "path": "sprites/prop-chandler-scent-whatnot.svg",
+      "sha256": "36fc220d02d99b2c9d623458db46084858051ab5b2b784bf9894253b470bcc1e",
+      "bytes": 4022
+    },
+    {
+      "path": "sprites/prop-chandler-taper-hangers.png",
+      "sha256": "5e9ad4835378af848236771fb42f022e543d1ce9b774d4a9472c5dfea75f9996",
+      "bytes": 4707
+    },
+    {
+      "path": "sprites/prop-chandler-taper-hangers.svg",
+      "sha256": "9ae95aa599ba0fb2786918a3a221c492f3e002fdd2756985ea2412d250cc6c51",
+      "bytes": 6930
+    },
+    {
+      "path": "sprites/prop-chandler-votive-ledges.png",
+      "sha256": "c4aaf999ba81ce49bc4448e07e65746545c7b9cdaebbd757f3c18849cbbc8e89",
+      "bytes": 7366
+    },
+    {
+      "path": "sprites/prop-chandler-votive-ledges.svg",
+      "sha256": "088073072ff9a58946d8140b2095c4b6ffdcb003e4fefb1bfa662aa35787b9be",
+      "bytes": 5922
+    },
+    {
+      "path": "sprites/prop-chandler-waxcake-slatbox.png",
+      "sha256": "4649cbf866da2d348e69606ff6011943194f60b285e90249155c4b6113600c87",
+      "bytes": 4508
+    },
+    {
+      "path": "sprites/prop-chandler-waxcake-slatbox.svg",
+      "sha256": "bca8215f1e1cc30025870086d854feb532be43d7d765ce8e30ab88590f643f2c",
+      "bytes": 3700
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-light-life-ring-post">
+  <!-- Open Kit CC0 original geometry: whitewashed timber coastal rescue post with a crimson cap holding a bright orange and white banded lifebuoy ring on a brass hook. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-light-life-ring-post</title>
+  <ellipse cx="126" cy="222" rx="98" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <rect x="100" y="190" width="56" height="18" rx="3" fill="#5a6478" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="114" y="42" width="28" height="152" rx="2" fill="#f4f2ea" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="118" y="46" width="4" height="144" fill="#ffffff" fill-opacity="0.45"/>
+  <rect x="114" y="164" width="28" height="12" fill="#c8283c" stroke="#1c161e" stroke-width="3.2"/>
+  <path d="M108 44 L128 28 L148 44 Z" fill="#c8283c" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="106" y="44" width="44" height="8" rx="2" fill="#cfcabc" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="128" cy="124" r="35.0" fill="none" stroke="#1c161e" stroke-width="27"/>
+  <circle cx="128" cy="124" r="35.0" fill="none" stroke="#f4f2ea" stroke-width="21"/>
+  <circle cx="128" cy="124" r="35.0" fill="none" stroke="#f08a2a" stroke-width="21" stroke-dasharray="27.49 27.49"/>
+  <path d="M94 98 A44 44 0 0 1 120 82" fill="none" stroke="#ffffff" stroke-opacity="0.5" stroke-width="3" stroke-linecap="round"/>
+  <path d="M128 70 L128 82 Q128 90 136 88" fill="none" stroke="#1c161e" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 70 L128 82 Q128 90 136 88" fill="none" stroke="#d8aa44" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="128" cy="68" rx="6" ry="6" fill="#d8aa44" stroke="#1c161e" stroke-width="3.4" />
+</svg>

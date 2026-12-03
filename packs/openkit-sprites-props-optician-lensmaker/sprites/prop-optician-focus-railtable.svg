@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-optician-focus-railtable">
+  <!-- Open Kit CC0 original geometry: long oiled walnut table with a horizontal brass optical rail carrying a slate lamp housing a brass framed convex lens and an ivory viewing screen with a soft amber spot. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-optician-focus-railtable</title>
+  <ellipse cx="128" cy="222" rx="106" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <rect x="44" y="152" width="12" height="54" rx="1" fill="#442814" stroke="#1c161e" stroke-width="4.2" stroke-linejoin="round"/>
+  <rect x="198" y="152" width="12" height="54" rx="1" fill="#442814" stroke="#1c161e" stroke-width="4.2" stroke-linejoin="round"/>
+  <polygon points="220,140 230,135 230,149 220,154" fill="#442814" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="34,140 44,135 230,135 220,140" fill="#94643e" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="34" y="140" width="186" height="14" rx="0" fill="#6a4228" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="44" y="130" width="170" height="8" rx="2" fill="#d8aa44" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="46" y="124" width="20" height="8" rx="1" fill="#9a6e1a" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round"/>
+  <rect x="110" y="124" width="20" height="8" rx="1" fill="#9a6e1a" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round"/>
+  <rect x="176" y="124" width="20" height="8" rx="1" fill="#9a6e1a" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round"/>
+  <rect x="52" y="112" width="8" height="12" rx="1" fill="#2e343e" stroke="#1c161e" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="72,76 78,73 78,109 72,112" fill="#2e343e" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" />
+  <polygon points="40,76 46,73 78,73 72,76" fill="#727c8a" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" />
+  <rect x="40" y="76" width="32" height="36" rx="0" fill="#4a525e" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round"/>
+  <rect x="50" y="60" width="12" height="16" rx="1" fill="#4a525e" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="58" cy="94" rx="8" ry="8" fill="#f4c878" stroke="#1c161e" stroke-width="2.4" />
+  <rect x="117" y="104" width="6" height="20" rx="1" fill="#9a6e1a" stroke="#1c161e" stroke-width="2" stroke-linejoin="round"/>
+  <ellipse cx="120" cy="92" rx="14" ry="14" fill="#d8aa44" stroke="#1c161e" stroke-width="2.6" />
+  <ellipse cx="120" cy="92" rx="10.1" ry="10.1" fill="#cfe8e4" stroke="#1c161e" stroke-width="1.6" />
+  <path d="M114.1 90.6 Q115 86.4 118.9 85.6" fill="none" stroke="#f4fffc" stroke-width="1.8" stroke-opacity="1" stroke-linecap="round"/>
+  <rect x="183" y="112" width="6" height="12" rx="1" fill="#9a6e1a" stroke="#1c161e" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="168" y="66" width="36" height="46" rx="2" fill="#f2ead6" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round"/>
+  <ellipse cx="186" cy="89" rx="9" ry="9" fill="#f4c878" />
+  <path d="M72 94 L104 92" fill="none" stroke="#f4c878" stroke-width="3" stroke-opacity="0.6" stroke-linecap="round"/>
+  <path d="M136 92 L166 89" fill="none" stroke="#f4c878" stroke-width="3" stroke-opacity="0.6" stroke-linecap="round"/>
+  </g>
+</svg>

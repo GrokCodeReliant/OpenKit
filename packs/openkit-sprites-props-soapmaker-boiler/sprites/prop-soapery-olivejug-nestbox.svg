@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-soapery-olivejug-nestbox">
+  <!-- Open Kit CC0 original geometry: low oak nest box with scooped saddles holding two cork stoppered sea green glass olive oil jugs and a grey stoneware lye pitcher in a row. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-soapery-olivejug-nestbox</title>
+  <ellipse cx="128" cy="222" rx="100" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <ellipse cx="78" cy="144" rx="26" ry="26" fill="#8ac4a8" stroke="#1c161e" stroke-width="4" />
+  <ellipse cx="67.6" cy="136.2" rx="6.2" ry="9.4" fill="#c0eadc" />
+  <path d="M72 124 L73 104 L83 104 L84 124 Z" fill="#8ac4a8" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="73" y="94" width="10" height="10" rx="2" fill="#a07428" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M83 110 Q96 114 92 128" fill="none" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="140" cy="146" rx="24" ry="24" fill="#8ac4a8" stroke="#1c161e" stroke-width="4" />
+  <ellipse cx="130.4" cy="138.8" rx="5.8" ry="8.6" fill="#c0eadc" />
+  <path d="M134 128 L135 108 L145 108 L146 128 Z" fill="#8ac4a8" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="135" y="98" width="10" height="10" rx="2" fill="#a07428" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M145 114 Q158 118 154 132" fill="none" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M180 170 L182 124 L178 116 L170 112 L184 112 L206 112 L206 124 L208 170 Z" fill="#b8b4ac" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="194" cy="113" rx="12" ry="2.6" fill="#8a867e" stroke="#1c161e" stroke-width="2" />
+  <path d="M207 122 Q222 134 208 154" fill="none" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M207 122 Q222 134 208 154" fill="none" stroke="#b8b4ac" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M188 128 L188 162" fill="none" stroke="#dcd8d0" stroke-width="2.2" stroke-opacity="1" stroke-linecap="round"/>
+  <path d="M36 158 Q58 172 80 166 Q100 160 115 166 Q132 172 150 166 Q168 160 182 166 L222 158 L222 206 L36 206 Z" fill="#b07c44" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M44 186 L214 186" fill="none" stroke="#7a5228" stroke-width="1.8" stroke-opacity="1" stroke-linecap="round"/>
+  </g>
+</svg>

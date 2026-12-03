@@ -1,0 +1,402 @@
+{
+ "item_counts": {
+  "PASS": 8,
+  "FAIL": 0,
+  "denominator_items": 8
+ },
+ "atomic_checks": {
+  "per_item": 16,
+  "total": 128,
+  "global": {
+   "unique_png_hashes": true,
+   "unique_svg_hashes": true,
+   "item_count_8": true,
+   "credits_exact_line": true,
+   "license_byte_identical_cc0": true,
+   "inventory_source_line": true,
+   "mark_word_grep_word_boundary_zero": true,
+   "no_wave_ids_in_docs_or_manifest": true,
+   "readme_line1_exact": true,
+   "honest_look_line3_exact": true,
+   "docs_positive_wording_only": true,
+   "manifest_lists_every_asset_and_doc_file": true,
+   "manifest_hashes_and_sizes_match": true,
+   "sheet_png_present": true
+  }
+ },
+ "results": [
+  {
+   "name": "prop-harbor-anchor-rest",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    21,
+    40,
+    236,
+    230
+   ],
+   "margin_min": 19,
+   "footing_row": 218,
+   "coverage": {
+    "32": 0.302,
+    "48": 0.294,
+    "64": 0.286
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "013616277d4cd13d5fcbd014e201b0124fa5ed71eb895dc85b7ce95bd4d43498",
+   "sha256_png": "92f4d77d678d619a6bf3352d3d2e4ffa00ef7c76207fc83c375b4ce3c7f15b04"
+  },
+  {
+   "name": "prop-harbor-beacon-post",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    40,
+    32,
+    239,
+    230
+   ],
+   "margin_min": 16,
+   "footing_row": 211,
+   "coverage": {
+    "32": 0.289,
+    "48": 0.286,
+    "64": 0.278
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "922cc6d7f3d526f859a405efef8de4816c74ddd7c0ec110c861c0d9ee936f4af",
+   "sha256_png": "5e39496e55577b618d4dd28cd191d50ee61bef869cbb3390d904efa78d4dc1f0"
+  },
+  {
+   "name": "prop-harbor-cargo-crate-stack",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    22,
+    41,
+    229,
+    230
+   ],
+   "margin_min": 22,
+   "footing_row": 214,
+   "coverage": {
+    "32": 0.462,
+    "48": 0.458,
+    "64": 0.456
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "744dcfd2cf91df0f338c341676b3159c02b8ce5f3ad94a96739825859529f7aa",
+   "sha256_png": "af95b94d4a668a1a1030837d0fb8ea53abd91dca32c943f0d6193739aca2fd58"
+  },
+  {
+   "name": "prop-harbor-dock-crane-winch",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    20,
+    39,
+    237,
+    230
+   ],
+   "margin_min": 18,
+   "footing_row": 215,
+   "coverage": {
+    "32": 0.425,
+    "48": 0.431,
+    "64": 0.411
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "ae635bdcfc873621c327e391d157cdb6051e70379d0816dba96e9cf2d43dc88c",
+   "sha256_png": "c3e5a484b8ed22fa4bbe26e8cab7d42532f22a182e5b01652e00f4e11efe149d"
+  },
+  {
+   "name": "prop-harbor-fish-barrel-pair",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    18,
+    72,
+    233,
+    230
+   ],
+   "margin_min": 18,
+   "footing_row": 215,
+   "coverage": {
+    "32": 0.389,
+    "48": 0.39,
+    "64": 0.385
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "ecf4b93d682b2aedb4aa45334ed233cf7dd8702579f4dc85a8a20a5824a7fe05",
+   "sha256_png": "07415719b7fcc9d60443ee5db344abb36a49b0989051180092dfac87e438c333"
+  },
+  {
+   "name": "prop-harbor-mooring-bollard",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    26,
+    57,
+    225,
+    229
+   ],
+   "margin_min": 26,
+   "footing_row": 211,
+   "coverage": {
+    "32": 0.288,
+    "48": 0.284,
+    "64": 0.283
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "2ecc2c8036d45347d75608308037dbce5639b20bcd45d06a23b8cd966d51948c",
+   "sha256_png": "71736c6745bd64cfad9cb48afb856983ffecc2a978189580d3efe0230ba78025"
+  },
+  {
+   "name": "prop-harbor-rope-coil-pile",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    24,
+    137,
+    230,
+    230
+   ],
+   "margin_min": 24,
+   "footing_row": 211,
+   "coverage": {
+    "32": 0.256,
+    "48": 0.248,
+    "64": 0.245
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "6db2961ba2d05ff0f9ba475bece3a0ce1b426c3beef6bef10294c16d45f3831b",
+   "sha256_png": "1de14d7f9dd13c7059aa4b609b55c19a837fa5a8530a6f5260c71415e4ebb406"
+  },
+  {
+   "name": "prop-harbor-rowboat-skiff",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    19,
+    90,
+    234,
+    230
+   ],
+   "margin_min": 19,
+   "footing_row": 213,
+   "coverage": {
+    "32": 0.325,
+    "48": 0.317,
+    "64": 0.315
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "428536629419afe8d8f195b27c129d61815b7f9ffa3996989fdcaf84ed1dd341",
+   "sha256_png": "0ac60546c424035e394544a11602fec229ad6d4498ceae218d116f11898b61dd"
+  }
+ ],
+ "manifest_sha256": "7c40ea4b979b1d545627274087ebeb85015a571f546b4f4f2091111cb5b9d8bf"
+}

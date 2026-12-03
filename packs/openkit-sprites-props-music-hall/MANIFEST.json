@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-sprites-props-music-hall",
+  "family": "music-hall-props",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "world-prop footing: floor-contact centre near x=128, y=216 on the untrimmed 256x256 canvas; pivot (128, 216); the soft contact shadow sits under the footing",
+  "layout": "sprites/<name>.svg + sprites/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and are listed in the checksum file",
+  "items": [
+    {
+      "id": "prop-music-gramophone",
+      "kind": "sprite",
+      "function": "mahogany wind up gramophone with a gleaming gilded brass horn a black record on its platter and a side crank",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-music-gramophone.svg",
+      "png": "sprites/prop-music-gramophone.png",
+      "sha256_svg": "2dc4c2701a9735e0ffd7378c59eed8f5becbefd9a0c7f40f189e1f3afafb7fe8",
+      "bytes_svg": 3500,
+      "sha256_png": "b10d2f2137d660f3c6bc07a5de8b9b86c6615b2e9f9c11cb05fb460980bbefa6",
+      "bytes_png": 14774
+    },
+    {
+      "id": "prop-music-harpsichord",
+      "kind": "sprite",
+      "function": "wing shaped painted mahogany harpsichord on turned legs with its crimson lined lid propped open and ivory and ebony keys",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-music-harpsichord.svg",
+      "png": "sprites/prop-music-harpsichord.png",
+      "sha256_svg": "ed2f94ac190721aa77f9608091c1780e8e40fe25f214145896996ea41709d748",
+      "bytes_svg": 4646,
+      "sha256_png": "25d86fcafcaa4d0dd5f100e0cec49bdc5adfe13c7dd3679613fe4a0906152967",
+      "bytes_png": 13007
+    },
+    {
+      "id": "prop-music-upright-bass",
+      "kind": "sprite",
+      "function": "tall varnished spruce and maple double bass resting upright in a wooden floor cradle with its curved bow resting parallel alongside",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-music-upright-bass.svg",
+      "png": "sprites/prop-music-upright-bass.png",
+      "sha256_svg": "14154e268e67da6f5222ed0ca790f7d3db22001e0db3b3023abd08b57074bd9d",
+      "bytes_svg": 4030,
+      "sha256_png": "cb4515450f38dc51b255ae6b138f10616846931d89df269862886852052cc791",
+      "bytes_png": 16377
+    },
+    {
+      "id": "prop-music-sheet-stand",
+      "kind": "sprite",
+      "function": "slender brass tripod orchestra music stand holding an open cream music score marked with parallel staff lines and tiny note dots",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-music-sheet-stand.svg",
+      "png": "sprites/prop-music-sheet-stand.png",
+      "sha256_svg": "f41bc01d32c88a4d01877c360b29f9e789f7bd68f3fa80e52f08c6e201e0be85",
+      "bytes_svg": 4039,
+      "sha256_png": "0bb8e121915531e48c6373f6354d0f9e51e631500ac7c5511913be18855c8dec",
+      "bytes_png": 9251
+    },
+    {
+      "id": "prop-music-velvet-rope-post",
+      "kind": "sprite",
+      "function": "pair of gilded brass stanchion posts with a drooping deep crimson velvet rope hung between them",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-music-velvet-rope-post.svg",
+      "png": "sprites/prop-music-velvet-rope-post.png",
+      "sha256_svg": "6c790112dfe73b3e106036fdb8ee6586e75c7a5d8093579a3b1495003ddc3791",
+      "bytes_svg": 3210,
+      "sha256_png": "9e5fb092a17f6e215e77f9090c4ede36ca8bd0c276721678f1b1673591b06a95",
+      "bytes_png": 11024
+    },
+    {
+      "id": "prop-music-chamber-organ",
+      "kind": "sprite",
+      "function": "compact carved oak chamber pipe organ with a symmetrical row of graduated silver pewter pipes above a keyboard desk",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-music-chamber-organ.svg",
+      "png": "sprites/prop-music-chamber-organ.png",
+      "sha256_svg": "b8324229079d33e460ddbe7c18f135da2cc698b29899c5c9ff4497ddb65c4062",
+      "bytes_svg": 7211,
+      "sha256_png": "05b2087220604a993f88e5c0a58744ed3a9a29600a89458d54e1041a40513e81",
+      "bytes_png": 7644
+    },
+    {
+      "id": "prop-music-stage-footlight",
+      "kind": "sprite",
+      "function": "low curved brass theatre footlight shell resting on the floor with a row of amber bulbs casting a warm glow upward",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-music-stage-footlight.svg",
+      "png": "sprites/prop-music-stage-footlight.png",
+      "sha256_svg": "8d5e3565641709523d6fa80a9cf0e63ab94c7196b67ea171d84f04aaae5d6ce3",
+      "bytes_svg": 2742,
+      "sha256_png": "6c3ba71889978d1fc68c67eb75ff9d5118e55e5d5c779f2f75e80d0ee494d8fc",
+      "bytes_png": 13133
+    },
+    {
+      "id": "prop-music-gong-frame",
+      "kind": "sprite",
+      "function": "freestanding lacquered mahogany arched frame suspending a large hammered golden brass concert gong with concentric circular rings",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-music-gong-frame.svg",
+      "png": "sprites/prop-music-gong-frame.png",
+      "sha256_svg": "508fe41576ab0a31eb48bc8b3ee7c5185c73acd6f4e1fd742b00d73d1c9003a1",
+      "bytes_svg": 3362,
+      "sha256_png": "c337868eb522fba3b86c5f4ebdcbd53dff344d5e982a022f78231b26b68372fd",
+      "bytes_png": 25081
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "1bb70fef94c9a66f1b708cd183c5a003fbe6fdbc17b1a5ae896bbc2ed3666b38",
+      "bytes": 3021
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "991ccee69fed2ed3b291c5fb6213429d4ee09cbecbc5758438389f1c7977c4f8",
+      "bytes": 966
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "b7201c8c32c53d63481d0dc4054b36b026d104a1a024d9d086c01f15a891ce5d",
+      "bytes": 3710
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "6b609edb321173af7d1140680eb590b41adccb6e1c69680a856cff4cf64db830",
+      "bytes": 101033
+    },
+    {
+      "path": "sprites/prop-music-chamber-organ.png",
+      "sha256": "05b2087220604a993f88e5c0a58744ed3a9a29600a89458d54e1041a40513e81",
+      "bytes": 7644
+    },
+    {
+      "path": "sprites/prop-music-chamber-organ.svg",
+      "sha256": "b8324229079d33e460ddbe7c18f135da2cc698b29899c5c9ff4497ddb65c4062",
+      "bytes": 7211
+    },
+    {
+      "path": "sprites/prop-music-gong-frame.png",
+      "sha256": "c337868eb522fba3b86c5f4ebdcbd53dff344d5e982a022f78231b26b68372fd",
+      "bytes": 25081
+    },
+    {
+      "path": "sprites/prop-music-gong-frame.svg",
+      "sha256": "508fe41576ab0a31eb48bc8b3ee7c5185c73acd6f4e1fd742b00d73d1c9003a1",
+      "bytes": 3362
+    },
+    {
+      "path": "sprites/prop-music-gramophone.png",
+      "sha256": "b10d2f2137d660f3c6bc07a5de8b9b86c6615b2e9f9c11cb05fb460980bbefa6",
+      "bytes": 14774
+    },
+    {
+      "path": "sprites/prop-music-gramophone.svg",
+      "sha256": "2dc4c2701a9735e0ffd7378c59eed8f5becbefd9a0c7f40f189e1f3afafb7fe8",
+      "bytes": 3500
+    },
+    {
+      "path": "sprites/prop-music-harpsichord.png",
+      "sha256": "25d86fcafcaa4d0dd5f100e0cec49bdc5adfe13c7dd3679613fe4a0906152967",
+      "bytes": 13007
+    },
+    {
+      "path": "sprites/prop-music-harpsichord.svg",
+      "sha256": "ed2f94ac190721aa77f9608091c1780e8e40fe25f214145896996ea41709d748",
+      "bytes": 4646
+    },
+    {
+      "path": "sprites/prop-music-sheet-stand.png",
+      "sha256": "0bb8e121915531e48c6373f6354d0f9e51e631500ac7c5511913be18855c8dec",
+      "bytes": 9251
+    },
+    {
+      "path": "sprites/prop-music-sheet-stand.svg",
+      "sha256": "f41bc01d32c88a4d01877c360b29f9e789f7bd68f3fa80e52f08c6e201e0be85",
+      "bytes": 4039
+    },
+    {
+      "path": "sprites/prop-music-stage-footlight.png",
+      "sha256": "6c3ba71889978d1fc68c67eb75ff9d5118e55e5d5c779f2f75e80d0ee494d8fc",
+      "bytes": 13133
+    },
+    {
+      "path": "sprites/prop-music-stage-footlight.svg",
+      "sha256": "8d5e3565641709523d6fa80a9cf0e63ab94c7196b67ea171d84f04aaae5d6ce3",
+      "bytes": 2742
+    },
+    {
+      "path": "sprites/prop-music-upright-bass.png",
+      "sha256": "cb4515450f38dc51b255ae6b138f10616846931d89df269862886852052cc791",
+      "bytes": 16377
+    },
+    {
+      "path": "sprites/prop-music-upright-bass.svg",
+      "sha256": "14154e268e67da6f5222ed0ca790f7d3db22001e0db3b3023abd08b57074bd9d",
+      "bytes": 4030
+    },
+    {
+      "path": "sprites/prop-music-velvet-rope-post.png",
+      "sha256": "9e5fb092a17f6e215e77f9090c4ede36ca8bd0c276721678f1b1673591b06a95",
+      "bytes": 11024
+    },
+    {
+      "path": "sprites/prop-music-velvet-rope-post.svg",
+      "sha256": "6c790112dfe73b3e106036fdb8ee6586e75c7a5d8093579a3b1495003ddc3791",
+      "bytes": 3210
+    }
+  ]
+}

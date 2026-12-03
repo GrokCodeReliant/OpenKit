@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-sprites-props-lighthouse-station",
+  "family": "lighthouse-station-props",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "world-prop footing: floor-contact centre near x=128, y=216 on the untrimmed 256x256 canvas; pivot (128, 216); the soft contact shadow sits under the footing",
+  "layout": "sprites/<name>.svg + sprites/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and are listed in the checksum file",
+  "items": [
+    {
+      "id": "prop-light-fresnel-lens",
+      "kind": "sprite",
+      "function": "faceted brass and glass Fresnel beacon lens housing with stepped concentric glowing golden aqua glass rings on a cast iron rotation pedestal",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-light-fresnel-lens.svg",
+      "png": "sprites/prop-light-fresnel-lens.png",
+      "sha256_svg": "793e9d747c04af1750220372e1de43e6304579bdc31bbeb6c28e84def7b51749",
+      "bytes_svg": 3484,
+      "sha256_png": "d76d36e6f23ac01d066ebbd9beda623f779988b7e4f762d57a85b0256990e156",
+      "bytes_png": 28519
+    },
+    {
+      "id": "prop-light-wick-trimmer-table",
+      "kind": "sprite",
+      "function": "pine lamp wick trimming table with a drawer holding a brass oil lamp with a glowing glass chimney a spool of cream wick and a brass tin",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-light-wick-trimmer-table.svg",
+      "png": "sprites/prop-light-wick-trimmer-table.png",
+      "sha256_svg": "5f822f038553b515a3d2a7c085428bfd66fbc1bf8ac10bfcec1665f3bfcc6259",
+      "bytes_svg": 3466,
+      "sha256_png": "cf5985b5613b74da33334c346ceaef1c84b702b0f4ff22cee3cc293287764405",
+      "bytes_png": 9054
+    },
+    {
+      "id": "prop-light-life-ring-post",
+      "kind": "sprite",
+      "function": "whitewashed timber coastal rescue post with a crimson cap holding a bright orange and white banded lifebuoy ring on a brass hook",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-light-life-ring-post.svg",
+      "png": "sprites/prop-light-life-ring-post.png",
+      "sha256_svg": "604d28b640e279da4b7132c1269eef081f69235eebd5e400d521d2d571239d4b",
+      "bytes_svg": 2081,
+      "sha256_png": "9215cf97bc7d9a5a19f2e12cc4403559764ca5cec447d0fe4eb5543c3b188321",
+      "bytes_png": 11539
+    },
+    {
+      "id": "prop-light-counterweight-housing",
+      "kind": "sprite",
+      "function": "heavy cast iron lighthouse counterweight housing with a vertical slot showing a hanging chain and a heavy iron weight under a brass pulley",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-light-counterweight-housing.svg",
+      "png": "sprites/prop-light-counterweight-housing.png",
+      "sha256_svg": "a8ec15d9c772d43e32ad59f84370604076d4ee3c62b0edf375088211a849044f",
+      "bytes_svg": 3895,
+      "sha256_png": "49f023267e9483ae567ca2d2b6e9b1ca05568e1a66354cf96917b81f815e385a",
+      "bytes_png": 7640
+    },
+    {
+      "id": "prop-light-tide-gauge",
+      "kind": "sprite",
+      "function": "tall weathered timber coastal tide measurement post painted with alternating crimson and white horizontal depth bands on a slate footing",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-light-tide-gauge.svg",
+      "png": "sprites/prop-light-tide-gauge.png",
+      "sha256_svg": "58e9103b014d01f6c89a298f7877d6801a2b4c0bf97064295d035c0b893d6704",
+      "bytes_svg": 3125,
+      "sha256_png": "20c5541521946b73330efb495a98956c3e03197359f767423b24a672f1bfae77",
+      "bytes_png": 4461
+    },
+    {
+      "id": "prop-light-fog-vent-chimney",
+      "kind": "sprite",
+      "function": "squat tapering stone fog house chimney vent in courses of grey slate with an arched barred vent opening and a verdigris copper cap hood",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-light-fog-vent-chimney.svg",
+      "png": "sprites/prop-light-fog-vent-chimney.png",
+      "sha256_svg": "6d45c09f0f4271c321c64013ec2920183c8c48bf06e29b1835f2d07f1a554703",
+      "bytes_svg": 6328,
+      "sha256_png": "4544dc3b19e50c4c4d4b21e30d57d745a7820363a88f21f4e7c680227dbd3995",
+      "bytes_png": 9737
+    },
+    {
+      "id": "prop-light-heliograph-stand",
+      "kind": "sprite",
+      "function": "brass heliograph signalling mirror in a yoke on a splayed brass tripod with a sighting rod and a shutter lever",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-light-heliograph-stand.svg",
+      "png": "sprites/prop-light-heliograph-stand.png",
+      "sha256_svg": "44cbf1516b46cd812248af712a057a4491479222063d842d82f1f6b87afc3be0",
+      "bytes_svg": 3654,
+      "sha256_png": "8b0c9556fd454194f1fc0d90ee428ee35652e2a0555d576d8e0f57b43d93e8bc",
+      "bytes_png": 19375
+    },
+    {
+      "id": "prop-light-lightning-rod",
+      "kind": "sprite",
+      "function": "tall verdigris copper lightning rod with three pale aqua glass insulator globes a brass spear tip and a copper cable running to a ground plate on a slate plinth",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-light-lightning-rod.svg",
+      "png": "sprites/prop-light-lightning-rod.png",
+      "sha256_svg": "afb78f0598ff31cb38451299bb4b9f328e85988909d0305c4bdd1934e3e390a1",
+      "bytes_svg": 3452,
+      "sha256_png": "33b3a2faa58279c32a750f2c064835da3d565008396497c093609f1930a01159",
+      "bytes_png": 11443
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "8db5fde6b30b3cab78bdc9c3dae6f150dc992835548a1fe73589c5edf9b44066",
+      "bytes": 3101
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "c7a237e1a164a03c7c990fa877a886e2308a6091b2990c716b698f3cad2878c3",
+      "bytes": 1020
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "4230019356341dc2449c654aeef2158e128d00d23e0a8e35d4129e04687c9ebe",
+      "bytes": 3958
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "19647ee31f898a403812515725191ab91dfc6f7b7fe8721f8f8b0f4a6ee61a82",
+      "bytes": 96386
+    },
+    {
+      "path": "sprites/prop-light-counterweight-housing.png",
+      "sha256": "49f023267e9483ae567ca2d2b6e9b1ca05568e1a66354cf96917b81f815e385a",
+      "bytes": 7640
+    },
+    {
+      "path": "sprites/prop-light-counterweight-housing.svg",
+      "sha256": "a8ec15d9c772d43e32ad59f84370604076d4ee3c62b0edf375088211a849044f",
+      "bytes": 3895
+    },
+    {
+      "path": "sprites/prop-light-fog-vent-chimney.png",
+      "sha256": "4544dc3b19e50c4c4d4b21e30d57d745a7820363a88f21f4e7c680227dbd3995",
+      "bytes": 9737
+    },
+    {
+      "path": "sprites/prop-light-fog-vent-chimney.svg",
+      "sha256": "6d45c09f0f4271c321c64013ec2920183c8c48bf06e29b1835f2d07f1a554703",
+      "bytes": 6328
+    },
+    {
+      "path": "sprites/prop-light-fresnel-lens.png",
+      "sha256": "d76d36e6f23ac01d066ebbd9beda623f779988b7e4f762d57a85b0256990e156",
+      "bytes": 28519
+    },
+    {
+      "path": "sprites/prop-light-fresnel-lens.svg",
+      "sha256": "793e9d747c04af1750220372e1de43e6304579bdc31bbeb6c28e84def7b51749",
+      "bytes": 3484
+    },
+    {
+      "path": "sprites/prop-light-heliograph-stand.png",
+      "sha256": "8b0c9556fd454194f1fc0d90ee428ee35652e2a0555d576d8e0f57b43d93e8bc",
+      "bytes": 19375
+    },
+    {
+      "path": "sprites/prop-light-heliograph-stand.svg",
+      "sha256": "44cbf1516b46cd812248af712a057a4491479222063d842d82f1f6b87afc3be0",
+      "bytes": 3654
+    },
+    {
+      "path": "sprites/prop-light-life-ring-post.png",
+      "sha256": "9215cf97bc7d9a5a19f2e12cc4403559764ca5cec447d0fe4eb5543c3b188321",
+      "bytes": 11539
+    },
+    {
+      "path": "sprites/prop-light-life-ring-post.svg",
+      "sha256": "604d28b640e279da4b7132c1269eef081f69235eebd5e400d521d2d571239d4b",
+      "bytes": 2081
+    },
+    {
+      "path": "sprites/prop-light-lightning-rod.png",
+      "sha256": "33b3a2faa58279c32a750f2c064835da3d565008396497c093609f1930a01159",
+      "bytes": 11443
+    },
+    {
+      "path": "sprites/prop-light-lightning-rod.svg",
+      "sha256": "afb78f0598ff31cb38451299bb4b9f328e85988909d0305c4bdd1934e3e390a1",
+      "bytes": 3452
+    },
+    {
+      "path": "sprites/prop-light-tide-gauge.png",
+      "sha256": "20c5541521946b73330efb495a98956c3e03197359f767423b24a672f1bfae77",
+      "bytes": 4461
+    },
+    {
+      "path": "sprites/prop-light-tide-gauge.svg",
+      "sha256": "58e9103b014d01f6c89a298f7877d6801a2b4c0bf97064295d035c0b893d6704",
+      "bytes": 3125
+    },
+    {
+      "path": "sprites/prop-light-wick-trimmer-table.png",
+      "sha256": "cf5985b5613b74da33334c346ceaef1c84b702b0f4ff22cee3cc293287764405",
+      "bytes": 9054
+    },
+    {
+      "path": "sprites/prop-light-wick-trimmer-table.svg",
+      "sha256": "5f822f038553b515a3d2a7c085428bfd66fbc1bf8ac10bfcec1665f3bfcc6259",
+      "bytes": 3466
+    }
+  ]
+}

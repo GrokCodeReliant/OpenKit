@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-clay-glazed-pitcher">
+  <!-- Open Kit CC0 original geometry: glossy cream and cobalt ceramic water pitcher with a curved spout, an arched side handle, and a bright specular glaze highlight. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-clay-glazed-pitcher</title>
+  <g transform="translate(-6 4) translate(128 128) scale(0.92) translate(-128 -128)">
+  <path d="M190 90 C248 76 256 172 200 196" fill="none" stroke="#1c161e" stroke-width="24" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M190 90 C248 76 256 172 200 196" fill="none" stroke="#f6eed2" stroke-width="14" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M194 86 C238 78 244 140 214 170" fill="none" stroke="#fffaec" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity="0.9"/>
+  <path d="M200 92 C236 90 240 150 208 182" fill="none" stroke="#2658c8" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" opacity="0.9"/>
+  <path d="M84 58 L36 40 Q50 80 90 92 Z" fill="#f6eed2" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M76 78 C54 106 52 190 80 214 C110 228 146 228 176 214 C202 190 204 106 180 78 Z" fill="#f6eed2" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <path d="M70 100 C58 130 60 180 82 208 C70 176 70 130 82 96 Z" fill="#fffaec" opacity="0.95"/>
+  <path d="M178 100 C196 132 196 180 174 212 C190 182 190 132 176 96 Z" fill="#d8caa0" opacity="0.55"/>
+  <path d="M61.4 118 L61.1 119.6 L60.9 121.1 L60.7 122.7 L60.5 124.3 L60.3 125.9 L60.1 127.4 L60.1 129 L59.9 130.6 L59.8 132.1 L59.7 133.7 L59.6 135.3 L59.5 136.9 L59.4 138.4 L59.3 140 L196.8 140 L196.8 138.4 L196.7 136.9 L196.7 135.3 L196.6 133.7 L196.5 132.1 L196.4 130.6 L196.3 129 L196.2 127.4 L196.1 125.9 L195.9 124.3 L195.7 122.7 L195.5 121.1 L195.3 119.6 L195.1 118 Z" fill="#2658c8" />
+  <path d="M61.6 174 L61.7 174.7 L61.9 175.4 L62 176.1 L62.2 176.9 L62.3 177.6 L62.5 178.3 L62.6 179 L62.8 179.7 L62.8 180.4 L63 181.1 L63.1 181.9 L63.3 182.6 L63.5 183.3 L63.7 184 L191.8 184 L192 183.3 L192.2 182.6 L192.3 181.9 L192.5 181.1 L192.7 180.4 L192.7 179.7 L192.9 179 L193 178.3 L193.2 177.6 L193.4 176.9 L193.5 176.1 L193.7 175.4 L193.8 174.7 L194 174 Z" fill="#2658c8" />
+  <path d="M60.6 124 H195.8" fill="none" stroke="#74a0f2" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" opacity="0.9"/>
+  <circle cx="86" cy="160" r="3.4" fill="#2658c8" />
+  <circle cx="104" cy="160" r="3.4" fill="#2658c8" />
+  <circle cx="122" cy="160" r="3.4" fill="#2658c8" />
+  <circle cx="140" cy="160" r="3.4" fill="#2658c8" />
+  <circle cx="158" cy="160" r="3.4" fill="#2658c8" />
+  <circle cx="176" cy="160" r="3.4" fill="#2658c8" />
+  <ellipse cx="130" cy="66" rx="54" ry="14" fill="#f6eed2" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <ellipse cx="130" cy="68" rx="44" ry="8" fill="#d8caa0" />
+  <ellipse cx="130" cy="70" rx="40" ry="5" fill="#8a3418" opacity="0.0"/>
+  <path d="M76 78 C54 106 52 190 80 214 C110 228 146 228 176 214 C202 190 204 106 180 78 Z" fill="none" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <path d="M78 124 C70 144 70 168 80 188 L88 186 C80 168 80 146 86 126 Z" fill="#ffffff" opacity="0.9"/>
+  <ellipse cx="92" cy="205" rx="4" ry="5" fill="#ffffff" opacity="0.9"/>
+  </g>
+</svg>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-diver-helmet-spanner">
+  <!-- Open Kit CC0 original geometry: polished brass helmet spanner with an open jaw for the breastplate wing nuts, a tapered handle and a round ring end. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-diver-helmet-spanner</title>
+  <g transform="rotate(38 128 128) translate(128 128) scale(1.12) translate(-128 -128)">
+  <path d="M112 92 H144 L140 186 H116 Z" fill="#c8963a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M143.5 98.7 L139.9 100.1 L136.3 101.1 L132.6 101.7 L128.8 102 L125 101.9 L121.3 101.4 L117.6 100.5 L114 99.3 L110.6 97.8 L107.3 95.9 L104.2 93.7 L101.4 91.1 L98.8 88.4 L96.6 85.4 L94.6 82.1 L93 78.7 L91.7 75.2 L90.7 71.5 L90.2 67.8 L90 64 L90.2 60.2 L90.7 56.5 L91.7 52.8 L93 49.3 L94.6 45.9 L96.6 42.6 L98.8 39.6 L101.4 36.9 L104.2 34.3 L107.3 32.1 L110.6 30.2 L114 28.7 L117.6 27.5 L121.3 26.6 L125 26.1 L128.8 26 L132.6 26.3 L136.3 26.9 L139.9 27.9 L143.5 29.3 L143 29 L143 62 L113 62 L113 29 Z" fill="#c8963a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M117 96 H124 L122 182 H119 Z" fill="#fff0b0" opacity="0.9"/>
+  <path d="M98 68 A30 30 0 0 0 124 96 L122 88 A22 22 0 0 1 104 68 Z" fill="#f0c864" opacity="0.9"/>
+  <circle cx="128" cy="206" r="28" fill="#c8963a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <circle cx="128" cy="206" r="13" fill="none" stroke="#1c161e" stroke-width="8"/>
+  <circle cx="128" cy="206" r="13" fill="none" stroke="#7a5218" stroke-width="2" opacity="0.6"/>
+  <path d="M106 198 A24 24 0 0 1 120 182 L122 188 A18 18 0 0 0 112 200 Z" fill="#fff0b0" opacity="0.9"/>
+  </g>
+</svg>

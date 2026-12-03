@@ -1,0 +1,530 @@
+{
+ "item_counts": {
+  "PASS": 12,
+  "FAIL": 0,
+  "denominator_items": 12
+ },
+ "atomic_checks": {
+  "total": 170,
+  "global": {
+   "unique_png_hashes": true,
+   "unique_svg_hashes": true,
+   "item_count_12": true,
+   "credits_exact_line": true,
+   "inventory_source_line_exact": true,
+   "license_byte_identical_cc0": true,
+   "manifest_lists_every_asset_and_doc_file": true,
+   "manifest_hashes_and_sizes_match": true,
+   "mark_word_grep_word_boundary_zero": true,
+   "no_batch_ids_in_docs_manifest_svgs": true,
+   "readme_first_line_exact": true,
+   "docs_positive_wording_zero_negations": true,
+   "contact_sheet_present_4x3": true,
+   "seam_preview_present": true
+  }
+ },
+ "sheet_sizes_px": {
+  "CONTACT_SHEET": [
+   1158,
+   966
+  ],
+  "SEAM_PREVIEW": [
+   1652,
+   1720
+  ]
+ },
+ "max_seam_ratio_to_interior_p90": 1.0,
+ "results": [
+  {
+   "name": "tile-lunar-regolith-powder",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 1.56,
+     "interior_median": 1.3,
+     "interior_p90": 1.79,
+     "ratio_to_p90": 0.87
+    },
+    "y": {
+     "joint": 0.97,
+     "interior_median": 1.25,
+     "interior_p90": 1.96,
+     "ratio_to_p90": 0.49
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "a57f6fdf50ee5ca63f60a73e47e4e1a7b7b588ad7423cbd8591945ade962ce7f",
+   "sha256_png": "f0f55148a9a44fd463dd9e92376b71bbf7b846ca8eef87812fd1478c4effae10"
+  },
+  {
+   "name": "tile-lunar-mare-flats",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 0.86,
+     "interior_median": 0.98,
+     "interior_p90": 2.16,
+     "ratio_to_p90": 0.4
+    },
+    "y": {
+     "joint": 0.7,
+     "interior_median": 0.98,
+     "interior_p90": 1.98,
+     "ratio_to_p90": 0.35
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "020b17758e54a6e55a1d0ae71818374cfe6bf2fb7d39fc45aac9edb60fbca026",
+   "sha256_png": "76de490848a9f401c14584384645dd89d5cf59f3122992edaf72b0508b8dcaca"
+  },
+  {
+   "name": "tile-lunar-crater-pocks",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 3.17,
+     "interior_median": 2.32,
+     "interior_p90": 4.0,
+     "ratio_to_p90": 0.79
+    },
+    "y": {
+     "joint": 1.36,
+     "interior_median": 2.43,
+     "interior_p90": 4.31,
+     "ratio_to_p90": 0.31
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "8815e5d0f24922794b39d5983d22693992273274e8acd060e91bc988c283be95",
+   "sha256_png": "a2d10d3486642662313a55207aebbe0557c0eeb8881df8fd18a379e9afa3cbd3"
+  },
+  {
+   "name": "tile-lunar-hull-panels",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 0.8,
+     "interior_median": 0.1,
+     "interior_p90": 6.92,
+     "ratio_to_p90": 0.12
+    },
+    "y": {
+     "joint": 3.91,
+     "interior_median": 2.8,
+     "interior_p90": 15.66,
+     "ratio_to_p90": 0.25
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "107b2136ecb0177b6eae87e5815cc6436157aca5e02e2a29649333c7762420d4",
+   "sha256_png": "d42fe319c1d40d6e9f606e43d28786d05e76aa746ded17b642bfeccd8c3f0f04"
+  },
+  {
+   "name": "tile-lunar-solar-array",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 0.54,
+     "interior_median": 0.12,
+     "interior_p90": 1.01,
+     "ratio_to_p90": 0.53
+    },
+    "y": {
+     "joint": 0.25,
+     "interior_median": 2.61,
+     "interior_p90": 30.25,
+     "ratio_to_p90": 0.01
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "0878b533380d7156fcf9421269b328896d4f6327170b9b607491e006596b7544",
+   "sha256_png": "887b97e8339b45d82bd10645cf5af5fadbbd64f52ed76b5bc30c5af192a6510b"
+  },
+  {
+   "name": "tile-lunar-crater-scarp",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_corners": true,
+    "png_bottom_row_opaque": true,
+    "png_bottom_edge_near_mare_flats_colour": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "bbox": [
+    0,
+    49,
+    255,
+    255
+   ],
+   "transparent_fraction": 0.206,
+   "bottom_edge_mean_rgb": [
+    57.0,
+    59.0,
+    65.0
+   ],
+   "seam": {
+    "x": {
+     "joint": 0.33,
+     "interior_median": 0.59,
+     "interior_p90": 1.23,
+     "ratio_to_p90": 0.27
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "2b9ded1ab98b09f8a5fd8c7881f89010c984b80d67a2ca6ae60b8484221d4add",
+   "sha256_png": "0621d94a96201fec05403bf3667bc585b3fa6c3d4802c8938829efaf7c241910"
+  },
+  {
+   "name": "tile-lunar-crater-ridge",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 0.87,
+     "interior_median": 0.61,
+     "interior_p90": 0.87,
+     "ratio_to_p90": 1.0
+    },
+    "y": {
+     "joint": 4.97,
+     "interior_median": 0.93,
+     "interior_p90": 10.03,
+     "ratio_to_p90": 0.5
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "95047a2471594fb45d4c52d19a0d370b7c3fd34539b0ef98213bf12911895fc0",
+   "sha256_png": "f797d0a3820898ecaf395304a69dcd882ee90973474468b63f3495d364faec8d"
+  },
+  {
+   "name": "tile-lunar-rover-ruts",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 1.19,
+     "interior_median": 2.27,
+     "interior_p90": 3.2,
+     "ratio_to_p90": 0.37
+    },
+    "y": {
+     "joint": 1.48,
+     "interior_median": 1.35,
+     "interior_p90": 5.26,
+     "ratio_to_p90": 0.28
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "6e570c3c1bf692ecf05c5ea156087d5e23943bae123b47ef946aeab04e8464f5",
+   "sha256_png": "2aedc0499b716207cdf2032f1e5b14a7d6f9cd07f78a7327251e246a23d64892"
+  },
+  {
+   "name": "tile-lunar-hull-corner",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_left_corner": true,
+    "png_right_and_bottom_edges_opaque": true,
+    "png_right_edge_matches_hull_panels": true,
+    "png_bottom_edge_matches_hull_panels": true
+   },
+   "bbox": [
+    0,
+    0,
+    255,
+    255
+   ],
+   "transparent_fraction": 0.062,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "79d43c93149238b55d734589f14f8115809d3d6468ffcfc12a5903c6620c93e3",
+   "sha256_png": "db8df466e85e99bf962412baad7374dbe59271ec351937329583af8e8dbd3c7e"
+  },
+  {
+   "name": "tile-lunar-ejecta-blocks",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_8": true
+   },
+   "bbox": [
+    46,
+    55,
+    216,
+    198
+   ],
+   "transparent_fraction": 0.743,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "998fb79d21d7447eae9b6a01fa38cec818e06dcad5cec50c19f4f02ca96550c3",
+   "sha256_png": "a084dceabc34a7b3cf001edf52299435c60376b1af195ba1bbfc629fd1b32bbc"
+  },
+  {
+   "name": "tile-lunar-beacon-pod",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_8": true
+   },
+   "bbox": [
+    29,
+    14,
+    223,
+    200
+   ],
+   "transparent_fraction": 0.712,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "62a18f50dcaf491162a7a20ef6813b30af0d0e08bebfdf387fc2340f9bfccccb",
+   "sha256_png": "c3647cc868a857ef6516b6ac23a102694bf2eb7ac0d233d1f3b08582a98664fd"
+  },
+  {
+   "name": "tile-lunar-airlock-gangway",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "bbox": [
+    0,
+    55,
+    255,
+    202
+   ],
+   "transparent_fraction": 0.444,
+   "seam": {
+    "x": {
+     "joint": 3.53,
+     "interior_median": 11.44,
+     "interior_p90": 38.44,
+     "ratio_to_p90": 0.09
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "a28bc3fa7baed70d20465396c17925a9067e62d5d4753cb2a67b645a67fa632e",
+   "sha256_png": "8326902b482e568cde61f76f1ea3e208f20eed2e06f3fb393936c57e1e6dce44"
+  }
+ ],
+ "manifest_sha256": "b250bcb9c936638322388fcfce0e5a17d871f9c6f2b854e9aefae5eb59de30d1"
+}

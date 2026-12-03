@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-bonsai-garden-icons",
+  "family": "bonsai-garden-icons",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "inventory icon visual-center on an untrimmed 256x256 canvas",
+  "layout": "icons/<name>.svg + icons/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and carry their own listing",
+  "items": [
+    {
+      "id": "icon-bonsai-crimson-maple",
+      "kind": "icon",
+      "function": "crimson Japanese maple leaf with seven pointed lobes, a warm orange sheen, a single centre vein, and a slender stem",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-bonsai-crimson-maple.svg",
+      "png": "icons/icon-bonsai-crimson-maple.png",
+      "sha256_svg": "65e86a4162f3d1f69c0eecb55a5f423e649baf77f7fb75a7f48db9cf563c56ce",
+      "bytes_svg": 1485,
+      "sha256_png": "4c93180654a0854099def4319a948af88195f58a12b80361968690784105552f",
+      "bytes_png": 10495
+    },
+    {
+      "id": "icon-bonsai-deer-scarer",
+      "kind": "icon",
+      "function": "blonde bamboo rocker water feature tilting on its pivot under a bamboo spout pouring a blue stream, set on a grey garden rock",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-bonsai-deer-scarer.svg",
+      "png": "icons/icon-bonsai-deer-scarer.png",
+      "sha256_svg": "042feea4844b03e0a304f861d8939db1feddb97127b8d7046ed828e4aa464028",
+      "bytes_svg": 2388,
+      "sha256_png": "5da1e495df865782eb6d9a115a1b5e1177d7f0a04d265d1b33f8b1dcd91e3206",
+      "bytes_png": 12807
+    },
+    {
+      "id": "icon-bonsai-ginkgo",
+      "kind": "icon",
+      "function": "golden fan-shaped ginkgo leaf with a centre notch, fine fanning veins, and a slender stem",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-bonsai-ginkgo.svg",
+      "png": "icons/icon-bonsai-ginkgo.png",
+      "sha256_svg": "2d56752ac42b18468f99db4ff905bf54877c9bd2aea2fdfeb70eed9b37aeb298",
+      "bytes_svg": 2188,
+      "sha256_png": "3119da4065a037e10175146215725e3aeb38b4493cc5f3bbfbf20180a98a638b",
+      "bytes_png": 14472
+    },
+    {
+      "id": "icon-bonsai-gnarled-evergreen",
+      "kind": "icon",
+      "function": "gnarled miniature black pine bonsai with a twisting bark trunk and three layered emerald cloud pads in a shallow glazed cobalt tray",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-bonsai-gnarled-evergreen.svg",
+      "png": "icons/icon-bonsai-gnarled-evergreen.png",
+      "sha256_svg": "b5c920b803d428c1bc843f121a97e1d3f69a292eaca9238b7c5032edf51ccba3",
+      "bytes_svg": 3386,
+      "sha256_png": "352051d42db8ee04ad2dde9a888e04c8d104933f54a09608412409bd3f16d3fb",
+      "bytes_png": 13702
+    },
+    {
+      "id": "icon-bonsai-iris-bloom",
+      "kind": "icon",
+      "function": "violet iris bloom with three upright standards, three drooping falls with golden blazes, a green stem, and two sword leaves",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-bonsai-iris-bloom.svg",
+      "png": "icons/icon-bonsai-iris-bloom.png",
+      "sha256_svg": "f457186c77d7ae613f6fd6a66e87181ae0062d484650c6eeaeb11bb6185f1c0a",
+      "bytes_svg": 2450,
+      "sha256_png": "9481c850252e8ee98197cd64ab420415751e8594d3c3bdd35fec96341ed298fa",
+      "bytes_png": 15465
+    },
+    {
+      "id": "icon-bonsai-suiseki",
+      "kind": "icon",
+      "function": "sculpted grey mountain-shaped viewing stone with soft emerald moss cushions resting on a carved dark walnut stand",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-bonsai-suiseki.svg",
+      "png": "icons/icon-bonsai-suiseki.png",
+      "sha256_svg": "ab8826f97988848811e5569b73417ecbda4956790da8094bde17901817ca6555",
+      "bytes_svg": 2688,
+      "sha256_png": "ed4c3aa260748ff4d7c632ae1a476ede1bc218f30558561d76b1b8050eb9e224",
+      "bytes_png": 13619
+    },
+    {
+      "id": "icon-bonsai-trailing-juniper",
+      "kind": "icon",
+      "function": "trailing juniper bonsai whose bark trunk arches up and spills down beside a tall glazed celadon pot, with emerald foliage pads along the fall",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-bonsai-trailing-juniper.svg",
+      "png": "icons/icon-bonsai-trailing-juniper.png",
+      "sha256_svg": "0b5f7d968904dcef42d1f33f7916fc1a4d5486d3a18634784707cfaeaaf8e373",
+      "bytes_svg": 2960,
+      "sha256_png": "982ff1d9b4927747bae2293db56a9abb6056c16531de13d175382cce8b2de040",
+      "bytes_png": 13116
+    },
+    {
+      "id": "icon-bonsai-tweezers",
+      "kind": "icon",
+      "function": "long slim steel bonsai tweezers with a flat spatula end, emerald grip pads, and two fine tips that open in a narrow V",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-bonsai-tweezers.svg",
+      "png": "icons/icon-bonsai-tweezers.png",
+      "sha256_svg": "e5c514efa29bc6c909828415ed61f5c8faaa6ed1ec800dc713875aa47160b544",
+      "bytes_svg": 1301,
+      "sha256_png": "198e880f13c79890487fe9e1b16c84dd660b2cbb406b164e45f689c32f96a6a9",
+      "bytes_png": 12536
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "06e75c3b1db292ae11230d86f5560c5f186c02c880c75e4a6b67b02c57e65e10",
+      "bytes": 1964
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "c6b04fa8102169d03d3955573319dcdd6bfaa8e1c0a6d8e76e2f23c744330331",
+      "bytes": 969
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "44c1f5826209123aa93b7fca36931a10102c221035ca94d3a31d880e6d4067d1",
+      "bytes": 3503
+    },
+    {
+      "path": "icons/icon-bonsai-crimson-maple.png",
+      "sha256": "4c93180654a0854099def4319a948af88195f58a12b80361968690784105552f",
+      "bytes": 10495
+    },
+    {
+      "path": "icons/icon-bonsai-crimson-maple.svg",
+      "sha256": "65e86a4162f3d1f69c0eecb55a5f423e649baf77f7fb75a7f48db9cf563c56ce",
+      "bytes": 1485
+    },
+    {
+      "path": "icons/icon-bonsai-deer-scarer.png",
+      "sha256": "5da1e495df865782eb6d9a115a1b5e1177d7f0a04d265d1b33f8b1dcd91e3206",
+      "bytes": 12807
+    },
+    {
+      "path": "icons/icon-bonsai-deer-scarer.svg",
+      "sha256": "042feea4844b03e0a304f861d8939db1feddb97127b8d7046ed828e4aa464028",
+      "bytes": 2388
+    },
+    {
+      "path": "icons/icon-bonsai-ginkgo.png",
+      "sha256": "3119da4065a037e10175146215725e3aeb38b4493cc5f3bbfbf20180a98a638b",
+      "bytes": 14472
+    },
+    {
+      "path": "icons/icon-bonsai-ginkgo.svg",
+      "sha256": "2d56752ac42b18468f99db4ff905bf54877c9bd2aea2fdfeb70eed9b37aeb298",
+      "bytes": 2188
+    },
+    {
+      "path": "icons/icon-bonsai-gnarled-evergreen.png",
+      "sha256": "352051d42db8ee04ad2dde9a888e04c8d104933f54a09608412409bd3f16d3fb",
+      "bytes": 13702
+    },
+    {
+      "path": "icons/icon-bonsai-gnarled-evergreen.svg",
+      "sha256": "b5c920b803d428c1bc843f121a97e1d3f69a292eaca9238b7c5032edf51ccba3",
+      "bytes": 3386
+    },
+    {
+      "path": "icons/icon-bonsai-iris-bloom.png",
+      "sha256": "9481c850252e8ee98197cd64ab420415751e8594d3c3bdd35fec96341ed298fa",
+      "bytes": 15465
+    },
+    {
+      "path": "icons/icon-bonsai-iris-bloom.svg",
+      "sha256": "f457186c77d7ae613f6fd6a66e87181ae0062d484650c6eeaeb11bb6185f1c0a",
+      "bytes": 2450
+    },
+    {
+      "path": "icons/icon-bonsai-suiseki.png",
+      "sha256": "ed4c3aa260748ff4d7c632ae1a476ede1bc218f30558561d76b1b8050eb9e224",
+      "bytes": 13619
+    },
+    {
+      "path": "icons/icon-bonsai-suiseki.svg",
+      "sha256": "ab8826f97988848811e5569b73417ecbda4956790da8094bde17901817ca6555",
+      "bytes": 2688
+    },
+    {
+      "path": "icons/icon-bonsai-trailing-juniper.png",
+      "sha256": "982ff1d9b4927747bae2293db56a9abb6056c16531de13d175382cce8b2de040",
+      "bytes": 13116
+    },
+    {
+      "path": "icons/icon-bonsai-trailing-juniper.svg",
+      "sha256": "0b5f7d968904dcef42d1f33f7916fc1a4d5486d3a18634784707cfaeaaf8e373",
+      "bytes": 2960
+    },
+    {
+      "path": "icons/icon-bonsai-tweezers.png",
+      "sha256": "198e880f13c79890487fe9e1b16c84dd660b2cbb406b164e45f689c32f96a6a9",
+      "bytes": 12536
+    },
+    {
+      "path": "icons/icon-bonsai-tweezers.svg",
+      "sha256": "e5c514efa29bc6c909828415ed61f5c8faaa6ed1ec800dc713875aa47160b544",
+      "bytes": 1301
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "58c8b0ac42f990aa4c946cb36de1e73b5bb95110fe227918a13ed3c5b36f2c4b",
+      "bytes": 162461
+    }
+  ]
+}

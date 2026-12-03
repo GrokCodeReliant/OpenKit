@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-nav-hourglass">
+  <!-- Open Kit CC0 original geometry: walnut and brass hourglass frame with two glass bulbs and amber sand pouring through the waist. Inventory icon; visual center alignment on 256 canvas (not an engine ground pivot). No fonts/scripts/external refs. -->
+  <title>icon-nav-hourglass</title>
+  <g transform="translate(128 128) scale(0.92) translate(-128 -128)">
+  <path d="M49 50 H67 V206 H49 Z" fill="#5e3a24" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M49 70 Q42 82 49 94 H67 Q74 82 67 70 Z" fill="#8a5a38" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M49 160 Q42 172 49 184 H67 Q74 172 67 160 Z" fill="#8a5a38" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M54 52 H57 V204 H54 Z" fill="#a8744a" />
+  <path d="M189 50 H207 V206 H189 Z" fill="#5e3a24" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M189 70 Q182 82 189 94 H207 Q214 82 207 70 Z" fill="#8a5a38" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M189 160 Q182 172 189 184 H207 Q214 172 207 160 Z" fill="#8a5a38" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M194 52 H197 V204 H194 Z" fill="#a8744a" />
+  <path d="M82 56 Q82 108 120 126 Q126 128 120 130 Q82 148 82 200 H174 Q174 148 136 130 Q130 128 136 126 Q174 108 174 56 Z" fill="#bcd8de" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" fill-opacity="0.85"/>
+  <path d="M96 92 Q100 110 122 123 L134 123 Q156 110 160 92 Q128 80 96 92 Z" fill="#e8a838" />
+  <path d="M98 92 Q128 82 158 92 Q150 98 128 98 Q106 98 98 92 Z" fill="#f8d070" />
+  <path d="M128 124 V176" fill="none" stroke="#e8a838" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M90 198 Q104 168 128 160 Q152 168 166 198 Z" fill="#e8a838" />
+  <path d="M104 190 Q116 172 128 166 Q124 180 118 196 Z" fill="#f8d070" />
+  <path d="M146 186 Q156 190 160 198 H150 Z" fill="#c07a20" />
+  <path d="M92 66 Q92 100 112 120" fill="none" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+  <path d="M92 176 Q92 192 100 198" fill="none" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" opacity="0.7"/>
+  <path d="M82 56 Q82 108 120 126 Q126 128 120 130 Q82 148 82 200 H174 Q174 148 136 130 Q130 128 136 126 Q174 108 174 56 Z" fill="none" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M42 38 H214 V58 H42 Z" fill="#5e3a24" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M46 41 H210 V46 H46 Z" fill="#8a5a38" />
+  <path d="M40 52 H216 V60 H40 Z" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M42 198 H214 V218 H42 Z" fill="#5e3a24" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M46 201 H210 V206 H46 Z" fill="#8a5a38" />
+  <path d="M40 212 H216 V220 H40 Z" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M46 28 H70 V40 H46 Z" fill="#d4aa58" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M186 28 H210 V40 H186 Z" fill="#d4aa58" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M46 216 H70 V228 H46 Z" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M186 216 H210 V228 H186 Z" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  </g>
+</svg>

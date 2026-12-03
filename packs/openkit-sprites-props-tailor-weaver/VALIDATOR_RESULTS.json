@@ -1,0 +1,397 @@
+{
+ "item_counts": {
+  "PASS": 8,
+  "FAIL": 0,
+  "denominator_items": 8
+ },
+ "atomic_checks": {
+  "per_item": 16,
+  "total": 128,
+  "global": {
+   "unique_png_hashes": true,
+   "unique_svg_hashes": true,
+   "item_count_8": true,
+   "credits_exact_line": true,
+   "license_byte_identical_cc0": true,
+   "inventory_source_line": true,
+   "mark_word_grep_word_boundary_zero": true,
+   "no_wave_ids_in_docs_or_manifest": true,
+   "manifest_lists_every_asset_and_doc_file": true,
+   "manifest_hashes_and_sizes_match": true,
+   "sheet_png_present": true
+  }
+ },
+ "results": [
+  {
+   "name": "prop-tailor-cutting-table",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    23,
+    99,
+    223,
+    228
+   ],
+   "margin_min": 23,
+   "footing_row": 215,
+   "coverage": {
+    "32": 0.324,
+    "48": 0.333,
+    "64": 0.322
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "b3b94d598e0ad02940782ede27511c76107956452fa0dd2999fd3e5e1bbc66b7",
+   "sha256_png": "97227a950f3e16c53ad8d68d1646a8cdd3ffe9cdcc70ffa36bc5846d106f6935"
+  },
+  {
+   "name": "prop-tailor-dress-form",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    65,
+    20,
+    190,
+    227
+   ],
+   "margin_min": 20,
+   "footing_row": 219,
+   "coverage": {
+    "32": 0.208,
+    "48": 0.202,
+    "64": 0.201
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "52978ef4aa38a3c589ab1c14e9d3e1ef61c35a670804620814d86ce39d29637b",
+   "sha256_png": "5958146de7c79011ffd8fc722aadef7d1a05e4fa7d63b76652a865a9b1d647ba"
+  },
+  {
+   "name": "prop-tailor-drying-rack",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    24,
+    31,
+    238,
+    227
+   ],
+   "margin_min": 17,
+   "footing_row": 218,
+   "coverage": {
+    "32": 0.511,
+    "48": 0.515,
+    "64": 0.516
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "ddb6c6cf29b5613e00c9b82f8074902fb34bd9fb5f4d88cc0519231debc1872a",
+   "sha256_png": "be9b5135ccc995a016002f5a2316ccd2147c3ec16dd8aa84fed60774b29476da"
+  },
+  {
+   "name": "prop-tailor-dye-vat",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    26,
+    30,
+    225,
+    229
+   ],
+   "margin_min": 26,
+   "footing_row": 218,
+   "coverage": {
+    "32": 0.354,
+    "48": 0.359,
+    "64": 0.356
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "bd6e32892e820007e9b16051b48533c8bff6f45ed2782f2bbd5648cd670595c1",
+   "sha256_png": "73398e10208c527521016f1d9d0f45ff48d2764a417321fc9fc50045f2fa7832"
+  },
+  {
+   "name": "prop-tailor-fabric-chest",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    30,
+    55,
+    232,
+    227
+   ],
+   "margin_min": 23,
+   "footing_row": 216,
+   "coverage": {
+    "32": 0.423,
+    "48": 0.427,
+    "64": 0.421
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "e28690880a85dda6dc516b6120e3df2192bec77660abc17dbe82cb98b76d34e7",
+   "sha256_png": "227a6046924a2f7e8ead9810ec9ccfb5302cb0f0a61bfe74bb33dc1e1d5dff44"
+  },
+  {
+   "name": "prop-tailor-floor-loom",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    34,
+    19,
+    230,
+    227
+   ],
+   "margin_min": 19,
+   "footing_row": 218,
+   "coverage": {
+    "32": 0.537,
+    "48": 0.548,
+    "64": 0.537
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "bb9e85ff3336452001a1c1e25dffbdbbd7903845a5102dde4c24fd0730de5ad2",
+   "sha256_png": "944426ba1e687a27439cfe7702a9ad11c7e800354602eccede38e0390a90e161"
+  },
+  {
+   "name": "prop-tailor-spinning-wheel",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    21,
+    55,
+    222,
+    227
+   ],
+   "margin_min": 21,
+   "footing_row": 215,
+   "coverage": {
+    "32": 0.331,
+    "48": 0.319,
+    "64": 0.32
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "63627ef9b2124fb296dd00c9c3014ca79fb359f0fce56a5ac3453318aca0bedf",
+   "sha256_png": "0a04192fac976d91c73af7b12ad8aa9488ab18016d831b7559cb91f8ddc4001c"
+  },
+  {
+   "name": "prop-tailor-yarn-baskets",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    40,
+    101,
+    222,
+    223
+   ],
+   "margin_min": 32,
+   "footing_row": 222,
+   "coverage": {
+    "32": 0.239,
+    "48": 0.236,
+    "64": 0.235
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "87c2d3b7d1fbae644899f49b492defa2514710238926edfb657b5e1c2d283d3d",
+   "sha256_png": "75a0a8ac53441456660f9c5f3a828a1760cc01cd373447ddbb0c135bca534048"
+  }
+ ],
+ "manifest_sha256": "24a2f0a3107ca18962124bd4bf307656e0a24c169f74f8aa0889fce4c2b1c1e3"
+}

@@ -1,0 +1,400 @@
+{
+ "item_counts": {
+  "PASS": 8,
+  "FAIL": 0,
+  "denominator_items": 8
+ },
+ "atomic_checks": {
+  "per_item": 16,
+  "total": 128,
+  "global": {
+   "unique_png_hashes": true,
+   "unique_svg_hashes": true,
+   "item_count_8": true,
+   "credits_exact_line": true,
+   "license_byte_identical_cc0": true,
+   "inventory_source_line": true,
+   "mark_word_grep_word_boundary_zero": true,
+   "release_ids_absent_from_docs_and_manifest": true,
+   "readme_line1_exact": true,
+   "honest_look_line3_exact": true,
+   "docs_positive_wording_only": true,
+   "manifest_lists_every_asset_and_doc_file": true,
+   "manifest_hashes_and_sizes_match": true,
+   "sheet_png_present": true
+  }
+ },
+ "results": [
+  {
+   "name": "prop-mine-cart-ore",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    28,
+    62,
+    227,
+    229
+   ],
+   "margin_min": 26,
+   "footing_row": 209,
+   "coverage": {
+    "32": 0.317,
+    "48": 0.314,
+    "64": 0.307
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "66f96ccc205659f4d903419a00cd0449c664f797e31daaec08120f13faf8d9ac",
+   "sha256_png": "89deac6aa32b20657aa33b9b5fc547edae11b5b505f0a3e50ce767c7f2bc98b8"
+  },
+  {
+   "name": "prop-mine-hoist-winch",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    24,
+    25,
+    232,
+    229
+   ],
+   "margin_min": 23,
+   "footing_row": 213,
+   "coverage": {
+    "32": 0.482,
+    "48": 0.47,
+    "64": 0.467
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "2aeb4af57389fff9a57a36c0b81616aa59694571ecfb55cb9980354e6d39641c",
+   "sha256_png": "e8941db3cf28647537b7da93f91f0cb12189334500cac9c341906e27b8a6a146"
+  },
+  {
+   "name": "prop-mine-lantern-post",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    24,
+    25,
+    225,
+    229
+   ],
+   "margin_min": 24,
+   "footing_row": 218,
+   "coverage": {
+    "32": 0.284,
+    "48": 0.281,
+    "64": 0.279
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "b3b913438816f0d4d11f05e67bfdee3de47294f144e28da491c6ff274f12dba9",
+   "sha256_png": "db03c2a836775100eb4dee343fefd10af7768f2673110eaacc5132d17e75b289"
+  },
+  {
+   "name": "prop-mine-ore-chute",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    26,
+    18,
+    229,
+    229
+   ],
+   "margin_min": 18,
+   "footing_row": 220,
+   "coverage": {
+    "32": 0.315,
+    "48": 0.318,
+    "64": 0.312
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "b109bcafb9fbb8450a1be72b4f1c128043f364ab1cb1136c9c8c0f4d6a1f0057",
+   "sha256_png": "7fb7746fe000b28728b3cf88d96d54ab1d8ea387e019d5afdfb869228cf41678"
+  },
+  {
+   "name": "prop-mine-powder-kegs",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    24,
+    61,
+    227,
+    229
+   ],
+   "margin_min": 24,
+   "footing_row": 220,
+   "coverage": {
+    "32": 0.282,
+    "48": 0.284,
+    "64": 0.277
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "d019669192398b1ebcda185cd1358eb4b0b39ba87ac8e7578f67d7ed56e2a36c",
+   "sha256_png": "36e4a630dc9786ff2eac842f0732263768b0b0ee0ba9c665007834e651259331"
+  },
+  {
+   "name": "prop-mine-rail-bumper",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    22,
+    87,
+    234,
+    229
+   ],
+   "margin_min": 21,
+   "footing_row": 211,
+   "coverage": {
+    "32": 0.303,
+    "48": 0.294,
+    "64": 0.292
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "3bc05730d5db69964ce173a6e6fd194858e3b328ba8877b45ba1ebc8d54835e5",
+   "sha256_png": "45a4d7fac85fdb9e71fd2f5860c5797bd5ea29a63c639cf4ef785dd330e98dbb"
+  },
+  {
+   "name": "prop-mine-timber-frame",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    28,
+    25,
+    232,
+    229
+   ],
+   "margin_min": 23,
+   "footing_row": 213,
+   "coverage": {
+    "32": 0.538,
+    "48": 0.538,
+    "64": 0.523
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "228de504b6dd8081121424021213e6633a032e330a6da67175c9b1361495b060",
+   "sha256_png": "c93d24b81ca64d8cc6afbe4f520f02661522fe26d16b7d55fc48d5389f61b98c"
+  },
+  {
+   "name": "prop-mine-tool-crate",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    24,
+    47,
+    223,
+    229
+   ],
+   "margin_min": 24,
+   "footing_row": 216,
+   "coverage": {
+    "32": 0.291,
+    "48": 0.304,
+    "64": 0.303
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "dec6d7a841533a6279177cafc33b147922a6a0bf414ca16f9687139f4e701d0a",
+   "sha256_png": "562586061c11650115e61a5c509d2f858f3cf9a9a7bdbb24d6feb58e353de91a"
+  }
+ ],
+ "manifest_sha256": "a395a4f3ef10d03ec832e4742489cb1e6d90b48ec07683e1dc021899133c648b"
+}

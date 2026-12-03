@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-parasol-handle-dripframe">
+  <!-- Open Kit CC0 original geometry: open pale ash drying frame of two upright posts and a top rail with four freshly lacquered crook handles hanging from staggered hooks over a copper drip trough. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-parasol-handle-dripframe</title>
+  <ellipse cx="128" cy="222" rx="100" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <path d="M30 206 L70 206 L64 196 L36 196 Z" fill="#a8946c" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M186 206 L226 206 L220 196 L192 196 Z" fill="#a8946c" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="44" y="52" width="12" height="146" rx="1" fill="#dcc8a0" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="200" y="52" width="12" height="146" rx="1" fill="#dcc8a0" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="36" y="42" width="184" height="12" rx="2" fill="#dcc8a0" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M70 206 L66 178 L190 178 L186 206 Z" fill="#c87a44" stroke="#1c161e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="128" cy="178" rx="62" ry="5" fill="#8a4a24" stroke="#1c161e" stroke-width="3" />
+  <path d="M76 186 L78 200" fill="none" stroke="#f0a870" stroke-width="2.4" stroke-opacity="1" stroke-linecap="round"/>
+  <path d="M78 54 L78 62" fill="none" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M68 74 A10 10 0 0 1 88 74 L88 78" fill="none" stroke="#1c161e" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M68 74 A10 10 0 0 1 88 74 L88 78" fill="none" stroke="#7a3424" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M68 74 L68 148" fill="none" stroke="#1c161e" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M68 74 L68 148" fill="none" stroke="#7a3424" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M67 82 L67 132" fill="none" stroke="#a85a40" stroke-width="1.4" stroke-opacity="1" stroke-linecap="round"/>
+  <ellipse cx="68" cy="158" rx="2.2" ry="3.2" fill="#7a3424" stroke="#1c161e" stroke-width="1.2" />
+  <path d="M108 54 L108 74" fill="none" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M98 86 A10 10 0 0 1 118 86 L118 90" fill="none" stroke="#1c161e" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M98 86 A10 10 0 0 1 118 86 L118 90" fill="none" stroke="#8a2436" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M98 86 L98 160" fill="none" stroke="#1c161e" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M98 86 L98 160" fill="none" stroke="#8a2436" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M97 94 L97 144" fill="none" stroke="#b85a6a" stroke-width="1.4" stroke-opacity="1" stroke-linecap="round"/>
+  <ellipse cx="98" cy="170" rx="2.2" ry="3.2" fill="#8a2436" stroke="#1c161e" stroke-width="1.2" />
+  <path d="M138 54 L138 58" fill="none" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 70 A10 10 0 0 1 148 70 L148 74" fill="none" stroke="#1c161e" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 70 A10 10 0 0 1 148 70 L148 74" fill="none" stroke="#d8b86a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 70 L128 144" fill="none" stroke="#1c161e" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 70 L128 144" fill="none" stroke="#d8b86a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M127 78 L127 128" fill="none" stroke="#f0d898" stroke-width="1.4" stroke-opacity="1" stroke-linecap="round"/>
+  <ellipse cx="128" cy="154" rx="2.2" ry="3.2" fill="#d8b86a" stroke="#1c161e" stroke-width="1.2" />
+  <path d="M168 54 L168 70" fill="none" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M158 82 A10 10 0 0 1 178 82 L178 86" fill="none" stroke="#1c161e" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M158 82 A10 10 0 0 1 178 82 L178 86" fill="none" stroke="#2a8a8a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M158 82 L158 156" fill="none" stroke="#1c161e" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M158 82 L158 156" fill="none" stroke="#2a8a8a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M157 90 L157 140" fill="none" stroke="#6ac0bc" stroke-width="1.4" stroke-opacity="1" stroke-linecap="round"/>
+  <ellipse cx="158" cy="166" rx="2.2" ry="3.2" fill="#2a8a8a" stroke="#1c161e" stroke-width="1.2" />
+  </g>
+</svg>

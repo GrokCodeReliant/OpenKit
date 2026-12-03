@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-kite-festival-icons",
+  "family": "kite-festival-icons",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "inventory icon visual-center on an untrimmed 256x256 canvas",
+  "layout": "icons/<name>.svg + icons/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and carry their own listing",
+  "items": [
+    {
+      "id": "icon-kite-cellular",
+      "kind": "icon",
+      "function": "three-dimensional cellular box kite with an open marigold fabric band and an open sky-cyan band wrapped around parallel bamboo corner rods",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-kite-cellular.svg",
+      "png": "icons/icon-kite-cellular.png",
+      "sha256_svg": "fc59106b713c04744003fcc36add050711f64d1d39a6800d5ccf19aae0c65b44",
+      "bytes_svg": 2255,
+      "sha256_png": "356bdc678e9ab4b399c1263758043b3af34fbc51b0363a0d05067d2a2b2698f6",
+      "bytes_png": 16704
+    },
+    {
+      "id": "icon-kite-delta",
+      "kind": "icon",
+      "function": "swept triangular delta glider kite with a vermilion wing and a marigold wing meeting at a bamboo spine, a small keel and a curving sky-cyan tail",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-kite-delta.svg",
+      "png": "icons/icon-kite-delta.png",
+      "sha256_svg": "4f4365c35553ff5cf708a791cd7ff7cfa30307274fe7975e5ef34de8c247b568",
+      "bytes_svg": 1682,
+      "sha256_png": "ac060f9bea0c86184ae9cdcdb6136ec22bd7571a73a98f55b00a2cc605215f02",
+      "bytes_png": 12510
+    },
+    {
+      "id": "icon-kite-octopus",
+      "kind": "icon",
+      "function": "cheerful octopus kite with a domed vermilion head, a marigold band, round eyes and six long wavy streamer legs in vermilion and marigold",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-kite-octopus.svg",
+      "png": "icons/icon-kite-octopus.png",
+      "sha256_svg": "f34ebdcec1e5bb22e978ff811c13b97a35cadf97d6d9871771cda52fb30af49b",
+      "bytes_svg": 3949,
+      "sha256_png": "de7a295f4bca11a18ba0dc30a2fe5fec1dc036f28497dbcd9b139bfe7ad038aa",
+      "bytes_png": 16304
+    },
+    {
+      "id": "icon-kite-parafoil",
+      "kind": "icon",
+      "function": "soft arched ram-air parafoil kite with five inflated fabric cells in vermilion, marigold and sky cyan, a fan of bridle lines to one ring and two trailing ribbons",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-kite-parafoil.svg",
+      "png": "icons/icon-kite-parafoil.png",
+      "sha256_svg": "01c96a9e8404527a22fbaede7c8c0354796402b3d4603dccc06736207469ac27",
+      "bytes_svg": 4540,
+      "sha256_png": "fe792cb3c94b3c4f34ff9f7a5e846305842b7db0ca26ad214ff1b5fd18fbdf67",
+      "bytes_png": 17424
+    },
+    {
+      "id": "icon-kite-rokkaku",
+      "kind": "icon",
+      "function": "six-sided rokkaku fighting kite in cream sailcloth with two parallel cobalt bands and a vermilion sun disc at its centre",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-kite-rokkaku.svg",
+      "png": "icons/icon-kite-rokkaku.png",
+      "sha256_svg": "79e4ecc6456b5c8bab3c4473025590a33fc1f53cd59cb086723e7d3ad7ce0819",
+      "bytes_svg": 1186,
+      "sha256_png": "370bb01521e967977d19249ab8563dc144c30a029d30672b7ba4a25e3ab944a0",
+      "bytes_png": 9486
+    },
+    {
+      "id": "icon-kite-sledge",
+      "kind": "icon",
+      "function": "soft sled kite in emerald and cream sailcloth with two parallel bamboo spars, a rounded vent and a bridle running from both wing tips to one ring",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-kite-sledge.svg",
+      "png": "icons/icon-kite-sledge.png",
+      "sha256_svg": "d9d689b0d5b387daa89d4b8a62ec8f5486ccfce00efd5374677c36c4f50ce20b",
+      "bytes_svg": 2308,
+      "sha256_png": "fc71d3dc93dc818800586c664d61d4fd0a83558978b36a51d5dc89b1ff187b34",
+      "bytes_png": 11173
+    },
+    {
+      "id": "icon-kite-spinsock",
+      "kind": "icon",
+      "function": "hanging spinsock line ornament, a cream fabric tube wrapped in parallel helical stripes of vermilion, cobalt, marigold and emerald, on a bamboo hoop and a swivel ring",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-kite-spinsock.svg",
+      "png": "icons/icon-kite-spinsock.png",
+      "sha256_svg": "a503fd55342f6a5324202fb0786dabc9535f7a7393df865bb5abae793c798d1d",
+      "bytes_svg": 1768,
+      "sha256_png": "76dacfb5328ad0f6da5651dcefef333e22328eac9ae7f4caabde1fe9bedbe1f3",
+      "bytes_png": 8996
+    },
+    {
+      "id": "icon-kite-whirligig",
+      "kind": "icon",
+      "function": "twirling bamboo whirligig toy with a two-blade vermilion and marigold propeller on a slim node-marked bamboo stick, with two sky-cyan spin arcs above",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-kite-whirligig.svg",
+      "png": "icons/icon-kite-whirligig.png",
+      "sha256_svg": "2bec98b7bb2ca86ca32d851118c72632652b978c9d8cca9b378124d1775e20d1",
+      "bytes_svg": 2119,
+      "sha256_png": "4b4f28177844f64930404126bd1b8ffde04e85ac198b820eec192d2f85a63b34",
+      "bytes_png": 10551
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "097d2273b93b4c84e9975609cd4271b819cb5cf46d186a46a34069ed392e67c6",
+      "bytes": 1883
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "cfef308d454817e38e4b55a0f908eccf5bf52118a350d3262c1ea9dab834253b",
+      "bytes": 923
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "ed6da28616b717ff0159d2110e3f0f254dc1c9dbeef601617989248704ac6bed",
+      "bytes": 3461
+    },
+    {
+      "path": "icons/icon-kite-cellular.png",
+      "sha256": "356bdc678e9ab4b399c1263758043b3af34fbc51b0363a0d05067d2a2b2698f6",
+      "bytes": 16704
+    },
+    {
+      "path": "icons/icon-kite-cellular.svg",
+      "sha256": "fc59106b713c04744003fcc36add050711f64d1d39a6800d5ccf19aae0c65b44",
+      "bytes": 2255
+    },
+    {
+      "path": "icons/icon-kite-delta.png",
+      "sha256": "ac060f9bea0c86184ae9cdcdb6136ec22bd7571a73a98f55b00a2cc605215f02",
+      "bytes": 12510
+    },
+    {
+      "path": "icons/icon-kite-delta.svg",
+      "sha256": "4f4365c35553ff5cf708a791cd7ff7cfa30307274fe7975e5ef34de8c247b568",
+      "bytes": 1682
+    },
+    {
+      "path": "icons/icon-kite-octopus.png",
+      "sha256": "de7a295f4bca11a18ba0dc30a2fe5fec1dc036f28497dbcd9b139bfe7ad038aa",
+      "bytes": 16304
+    },
+    {
+      "path": "icons/icon-kite-octopus.svg",
+      "sha256": "f34ebdcec1e5bb22e978ff811c13b97a35cadf97d6d9871771cda52fb30af49b",
+      "bytes": 3949
+    },
+    {
+      "path": "icons/icon-kite-parafoil.png",
+      "sha256": "fe792cb3c94b3c4f34ff9f7a5e846305842b7db0ca26ad214ff1b5fd18fbdf67",
+      "bytes": 17424
+    },
+    {
+      "path": "icons/icon-kite-parafoil.svg",
+      "sha256": "01c96a9e8404527a22fbaede7c8c0354796402b3d4603dccc06736207469ac27",
+      "bytes": 4540
+    },
+    {
+      "path": "icons/icon-kite-rokkaku.png",
+      "sha256": "370bb01521e967977d19249ab8563dc144c30a029d30672b7ba4a25e3ab944a0",
+      "bytes": 9486
+    },
+    {
+      "path": "icons/icon-kite-rokkaku.svg",
+      "sha256": "79e4ecc6456b5c8bab3c4473025590a33fc1f53cd59cb086723e7d3ad7ce0819",
+      "bytes": 1186
+    },
+    {
+      "path": "icons/icon-kite-sledge.png",
+      "sha256": "fc71d3dc93dc818800586c664d61d4fd0a83558978b36a51d5dc89b1ff187b34",
+      "bytes": 11173
+    },
+    {
+      "path": "icons/icon-kite-sledge.svg",
+      "sha256": "d9d689b0d5b387daa89d4b8a62ec8f5486ccfce00efd5374677c36c4f50ce20b",
+      "bytes": 2308
+    },
+    {
+      "path": "icons/icon-kite-spinsock.png",
+      "sha256": "76dacfb5328ad0f6da5651dcefef333e22328eac9ae7f4caabde1fe9bedbe1f3",
+      "bytes": 8996
+    },
+    {
+      "path": "icons/icon-kite-spinsock.svg",
+      "sha256": "a503fd55342f6a5324202fb0786dabc9535f7a7393df865bb5abae793c798d1d",
+      "bytes": 1768
+    },
+    {
+      "path": "icons/icon-kite-whirligig.png",
+      "sha256": "4b4f28177844f64930404126bd1b8ffde04e85ac198b820eec192d2f85a63b34",
+      "bytes": 10551
+    },
+    {
+      "path": "icons/icon-kite-whirligig.svg",
+      "sha256": "2bec98b7bb2ca86ca32d851118c72632652b978c9d8cca9b378124d1775e20d1",
+      "bytes": 2119
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "ae77773da510fe50cdde284497fb73691dd637a8558396fc824439d6ca0223d6",
+      "bytes": 164654
+    }
+  ]
+}

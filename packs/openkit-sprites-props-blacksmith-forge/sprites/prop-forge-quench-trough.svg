@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-forge-quench-trough">
+  <!-- Open Kit CC0 original geometry: long rectangular dark-timber water quench trough reinforced with iron corner straps, filled with shimmering cool slate-blue water and rising pale steam wisps. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-forge-quench-trough</title>
+  <ellipse cx="124" cy="221" rx="104" ry="9" fill="#1c161e" fill-opacity="0.32"/>
+  <rect x="34" y="206" width="22" height="11" rx="0" fill="#48291a" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="168" y="206" width="22" height="11" rx="0" fill="#48291a" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <polygon points="198,150 228,120 228,176 198,206" fill="#48291a" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="26,150 56,120 228,120 198,150" fill="#8a5a38" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="43,143 195,143 211,127 59,127" fill="#4a7a9e" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round" />
+  <polygon points="54,138 194,138 200,132 60,132" fill="#6ea4c6" stroke="#1c161e" stroke-width="0" stroke-linejoin="round" />
+  <path d="M72 134 Q89 131 106 134" fill="none" stroke="#8cc0dc" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M139 129 Q159 126 179 129" fill="none" stroke="#8cc0dc" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M99 139 Q111 136 123 139" fill="none" stroke="#8cc0dc" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="26" y="150" width="172" height="56" rx="0" fill="#6a4328" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="29" y="169" width="166" height="2.6" fill="#48291a"/>
+  <rect x="29" y="187" width="166" height="2.6" fill="#48291a"/>
+  <rect x="29" y="154" width="166" height="2.4" fill="#ffffff" fill-opacity="0.16"/>
+  <rect x="26" y="148" width="16" height="60" rx="0" fill="#4a4e5c" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="34" cy="159" r="2.4" fill="#8a90a0" stroke="#1c161e" stroke-width="1.2"/>
+  <circle cx="34" cy="197" r="2.4" fill="#8a90a0" stroke="#1c161e" stroke-width="1.2"/>
+  <rect x="182" y="148" width="16" height="60" rx="0" fill="#4a4e5c" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="190" cy="159" r="2.4" fill="#8a90a0" stroke="#1c161e" stroke-width="1.2"/>
+  <circle cx="190" cy="197" r="2.4" fill="#8a90a0" stroke="#1c161e" stroke-width="1.2"/>
+  <rect x="26" y="148" width="172" height="8" rx="0" fill="#4a4e5c" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <rect x="44" y="150" width="136" height="2" fill="#7a8094" fill-opacity="0.8"/>
+  <circle cx="86" cy="153" r="2.2" fill="#8a90a0" stroke="#1c161e" stroke-width="1.2"/>
+  <circle cx="138" cy="153" r="2.2" fill="#8a90a0" stroke="#1c161e" stroke-width="1.2"/>
+  <path d="M88 118 C97 108.0 79 98.0 88 89.2 C94 83.6 91 80.0 88 78" fill="none" stroke="#ffffff" stroke-opacity="0.75" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M112 112 C121 99.0 103 86.0 112 74.56 C118 67.28 115 62.6 112 60" fill="none" stroke="#ffffff" stroke-opacity="0.6" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M140 116 C149 105.0 131 94.0 140 84.32 C146 78.16 143 74.2 140 72" fill="none" stroke="#ffffff" stroke-opacity="0.7" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M166 112 C175 103.0 157 94.0 166 86.08 C172 81.03999999999999 169 77.80000000000001 166 76" fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="3.6" stroke-linecap="round"/>
+</svg>

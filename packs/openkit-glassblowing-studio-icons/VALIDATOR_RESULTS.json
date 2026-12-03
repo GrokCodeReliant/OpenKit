@@ -1,0 +1,401 @@
+{
+ "item_counts": {
+  "PASS": 8,
+  "FAIL": 0,
+  "denominator_items": 8
+ },
+ "atomic_checks": {
+  "per_item": 13,
+  "total": 104,
+  "global": {
+   "unique_png_hashes": true,
+   "unique_svg_hashes": true,
+   "item_count_8": true,
+   "credits_exact_line": true,
+   "readme_line1_exact": true,
+   "negation_words_zero": true,
+   "no_batch_ids_or_internal_names": true,
+   "manifest_lists_every_asset_and_doc_file": true,
+   "manifest_hashes_and_sizes_match": true
+  }
+ },
+ "results": [
+  {
+   "name": "icon-glass-blowpipe",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    36,
+    56,
+    234,
+    213
+   ],
+   "margin_min": 21,
+   "bbox_centre": [
+    135.0,
+    134.5
+   ],
+   "coverage": {
+    "32": 0.168,
+    "48": 0.157,
+    "64": 0.155
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "80a68ff3f7d8454540ed526762eceda55932952087ee39bff7e63465226af954",
+   "sha256_png": "4f29e0cf785afe82d3f76246ff633009f6b163c79f9efab3736a83ac6ef268bf"
+  },
+  {
+   "name": "icon-glass-frit-scoop",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    22,
+    79,
+    234,
+    203
+   ],
+   "margin_min": 21,
+   "bbox_centre": [
+    128.0,
+    141.0
+   ],
+   "coverage": {
+    "32": 0.24,
+    "48": 0.24,
+    "64": 0.237
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "06f1cf7470955405d2a791150c5d963fddeb82531adc0393c6fabf6280d9cae3",
+   "sha256_png": "ae2cdb437dea0ae25c22c368d3e62449d8783e9f438c016157b35fff008a9a0b"
+  },
+  {
+   "name": "icon-glass-heat-mitt",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    48,
+    30,
+    206,
+    232
+   ],
+   "margin_min": 23,
+   "bbox_centre": [
+    127.0,
+    131.0
+   ],
+   "coverage": {
+    "32": 0.388,
+    "48": 0.384,
+    "64": 0.381
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "e832347bb65891729dff1f64b6b03726b48833d0558fbb2a899faee96e1a77bd",
+   "sha256_png": "3aeecdd2ec431dbe4babd8a7b92ad263e64d28cacc57435544f2569a1cfcdbba"
+  },
+  {
+   "name": "icon-glass-jacks",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    38,
+    72,
+    228,
+    187
+   ],
+   "margin_min": 27,
+   "bbox_centre": [
+    133.0,
+    129.5
+   ],
+   "coverage": {
+    "32": 0.183,
+    "48": 0.175,
+    "64": 0.171
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "ba69339db641cdb2593639e88c7d09fe28c249a34884e0043c177b3bed0ac3d4",
+   "sha256_png": "91dff4181840f3c07ef608ad9ae1a217d83cdaf9e010154bdacad866e8bedc20"
+  },
+  {
+   "name": "icon-glass-paperweight",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    35,
+    44,
+    220,
+    222
+   ],
+   "margin_min": 33,
+   "bbox_centre": [
+    127.5,
+    133.0
+   ],
+   "coverage": {
+    "32": 0.426,
+    "48": 0.416,
+    "64": 0.413
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "3a8fff8dc29e93697dc5b2513d19c3ba64fb8dcf8823f2bfdc194066bf0ca42a",
+   "sha256_png": "4bf2007f7e12ed782c01b05a08471586bfbf60cda4e84abe194167f7a1cb3975"
+  },
+  {
+   "name": "icon-glass-shaping-block",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    25,
+    66,
+    237,
+    195
+   ],
+   "margin_min": 18,
+   "bbox_centre": [
+    131.0,
+    130.5
+   ],
+   "coverage": {
+    "32": 0.333,
+    "48": 0.325,
+    "64": 0.324
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "d9d3698c56aa046436976af34aba3531f872ec365e8377dd28c8835f8b457b9c",
+   "sha256_png": "21b51fab726ff3021ee1e0a75cf353cd784acd5d00bf5ecdad2e43e11113565b"
+  },
+  {
+   "name": "icon-glass-stained-rosette",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    34,
+    17,
+    221,
+    230
+   ],
+   "margin_min": 17,
+   "bbox_centre": [
+    127.5,
+    123.5
+   ],
+   "coverage": {
+    "32": 0.443,
+    "48": 0.438,
+    "64": 0.434
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "4b3b22e8a87918f973ced069afa8710ba18e3bb96321346b170aab29302a1112",
+   "sha256_png": "18188a9322aef8d79aabe57b220fdb2922c9ad857f8d4a9958a3917a227a1324"
+  },
+  {
+   "name": "icon-glass-swirl-vase",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    52,
+    29,
+    203,
+    237
+   ],
+   "margin_min": 18,
+   "bbox_centre": [
+    127.5,
+    133.0
+   ],
+   "coverage": {
+    "32": 0.345,
+    "48": 0.33,
+    "64": 0.329
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "590246848bb3e2c6d2134c08d7eaf9ca7f10e622ef4db92c60df56eca9b45a7c",
+   "sha256_png": "635625db440af9fd834e645950b6a9ffc9f2201ed8c234226cc5e8d6af2a56ca"
+  }
+ ],
+ "manifest_sha256": "f1025b3794c5e3005d1e2af237f4af5073ed0c9d84c8e943d1df232b9a3b2cc9"
+}

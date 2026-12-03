@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-alch-vial-rack">
+  <!-- Open Kit CC0 original geometry: wooden tabletop rack holding four corked glass vials in ruby, amber, teal and violet. Inventory icon; visual center alignment on 256 canvas (not an engine ground pivot). No fonts/scripts/external refs. -->
+  <title>icon-alch-vial-rack</title>
+  <g transform="translate(0 -4)">
+  <path d="M34 150 H222 V176 H34 Z" fill="#5e3a24" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M61.9 74 V88 Q52.0 96 52.0 114 V176 Q52.0 188 70 188 Q88.0 188 88.0 176 V114 Q88.0 96 78.1 88 V74 Z" fill="#9cc4d0" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" fill-opacity="0.85"/>
+  <path d="M56.0 122 Q70 128 84.0 122 V176 Q84.0 183 70 183 Q56.0 183 56.0 176 Z" fill="#c42a40" />
+  <path d="M56.0 164 Q70 170 84.0 164 V176 Q84.0 183 70 183 Q56.0 183 56.0 176 Z" fill="#7a1428" />
+  <ellipse cx="70" cy="123" rx="13" ry="4" fill="#f06a7e" />
+  <path d="M59.0 132 V168" fill="none" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" opacity="0.75"/>
+  <path d="M60.1 60 H79.9 L78.1 76 H61.9 Z" fill="#c49a62" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M64.6 66 H75.4" fill="none" stroke="#8a6a3a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M99.9 82 V96 Q90.0 104 90.0 122 V184 Q90.0 196 108 196 Q126.0 196 126.0 184 V122 Q126.0 104 116.1 96 V82 Z" fill="#9cc4d0" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" fill-opacity="0.85"/>
+  <path d="M94.0 130 Q108 136 122.0 130 V184 Q122.0 191 108 191 Q94.0 191 94.0 184 Z" fill="#e8a838" />
+  <path d="M94.0 172 Q108 178 122.0 172 V184 Q122.0 191 108 191 Q94.0 191 94.0 184 Z" fill="#c07a20" />
+  <ellipse cx="108" cy="131" rx="13" ry="4" fill="#f8d070" />
+  <path d="M97.0 140 V176" fill="none" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" opacity="0.75"/>
+  <path d="M98.1 68 H117.9 L116.1 84 H99.9 Z" fill="#c49a62" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M102.6 74 H113.4" fill="none" stroke="#8a6a3a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M137.9 70 V84 Q128.0 92 128.0 110 V172 Q128.0 184 146 184 Q164.0 184 164.0 172 V110 Q164.0 92 154.1 84 V70 Z" fill="#9cc4d0" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" fill-opacity="0.85"/>
+  <path d="M132.0 118 Q146 124 160.0 118 V172 Q160.0 179 146 179 Q132.0 179 132.0 172 Z" fill="#1fa8a0" />
+  <path d="M132.0 160 Q146 166 160.0 160 V172 Q160.0 179 146 179 Q132.0 179 132.0 172 Z" fill="#0e605c" />
+  <ellipse cx="146" cy="119" rx="13" ry="4" fill="#6ae8d8" />
+  <path d="M135.0 128 V164" fill="none" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" opacity="0.75"/>
+  <path d="M136.1 56 H155.9 L154.1 72 H137.9 Z" fill="#c49a62" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M140.6 62 H151.4" fill="none" stroke="#8a6a3a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M175.9 78 V92 Q166.0 100 166.0 118 V180 Q166.0 192 184 192 Q202.0 192 202.0 180 V118 Q202.0 100 192.1 92 V78 Z" fill="#9cc4d0" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" fill-opacity="0.85"/>
+  <path d="M170.0 126 Q184 132 198.0 126 V180 Q198.0 187 184 187 Q170.0 187 170.0 180 Z" fill="#7a44c4" />
+  <path d="M170.0 168 Q184 174 198.0 168 V180 Q198.0 187 184 187 Q170.0 187 170.0 180 Z" fill="#44207a" />
+  <ellipse cx="184" cy="127" rx="13" ry="4" fill="#b48cf0" />
+  <path d="M173.0 136 V172" fill="none" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" opacity="0.75"/>
+  <path d="M174.1 64 H193.9 L192.1 80 H175.9 Z" fill="#c49a62" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M178.6 70 H189.4" fill="none" stroke="#8a6a3a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M26 160 H230 V206 H26 Z" fill="#5e3a24" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <path d="M26 160 L44 146 H212 L230 160 Z" fill="#8a5a38" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <path d="M36 156 L50 148 H206 L222 156 Z" fill="#b07a50" />
+  <path d="M32 168 H224 V176 H32 Z" fill="#8a5a38" />
+  <path d="M32 194 H224 V200 H32 Z" fill="#3a2418" />
+  <path d="M40 206 H70 V224 H40 Z" fill="#3a2418" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M186 206 H216 V224 H186 Z" fill="#3a2418" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  </g>
+</svg>

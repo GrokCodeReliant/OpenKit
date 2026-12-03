@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-museum-fossil-mount">
+  <!-- Open Kit CC0 original geometry: prehistoric horned dinosaur skull fossil on a charcoal steel armature over a stepped walnut plinth with a plain brass placard plate. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-museum-fossil-mount</title>
+  <ellipse cx="126" cy="222" rx="100" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <polygon points="204,188 220,181 220,199 204,206" fill="#38220f" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="52,188 68,181 220,181 204,188" fill="#7a5636" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="52" y="188" width="152" height="18" rx="0" fill="#5a3a24" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <polygon points="190,170 204,164 204,182 190,188" fill="#38220f" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="66,170 80,164 204,164 190,170" fill="#7a5636" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="66" y="170" width="124" height="18" rx="0" fill="#7a5636" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="106" y="176" width="44" height="10" rx="2" fill="#e0b040" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="110" y="179" width="36" height="4" rx="0" fill="#f8dc84"/>
+  <circle cx="110" cy="181" r="1.6" fill="#a07818" stroke="#1c161e" stroke-width="1.2"/>
+  <circle cx="146" cy="181" r="1.6" fill="#a07818" stroke="#1c161e" stroke-width="1.2"/>
+  <path d="M96 172 L106 146" fill="none" stroke="#1c161e" stroke-width="11" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M96 172 L106 146" fill="none" stroke="#4a505e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M156 172 L142 144" fill="none" stroke="#1c161e" stroke-width="11" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M156 172 L142 144" fill="none" stroke="#4a505e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="88" y="168" width="80" height="6" rx="2" fill="#4a505e" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round"/>
+  <ellipse cx="158" cy="90" rx="40" ry="48" fill="#a88848" stroke="#1c161e" stroke-width="5" />
+  <ellipse cx="150.7" cy="40.8" rx="6" ry="6" fill="#a88848" stroke="#1c161e" stroke-width="3.4" />
+  <ellipse cx="168.2" cy="41.5" rx="6" ry="6" fill="#a88848" stroke="#1c161e" stroke-width="3.4" />
+  <ellipse cx="183.9" cy="50.6" rx="6" ry="6" fill="#a88848" stroke="#1c161e" stroke-width="3.4" />
+  <ellipse cx="195.1" cy="66.5" rx="6" ry="6" fill="#a88848" stroke="#1c161e" stroke-width="3.4" />
+  <ellipse cx="199.9" cy="86.5" rx="6" ry="6" fill="#a88848" stroke="#1c161e" stroke-width="3.4" />
+  <ellipse cx="197.5" cy="107.1" rx="6" ry="6" fill="#a88848" stroke="#1c161e" stroke-width="3.4" />
+  <ellipse cx="188.2" cy="124.7" rx="6" ry="6" fill="#a88848" stroke="#1c161e" stroke-width="3.4" />
+  <ellipse cx="173.7" cy="136.4" rx="6" ry="6" fill="#a88848" stroke="#1c161e" stroke-width="3.4" />
+  <ellipse cx="156.5" cy="140" rx="6" ry="6" fill="#a88848" stroke="#1c161e" stroke-width="3.4" />
+  <ellipse cx="158" cy="90" rx="36" ry="44" fill="#d8b878" />
+  <path d="M150 100 L165.7 49.3" fill="none" stroke="#a88848" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M150 100 L184.2 63.9" fill="none" stroke="#a88848" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M150 100 L194.6 86.9" fill="none" stroke="#a88848" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M150 100 L194.6 113.1" fill="none" stroke="#a88848" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M150 100 L184.2 136.1" fill="none" stroke="#a88848" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M150 100 L165.7 150.7" fill="none" stroke="#a88848" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <polygon points="106,106 124,100 100,50" fill="#f0d8a0" stroke="#1c161e" stroke-width="4.2" stroke-linejoin="round" />
+  <path d="M54 138 Q52 124 68 118 L96 108 Q120 94 142 100 L152 144 Q132 158 100 152 L72 148 Q58 148 54 138 Z" fill="#d8b878" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M60 146 L132 156 Q142 160 150 150 L146 160 Q120 170 92 164 L68 158 Z" fill="#a88848" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round" stroke-linecap="round" />
+  <polygon points="68,122 82,114 62,90" fill="#f0d8a0" stroke="#1c161e" stroke-width="4.2" stroke-linejoin="round" />
+  <polygon points="92,110 112,104 80,54" fill="#d8b878" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round" />
+  <path d="M56 134 Q60 126 68 128" fill="none" stroke="#a88848" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="112" cy="120" rx="9" ry="9" fill="#a88848" stroke="#1c161e" stroke-width="3.6" />
+  <ellipse cx="112" cy="120" rx="5" ry="5" fill="#14100f" />
+  <ellipse cx="110" cy="118" rx="1.8" ry="1.6" fill="#ffffff" fill-opacity="0.7"/>
+  <rect x="80" y="150" width="4" height="8" fill="#f0d8a0" stroke="#1c161e" stroke-width="1.4"/>
+  <rect x="90" y="150" width="4" height="8" fill="#f0d8a0" stroke="#1c161e" stroke-width="1.4"/>
+  <rect x="100" y="150" width="4" height="8" fill="#f0d8a0" stroke="#1c161e" stroke-width="1.4"/>
+  <rect x="110" y="150" width="4" height="8" fill="#f0d8a0" stroke="#1c161e" stroke-width="1.4"/>
+  <path d="M124 106 Q136 120 134 140" fill="none" stroke="#a88848" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+</svg>

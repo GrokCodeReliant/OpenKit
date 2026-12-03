@@ -1,0 +1,404 @@
+{
+ "item_counts": {
+  "PASS": 8,
+  "FAIL": 0,
+  "denominator_items": 8
+ },
+ "atomic_checks": {
+  "per_item": 13,
+  "total": 104,
+  "global": {
+   "unique_png_hashes": true,
+   "unique_svg_hashes": true,
+   "item_count_8": true,
+   "credits_exact_line": true,
+   "readme_line1_exact": true,
+   "negation_words_zero": true,
+   "no_batch_ids_or_internal_names": true,
+   "manifest_lists_every_asset_and_doc_file": true,
+   "manifest_hashes_and_sizes_match": true
+  }
+ },
+ "results": [
+  {
+   "name": "icon-tinker-brass-gear",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    23,
+    23,
+    232,
+    232
+   ],
+   "margin_min": 23,
+   "bbox_centre": [
+    127.5,
+    127.5
+   ],
+   "coverage": {
+    "32": 0.456,
+    "48": 0.443,
+    "64": 0.434
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "3d10a86804c5e4efae09b46ea96137006f2eeca70cf2ec0c7042f30368cfbea5",
+   "sha256_png": "c736fecc13b872752084a18d6c3c19821706892f0c56e02961352aab8b65946f"
+  },
+  {
+   "name": "icon-tinker-mainspring",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    47,
+    44,
+    225,
+    210
+   ],
+   "margin_min": 30,
+   "bbox_centre": [
+    136.0,
+    127.0
+   ],
+   "coverage": {
+    "32": 0.353,
+    "48": 0.345,
+    "64": 0.315
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "c677579914087a8f5fabe196387ab37794bb43526b012c42e41c15d2244f7795",
+   "sha256_png": "c78119a710cbe17d86345f9ab62ed2e3b46544c447f1cd9686b1250d5998d8b5"
+  },
+  {
+   "name": "icon-tinker-oil-can",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    17,
+    63,
+    226,
+    204
+   ],
+   "margin_min": 17,
+   "bbox_centre": [
+    121.5,
+    133.5
+   ],
+   "coverage": {
+    "32": 0.26,
+    "48": 0.25,
+    "64": 0.247
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "5724c8ab2afe9442675e6a8d0fc56439c5513211efd6eac43b5d92fb3c282cfd",
+   "sha256_png": "cf2d6b3b9bf713cdd4e2d21c7f46707d40ed5816de0261dd1366792c27a64491"
+  },
+  {
+   "name": "icon-tinker-pendulum-bob",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    66,
+    30,
+    192,
+    239
+   ],
+   "margin_min": 16,
+   "bbox_centre": [
+    129.0,
+    134.5
+   ],
+   "coverage": {
+    "32": 0.2,
+    "48": 0.198,
+    "64": 0.202
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "37eafb6d68f6519f27e7de17d4180836f643b2a18c37a67986038475ecd8a690",
+   "sha256_png": "84c25106d57391d05a4f69312a3e89935977217692da5a2e195e266771378fee"
+  },
+  {
+   "name": "icon-tinker-pocket-watch",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    44,
+    23,
+    216,
+    226
+   ],
+   "margin_min": 23,
+   "bbox_centre": [
+    130.0,
+    124.5
+   ],
+   "coverage": {
+    "32": 0.374,
+    "48": 0.368,
+    "64": 0.361
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "e0f60b90cfd24ebf5518c50d9e625d4b98cbcf8677182bf91e4e30c66ce28336",
+   "sha256_png": "9576c8791ca084aac5f77a45b3e78052c69f721d6285c0adec7d1e8e9755097e"
+  },
+  {
+   "name": "icon-tinker-pressure-gauge",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    40,
+    25,
+    215,
+    230
+   ],
+   "margin_min": 25,
+   "bbox_centre": [
+    127.5,
+    127.5
+   ],
+   "coverage": {
+    "32": 0.406,
+    "48": 0.402,
+    "64": 0.397
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "6c574440a888a3a0c191cf4b056b10cd93ceba5e2d4ddc5496d24c5ec7b647f5",
+   "sha256_png": "ee83283493b12c256b7cad61ca484465d38f6392cb1bed6ded0a12b9207ab484"
+  },
+  {
+   "name": "icon-tinker-ratchet-pawl",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    26,
+    36,
+    213,
+    223
+   ],
+   "margin_min": 26,
+   "bbox_centre": [
+    119.5,
+    129.5
+   ],
+   "coverage": {
+    "32": 0.325,
+    "48": 0.317,
+    "64": 0.312
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "970553c35c9711468deb79b93583c07b959909ed2be2c55af76e09b3f542ad09",
+   "sha256_png": "b3556d869f48bb29cd5f7d31da9e0a17d7c065ede3bc2fad536d926bd472e24e"
+  },
+  {
+   "name": "icon-tinker-winding-key",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    21,
+    57,
+    234,
+    209
+   ],
+   "margin_min": 21,
+   "bbox_centre": [
+    127.5,
+    133.0
+   ],
+   "coverage": {
+    "32": 0.207,
+    "48": 0.203,
+    "64": 0.2
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "ab75098e6cbb8a79b852efef64107ae67694b1a1da41ece085cbadf2e915ee3b",
+   "sha256_png": "e5f52a3bea4b0d423be5884e121aeb5d407f2841adb963720426c15294dc3be3"
+  }
+ ],
+ "manifest_sha256": "5a6fddc6278557d601a68d9ccb42f7104c90d789b525dbec6867c5205242032a"
+}

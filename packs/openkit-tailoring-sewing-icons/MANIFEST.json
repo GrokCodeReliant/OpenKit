@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-tailoring-sewing-icons",
+  "family": "tailoring-sewing-icons",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "inventory icon visual-center on an untrimmed 256x256 canvas",
+  "layout": "icons/<name>.svg + icons/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and carry their own listing",
+  "items": [
+    {
+      "id": "icon-tailor-brass-thimble",
+      "kind": "icon",
+      "function": "tilted burnished brass sewing thimble with neat curved rows of dimpled dots and a rolled rim band",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-tailor-brass-thimble.svg",
+      "png": "icons/icon-tailor-brass-thimble.png",
+      "sha256_svg": "14fe7a8fe7219c40ffd2d2043078816d99a625cad0d1680a5cae659ad3d8f342",
+      "bytes_svg": 4003,
+      "sha256_png": "3e2b0f4f3a76975a93b0be373719f7358abede7e3c733cd1302a887912a0b2f2",
+      "bytes_png": 15180
+    },
+    {
+      "id": "icon-tailor-button-card",
+      "kind": "icon",
+      "function": "warm ivory notched haberdashery card displaying a neat vertical pair of round mother-of-pearl and brass buttons with two horizontal eye holes each",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-tailor-button-card.svg",
+      "png": "icons/icon-tailor-button-card.png",
+      "sha256_svg": "251910a9fc57e37ae06c7c5fc9574ce6e48028a15d935162eb8b4dfa688f7084",
+      "bytes_svg": 3374,
+      "sha256_png": "bd73348b211c87d6ff6640d7b3f6a01fcc366b2e1a0994cd91cc3c2d4518eb88",
+      "bytes_png": 21916
+    },
+    {
+      "id": "icon-tailor-cloth-bolt",
+      "kind": "icon",
+      "function": "angled rolled bolt of rich teal-blue woven linen with a folded corner drape and subtle parallel weave bands",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-tailor-cloth-bolt.svg",
+      "png": "icons/icon-tailor-cloth-bolt.png",
+      "sha256_svg": "8e82c84fd37b61113b1fba971483c9fd8f182863047d2024204b78179b2943e1",
+      "bytes_svg": 2613,
+      "sha256_png": "42f2f2468ae2ed49ec26d66f884d540e15b3307921e1dabf0a4519ce1a335faf",
+      "bytes_png": 20099
+    },
+    {
+      "id": "icon-tailor-fabric-shears",
+      "kind": "icon",
+      "function": "classic heavy tailor shears with closed steel blades pointing diagonally together, a brass pivot screw, and twin brass finger bows",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-tailor-fabric-shears.svg",
+      "png": "icons/icon-tailor-fabric-shears.png",
+      "sha256_svg": "d474a76465681c1090c347eea2d6306b976afe1a0217aa6b3029eaaf5429ad54",
+      "bytes_svg": 2562,
+      "sha256_png": "38b7031915bac12a7ccd33239d2fbbbdeca30a68a20fa133dcc8d47c97f79ee1",
+      "bytes_png": 15563
+    },
+    {
+      "id": "icon-tailor-pincushion-dome",
+      "kind": "icon",
+      "function": "tufted round deep-crimson velvet pincushion in a brass cup base with three upward-fanning pearl-headed sewing pins radiating smoothly",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-tailor-pincushion-dome.svg",
+      "png": "icons/icon-tailor-pincushion-dome.png",
+      "sha256_svg": "6a0fa022b5444070c8e05f711573d88aec0dde7556d8fe448a31fbbcbd869ad9",
+      "bytes_svg": 4000,
+      "sha256_png": "41dee6a7de1b52c16658c8a8ccbabec5b79e9aa585bd8f812354d218a8c59d0a",
+      "bytes_png": 18700
+    },
+    {
+      "id": "icon-tailor-tape-measure",
+      "kind": "icon",
+      "function": "coiled golden-ochre tailor's measuring tape with a dark brass end tip and evenly spaced tick marks along the outer ribbon",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-tailor-tape-measure.svg",
+      "png": "icons/icon-tailor-tape-measure.png",
+      "sha256_svg": "7db123669342b822c9847eb61eed4e6f0768de566fc1b2a61f346caa37426fa9",
+      "bytes_svg": 12545,
+      "sha256_png": "cc7cf6a4a4dceb97ece47eb1630c1c4809dd5a04f0ae79e47f27d641e22e616f",
+      "bytes_png": 29639
+    },
+    {
+      "id": "icon-tailor-thread-spool",
+      "kind": "icon",
+      "function": "turned walnut wooden spool wound plumply with rich crimson silk thread and a gentle curving thread tail beside the rim",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-tailor-thread-spool.svg",
+      "png": "icons/icon-tailor-thread-spool.png",
+      "sha256_svg": "0bc3b23954bf6b67ad4c0a2e8b11889c0a173d3c28db29c261cc9d603d4395da",
+      "bytes_svg": 4126,
+      "sha256_png": "724c771eb28deb26fffde9ebcb4833511710342ae76e3a4fe972c4ee34b057d0",
+      "bytes_png": 16887
+    },
+    {
+      "id": "icon-tailor-yarn-skein",
+      "kind": "icon",
+      "function": "plump twisted figure-oval skein of soft sage-green wool yarn cinched around the waist with a warm paper band",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-tailor-yarn-skein.svg",
+      "png": "icons/icon-tailor-yarn-skein.png",
+      "sha256_svg": "a093fea5752e0b0cd66b6351b4b61129ecd0ac09c9aae1cf77abe1b20ea0d2db",
+      "bytes_svg": 7189,
+      "sha256_png": "4f7ba968f5175f5239dbb646d41bfc4c8cc694653d3d46bc0bd226fc1713ae81",
+      "bytes_png": 24036
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "c9cfce16ce2921d44e35b6d7006b80a7a18cee8ad6e0366b30f476e4ef5e289b",
+      "bytes": 2425
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "d12d9884e7655d4e75ceec5b26ebf5ffe93b6e6c4d72d26b70493a598ac738b5",
+      "bytes": 989
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "4fea64ef22754b4ff0a6c963107df86771fc52ed7a09276d20f9c1b45a12b7c9",
+      "bytes": 3574
+    },
+    {
+      "path": "icons/icon-tailor-brass-thimble.png",
+      "sha256": "3e2b0f4f3a76975a93b0be373719f7358abede7e3c733cd1302a887912a0b2f2",
+      "bytes": 15180
+    },
+    {
+      "path": "icons/icon-tailor-brass-thimble.svg",
+      "sha256": "14fe7a8fe7219c40ffd2d2043078816d99a625cad0d1680a5cae659ad3d8f342",
+      "bytes": 4003
+    },
+    {
+      "path": "icons/icon-tailor-button-card.png",
+      "sha256": "bd73348b211c87d6ff6640d7b3f6a01fcc366b2e1a0994cd91cc3c2d4518eb88",
+      "bytes": 21916
+    },
+    {
+      "path": "icons/icon-tailor-button-card.svg",
+      "sha256": "251910a9fc57e37ae06c7c5fc9574ce6e48028a15d935162eb8b4dfa688f7084",
+      "bytes": 3374
+    },
+    {
+      "path": "icons/icon-tailor-cloth-bolt.png",
+      "sha256": "42f2f2468ae2ed49ec26d66f884d540e15b3307921e1dabf0a4519ce1a335faf",
+      "bytes": 20099
+    },
+    {
+      "path": "icons/icon-tailor-cloth-bolt.svg",
+      "sha256": "8e82c84fd37b61113b1fba971483c9fd8f182863047d2024204b78179b2943e1",
+      "bytes": 2613
+    },
+    {
+      "path": "icons/icon-tailor-fabric-shears.png",
+      "sha256": "38b7031915bac12a7ccd33239d2fbbbdeca30a68a20fa133dcc8d47c97f79ee1",
+      "bytes": 15563
+    },
+    {
+      "path": "icons/icon-tailor-fabric-shears.svg",
+      "sha256": "d474a76465681c1090c347eea2d6306b976afe1a0217aa6b3029eaaf5429ad54",
+      "bytes": 2562
+    },
+    {
+      "path": "icons/icon-tailor-pincushion-dome.png",
+      "sha256": "41dee6a7de1b52c16658c8a8ccbabec5b79e9aa585bd8f812354d218a8c59d0a",
+      "bytes": 18700
+    },
+    {
+      "path": "icons/icon-tailor-pincushion-dome.svg",
+      "sha256": "6a0fa022b5444070c8e05f711573d88aec0dde7556d8fe448a31fbbcbd869ad9",
+      "bytes": 4000
+    },
+    {
+      "path": "icons/icon-tailor-tape-measure.png",
+      "sha256": "cc7cf6a4a4dceb97ece47eb1630c1c4809dd5a04f0ae79e47f27d641e22e616f",
+      "bytes": 29639
+    },
+    {
+      "path": "icons/icon-tailor-tape-measure.svg",
+      "sha256": "7db123669342b822c9847eb61eed4e6f0768de566fc1b2a61f346caa37426fa9",
+      "bytes": 12545
+    },
+    {
+      "path": "icons/icon-tailor-thread-spool.png",
+      "sha256": "724c771eb28deb26fffde9ebcb4833511710342ae76e3a4fe972c4ee34b057d0",
+      "bytes": 16887
+    },
+    {
+      "path": "icons/icon-tailor-thread-spool.svg",
+      "sha256": "0bc3b23954bf6b67ad4c0a2e8b11889c0a173d3c28db29c261cc9d603d4395da",
+      "bytes": 4126
+    },
+    {
+      "path": "icons/icon-tailor-yarn-skein.png",
+      "sha256": "4f7ba968f5175f5239dbb646d41bfc4c8cc694653d3d46bc0bd226fc1713ae81",
+      "bytes": 24036
+    },
+    {
+      "path": "icons/icon-tailor-yarn-skein.svg",
+      "sha256": "a093fea5752e0b0cd66b6351b4b61129ecd0ac09c9aae1cf77abe1b20ea0d2db",
+      "bytes": 7189
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "316c350f963c8c99e6b439bea7034585c04ed34285422cb30a32b5a8d4f2b132",
+      "bytes": 248393
+    }
+  ]
+}

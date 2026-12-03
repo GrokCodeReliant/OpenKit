@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-space-radio-dish">
+  <!-- Open Kit CC0 original geometry: tripod-mounted white parabolic deep-space tracking dish with three converging feed struts and a gold receiver horn aimed up-right. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-space-radio-dish</title>
+  <g transform="translate(8 -8) translate(128 128) scale(0.94) translate(-128 -128)">
+  <path d="M120 164 L128 226" fill="none" stroke="#1c161e" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M120 164 L128 226" fill="none" stroke="#aab4c2" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="128" cy="226" rx="10" ry="4" fill="#7a8494" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  <path d="M120 164 L56 236" fill="none" stroke="#1c161e" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M120 164 L56 236" fill="none" stroke="#aab4c2" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="56" cy="236" rx="10" ry="4" fill="#7a8494" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  <path d="M120 164 L192 236" fill="none" stroke="#1c161e" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M120 164 L192 236" fill="none" stroke="#aab4c2" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="192" cy="236" rx="10" ry="4" fill="#7a8494" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  <path d="M110 140 H130 V168 H110 Z" fill="#7a8494" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <ellipse cx="108" cy="104" rx="80" ry="34" fill="#e8eef4" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" transform="rotate(-38 108 104)" />
+  <ellipse cx="112" cy="100" rx="66" ry="24" fill="#b8c2d0" transform="rotate(-38 112 100)" opacity="0.75"/>
+  <ellipse cx="100" cy="112" rx="58" ry="14" fill="#ffffff" transform="rotate(-38 100 112)" opacity="0.8"/>
+  <path d="M64 128 L170 64" fill="none" stroke="#1c161e" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M64 128 L170 64" fill="none" stroke="#aab4c2" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M150 76 L170 64" fill="none" stroke="#1c161e" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M150 76 L170 64" fill="none" stroke="#aab4c2" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M116 116 L170 64" fill="none" stroke="#1c161e" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M116 116 L170 64" fill="none" stroke="#aab4c2" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M162 72 L182 44 L196 54 L174 80 Z" fill="#e0a828" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M180 46 L196 54 L198 46 L186 38 Z" fill="#ffd860" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  </g>
+</svg>

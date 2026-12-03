@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-sprites-props-clockwork-atelier",
+  "family": "clockwork-atelier-props",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "world-prop footing: floor-contact centre near x=128, y=216 on the untrimmed 256x256 canvas; pivot (128, 216); the soft contact shadow sits under the footing",
+  "layout": "sprites/<name>.svg + sprites/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and are listed in the checksum file",
+  "items": [
+    {
+      "id": "prop-clock-lathe-bench",
+      "kind": "sprite",
+      "function": "compact brass and steel watchmaker turning lathe on a sturdy walnut base with a stepped headstock pulley a tailstock barrel and a brass spindle held between centres",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-clock-lathe-bench.svg",
+      "png": "sprites/prop-clock-lathe-bench.png",
+      "sha256_svg": "16a1fa184d1402d3d13bb2d73e11fce8ae403fcf28c66c3395ff64ec2fdab367",
+      "bytes_svg": 3736,
+      "sha256_png": "0fddc07c07167a2e8f395d899016e5ed90cc039e8bbf676a5e56501f04164637",
+      "bytes_png": 6921
+    },
+    {
+      "id": "prop-clock-escapement-model",
+      "kind": "sprite",
+      "function": "tabletop open frame brass clockwork escapement demonstrator on a stepped walnut plinth with a five hole brass escape wheel a blued steel anchor pallet and ruby jewel pivots",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-clock-escapement-model.svg",
+      "png": "sprites/prop-clock-escapement-model.png",
+      "sha256_svg": "194a8b7d4fc5bf534751799139be9733bc80486a1eaeffcf04e1a75802a1ea38",
+      "bytes_svg": 4331,
+      "sha256_png": "deadca5a2aaac29d7eab81af5755b0edcc20acd598dcba088d5049e16568e847",
+      "bytes_png": 11769
+    },
+    {
+      "id": "prop-clock-automaton-bust",
+      "kind": "sprite",
+      "function": "articulated antique brass mechanical mannequin bust with hinged shoulder plates a ruby chest jewel and glowing amber optical lenses on a stepped mahogany plinth",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-clock-automaton-bust.svg",
+      "png": "sprites/prop-clock-automaton-bust.png",
+      "sha256_svg": "9f2d7b7b491834e2f9136ac83c9c1605b3e51fba649f42f5c9bf0a933f39866a",
+      "bytes_svg": 5040,
+      "sha256_png": "76c2726108594cf55838bc0b646c168f00c15e7bbeadd24f4bf1fb80a28e9613",
+      "bytes_png": 13942
+    },
+    {
+      "id": "prop-clock-metronome-tower",
+      "kind": "sprite",
+      "function": "tall pyramid shaped polished mahogany beat timer housing with an open brass face a sliding brass weight on a single tilted pendulum rod and a stepped foot",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-clock-metronome-tower.svg",
+      "png": "sprites/prop-clock-metronome-tower.png",
+      "sha256_svg": "27026919e928a493bd6b2b8cf0efd5dff38a8e86cc55d3542cba37b236e55145",
+      "bytes_svg": 2878,
+      "sha256_png": "d1e58fd3f3dafe4949650e7ee4c60d4e60033b3e6d43ebd7f551c8ba2cbeb50f",
+      "bytes_png": 12360
+    },
+    {
+      "id": "prop-clock-songbird-cage",
+      "kind": "sprite",
+      "function": "antique brass songbird automaton cage with parallel curved brass bars over a walnut musical base a ruby breasted mechanical bird and a winding crank",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-clock-songbird-cage.svg",
+      "png": "sprites/prop-clock-songbird-cage.png",
+      "sha256_svg": "9a79596e53c6b16aca5050576e748130305c6853a46e47ef21650de658ed8d01",
+      "bytes_svg": 4950,
+      "sha256_png": "7ea0349dc680a8113ba33cfaab3e102c21790f3af624ca8cc8374adf45b0d0da",
+      "bytes_png": 22399
+    },
+    {
+      "id": "prop-clock-music-box",
+      "kind": "sprite",
+      "function": "walnut musical box with its lid open showing a brass pinned cylinder a blued steel comb a ruby inlay and a side winding crank",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-clock-music-box.svg",
+      "png": "sprites/prop-clock-music-box.png",
+      "sha256_svg": "2ac6208529bc282955cd1a5461dc7f522ed30d297658db5669ae8660f80bf1eb",
+      "bytes_svg": 4756,
+      "sha256_png": "cc49bc968177ba97499c1f20a352434fd26f2e9911c8dacceb517b76cee2ed5f",
+      "bytes_png": 10697
+    },
+    {
+      "id": "prop-clock-wind-up-toy",
+      "kind": "sprite",
+      "function": "tin wind up toy knight automaton with a ruby tunic a steel helmet plume a raised blade and a brass winding key standing on a wheeled brass base",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-clock-wind-up-toy.svg",
+      "png": "sprites/prop-clock-wind-up-toy.png",
+      "sha256_svg": "8d334e6a498a778e59668296e6aeb5de9848270c85981767a2c27a71b8294ed5",
+      "bytes_svg": 4524,
+      "sha256_png": "c59dbb85294d2239cedfaefea9702073d07dadef93cc0dcc6b03380ac3dc034a",
+      "bytes_png": 14441
+    },
+    {
+      "id": "prop-clock-tuning-fork",
+      "kind": "sprite",
+      "function": "oversized brass tuning fork with a ruby jewel on a walnut resonator box with a round sound hole and an ivory headed striker leaning beside it",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-clock-tuning-fork.svg",
+      "png": "sprites/prop-clock-tuning-fork.png",
+      "sha256_svg": "00aff1a3093d266397cfeec486cc7e124336c2baf055ae4f2ce50708d13f12d1",
+      "bytes_svg": 3409,
+      "sha256_png": "4c58e896fba85cfe72395e674c703a762b9780e0ba4d9769327059245b7037d5",
+      "bytes_png": 11261
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "c8e4ee8ff56542368121fc4afe853d0e8574a5d0aee4026c4747b6e8ce1ce784",
+      "bytes": 2776
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "94367af7242add07ff37cfe121619a382921cd4a3cc89ba14e0545190b512fad",
+      "bytes": 996
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "97e632c56ce4f962644b1506c7e101654b6bd47eb257283678eb3278fdd97239",
+      "bytes": 4103
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "7318c4615b82377de17ac276191410921e768671cd12eed1d2806d2055a80077",
+      "bytes": 98698
+    },
+    {
+      "path": "sprites/prop-clock-automaton-bust.png",
+      "sha256": "76c2726108594cf55838bc0b646c168f00c15e7bbeadd24f4bf1fb80a28e9613",
+      "bytes": 13942
+    },
+    {
+      "path": "sprites/prop-clock-automaton-bust.svg",
+      "sha256": "9f2d7b7b491834e2f9136ac83c9c1605b3e51fba649f42f5c9bf0a933f39866a",
+      "bytes": 5040
+    },
+    {
+      "path": "sprites/prop-clock-escapement-model.png",
+      "sha256": "deadca5a2aaac29d7eab81af5755b0edcc20acd598dcba088d5049e16568e847",
+      "bytes": 11769
+    },
+    {
+      "path": "sprites/prop-clock-escapement-model.svg",
+      "sha256": "194a8b7d4fc5bf534751799139be9733bc80486a1eaeffcf04e1a75802a1ea38",
+      "bytes": 4331
+    },
+    {
+      "path": "sprites/prop-clock-lathe-bench.png",
+      "sha256": "0fddc07c07167a2e8f395d899016e5ed90cc039e8bbf676a5e56501f04164637",
+      "bytes": 6921
+    },
+    {
+      "path": "sprites/prop-clock-lathe-bench.svg",
+      "sha256": "16a1fa184d1402d3d13bb2d73e11fce8ae403fcf28c66c3395ff64ec2fdab367",
+      "bytes": 3736
+    },
+    {
+      "path": "sprites/prop-clock-metronome-tower.png",
+      "sha256": "d1e58fd3f3dafe4949650e7ee4c60d4e60033b3e6d43ebd7f551c8ba2cbeb50f",
+      "bytes": 12360
+    },
+    {
+      "path": "sprites/prop-clock-metronome-tower.svg",
+      "sha256": "27026919e928a493bd6b2b8cf0efd5dff38a8e86cc55d3542cba37b236e55145",
+      "bytes": 2878
+    },
+    {
+      "path": "sprites/prop-clock-music-box.png",
+      "sha256": "cc49bc968177ba97499c1f20a352434fd26f2e9911c8dacceb517b76cee2ed5f",
+      "bytes": 10697
+    },
+    {
+      "path": "sprites/prop-clock-music-box.svg",
+      "sha256": "2ac6208529bc282955cd1a5461dc7f522ed30d297658db5669ae8660f80bf1eb",
+      "bytes": 4756
+    },
+    {
+      "path": "sprites/prop-clock-songbird-cage.png",
+      "sha256": "7ea0349dc680a8113ba33cfaab3e102c21790f3af624ca8cc8374adf45b0d0da",
+      "bytes": 22399
+    },
+    {
+      "path": "sprites/prop-clock-songbird-cage.svg",
+      "sha256": "9a79596e53c6b16aca5050576e748130305c6853a46e47ef21650de658ed8d01",
+      "bytes": 4950
+    },
+    {
+      "path": "sprites/prop-clock-tuning-fork.png",
+      "sha256": "4c58e896fba85cfe72395e674c703a762b9780e0ba4d9769327059245b7037d5",
+      "bytes": 11261
+    },
+    {
+      "path": "sprites/prop-clock-tuning-fork.svg",
+      "sha256": "00aff1a3093d266397cfeec486cc7e124336c2baf055ae4f2ce50708d13f12d1",
+      "bytes": 3409
+    },
+    {
+      "path": "sprites/prop-clock-wind-up-toy.png",
+      "sha256": "c59dbb85294d2239cedfaefea9702073d07dadef93cc0dcc6b03380ac3dc034a",
+      "bytes": 14441
+    },
+    {
+      "path": "sprites/prop-clock-wind-up-toy.svg",
+      "sha256": "8d334e6a498a778e59668296e6aeb5de9848270c85981767a2c27a71b8294ed5",
+      "bytes": 4524
+    }
+  ]
+}

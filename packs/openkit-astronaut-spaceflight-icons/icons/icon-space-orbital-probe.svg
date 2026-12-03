@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-space-orbital-probe">
+  <!-- Open Kit CC0 original geometry: golden octagonal satellite bus with two swept cobalt solar wings marked by parallel silver busbars and a curved white dish antenna. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-space-orbital-probe</title>
+  <g transform="translate(0 20) translate(128 128) scale(0.9) translate(-128 -128)">
+  <path d="M70 124 H96 V134 H70 Z" fill="#7a8494" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M160 124 H186 V134 H160 Z" fill="#7a8494" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M72 104 L18 84 L18 160 L72 156 Z" fill="#2a5ad0" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M58.5 102.0 L58.5 154.0" fill="none" stroke="#dce4ee" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M45.0 97.0 L45.0 155.0" fill="none" stroke="#dce4ee" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M31.5 92.0 L31.5 156.0" fill="none" stroke="#dce4ee" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M72 104 L18 84 L18 100 L72 116 Z" fill="#6a96f4" opacity="0.5"/>
+  <path d="M184 104 L238 84 L238 160 L184 156 Z" fill="#2a5ad0" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M197.5 102.0 L197.5 154.0" fill="none" stroke="#dce4ee" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M211.0 97.0 L211.0 155.0" fill="none" stroke="#dce4ee" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M224.5 92.0 L224.5 156.0" fill="none" stroke="#dce4ee" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M184 104 L238 84 L238 100 L184 116 Z" fill="#6a96f4" opacity="0.5"/>
+  <path d="M146 98 L168 62" fill="none" stroke="#1c161e" stroke-width="11" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M146 98 L168 62" fill="none" stroke="#aab4c2" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M148 54 Q168 76 200 58 Q186 30 160 30 Z" fill="#e8eef4" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M156 50 Q170 64 190 56 Q180 40 164 38 Z" fill="#b8c2d0" opacity="0.6"/>
+  <circle cx="176" cy="50" r="4" fill="#e0a828" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" />
+  <path d="M163.1 144.5 L142.5 165.1 L113.5 165.1 L92.9 144.5 L92.9 115.5 L113.5 94.9 L142.5 94.9 L163.1 115.5 Z" fill="#e0a828" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M92.9 115.5 L113.5 94.9 L142.5 94.9 L128 130 Z" fill="#ffd860" opacity="0.9"/>
+  <path d="M163.1 144.5 L142.5 165.1 L113.5 165.1 L128 130 Z" fill="#9a6a10" opacity="0.5"/>
+  <circle cx="128" cy="130" r="12" fill="#7a8494" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <circle cx="125" cy="127" r="3.5" fill="#dce4ee" />
+  </g>
+</svg>

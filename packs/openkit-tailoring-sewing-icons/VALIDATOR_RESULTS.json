@@ -1,0 +1,400 @@
+{
+ "item_counts": {
+  "PASS": 8,
+  "FAIL": 0,
+  "denominator_items": 8
+ },
+ "atomic_checks": {
+  "per_item": 13,
+  "total": 104,
+  "global": {
+   "unique_png_hashes": true,
+   "unique_svg_hashes": true,
+   "item_count_8": true,
+   "credits_exact_line": true,
+   "readme_line1_exact": true,
+   "negation_words_zero": true,
+   "no_batch_ids_or_internal_names": true,
+   "manifest_lists_every_asset_and_doc_file": true,
+   "manifest_hashes_and_sizes_match": true
+  }
+ },
+ "results": [
+  {
+   "name": "icon-tailor-brass-thimble",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    57,
+    50,
+    196,
+    211
+   ],
+   "margin_min": 44,
+   "bbox_centre": [
+    126.5,
+    130.5
+   ],
+   "coverage": {
+    "32": 0.257,
+    "48": 0.254,
+    "64": 0.25
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "14fe7a8fe7219c40ffd2d2043078816d99a625cad0d1680a5cae659ad3d8f342",
+   "sha256_png": "3e2b0f4f3a76975a93b0be373719f7358abede7e3c733cd1302a887912a0b2f2"
+  },
+  {
+   "name": "icon-tailor-button-card",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    51,
+    22,
+    204,
+    233
+   ],
+   "margin_min": 22,
+   "bbox_centre": [
+    127.5,
+    127.5
+   ],
+   "coverage": {
+    "32": 0.424,
+    "48": 0.417,
+    "64": 0.413
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "251910a9fc57e37ae06c7c5fc9574ce6e48028a15d935162eb8b4dfa688f7084",
+   "sha256_png": "bd73348b211c87d6ff6640d7b3f6a01fcc366b2e1a0994cd91cc3c2d4518eb88"
+  },
+  {
+   "name": "icon-tailor-cloth-bolt",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    24,
+    38,
+    225,
+    224
+   ],
+   "margin_min": 24,
+   "bbox_centre": [
+    124.5,
+    131.0
+   ],
+   "coverage": {
+    "32": 0.416,
+    "48": 0.411,
+    "64": 0.411
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "8e82c84fd37b61113b1fba971483c9fd8f182863047d2024204b78179b2943e1",
+   "sha256_png": "42f2f2468ae2ed49ec26d66f884d540e15b3307921e1dabf0a4519ce1a335faf"
+  },
+  {
+   "name": "icon-tailor-fabric-shears",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    28,
+    50,
+    221,
+    209
+   ],
+   "margin_min": 28,
+   "bbox_centre": [
+    124.5,
+    129.5
+   ],
+   "coverage": {
+    "32": 0.167,
+    "48": 0.16,
+    "64": 0.158
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "d474a76465681c1090c347eea2d6306b976afe1a0217aa6b3029eaaf5429ad54",
+   "sha256_png": "38b7031915bac12a7ccd33239d2fbbbdeca30a68a20fa133dcc8d47c97f79ee1"
+  },
+  {
+   "name": "icon-tailor-pincushion-dome",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    52,
+    29,
+    203,
+    229
+   ],
+   "margin_min": 26,
+   "bbox_centre": [
+    127.5,
+    129.0
+   ],
+   "coverage": {
+    "32": 0.312,
+    "48": 0.301,
+    "64": 0.294
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "6a0fa022b5444070c8e05f711573d88aec0dde7556d8fe448a31fbbcbd869ad9",
+   "sha256_png": "41dee6a7de1b52c16658c8a8ccbabec5b79e9aa585bd8f812354d218a8c59d0a"
+  },
+  {
+   "name": "icon-tailor-tape-measure",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    41,
+    35,
+    236,
+    216
+   ],
+   "margin_min": 19,
+   "bbox_centre": [
+    138.5,
+    125.5
+   ],
+   "coverage": {
+    "32": 0.396,
+    "48": 0.389,
+    "64": 0.385
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "7db123669342b822c9847eb61eed4e6f0768de566fc1b2a61f346caa37426fa9",
+   "sha256_png": "cc7cf6a4a4dceb97ece47eb1630c1c4809dd5a04f0ae79e47f27d641e22e616f"
+  },
+  {
+   "name": "icon-tailor-thread-spool",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    58,
+    24,
+    206,
+    231
+   ],
+   "margin_min": 24,
+   "bbox_centre": [
+    132.0,
+    127.5
+   ],
+   "coverage": {
+    "32": 0.42,
+    "48": 0.409,
+    "64": 0.406
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "0bc3b23954bf6b67ad4c0a2e8b11889c0a173d3c28db29c261cc9d603d4395da",
+   "sha256_png": "724c771eb28deb26fffde9ebcb4833511710342ae76e3a4fe972c4ee34b057d0"
+  },
+  {
+   "name": "icon-tailor-yarn-skein",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    63,
+    33,
+    192,
+    226
+   ],
+   "margin_min": 29,
+   "bbox_centre": [
+    127.5,
+    129.5
+   ],
+   "coverage": {
+    "32": 0.331,
+    "48": 0.325,
+    "64": 0.323
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "a093fea5752e0b0cd66b6351b4b61129ecd0ac09c9aae1cf77abe1b20ea0d2db",
+   "sha256_png": "4f7ba968f5175f5239dbb646d41bfc4c8cc694653d3d46bc0bd226fc1713ae81"
+  }
+ ],
+ "manifest_sha256": "e637256154575097252febf7adf4371c161a25be8fb97f1de3e9ee76c585f54d"
+}

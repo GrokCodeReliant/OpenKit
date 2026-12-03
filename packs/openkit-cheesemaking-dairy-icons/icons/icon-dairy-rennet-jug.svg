@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-dairy-rennet-jug">
+  <!-- Open Kit CC0 original geometry: stoneware cream-glazed jug with a dark brown dipped shoulder, a strap handle and a cork stopper. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-dairy-rennet-jug</title>
+  <g transform="translate(-9 0)">
+  <path d="M150 78 C204 70 206 156 170 158" fill="none" stroke="#1c161e" stroke-width="24" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M150 78 C204 70 206 156 170 158" fill="none" stroke="#f4ecd2" stroke-width="13" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M156 82 C192 80 196 120 186 140" fill="none" stroke="#fffaec" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity="0.9"/>
+  <path d="M112 66 H144 L148 80 C176 88 182 104 182 120 V206 Q182 226 160 226 H96 Q74 226 74 206 V120 C74 104 80 88 108 80 Z" fill="#f4ecd2" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M84 124 C84 104 90 94 108 88 L112 92 C98 100 94 108 94 124 V206 Q94 216 100 220 Q84 216 84 206 Z" fill="#fffaec" opacity="0.95"/>
+  <path d="M170 126 C170 108 164 96 148 88 L146 82 C172 90 180 104 180 122 V206 Q180 218 168 222 Q170 214 170 204 Z" fill="#d8c9a4" opacity="0.6"/>
+  <path d="M108 80 H148 C176 88 182 104 182 120 L182 134 C176 144 170 134 166 146 C160 160 154 140 146 140 C138 138 134 152 126 150 C118 148 116 138 108 142 C98 146 94 136 84 144 C78 140 74 134 74 128 L74 120 C74 104 80 88 108 80 Z" fill="#6a3c1c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M84 110 C84 100 92 92 108 88 L112 92 C100 96 96 104 96 116 Z" fill="#8a5a30" opacity="0.9"/>
+  <circle cx="100" cy="172" r="1.8" fill="#a87a44" opacity="0.7"/>
+  <circle cx="130" cy="190" r="1.8" fill="#a87a44" opacity="0.7"/>
+  <circle cx="156" cy="168" r="1.8" fill="#a87a44" opacity="0.7"/>
+  <circle cx="110" cy="206" r="1.8" fill="#a87a44" opacity="0.7"/>
+  <circle cx="148" cy="208" r="1.8" fill="#a87a44" opacity="0.7"/>
+  <circle cx="124" cy="160" r="1.8" fill="#a87a44" opacity="0.7"/>
+  <path d="M110 44 H146 L142 70 H114 Z" fill="#d0a468" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M116 48 H124 V66 H116 Z" fill="#ecc890" opacity="0.9"/>
+  <path d="M106 34 H150 V48 H106 Z" fill="#ecc890" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  </g>
+</svg>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-coffee-roasted-bean">
+  <!-- Open Kit CC0 original geometry: pair of glossy dark-mahogany roasted coffee beans with curved centre clefts and golden highlights. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-coffee-roasted-bean</title>
+  <g transform="translate(112 92) rotate(-26)">
+  <ellipse cx="0" cy="0" rx="58" ry="42" fill="#6a2c12" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M-46 18 A54 36 0 0 0 46 18 A58 42 0 0 1 -46 18 Z" fill="#3a1608" opacity="0.75"/>
+  <ellipse cx="-18" cy="-18" rx="24" ry="8" fill="#9a4e24" transform="rotate(-14 -18 -18)" opacity="0.9"/>
+  <ellipse cx="-24" cy="-20" rx="10" ry="3.4" fill="#e8b050" transform="rotate(-14 -24 -20)" />
+  <path d="M-52 -2 C-24 -22 24 22 52 2" fill="none" stroke="#1c161e" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M-50 -4 C-24 -24 24 20 50 0" fill="none" stroke="#9a4e24" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+  <ellipse cx="30" cy="18" rx="12" ry="3.4" fill="#e8b050" transform="rotate(-10 30 18)" opacity="0.55"/>
+  </g>
+  <g transform="translate(146 168) rotate(34)">
+  <ellipse cx="0" cy="0" rx="58" ry="42" fill="#6a2c12" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M-46 18 A54 36 0 0 0 46 18 A58 42 0 0 1 -46 18 Z" fill="#3a1608" opacity="0.75"/>
+  <ellipse cx="-18" cy="-18" rx="24" ry="8" fill="#9a4e24" transform="rotate(-14 -18 -18)" opacity="0.9"/>
+  <ellipse cx="-24" cy="-20" rx="10" ry="3.4" fill="#e8b050" transform="rotate(-14 -24 -20)" />
+  <path d="M-52 -2 C-24 -22 24 22 52 2" fill="none" stroke="#1c161e" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M-50 -4 C-24 -24 24 20 50 0" fill="none" stroke="#9a4e24" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+  <ellipse cx="30" cy="18" rx="12" ry="3.4" fill="#e8b050" transform="rotate(-10 30 18)" opacity="0.55"/>
+  </g>
+</svg>

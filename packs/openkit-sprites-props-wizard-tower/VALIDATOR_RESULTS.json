@@ -1,0 +1,403 @@
+{
+ "item_counts": {
+  "PASS": 8,
+  "FAIL": 0,
+  "denominator_items": 8
+ },
+ "atomic_checks": {
+  "per_item": 16,
+  "total": 128,
+  "global": {
+   "unique_png_hashes": true,
+   "unique_svg_hashes": true,
+   "item_count_8": true,
+   "credits_exact_line": true,
+   "license_byte_identical_cc0": true,
+   "inventory_source_line": true,
+   "mark_word_grep_word_boundary_zero": true,
+   "release_ids_absent_from_docs_and_manifest": true,
+   "readme_line1_exact": true,
+   "honest_look_line3_exact": true,
+   "docs_positive_wording_only": true,
+   "manifest_lists_every_asset_and_doc_file": true,
+   "manifest_hashes_and_sizes_match": true,
+   "sheet_png_present": true
+  }
+ },
+ "results": [
+  {
+   "name": "prop-wizard-crystal-orb-pedestal",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    38,
+    36,
+    213,
+    229
+   ],
+   "margin_min": 26,
+   "footing_row": 221,
+   "coverage": {
+    "32": 0.196,
+    "48": 0.198,
+    "64": 0.195
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "5392dfe52a207a17e841075b6ee7ef9f538c82b5c05690fc070a2a7e4e7551c8",
+   "sha256_png": "dc2271dd42491ff78b3159337722ed1131a8cbaaf187361aaceb454a5dc44d3a"
+  },
+  {
+   "name": "prop-wizard-floating-crystal",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    22,
+    21,
+    229,
+    229
+   ],
+   "margin_min": 21,
+   "footing_row": 221,
+   "coverage": {
+    "32": 0.25,
+    "48": 0.256,
+    "64": 0.25
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "41a0d4ac8c63851dc65174363f01b12e37fd3055f5a0fcf539a1d8dbf0ae065b",
+   "sha256_png": "a2f9348041b9f49b6c5e5571325114fbd7f88105d50cca9e54cddfabec8a63eb"
+  },
+  {
+   "name": "prop-wizard-magic-mirror",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    30,
+    16,
+    221,
+    229
+   ],
+   "margin_min": 16,
+   "footing_row": 215,
+   "coverage": {
+    "32": 0.302,
+    "48": 0.303,
+    "64": 0.296
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "27f0add3fb7d2faae70c8d54c68f18986eed9d0bf6f3e8ddfcaa9ccf59c42312",
+   "sha256_png": "74220d221d0416381051df3ec970c14d0d2fa0b26bfc0117079e9d9aaeb3a3b8"
+  },
+  {
+   "name": "prop-wizard-owl-perch",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    40,
+    29,
+    211,
+    229
+   ],
+   "margin_min": 26,
+   "footing_row": 220,
+   "coverage": {
+    "32": 0.197,
+    "48": 0.197,
+    "64": 0.195
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "1cee7c12f690de08a18e17ede0d57d0e16cd1cfc403eb8a25eb7cfc27938db6b",
+   "sha256_png": "5f682154e1730a36e532e909bfb14c13ebbd36d1da125e47acad8060bfb56423"
+  },
+  {
+   "name": "prop-wizard-robe-stand",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    40,
+    21,
+    211,
+    229
+   ],
+   "margin_min": 21,
+   "footing_row": 221,
+   "coverage": {
+    "32": 0.268,
+    "48": 0.267,
+    "64": 0.264
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "6717dea9d13b977b71a7ac2e62aa006f017648a055e83505233a1d6b801b6f05",
+   "sha256_png": "037ada658aa7ae9ddcd34a691ff6c40fe8627c3570cf9d22d1e0e5cce1348c24"
+  },
+  {
+   "name": "prop-wizard-teleport-pad",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    22,
+    134,
+    229,
+    229
+   ],
+   "margin_min": 22,
+   "footing_row": 219,
+   "coverage": {
+    "32": 0.213,
+    "48": 0.22,
+    "64": 0.219
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "d7592b6daf036c3365897b2b90ba05198c8bac7416c4723075edba57462760a6",
+   "sha256_png": "a0c89e1368a4ef485b953981bcdc444d2c7b742ee5410408d383c2c94793be84"
+  },
+  {
+   "name": "prop-wizard-tome-stack",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    22,
+    26,
+    229,
+    229
+   ],
+   "margin_min": 22,
+   "footing_row": 215,
+   "coverage": {
+    "32": 0.323,
+    "48": 0.322,
+    "64": 0.322
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "2391720ab34386df54795b3369cb7312b436aea51222978285acfb3b506aa9a1",
+   "sha256_png": "f1a65ae038a6b6a87a505ea237a24960bdfc5a631b4e58b82d1a02aa1ca6a079"
+  },
+  {
+   "name": "prop-wizard-wand-rack",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    22,
+    99,
+    229,
+    229
+   ],
+   "margin_min": 22,
+   "footing_row": 215,
+   "coverage": {
+    "32": 0.316,
+    "48": 0.323,
+    "64": 0.322
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "771f1f797427d5cfc19f47da6432852c6b3a4bd031a052c74b03374f0be6508a",
+   "sha256_png": "a9cc27d11e0a9ea65b7c18b3403534cf97e7327721fa6bec45616b6824390e5b"
+  }
+ ],
+ "manifest_sha256": "f618cc79f97ac55d9164ee07737b62d88e5be8d0746ef2d11b3706ce038a5d25"
+}

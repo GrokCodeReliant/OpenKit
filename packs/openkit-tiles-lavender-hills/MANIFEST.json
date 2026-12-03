@@ -1,0 +1,311 @@
+{
+  "pack": "openkit-tiles-lavender-hills",
+  "family": "tiles-lavender-hills",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "tiling_convention": "world-grid tiles on an untrimmed 256x256 canvas; seamless-xy tiles wrap on both axes, seamless-x tiles wrap on the horizontal axis, overlay tiles keep alpha for placement on any floor",
+  "layout": "tiles/<name>.svg + tiles/<name>.png; sheet/CONTACT_SHEET.png; sheet/SEAM_PREVIEW.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and sit outside in files[]",
+  "items": [
+    {
+      "id": "tile-hills-lavender-rows",
+      "kind": "tile",
+      "function": "seamless sunlit lavender field arranged in parallel horizontal rows of lush violet-and-lilac bloom tufts separated by warm pale-ochre soil strips",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-hills-lavender-rows.svg",
+      "png": "tiles/tile-hills-lavender-rows.png",
+      "sha256_svg": "22a13d66280fe6afd0173b2c28f93bd3346068fc904c0f7721d5d00872d23635",
+      "bytes_svg": 1025715,
+      "sha256_png": "951ba95006f341b61b5b0c53f5e59cd1332efe68cffdb4e6ec1cf32cb3c56bde",
+      "bytes_png": 85826
+    },
+    {
+      "id": "tile-hills-limestone-path",
+      "kind": "tile",
+      "function": "seamless pale cream-ivory limestone cobble path with dusty ochre earth seams and tiny thyme sprigs",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-hills-limestone-path.svg",
+      "png": "tiles/tile-hills-limestone-path.png",
+      "sha256_svg": "463c10a0362ffc1a11ba70f6a2f51f841c9e1b69a277f11831d5cfce37cf0442",
+      "bytes_svg": 103683,
+      "sha256_png": "874d37eb499f891aa53a6e56801689112b25b7b454abcda55ec57d193dbc5c8c",
+      "bytes_png": 50160
+    },
+    {
+      "id": "tile-hills-thyme-meadow",
+      "kind": "tile",
+      "function": "seamless sunlit pale sage-green hillside grass dotted with small clusters of soft lilac-pink wild thyme blossoms in five-petal and round clusters",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-hills-thyme-meadow.svg",
+      "png": "tiles/tile-hills-thyme-meadow.png",
+      "sha256_svg": "63f5a88daf0bf7a1c6526bdf7f3799219a603f99be096a3dfc00b2d3d3cf56d7",
+      "bytes_svg": 276783,
+      "sha256_png": "2ca91a984aa35f581fd5c2a45834d75045c9ea7373c3de86f1ada904a361c806",
+      "bytes_png": 51036
+    },
+    {
+      "id": "tile-hills-sunlit-terracotta",
+      "kind": "tile",
+      "function": "seamless warm handmade Provencal hexagonal terracotta courtyard tiles in soft sienna, apricot, and buff tones with three-way junctions",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-hills-sunlit-terracotta.svg",
+      "png": "tiles/tile-hills-sunlit-terracotta.png",
+      "sha256_svg": "5492f821e55e020badcf418164e0426ae9087b76685d248bc3e440e4c573de48",
+      "bytes_svg": 245785,
+      "sha256_png": "5c16591cd30505de44791b8504711810b82d778ecac68b3907ebfc048912d354",
+      "bytes_png": 98709
+    },
+    {
+      "id": "tile-hills-mill-stream",
+      "kind": "tile",
+      "function": "seamless sparkling clear sky-blue hillside brook with gentle horizontal silver-white current ripples and smooth pale pebbles visible below",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-hills-mill-stream.svg",
+      "png": "tiles/tile-hills-mill-stream.png",
+      "sha256_svg": "28f77b20e78320162d359c38b552d100b8935f6f3069577bccbe6e7e84e24b8d",
+      "bytes_svg": 118408,
+      "sha256_png": "66fcb04c7735815b14a568c733658c88106ebd0f8559823897e878c495de5cf3",
+      "bytes_png": 49115
+    },
+    {
+      "id": "tile-hills-stream-bank",
+      "kind": "tile",
+      "function": "grassy sage-and-limestone hillside bank dotted with tiny violet lavender tufts that meets the sky-blue mill-stream water colour cleanly at the bottom edge; transparent top edge; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-hills-stream-bank.svg",
+      "png": "tiles/tile-hills-stream-bank.png",
+      "sha256_svg": "6c333466447bb59fb0a47316ef2cb5f231ddb856c5378565dbc1ca5a87cdafd7",
+      "bytes_svg": 281708,
+      "sha256_png": "ead60ec95d3221c5d2f5e3410e99b84b77f866a371ea7a7c2d0731b8b059abc0",
+      "bytes_png": 32319
+    },
+    {
+      "id": "tile-hills-courtyard-slab",
+      "kind": "tile",
+      "function": "seamless broad warm cream-and-honey dressed Provence limestone terrace flagstones with subtle fossil speckles",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-hills-courtyard-slab.svg",
+      "png": "tiles/tile-hills-courtyard-slab.png",
+      "sha256_svg": "90561f8eb151c5ce07a8d7986eb869ce99782046c06a293e043b9033f7955b41",
+      "bytes_svg": 85198,
+      "sha256_png": "dbb6d01474f587e612ca6a89b8d804324c4b688f1e17775e52fa1314762a12df",
+      "bytes_png": 12646
+    },
+    {
+      "id": "tile-hills-dry-stone-wall",
+      "kind": "tile",
+      "function": "seamless horizontal stacked dry-stone pale limestone hillside retaining wall with tiny sage moss pockets between courses",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-hills-dry-stone-wall.svg",
+      "png": "tiles/tile-hills-dry-stone-wall.png",
+      "sha256_svg": "b78637c034a1a517106b0c21b5aec1d7f55506ad14a8fb1d53aeb3cafc8bc3f8",
+      "bytes_svg": 127596,
+      "sha256_png": "4736985d25f69de6d922dbaee10bb50121764a5b563d1b618c010e61f2939bf3",
+      "bytes_png": 58240
+    },
+    {
+      "id": "tile-hills-slab-corner",
+      "kind": "tile",
+      "function": "rounded transparent top-left outer limestone terrace corner; the right and bottom edges carry the courtyard-slab flagstones",
+      "tiling": "edge-piece",
+      "svg": "tiles/tile-hills-slab-corner.svg",
+      "png": "tiles/tile-hills-slab-corner.png",
+      "sha256_svg": "b57aceb1d933e381a05bbe6070372f0edd6a53fc57433744c8065968f55f49cf",
+      "bytes_svg": 260358,
+      "sha256_png": "77ee5de9885d8c5cd60c1ef7c2cc45803dfb5930288f8bd95f1dea3aeec709a6",
+      "bytes_png": 16857
+    },
+    {
+      "id": "tile-hills-olive-tree",
+      "kind": "tile",
+      "function": "gnarled top-down silvery-sage olive tree canopy dappled with tiny dark-purple olives casting a soft warm shadow on a transparent ground; a floor overlay",
+      "tiling": "overlay",
+      "svg": "tiles/tile-hills-olive-tree.svg",
+      "png": "tiles/tile-hills-olive-tree.png",
+      "sha256_svg": "d6084fa42485b224d01a389660d50058713613d54a690db6ca65678589cc481c",
+      "bytes_svg": 408503,
+      "sha256_png": "3dade60b270f44e33ec1dd550906f525c15a051ff8a987c59c2e436c59060fc4",
+      "bytes_png": 60165
+    },
+    {
+      "id": "tile-hills-lavender-bush",
+      "kind": "tile",
+      "function": "plump rounded hillside lavender shrub bursting with radiating violet flower spikes from a silvery-green foliage mound on a transparent ground; a floor overlay",
+      "tiling": "overlay",
+      "svg": "tiles/tile-hills-lavender-bush.svg",
+      "png": "tiles/tile-hills-lavender-bush.png",
+      "sha256_svg": "8836d31cc7efd4fdcd44380cd831d44fe8b3d58701014b6ea50d804d71d373c1",
+      "bytes_svg": 261751,
+      "sha256_png": "67a96d4b4763733540776cba625c4b14907dd8ee6c54054d813dbf9f050284e1",
+      "bytes_png": 57936
+    },
+    {
+      "id": "tile-hills-stone-footbridge",
+      "kind": "tile",
+      "function": "rustic pale cream limestone footbridge laid in parallel vertical dressed stones edged by low parallel stone parapet curbs along the top and bottom over a transparent gap; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-hills-stone-footbridge.svg",
+      "png": "tiles/tile-hills-stone-footbridge.png",
+      "sha256_svg": "a4b99e4910c7674d9a425fd2b19a291917ae0ff5f1bad8c70854bd7058091233",
+      "bytes_svg": 37136,
+      "sha256_png": "2fc20155af300beb1154c4b7efa2b95153d64edc6feebbf65f148db702c5a4fe",
+      "bytes_png": 13871
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "2c76c62a254fef29d1bb51cfca8a0b3b5c4d6989025f4cab19ace27229511d82",
+      "bytes": 77
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "9c06c9beb94177cef5d155be762bab1c639a31e182cbfc68a378445bd599e87d",
+      "bytes": 3283
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "ae389b04c12ef9a498c7f98e49c8e5a7a01dd5b06c753252e8905119300e3027",
+      "bytes": 1218
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "901405fe345ca7780a4d48cb9d49e59474cec9dec348b60a5fa3ad595e18e7cb",
+      "bytes": 5269
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "4209dd006fbf07aec943290b3d8f34b5dc1ee8c11b70f124a5493a0c84491765",
+      "bytes": 568389
+    },
+    {
+      "path": "sheet/SEAM_PREVIEW.png",
+      "sha256": "43b670a693a162be27f9ec1046174de7fd689e24d6de853cd0b57beba0e30a6b",
+      "bytes": 892333
+    },
+    {
+      "path": "tiles/tile-hills-courtyard-slab.png",
+      "sha256": "dbb6d01474f587e612ca6a89b8d804324c4b688f1e17775e52fa1314762a12df",
+      "bytes": 12646
+    },
+    {
+      "path": "tiles/tile-hills-courtyard-slab.svg",
+      "sha256": "90561f8eb151c5ce07a8d7986eb869ce99782046c06a293e043b9033f7955b41",
+      "bytes": 85198
+    },
+    {
+      "path": "tiles/tile-hills-dry-stone-wall.png",
+      "sha256": "4736985d25f69de6d922dbaee10bb50121764a5b563d1b618c010e61f2939bf3",
+      "bytes": 58240
+    },
+    {
+      "path": "tiles/tile-hills-dry-stone-wall.svg",
+      "sha256": "b78637c034a1a517106b0c21b5aec1d7f55506ad14a8fb1d53aeb3cafc8bc3f8",
+      "bytes": 127596
+    },
+    {
+      "path": "tiles/tile-hills-lavender-bush.png",
+      "sha256": "67a96d4b4763733540776cba625c4b14907dd8ee6c54054d813dbf9f050284e1",
+      "bytes": 57936
+    },
+    {
+      "path": "tiles/tile-hills-lavender-bush.svg",
+      "sha256": "8836d31cc7efd4fdcd44380cd831d44fe8b3d58701014b6ea50d804d71d373c1",
+      "bytes": 261751
+    },
+    {
+      "path": "tiles/tile-hills-lavender-rows.png",
+      "sha256": "951ba95006f341b61b5b0c53f5e59cd1332efe68cffdb4e6ec1cf32cb3c56bde",
+      "bytes": 85826
+    },
+    {
+      "path": "tiles/tile-hills-lavender-rows.svg",
+      "sha256": "22a13d66280fe6afd0173b2c28f93bd3346068fc904c0f7721d5d00872d23635",
+      "bytes": 1025715
+    },
+    {
+      "path": "tiles/tile-hills-limestone-path.png",
+      "sha256": "874d37eb499f891aa53a6e56801689112b25b7b454abcda55ec57d193dbc5c8c",
+      "bytes": 50160
+    },
+    {
+      "path": "tiles/tile-hills-limestone-path.svg",
+      "sha256": "463c10a0362ffc1a11ba70f6a2f51f841c9e1b69a277f11831d5cfce37cf0442",
+      "bytes": 103683
+    },
+    {
+      "path": "tiles/tile-hills-mill-stream.png",
+      "sha256": "66fcb04c7735815b14a568c733658c88106ebd0f8559823897e878c495de5cf3",
+      "bytes": 49115
+    },
+    {
+      "path": "tiles/tile-hills-mill-stream.svg",
+      "sha256": "28f77b20e78320162d359c38b552d100b8935f6f3069577bccbe6e7e84e24b8d",
+      "bytes": 118408
+    },
+    {
+      "path": "tiles/tile-hills-olive-tree.png",
+      "sha256": "3dade60b270f44e33ec1dd550906f525c15a051ff8a987c59c2e436c59060fc4",
+      "bytes": 60165
+    },
+    {
+      "path": "tiles/tile-hills-olive-tree.svg",
+      "sha256": "d6084fa42485b224d01a389660d50058713613d54a690db6ca65678589cc481c",
+      "bytes": 408503
+    },
+    {
+      "path": "tiles/tile-hills-slab-corner.png",
+      "sha256": "77ee5de9885d8c5cd60c1ef7c2cc45803dfb5930288f8bd95f1dea3aeec709a6",
+      "bytes": 16857
+    },
+    {
+      "path": "tiles/tile-hills-slab-corner.svg",
+      "sha256": "b57aceb1d933e381a05bbe6070372f0edd6a53fc57433744c8065968f55f49cf",
+      "bytes": 260358
+    },
+    {
+      "path": "tiles/tile-hills-stone-footbridge.png",
+      "sha256": "2fc20155af300beb1154c4b7efa2b95153d64edc6feebbf65f148db702c5a4fe",
+      "bytes": 13871
+    },
+    {
+      "path": "tiles/tile-hills-stone-footbridge.svg",
+      "sha256": "a4b99e4910c7674d9a425fd2b19a291917ae0ff5f1bad8c70854bd7058091233",
+      "bytes": 37136
+    },
+    {
+      "path": "tiles/tile-hills-stream-bank.png",
+      "sha256": "ead60ec95d3221c5d2f5e3410e99b84b77f866a371ea7a7c2d0731b8b059abc0",
+      "bytes": 32319
+    },
+    {
+      "path": "tiles/tile-hills-stream-bank.svg",
+      "sha256": "6c333466447bb59fb0a47316ef2cb5f231ddb856c5378565dbc1ca5a87cdafd7",
+      "bytes": 281708
+    },
+    {
+      "path": "tiles/tile-hills-sunlit-terracotta.png",
+      "sha256": "5c16591cd30505de44791b8504711810b82d778ecac68b3907ebfc048912d354",
+      "bytes": 98709
+    },
+    {
+      "path": "tiles/tile-hills-sunlit-terracotta.svg",
+      "sha256": "5492f821e55e020badcf418164e0426ae9087b76685d248bc3e440e4c573de48",
+      "bytes": 245785
+    },
+    {
+      "path": "tiles/tile-hills-thyme-meadow.png",
+      "sha256": "2ca91a984aa35f581fd5c2a45834d75045c9ea7373c3de86f1ada904a361c806",
+      "bytes": 51036
+    },
+    {
+      "path": "tiles/tile-hills-thyme-meadow.svg",
+      "sha256": "63f5a88daf0bf7a1c6526bdf7f3799219a603f99be096a3dfc00b2d3d3cf56d7",
+      "bytes": 276783
+    }
+  ]
+}

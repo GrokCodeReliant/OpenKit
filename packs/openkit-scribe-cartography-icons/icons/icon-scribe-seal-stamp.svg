@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-scribe-seal-stamp">
+  <!-- Open Kit CC0 original geometry: turned walnut wood desk signet stamp handle with a flared brass collar and a round flat brass sealing base. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-scribe-seal-stamp</title>
+  <g transform="translate(-8 0) rotate(-10 128 128) translate(128 128) scale(0.96) translate(-128 -128)">
+  <path d="M64 186 V204 Q64 234 128 234 Q192 234 192 204 V186 Z" fill="#6a4a24" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M70 194 V204 Q72 224 100 230 Q80 214 80 194 Z" fill="#d4aa58" opacity="0.7"/>
+  <ellipse cx="128" cy="186" rx="64" ry="22" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <ellipse cx="128" cy="186" rx="50" ry="15" fill="#d4aa58" />
+  <ellipse cx="116" cy="182" rx="26" ry="6" fill="#f0d890" opacity="0.9"/>
+  <path d="M100 176 Q112 160 112 150 H144 Q144 160 156 176 Q128 188 100 176 Z" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M108 172 Q118 160 118 152 H124 Q124 164 114 176 Z" fill="#d4aa58" opacity="0.9"/>
+  <path d="M116 150 L114.3 147.6 L112.7 145.1 L111 142.7 L109.3 140.2 L112.2 137.8 L113.2 135.3 L114.2 132.8 L115.1 130.4 L115.8 128 L116.4 125.5 L116.8 123 L117 120.6 L117 118.2 L116.7 115.7 L116.3 113.2 L115.7 110.8 L114.9 108.3 L114 105.9 L113 103.5 L117 101 L116.6 98.5 L116.2 96.1 L115.8 93.7 L115.5 91.2 L115.1 88.8 L114.7 86.3 L114.4 83.8 L114.1 81.4 L113.8 79 L113.5 76.5 L113.2 74 L113 71.6 L112.7 69.2 L112.5 66.7 L112.4 64.2 L112.2 61.8 L112.1 59.3 L112.1 56.9 L112 54.5 L112 52 L144 52 L144 54.5 L143.9 56.9 L143.9 59.3 L143.8 61.8 L143.6 64.2 L143.5 66.7 L143.3 69.2 L143 71.6 L142.8 74 L142.5 76.5 L142.2 79 L141.9 81.4 L141.6 83.8 L141.3 86.3 L140.9 88.8 L140.5 91.2 L140.2 93.7 L139.8 96.1 L139.4 98.5 L139 101 L143 103.5 L142 105.9 L141.1 108.3 L140.3 110.8 L139.7 113.2 L139.3 115.7 L139 118.2 L139 120.6 L139.2 123 L139.6 125.5 L140.2 128 L140.9 130.4 L141.8 132.8 L142.8 135.3 L143.8 137.8 L146.7 140.2 L145 142.7 L143.3 145.1 L141.7 147.6 L140 150 Z" fill="#5e3a24" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M119 148 L123 148 L123 60 L120 60 Z" fill="#8a5a38" opacity="0.9"/>
+  <path d="M116 118 Q128 123 140 118" fill="none" stroke="#3a2418" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M116 100 Q128 105 140 100" fill="none" stroke="#3a2418" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <circle cx="128" cy="44" r="24" fill="#5e3a24" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <ellipse cx="120" cy="36" rx="10" ry="6" fill="#8a5a38" transform="rotate(-30 120 36)" opacity="0.9"/>
+  </g>
+</svg>

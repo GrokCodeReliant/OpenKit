@@ -1,0 +1,407 @@
+{
+ "item_counts": {
+  "PASS": 8,
+  "FAIL": 0,
+  "denominator_items": 8
+ },
+ "atomic_checks": {
+  "per_item": 13,
+  "total": 104,
+  "global": {
+   "unique_png_hashes": true,
+   "unique_svg_hashes": true,
+   "item_count_8": true,
+   "credits_exact_line": true,
+   "readme_line1_exact": true,
+   "negation_words_zero": true,
+   "no_batch_ids_or_internal_names": true,
+   "manifest_lists_every_asset_and_doc_file": true,
+   "manifest_hashes_and_sizes_match": true
+  }
+ },
+ "results": [
+  {
+   "name": "icon-archery-arm-bracer",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    20,
+    74,
+    229,
+    195
+   ],
+   "margin_min": 20,
+   "bbox_centre": [
+    124.5,
+    134.5
+   ],
+   "coverage": {
+    "32": 0.235,
+    "48": 0.224,
+    "64": 0.223
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "ac96707a039c6bc371b3a8b7fb3634bc2a28c0a5605c8b18fe19ab22a9574f4e",
+   "sha256_png": "f397c115d8bae8e5f15f65c986d3abc2377c2ae7aedf465b8d9eee05c97b3d85"
+  },
+  {
+   "name": "icon-archery-bodkin-arrow",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    19,
+    38,
+    228,
+    226
+   ],
+   "margin_min": 19,
+   "bbox_centre": [
+    123.5,
+    132.0
+   ],
+   "coverage": {
+    "32": 0.188,
+    "48": 0.181,
+    "64": 0.177
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "97cc081d164d193fbe1923f9426e1dfc91c1cb8fb7b826de7e5e150394f9b5ce",
+   "sha256_png": "40da3da072a55d347432c0840497e1edb130fe59a4a4882ce53e7e838c31c1d9"
+  },
+  {
+   "name": "icon-archery-goose-fletching",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    17,
+    25,
+    236,
+    236
+   ],
+   "margin_min": 17,
+   "bbox_centre": [
+    126.5,
+    130.5
+   ],
+   "coverage": {
+    "32": 0.36,
+    "48": 0.352,
+    "64": 0.349
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "abb94d329cb8174f1ab9a2cee4f38943400acc5281f1f8d4f2a9ba269b0690ec",
+   "sha256_png": "46eafa2530980c7212ce5478a0c58a1585d59acc8ca6e6920ffe972b16ecba2e"
+  },
+  {
+   "name": "icon-archery-leather-quiver",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    69,
+    38,
+    191,
+    238
+   ],
+   "margin_min": 17,
+   "bbox_centre": [
+    130.0,
+    138.0
+   ],
+   "coverage": {
+    "32": 0.201,
+    "48": 0.199,
+    "64": 0.199
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "aa60f85680e61b7d9e4f7c2827490bffe63ff9e5396419bf7265307d2d0d06e4",
+   "sha256_png": "83d52c48047fcf2959c18df6e528d126ad466f5104b064964f669b0943779e69"
+  },
+  {
+   "name": "icon-archery-recurve-bow",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    61,
+    28,
+    199,
+    228
+   ],
+   "margin_min": 27,
+   "bbox_centre": [
+    130.0,
+    128.0
+   ],
+   "coverage": {
+    "32": 0.164,
+    "48": 0.158,
+    "64": 0.155
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "53c91aa17ddae241bc6e6b9ecd4abc84173ecca20bda0232f4a27e4e597c3169",
+   "sha256_png": "b11764c0f556b28fb3f529d0606c51ae77a81dfbced32687acb4b423ae3a019d"
+  },
+  {
+   "name": "icon-archery-shooting-tab",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    43,
+    24,
+    216,
+    232
+   ],
+   "margin_min": 23,
+   "bbox_centre": [
+    129.5,
+    128.0
+   ],
+   "coverage": {
+    "32": 0.43,
+    "48": 0.425,
+    "64": 0.42
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "182bd56fe3f931e40c7552f8110c284fb88db10e385b6c8b7a6fee964ac323bc",
+   "sha256_png": "b7c05725439254104c03d736506c098c620abe8c3bb692464fc2a2bd410e40b9"
+  },
+  {
+   "name": "icon-archery-straw-target",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    21,
+    22,
+    234,
+    233
+   ],
+   "margin_min": 21,
+   "bbox_centre": [
+    127.5,
+    127.5
+   ],
+   "coverage": {
+    "32": 0.531,
+    "48": 0.53,
+    "64": 0.528
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "ab77ee35e6894975df6427209f921567920c9a89acb0b811f536d2c8aa845ea1",
+   "sha256_png": "3ef8271c27df3dd4e6fd1316ed9eba1ed17ac0d6a0b893c97052273facdc83b6"
+  },
+  {
+   "name": "icon-archery-wax-bowstring",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    22,
+    45,
+    229,
+    221
+   ],
+   "margin_min": 22,
+   "bbox_centre": [
+    125.5,
+    133.0
+   ],
+   "coverage": {
+    "32": 0.365,
+    "48": 0.356,
+    "64": 0.353
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "91ef159093f8ae506d94e108acfc2bd1b25dbb7e60b58c7d16f99488271add60",
+   "sha256_png": "db875464c02cb8c91acac103dd60eda73d65249a833e0b0390b701ed28ef05dd"
+  }
+ ],
+ "manifest_sha256": "e525c3e0cc0c70c5132f510f3916dd20b29a19a1a30bd7e02c3c2b6c7748872f"
+}

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-tea-silk-fukusa">
+  <!-- Open Kit CC0 original geometry: neatly folded cinnabar silk tea-purifying cloth with a soft rolled fold, layered edges, a gold-thread seam and a brass tassel. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-tea-silk-fukusa</title>
+  <g transform="translate(-6 -20) translate(128 128) scale(1.08) translate(-128 -128)">
+  <path d="M64 120 L188 96 L214 112 L214 170 L90 196 L64 180 Z" fill="#8a1a10" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M90 140 L214 114 L214 170 L90 196 Z" fill="#c8321e" />
+  <path d="M96 150 L210 126" fill="none" stroke="#8a1a10" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.7"/>
+  <path d="M96 164 L210 140" fill="none" stroke="#8a1a10" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.7"/>
+  <path d="M96 178 L210 154" fill="none" stroke="#8a1a10" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.7"/>
+  <path d="M90 140 L214 114 L214 170 L90 196 Z" fill="none" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M64 120 L188 96 L214 114 L90 140 Z" fill="#f06a4a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M96 128 L176 112 L184 117 L104 133 Z" fill="#ffb49a" opacity="0.8"/>
+  <path d="M64 120 Q44 152 64 180 L90 196 Q70 168 90 140 Z" fill="#c8321e" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M62 132 Q54 152 64 172 L70 174 Q62 154 70 136 Z" fill="#f06a4a" opacity="0.8"/>
+  <path d="M78 124 L188 103" fill="none" stroke="#f0c864" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+  <path d="M206 172 L206 200" fill="none" stroke="#1c161e" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M206 172 L206 200" fill="none" stroke="#c8963a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M198 198 H214 L218 222 H194 Z" fill="#f0c864" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  </g>
+</svg>

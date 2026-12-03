@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-bee-smoker-bellows">
+  <!-- Open Kit CC0 original geometry: angled tinplate bee smoker cylinder with a conical nozzle, wooden leather accordion bellows, and a soft pale smoke puff curling from the spout. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-bee-smoker-bellows</title>
+  <g transform="translate(-18 10) translate(128 128) scale(0.8) translate(-128 -128)">
+  <path d="M134 160 L248 146 L242 213 L134 195 Z" fill="#7e4220" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M156.8 157.2 L155.6 198.6" fill="none" stroke="#4a2410" stroke-width="4.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M162.8 157.2 L161.6 198.6" fill="none" stroke="#a86a38" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity="0.95"/>
+  <path d="M179.6 154.4 L177.2 202.2" fill="none" stroke="#4a2410" stroke-width="4.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M185.6 154.4 L183.2 202.2" fill="none" stroke="#a86a38" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity="0.95"/>
+  <path d="M202.4 151.6 L198.8 205.8" fill="none" stroke="#4a2410" stroke-width="4.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M208.4 151.6 L204.8 205.8" fill="none" stroke="#a86a38" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity="0.95"/>
+  <path d="M225.2 148.8 L220.4 209.4" fill="none" stroke="#4a2410" stroke-width="4.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M231.2 148.8 L226.4 209.4" fill="none" stroke="#a86a38" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity="0.95"/>
+  <path d="M132 148 L250 133 Q254 133 254 140 L252 150 L132 164 Z" fill="#5e3a24" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M140 152 L246 138 V142 L140 158 Z" fill="#8a5a38" opacity="0.9"/>
+  <path d="M132 194 L244 212 Q250 213 248 222 L246 230 L132 211 Z" fill="#5e3a24" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M140 198 L240 214 V218 L140 203 Z" fill="#8a5a38" opacity="0.7"/>
+  <path d="M50 100 H136 V204 Q136 218 122 218 H64 Q50 218 50 204 Z" fill="#98a2ac" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <path d="M58 108 H76 V210 H64 Q58 210 58 204 Z" fill="#eef2f6" opacity="0.85"/>
+  <path d="M118 108 H130 V206 Q130 212 122 212 H116 Z" fill="#5a636c" opacity="0.5"/>
+  <path d="M50 120 H136 V128 H50 Z" fill="#5a636c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M50 192 H136 V200 H50 Z" fill="#5a636c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M54 104 C56 80 84 66 100 52 L124 42 C126 50 120 62 122 76 C130 86 134 96 134 104 Z" fill="#c8d0d8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M64 100 C68 84 84 74 94 64 C90 78 84 90 82 100 Z" fill="#eef2f6" opacity="0.9"/>
+  <ellipse cx="122" cy="44" rx="8" ry="5" fill="#5a636c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" transform="rotate(-20 122 44)" />
+  <circle cx="136" cy="34" r="12" fill="#f2f4f8" stroke="#1c161e" stroke-width="12"/>
+  <circle cx="152" cy="24" r="16" fill="#f2f4f8" stroke="#1c161e" stroke-width="12"/>
+  <circle cx="168" cy="34" r="12" fill="#f2f4f8" stroke="#1c161e" stroke-width="12"/>
+  <circle cx="152" cy="38" r="12" fill="#f2f4f8" stroke="#1c161e" stroke-width="12"/>
+  <circle cx="136" cy="34" r="12" fill="#f2f4f8" />
+  <circle cx="152" cy="24" r="16" fill="#f2f4f8" />
+  <circle cx="168" cy="34" r="12" fill="#f2f4f8" />
+  <circle cx="152" cy="38" r="12" fill="#f2f4f8" />
+  <ellipse cx="148" cy="18" rx="8" ry="3.4" fill="#ffffff" transform="rotate(-15 148 18)" />
+  <path d="M160 44 C174 44 178 36 174 30 C174 38 168 40 160 40 Z" fill="#c4ccd8" opacity="0.7"/>
+  </g>
+</svg>

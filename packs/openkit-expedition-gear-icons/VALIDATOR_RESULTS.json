@@ -1,0 +1,394 @@
+{
+ "item_counts": {
+  "PASS": 8,
+  "FAIL": 0,
+  "denominator_items": 8
+ },
+ "atomic_checks": {
+  "per_item": 13,
+  "total": 104,
+  "global": {
+   "unique_png_hashes": true,
+   "unique_svg_hashes": true,
+   "item_count_8": true,
+   "credits_exact_line": true,
+   "manifest_lists_every_asset_and_doc_file": true,
+   "manifest_hashes_and_sizes_match": true
+  }
+ },
+ "results": [
+  {
+   "name": "icon-exp-bedroll",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    29,
+    70,
+    223,
+    207
+   ],
+   "margin_min": 29,
+   "bbox_centre": [
+    126.0,
+    138.5
+   ],
+   "coverage": {
+    "32": 0.333,
+    "48": 0.319,
+    "64": 0.317
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "e293a93fba40fc8aadca90bab26c6602ae9c2d8556a5ee3bf3217c10d47b06c1",
+   "sha256_png": "c95cfe6a8a4d985d99d90dfd59fbf2b5d461f1418aef6335022b47b5dad61fdb"
+  },
+  {
+   "name": "icon-exp-brass-lantern",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    50,
+    30,
+    205,
+    219
+   ],
+   "margin_min": 30,
+   "bbox_centre": [
+    127.5,
+    124.5
+   ],
+   "coverage": {
+    "32": 0.361,
+    "48": 0.351,
+    "64": 0.349
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "36d0a2f51c0390ebd07419612e43b188d7ef3034f183a199b6fb98474416625e",
+   "sha256_png": "fe22bfea1fc59728f4705cd771a105e18881271454abe00f482454433abf9e56"
+  },
+  {
+   "name": "icon-exp-climbing-piton",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    71,
+    34,
+    206,
+    228
+   ],
+   "margin_min": 27,
+   "bbox_centre": [
+    138.5,
+    131.0
+   ],
+   "coverage": {
+    "32": 0.196,
+    "48": 0.186,
+    "64": 0.181
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "8680b5eac0d906e3c87c78f9b599ce3383428d060b42232c0b18379c8f774b85",
+   "sha256_png": "09c69294dc6d89586b0aa5b234cbcfdbd2bb0e7e994e64dfd7fad04d06deabcb"
+  },
+  {
+   "name": "icon-exp-field-journal",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    57,
+    17,
+    210,
+    226
+   ],
+   "margin_min": 17,
+   "bbox_centre": [
+    133.5,
+    121.5
+   ],
+   "coverage": {
+    "32": 0.335,
+    "48": 0.328,
+    "64": 0.323
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "8c6864b99849c9dbfb08628d415cb5c08e0f7ea4a2273d69d8f618bef4c6d46a",
+   "sha256_png": "c03e561712547e601b3f8daef85a3eb61d9111bbc64371eab71be5c060a5b3e4"
+  },
+  {
+   "name": "icon-exp-grappling-hook",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    38,
+    17,
+    221,
+    227
+   ],
+   "margin_min": 17,
+   "bbox_centre": [
+    129.5,
+    122.0
+   ],
+   "coverage": {
+    "32": 0.321,
+    "48": 0.31,
+    "64": 0.3
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "46699886e0d7fc27ca8adfd7d1a7ef88993fc58c3ade951cfd45d35ff64e3483",
+   "sha256_png": "e3babfbaa42c7ce8dd3163ebe67c4b4ac45f4edbb17b0eba67039b29dd300d96"
+  },
+  {
+   "name": "icon-exp-leather-canteen",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    46,
+    38,
+    202,
+    232
+   ],
+   "margin_min": 23,
+   "bbox_centre": [
+    124.0,
+    135.0
+   ],
+   "coverage": {
+    "32": 0.36,
+    "48": 0.36,
+    "64": 0.357
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "1f4d324d2bfaac5d328383432b55bc5c4befdc5b199acddf460d900bacfaec19",
+   "sha256_png": "e4b5a48fd28bdcee16e4b0c9cdbe8c9f720d46ed77d4f6a1de568b14d27c9990"
+  },
+  {
+   "name": "icon-exp-leather-satchel",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    37,
+    33,
+    218,
+    217
+   ],
+   "margin_min": 33,
+   "bbox_centre": [
+    127.5,
+    125.0
+   ],
+   "coverage": {
+    "32": 0.384,
+    "48": 0.383,
+    "64": 0.382
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "4d52f3d18699fdfdacf6be522308ef3f8ff67556493bcc7d4e3a7b5715a5ab32",
+   "sha256_png": "0facce1f08c5f9d13230a3e8cf311686ce0c2b919f57c2a0aef7c2460e2e128d"
+  },
+  {
+   "name": "icon-exp-signal-horn",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    33,
+    44,
+    231,
+    211
+   ],
+   "margin_min": 24,
+   "bbox_centre": [
+    132.0,
+    127.5
+   ],
+   "coverage": {
+    "32": 0.235,
+    "48": 0.228,
+    "64": 0.227
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "7570dcace3cea0673ef1559f28e68be2b6d9ea9ccb7d07df891119cc88bcea4d",
+   "sha256_png": "293eae868bc5c3f17b5801a399b6cfd54d90385cd8480fe34f82b852d6c42f0e"
+  }
+ ],
+ "manifest_sha256": "2436f496e4cb151cbcab2d3f8fcd90d60cfbbbcc7ffc16f1d5a3b6985f738bf2"
+}

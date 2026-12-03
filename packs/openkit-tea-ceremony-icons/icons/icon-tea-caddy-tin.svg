@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-tea-caddy-tin">
+  <!-- Open Kit CC0 original geometry: sleek cylindrical vermilion-lacquered natsume tea caddy jar with a fitted domed lid and subtle gold leaf rim bands. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-tea-caddy-tin</title>
+  <g transform="translate(0 -2)">
+  <path d="M72 110 V196 Q72 226 128 226 Q184 226 184 196 V110 Z" fill="#d8321c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M80 118 V196 Q80 210 92 218 L96 216 Q88 206 88 196 V118 Z" fill="#f26a48" opacity="0.9"/>
+  <path d="M174 118 V196 Q174 212 160 220 Q176 214 180 196 V118 Z" fill="#9a1c10" opacity="0.6"/>
+  <path d="M72 190 H184 V200 H72 Z" fill="#e8b830" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M72 190 Q128 200 184 190 V196 Q128 206 72 196 Z" fill="#e8b830" opacity="0.0"/>
+  <path d="M66 112 V96 Q66 48 128 44 Q190 48 190 96 V112 Z" fill="#d8321c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M74 100 Q74 62 112 54 Q88 64 84 100 V108 H74 Z" fill="#f26a48" opacity="0.95"/>
+  <path d="M182 100 Q182 66 148 54 Q176 66 176 100 V108 H182 Z" fill="#9a1c10" opacity="0.55"/>
+  <circle cx="104" cy="66" r="4" fill="#ffffff" opacity="0.85"/>
+  <ellipse cx="128" cy="54" rx="20" ry="3.6" fill="#f26a48" opacity="0.0"/>
+  <path d="M64 98 H192 V110 H64 Z" fill="#e8b830" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M68 101 H188 V104 H68 Z" fill="#ffe070" opacity="0.9"/>
+  <path d="M70 76 Q128 64 186 76 V80 Q128 68 70 80 Z" fill="#e8b830" opacity="0.0"/>
+  <path d="M84 128 Q128 136 172 128" fill="none" stroke="#e8b830" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity="0.0"/>
+  </g>
+</svg>

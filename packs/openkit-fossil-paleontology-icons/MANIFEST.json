@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-fossil-paleontology-icons",
+  "family": "fossil-paleontology-icons",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "inventory icon visual-center on an untrimmed 256x256 canvas",
+  "layout": "icons/<name>.svg + icons/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and carry their own listing",
+  "items": [
+    {
+      "id": "icon-fossil-belemnite",
+      "kind": "icon",
+      "function": "glossy amber cigar-shaped belemnite guard with faint growth bands and a darker conical chamber at its blunt end, lying on a pale grey limestone slab",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-fossil-belemnite.svg",
+      "png": "icons/icon-fossil-belemnite.png",
+      "sha256_svg": "240adda482b1c6065a8e4f1403dbc656800a40efef4257974cdc4bb6c3bad1d5",
+      "bytes_svg": 2694,
+      "sha256_png": "72babddcd03d9f9c34a57e63c3ebddfad3690241b1e0f6cefe58dd201aaa1b47",
+      "bytes_png": 16558
+    },
+    {
+      "id": "icon-fossil-crinoid",
+      "kind": "icon",
+      "function": "fossil sea lily with a segmented umber stalk, a small cup and five feathery arms curling inward, set in a pale limestone slab",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-fossil-crinoid.svg",
+      "png": "icons/icon-fossil-crinoid.png",
+      "sha256_svg": "50bffb6af3769609289f82a19025f5084135d9b8b681796fde2857ece0291b48",
+      "bytes_svg": 4773,
+      "sha256_png": "603de2834ce6e8ed766be980e7c672a96bb82b665cd9ed554a1a68a52a67dbce",
+      "bytes_png": 20499
+    },
+    {
+      "id": "icon-fossil-dino-track",
+      "kind": "icon",
+      "function": "three-toed dinosaur footprint pressed deep into a cracked warm sandstone slab, with claw tips at each toe",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-fossil-dino-track.svg",
+      "png": "icons/icon-fossil-dino-track.png",
+      "sha256_svg": "71a528c80c51e1d1ad599d525230bd0f8db0c8fbb319b2d34c968bdac3c223c6",
+      "bytes_svg": 2432,
+      "sha256_png": "f8e7422700baca207d99cbb08b2c10215ef3cd54feac82c8238fc1a868f633a2",
+      "bytes_png": 16371
+    },
+    {
+      "id": "icon-fossil-herring",
+      "kind": "icon",
+      "function": "small fossil herring imprint with an olive-grey spine, fine curved ribs, a forked tail and a round eye socket on a cream limestone slab",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-fossil-herring.svg",
+      "png": "icons/icon-fossil-herring.png",
+      "sha256_svg": "af0dcac6bf46f58697ac0f6b80f29fe7ef2772762125262fbfd9cabdad4136d0",
+      "bytes_svg": 4256,
+      "sha256_png": "e4a92705858c8aab05853078101051ff221a4426b680feb69e281b2484d728dc",
+      "bytes_png": 21461
+    },
+    {
+      "id": "icon-fossil-megalodon",
+      "kind": "icon",
+      "function": "broad triangular fossil shark tooth with serrated slate-grey enamel edges, a dark band and a wide umber root",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-fossil-megalodon.svg",
+      "png": "icons/icon-fossil-megalodon.png",
+      "sha256_svg": "1d8d15a369fc8631079b1063d42da689d09b0e12fce10776fc73b617b0dc4287",
+      "bytes_svg": 1862,
+      "sha256_png": "46fcb0480bec8d6d053b7858df62b41bceb5be576db10f13d330dcdaa709a1e2",
+      "bytes_png": 12869
+    },
+    {
+      "id": "icon-fossil-mosasaur",
+      "kind": "icon",
+      "function": "fossil mosasaur jaw with five tall recurved ivory teeth along its curved umber bone, lying in a dark slate-blue rock slab",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-fossil-mosasaur.svg",
+      "png": "icons/icon-fossil-mosasaur.png",
+      "sha256_svg": "586192e294ea4a747cf340d08cb96c1a21393d672d29eecfe02462c6407117a8",
+      "bytes_svg": 3426,
+      "sha256_png": "c2f49953a0cee9a463030588c658c6f0843483928ed7219f1dd7acd526989ced",
+      "bytes_png": 18768
+    },
+    {
+      "id": "icon-fossil-petrified-slice",
+      "kind": "icon",
+      "function": "polished petrified tree slice with rose, amber and cream agate growth rings, a dark bark rim and three fine radial checks",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-fossil-petrified-slice.svg",
+      "png": "icons/icon-fossil-petrified-slice.png",
+      "sha256_svg": "95ef6f6798db98f771abbe0b81d8fa424f9694794f3829de786610e332246994",
+      "bytes_svg": 2516,
+      "sha256_png": "7c4ac15ac764852c08474c27bfc8306a89304746902a913bf57a7fee8c72f7e1",
+      "bytes_png": 27069
+    },
+    {
+      "id": "icon-fossil-vertebra",
+      "kind": "icon",
+      "function": "fossilized ivory vertebra with a round centrum disc, an arched canal, two upswept side wings and a tall backswept spine",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-fossil-vertebra.svg",
+      "png": "icons/icon-fossil-vertebra.png",
+      "sha256_svg": "828991c2a1c75667893ca7621d71c351a74290106a92ad8ddeebbafb9e2cd173",
+      "bytes_svg": 2109,
+      "sha256_png": "a1fc525711378583515f5c3aa2809c541d5604d1c970953d23303ca73bc78659",
+      "bytes_png": 16279
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "1b260938d60524e01b365c74acb300dcd6d213fb83c629162bbda391f34ac5a0",
+      "bytes": 1878
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "d8fb8d81f41aed346fc4c6e28800c06825d384693a28abea54b906308df5c73f",
+      "bytes": 978
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "9fe3aef21b5eccec236b1ca5ad27c33aa2959e1c25144f02e5d4a95ba20a734a",
+      "bytes": 3474
+    },
+    {
+      "path": "icons/icon-fossil-belemnite.png",
+      "sha256": "72babddcd03d9f9c34a57e63c3ebddfad3690241b1e0f6cefe58dd201aaa1b47",
+      "bytes": 16558
+    },
+    {
+      "path": "icons/icon-fossil-belemnite.svg",
+      "sha256": "240adda482b1c6065a8e4f1403dbc656800a40efef4257974cdc4bb6c3bad1d5",
+      "bytes": 2694
+    },
+    {
+      "path": "icons/icon-fossil-crinoid.png",
+      "sha256": "603de2834ce6e8ed766be980e7c672a96bb82b665cd9ed554a1a68a52a67dbce",
+      "bytes": 20499
+    },
+    {
+      "path": "icons/icon-fossil-crinoid.svg",
+      "sha256": "50bffb6af3769609289f82a19025f5084135d9b8b681796fde2857ece0291b48",
+      "bytes": 4773
+    },
+    {
+      "path": "icons/icon-fossil-dino-track.png",
+      "sha256": "f8e7422700baca207d99cbb08b2c10215ef3cd54feac82c8238fc1a868f633a2",
+      "bytes": 16371
+    },
+    {
+      "path": "icons/icon-fossil-dino-track.svg",
+      "sha256": "71a528c80c51e1d1ad599d525230bd0f8db0c8fbb319b2d34c968bdac3c223c6",
+      "bytes": 2432
+    },
+    {
+      "path": "icons/icon-fossil-herring.png",
+      "sha256": "e4a92705858c8aab05853078101051ff221a4426b680feb69e281b2484d728dc",
+      "bytes": 21461
+    },
+    {
+      "path": "icons/icon-fossil-herring.svg",
+      "sha256": "af0dcac6bf46f58697ac0f6b80f29fe7ef2772762125262fbfd9cabdad4136d0",
+      "bytes": 4256
+    },
+    {
+      "path": "icons/icon-fossil-megalodon.png",
+      "sha256": "46fcb0480bec8d6d053b7858df62b41bceb5be576db10f13d330dcdaa709a1e2",
+      "bytes": 12869
+    },
+    {
+      "path": "icons/icon-fossil-megalodon.svg",
+      "sha256": "1d8d15a369fc8631079b1063d42da689d09b0e12fce10776fc73b617b0dc4287",
+      "bytes": 1862
+    },
+    {
+      "path": "icons/icon-fossil-mosasaur.png",
+      "sha256": "c2f49953a0cee9a463030588c658c6f0843483928ed7219f1dd7acd526989ced",
+      "bytes": 18768
+    },
+    {
+      "path": "icons/icon-fossil-mosasaur.svg",
+      "sha256": "586192e294ea4a747cf340d08cb96c1a21393d672d29eecfe02462c6407117a8",
+      "bytes": 3426
+    },
+    {
+      "path": "icons/icon-fossil-petrified-slice.png",
+      "sha256": "7c4ac15ac764852c08474c27bfc8306a89304746902a913bf57a7fee8c72f7e1",
+      "bytes": 27069
+    },
+    {
+      "path": "icons/icon-fossil-petrified-slice.svg",
+      "sha256": "95ef6f6798db98f771abbe0b81d8fa424f9694794f3829de786610e332246994",
+      "bytes": 2516
+    },
+    {
+      "path": "icons/icon-fossil-vertebra.png",
+      "sha256": "a1fc525711378583515f5c3aa2809c541d5604d1c970953d23303ca73bc78659",
+      "bytes": 16279
+    },
+    {
+      "path": "icons/icon-fossil-vertebra.svg",
+      "sha256": "828991c2a1c75667893ca7621d71c351a74290106a92ad8ddeebbafb9e2cd173",
+      "bytes": 2109
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "7f02686a569545e4964835ed0a2d6887f23600bf3b8170238747f1f0b2c67a48",
+      "bytes": 230824
+    }
+  ]
+}

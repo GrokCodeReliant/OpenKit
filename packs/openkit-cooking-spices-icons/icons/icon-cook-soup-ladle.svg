@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-cook-soup-ladle">
+  <!-- Open Kit CC0 original geometry: angled pewter and walnut deep soup ladle brimming with warm golden broth. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-cook-soup-ladle</title>
+  <g transform="translate(-10 2) translate(128 128) scale(0.92) translate(-128 -128)">
+  <path d="M122 152 C150 138 170 126 190 104" fill="none" stroke="#1c161e" stroke-width="24" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M122 152 C150 138 170 126 190 104" fill="none" stroke="#8a909a" stroke-width="13" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M122 152 C150 138 170 126 190 104" fill="none" stroke="#c0c6d0" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" transform="translate(-2 -2)" opacity="0.9"/>
+  <path d="M184 110 L230 58" fill="none" stroke="#1c161e" stroke-width="30" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M184 110 L230 58" fill="none" stroke="#5e3a24" stroke-width="20" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M184 110 L230 58" fill="none" stroke="#8a5a38" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" transform="translate(-3 0)" opacity="0.85"/>
+  <ellipse cx="184" cy="110" rx="8" ry="13" fill="#c0c6d0" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" transform="rotate(40 184 110)" />
+  <circle cx="232" cy="56" r="4" fill="#3a2418" />
+  <path d="M32 150 C32 220 138 220 138 150 Z" fill="#8a909a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <path d="M42 160 C44 192 62 208 84 210 C60 198 52 182 52 160 Z" fill="#c0c6d0" opacity="0.9"/>
+  <path d="M126 166 C124 192 108 206 90 210 C112 200 124 186 128 166 Z" fill="#5c6068" opacity="0.6"/>
+  <ellipse cx="85" cy="150" rx="53" ry="17" fill="#c0c6d0" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <ellipse cx="85" cy="149" rx="45" ry="12" fill="#f2a818" />
+  <ellipse cx="85" cy="146" rx="45" ry="10" fill="#ffd964" opacity="0.0"/>
+  <ellipse cx="72" cy="146" rx="16" ry="3.4" fill="#ffd964" transform="rotate(-6 72 146)" opacity="0.95"/>
+  <circle cx="104" cy="152" r="3" fill="#c27208" opacity="0.5"/>
+  <circle cx="66" cy="154" r="2.4" fill="#c27208" opacity="0.5"/>
+  </g>
+</svg>

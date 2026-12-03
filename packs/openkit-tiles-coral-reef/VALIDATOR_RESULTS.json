@@ -1,0 +1,520 @@
+{
+ "item_counts": {
+  "PASS": 12,
+  "FAIL": 0,
+  "denominator_items": 12
+ },
+ "atomic_checks": {
+  "total": 158,
+  "global": {
+   "unique_png_hashes": true,
+   "unique_svg_hashes": true,
+   "item_count_12": true,
+   "credits_exact_line": true,
+   "inventory_source_line_exact": true,
+   "license_byte_identical_cc0": true,
+   "manifest_lists_every_asset_and_doc_file": true,
+   "manifest_hashes_and_sizes_match": true,
+   "mark_word_grep_word_boundary_zero": true,
+   "no_batch_ids_in_docs_manifest_svgs": true,
+   "readme_first_line_exact": true,
+   "docs_positive_wording_zero_negations": true,
+   "contact_sheet_present_4x3": true,
+   "seam_preview_present": true
+  }
+ },
+ "sheet_sizes_px": {
+  "CONTACT_SHEET": [
+   1158,
+   966
+  ],
+  "SEAM_PREVIEW": [
+   1652,
+   1720
+  ]
+ },
+ "max_seam_ratio_to_interior_p90": 0.72,
+ "results": [
+  {
+   "name": "tile-reef-rippled-sand",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 1.25,
+     "interior_median": 1.25,
+     "interior_p90": 1.77,
+     "ratio_to_p90": 0.71
+    },
+    "y": {
+     "joint": 5.34,
+     "interior_median": 6.63,
+     "interior_p90": 9.88,
+     "ratio_to_p90": 0.54
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "f354964353392f6d57e0e47407e39522f82e795d79e428bad7df87fe2308d9bd",
+   "sha256_png": "010e185f9e2d18b50fab99ce71ed18bb91624f7fce50301dda78018b32338dfe"
+  },
+  {
+   "name": "tile-reef-limestone-bed",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 2.54,
+     "interior_median": 2.8,
+     "interior_p90": 4.16,
+     "ratio_to_p90": 0.61
+    },
+    "y": {
+     "joint": 3.07,
+     "interior_median": 3.33,
+     "interior_p90": 4.78,
+     "ratio_to_p90": 0.64
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "ab7bca8cde1f96eeb2c2878347fc9738de292e5e12b5c6fb0a13ca7fd7e50b30",
+   "sha256_png": "dacac0c39320177edc41e4b8cc5e1f0625acd9fcb787bc9d35faf7e76dae0ba1"
+  },
+  {
+   "name": "tile-reef-seagrass-meadow",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 12.55,
+     "interior_median": 13.51,
+     "interior_p90": 17.41,
+     "ratio_to_p90": 0.72
+    },
+    "y": {
+     "joint": 6.79,
+     "interior_median": 9.48,
+     "interior_p90": 12.71,
+     "ratio_to_p90": 0.53
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "706a4dcbf898978df8e6f11cf1fab9db0096eab8389f5aa9e9c1cdead8f2b6a6",
+   "sha256_png": "0c5abc046bafc57b0f502362223665d637b641609d0be24c54644db981bec1f8"
+  },
+  {
+   "name": "tile-reef-shell-gravel",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 5.05,
+     "interior_median": 5.79,
+     "interior_p90": 8.04,
+     "ratio_to_p90": 0.63
+    },
+    "y": {
+     "joint": 5.2,
+     "interior_median": 6.32,
+     "interior_p90": 8.73,
+     "ratio_to_p90": 0.6
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "4716aa0ca8df9acbf7cfe9d8d55dd0ea81b20a94b462a7a1ebd12e4d3049be10",
+   "sha256_png": "c97d59555c5da4ed4d7ec9667bed351910f73c5fa6db94134c6c2d1fbc8fb5d7"
+  },
+  {
+   "name": "tile-reef-deep-trench",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 0.57,
+     "interior_median": 1.3,
+     "interior_p90": 2.32,
+     "ratio_to_p90": 0.25
+    },
+    "y": {
+     "joint": 1.14,
+     "interior_median": 2.55,
+     "interior_p90": 4.75,
+     "ratio_to_p90": 0.24
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "77ca5b541f1832aa7dc0bf18e6ee5abfde7a380e603ae8572445c6dd243df8fc",
+   "sha256_png": "6d7eed9f65b1292b368c8be3f8ada27b3169bc6e0c27b01364f7feb22312a61c"
+  },
+  {
+   "name": "tile-reef-trench-drop",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_corners": true,
+    "png_bottom_row_opaque": true,
+    "png_bottom_edge_near_trench_water_colour": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "bbox": [
+    0,
+    59,
+    255,
+    255
+   ],
+   "transparent_fraction": 0.283,
+   "bottom_edge_mean_rgb": [
+    18.0,
+    39.0,
+    92.0
+   ],
+   "seam": {
+    "x": {
+     "joint": 2.29,
+     "interior_median": 1.92,
+     "interior_p90": 3.82,
+     "ratio_to_p90": 0.6
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "bf2b20a40a007bc605adb7226df3798953d15455161600f526fd68c5d149b687",
+   "sha256_png": "2e007d2fe37269c50a8a8a46b6360698fb0c533c419e622a088b1b6c5ad65173"
+  },
+  {
+   "name": "tile-reef-coral-shelf",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 1.14,
+     "interior_median": 1.69,
+     "interior_p90": 8.94,
+     "ratio_to_p90": 0.13
+    },
+    "y": {
+     "joint": 2.75,
+     "interior_median": 1.65,
+     "interior_p90": 13.37,
+     "ratio_to_p90": 0.21
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "f84aa91f44459d206572b668d68b8a74e7672f8865c076716a998c665fb3301d",
+   "sha256_png": "8415f6cf7485e1948303eef85164051990012d38f7ea846d476141e6f23a3cbf"
+  },
+  {
+   "name": "tile-reef-reef-wall",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 0.72,
+     "interior_median": 1.53,
+     "interior_p90": 2.48,
+     "ratio_to_p90": 0.29
+    },
+    "y": {
+     "joint": 7.54,
+     "interior_median": 6.72,
+     "interior_p90": 19.44,
+     "ratio_to_p90": 0.39
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "05d391563b83c5445342a15d14e848353e3e09d946d4e4f9d388539d45c75966",
+   "sha256_png": "29eb94e79c3c23eaf05a6856ef3df2b4c926b48d551ae5585a11bf92dafabe82"
+  },
+  {
+   "name": "tile-reef-shelf-corner",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_left_corner": true,
+    "png_right_and_bottom_edges_opaque": true,
+    "png_right_edge_matches_coral_shelf": true,
+    "png_bottom_edge_matches_coral_shelf": true
+   },
+   "bbox": [
+    0,
+    0,
+    255,
+    255
+   ],
+   "transparent_fraction": 0.056,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "f94f70d3981ea5202fd9d7ab2b2a55890b65b629bd0a97dc862ef44a173e1608",
+   "sha256_png": "9b788b4a87411d765251df2946be31e04aba58f0e840ab49271ce7d766982d25"
+  },
+  {
+   "name": "tile-reef-brain-coral",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_8": true
+   },
+   "bbox": [
+    26,
+    49,
+    239,
+    229
+   ],
+   "transparent_fraction": 0.594,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "656a0902d9b0a67613426a395a3068c530a66c1f58eb7dcaf3990eda43ad5e22",
+   "sha256_png": "544ce19eb994e90b6fcf284651260b5d8a7fd4a633652ed613025749c5fc5698"
+  },
+  {
+   "name": "tile-reef-anemone-cluster",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_8": true
+   },
+   "bbox": [
+    36,
+    71,
+    227,
+    233
+   ],
+   "transparent_fraction": 0.694,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "7f7729bd82c86c5e526a22a5ffb5aade4a5a2f575980711a756a794f1f043052",
+   "sha256_png": "99ad9a4035228de080c8d9afb967ac1018f254a87933b43c0daee4cdd58a229b"
+  },
+  {
+   "name": "tile-reef-sunken-planks",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "bbox": [
+    0,
+    37,
+    255,
+    222
+   ],
+   "transparent_fraction": 0.273,
+   "seam": {
+    "x": {
+     "joint": 0.2,
+     "interior_median": 2.67,
+     "interior_p90": 6.44,
+     "ratio_to_p90": 0.03
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "c5abaaf42a8ee482104bd5dea4ba72303b78cc2e915beadea59757b5869fed08",
+   "sha256_png": "d80ed3958a9f1c5dfebb7b72a476391a95bbacad87cb922e0510f7d7a147347d"
+  }
+ ],
+ "manifest_sha256": "8d714ad80699db022a4a1ee0e9e1d732e528b2896bc6fa1e6e7f744ce90b286a"
+}

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-bard-chime-bell">
+  <!-- Open Kit CC0 original geometry: polished brass handbell with a flared skirt, a carved dark-wood handle, a visible clapper bead, and curved motion arcs beside the rim. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-bard-chime-bell</title>
+  <g transform="translate(0 4) translate(128 128) scale(0.92) translate(-128 -128)">
+  <path d="M212 162 Q224.6 176 212 190" fill="none" stroke="#1c161e" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M212 162 Q224.6 176 212 190" fill="none" stroke="#f0d890" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M222 152 Q243.6 176 222 200" fill="none" stroke="#1c161e" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M222 152 Q243.6 176 222 200" fill="none" stroke="#f0d890" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M44 162 Q31.4 176 44 190" fill="none" stroke="#1c161e" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M44 162 Q31.4 176 44 190" fill="none" stroke="#f0d890" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M34 152 Q12.399999999999999 176 34 200" fill="none" stroke="#1c161e" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M34 152 Q12.399999999999999 176 34 200" fill="none" stroke="#f0d890" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 188 V210" fill="none" stroke="#1c161e" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 188 V210" fill="none" stroke="#6a4a24" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <circle cx="128" cy="218" r="13" fill="#d4aa58" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <circle cx="124" cy="213" r="4" fill="#f0d890" />
+  <path d="M114 20 Q112 12 128 12 Q144 12 142 20 L138 38 Q146 44 138 52 L136 76 H120 L118 52 Q110 44 118 38 Z" fill="#4a2812" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M120 22 H124 L122 72 H120 Z" fill="#74421e" opacity="0.9"/>
+  <path d="M120 40 H136" fill="none" stroke="#74421e" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M121 58 H135" fill="none" stroke="#74421e" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M106 72 H150 L152 84 H104 Z" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M92 84 C92 66 164 66 164 84 C164 124 176 152 200 188 H56 C80 152 92 124 92 84 Z" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <path d="M98 90 C100 80 112 76 118 76 C108 120 96 150 72 184 H64 C86 152 96 120 98 90 Z" fill="#f0d890" opacity="0.85"/>
+  <path d="M142 80 C154 80 160 84 160 90 C160 124 172 152 194 184 H174 C160 150 150 120 142 80 Z" fill="#6a4a24" opacity="0.55"/>
+  <path d="M84 140 Q128 130 172 140" fill="none" stroke="#6a4a24" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M70 164 Q128 154 186 164" fill="none" stroke="#d4aa58" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="128" cy="188" rx="72" ry="12" fill="#d4aa58" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <ellipse cx="128" cy="189" rx="60" ry="7" fill="#3a2418" />
+  <path d="M76 184 Q104 178 134 180" fill="none" stroke="#f0d890" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+</svg>

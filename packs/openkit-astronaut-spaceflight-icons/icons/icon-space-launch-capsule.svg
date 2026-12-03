@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-space-launch-capsule">
+  <!-- Open Kit CC0 original geometry: conical white and charcoal reentry command capsule with a safety-orange escape spire tip, an orange band, a round cyan viewport and a charcoal heat shield. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-space-launch-capsule</title>
+  <g transform="translate(0 8) translate(128 128) scale(0.9) translate(-128 -128)">
+  <path d="M124 40 H132 V96 H124 Z" fill="#7a8494" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M128 10 L140 34 L136 54 H120 L116 34 Z" fill="#f06a1c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M128 16 L122 34 L124 50 H128 Z" fill="#ffa060" opacity="0.9"/>
+  <path d="M106 92 H150 V108 H106 Z" fill="#aab4c2" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M104 106 L152 106 L210 196 L46 196 Z" fill="#e8eef4" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M104 106 L118 106 L78 196 L46 196 Z" fill="#ffffff" opacity="0.95"/>
+  <path d="M140 106 L152 106 L210 196 L180 196 Z" fill="#b8c2d0" opacity="0.7"/>
+  <path d="M122 110 L100 192" fill="none" stroke="#343a46" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity="0.7"/>
+  <path d="M134 110 L156 192" fill="none" stroke="#343a46" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity="0.7"/>
+  <path d="M92 140 L164 140 L170 150 L86 150 Z" fill="#f06a1c" />
+  <circle cx="108" cy="168" r="13" fill="#343a46" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <circle cx="108" cy="168" r="8" fill="#30d8f8" />
+  <circle cx="105" cy="165" r="2.6" fill="#b8f8ff" />
+  <path d="M40 194 H216 Q214 222 128 224 Q42 222 40 194 Z" fill="#343a46" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M56 200 H120 Q90 212 60 206 Z" fill="#7a8494" opacity="0.5"/>
+  </g>
+</svg>

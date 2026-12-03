@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-sprites-props-chocolate-confectioner",
+  "family": "chocolate-confectioner-props",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "world-prop footing: floor-contact centre near x=128, y=216 on the untrimmed 256x256 canvas; pivot (128, 216); the soft contact shadow sits under the footing",
+  "layout": "sprites/<name>.svg + sprites/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and are listed in the checksum file",
+  "items": [
+    {
+      "id": "prop-chocolatier-tempering-tablestone",
+      "kind": "sprite",
+      "function": "heavy walnut table with a thick cream veined marble slab holding a glossy ripple of tempered dark chocolate and two upright steel scrapers side by side",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-chocolatier-tempering-tablestone.svg",
+      "png": "sprites/prop-chocolatier-tempering-tablestone.png",
+      "sha256_svg": "40bc10375cf254c696b0b78d99982a4cc6b14b028bc843000fe91ea0e8c0d37a",
+      "bytes_svg": 3325,
+      "sha256_png": "059afcfeb5330236b19da866e18af057fde3173ad1d98d4cac348105041e89db",
+      "bytes_png": 6328
+    },
+    {
+      "id": "prop-chocolatier-dragee-panner",
+      "kind": "sprite",
+      "function": "tilted hammered copper sugar panning drum on a cast iron pedestal with pastel pistachio raspberry and cream dragees and a walnut catch tray of spilled dragees",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-chocolatier-dragee-panner.svg",
+      "png": "sprites/prop-chocolatier-dragee-panner.png",
+      "sha256_svg": "359c1b26222744cb4c5e5ce422227c84da402b5d7e9ebd96a4ef2028b0863569",
+      "bytes_svg": 3487,
+      "sha256_png": "e20a2a3bf2ad10513de70a3b97f4da09ac1d9ac4ebc23c0615bac702ecd2b806",
+      "bytes_png": 10699
+    },
+    {
+      "id": "prop-chocolatier-cacao-melanger",
+      "kind": "sprite",
+      "function": "staved wooden stone melanger basin on a low walnut workbench with twin granite roller wheels turning in rich liquid cocoa under a walnut arm",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-chocolatier-cacao-melanger.svg",
+      "png": "sprites/prop-chocolatier-cacao-melanger.png",
+      "sha256_svg": "b0878f48a830b1bc1014c6000029841a89706ef2118761dd4fe90f28514c485b",
+      "bytes_svg": 3559,
+      "sha256_png": "87ce312ea9c06ac56d4e4df8fcaabfa2941ca66d6978ca8d98f1cd933b06ddd7",
+      "bytes_png": 7637
+    },
+    {
+      "id": "prop-chocolatier-bonbon-tierstand",
+      "kind": "sprite",
+      "function": "polished walnut cabinet carrying a three tier brass stand with rows of dark pistachio and raspberry dusted truffles",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-chocolatier-bonbon-tierstand.svg",
+      "png": "sprites/prop-chocolatier-bonbon-tierstand.png",
+      "sha256_svg": "13b8c8cb203edb95e1dec47e742e7bc703f1ae8e3d3d2b6fa4613e0d19b7e5c7",
+      "bytes_svg": 4325,
+      "sha256_png": "dbe87eaf65fe6ea0ae1c205ebe0eff6908a41add918c7df8e81bbf68a2f647a2",
+      "bytes_png": 10682
+    },
+    {
+      "id": "prop-chocolatier-taffy-puller",
+      "kind": "sprite",
+      "function": "upright walnut post with a curved brass pulling hook draped with a glossy loop of raspberry and cream pulled taffy above a marble tray of wrapped pieces",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-chocolatier-taffy-puller.svg",
+      "png": "sprites/prop-chocolatier-taffy-puller.png",
+      "sha256_svg": "0d0f696e16b6803b974ab95103c9dfef88af630f8e49a6a6895787f45c7d411a",
+      "bytes_svg": 3583,
+      "sha256_png": "4f88b699b168712ab121b8dff854229a55abb2399f06f42476e7e5ecaad804fd",
+      "bytes_png": 8769
+    },
+    {
+      "id": "prop-chocolatier-ballotin-shelfcase",
+      "kind": "sprite",
+      "function": "tall straight sided walnut shelf case holding gold foil and raspberry paper ballotin gift boxes each with a single vertical ribbon and a tidy bow",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-chocolatier-ballotin-shelfcase.svg",
+      "png": "sprites/prop-chocolatier-ballotin-shelfcase.png",
+      "sha256_svg": "ffdc8e64e803b615e590cdfc04870437a5308e8084ce97f50f2328078a1a5c4e",
+      "bytes_svg": 7286,
+      "sha256_png": "b324379e9687a5c9bb384507731238061c24b798de1304caeed8c0ecd630d138",
+      "bytes_png": 8855
+    },
+    {
+      "id": "prop-chocolatier-molinillo-warmer",
+      "kind": "sprite",
+      "function": "walnut side table with a brass spirit warmer under a hammered copper drinking chocolate pot with an upright molinillo whisk and two cream cups",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-chocolatier-molinillo-warmer.svg",
+      "png": "sprites/prop-chocolatier-molinillo-warmer.png",
+      "sha256_svg": "0ba40cf4ac518a71fc14457f9664d9816b3bd9700defd07d70e4e3f511e323fa",
+      "bytes_svg": 3945,
+      "sha256_png": "36a33e81855747ed7dfe5ca175e36bfcd8fbd435524842498f90a488add62804",
+      "bytes_png": 8001
+    },
+    {
+      "id": "prop-chocolatier-ganache-spillspire",
+      "kind": "sprite",
+      "function": "tall three tier polished brass spire cascading glossy milk chocolate curtains onto a cream marble pedestal",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-chocolatier-ganache-spillspire.svg",
+      "png": "sprites/prop-chocolatier-ganache-spillspire.png",
+      "sha256_svg": "43f1f812fdcd420f516945e3573b95343c210b4dd54c88d650270eacce20c782",
+      "bytes_svg": 3047,
+      "sha256_png": "856ebed2305fddb8c964d8b2ea72335dfbd61c3c9779e742de7aed7091ae7834",
+      "bytes_png": 9864
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "a5df1b7b6ac39ec18f4ec4066c14773bca9b447e56e7e32860045eb28297966c",
+      "bytes": 2512
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "f99f79e55318608e3444aae23c06ee417cf776a0a4f7fa6aa2850e2795707900",
+      "bytes": 1091
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "7eed9325033bd1aa8cd89298cf54def8dfb83f92150c9b116187bf48e4738c82",
+      "bytes": 3710
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "14706e7e04bf6304797f778267192a13f5dd9ae12897bb55eaf17a7bc6e1ba82",
+      "bytes": 71370
+    },
+    {
+      "path": "sprites/prop-chocolatier-ballotin-shelfcase.png",
+      "sha256": "b324379e9687a5c9bb384507731238061c24b798de1304caeed8c0ecd630d138",
+      "bytes": 8855
+    },
+    {
+      "path": "sprites/prop-chocolatier-ballotin-shelfcase.svg",
+      "sha256": "ffdc8e64e803b615e590cdfc04870437a5308e8084ce97f50f2328078a1a5c4e",
+      "bytes": 7286
+    },
+    {
+      "path": "sprites/prop-chocolatier-bonbon-tierstand.png",
+      "sha256": "dbe87eaf65fe6ea0ae1c205ebe0eff6908a41add918c7df8e81bbf68a2f647a2",
+      "bytes": 10682
+    },
+    {
+      "path": "sprites/prop-chocolatier-bonbon-tierstand.svg",
+      "sha256": "13b8c8cb203edb95e1dec47e742e7bc703f1ae8e3d3d2b6fa4613e0d19b7e5c7",
+      "bytes": 4325
+    },
+    {
+      "path": "sprites/prop-chocolatier-cacao-melanger.png",
+      "sha256": "87ce312ea9c06ac56d4e4df8fcaabfa2941ca66d6978ca8d98f1cd933b06ddd7",
+      "bytes": 7637
+    },
+    {
+      "path": "sprites/prop-chocolatier-cacao-melanger.svg",
+      "sha256": "b0878f48a830b1bc1014c6000029841a89706ef2118761dd4fe90f28514c485b",
+      "bytes": 3559
+    },
+    {
+      "path": "sprites/prop-chocolatier-dragee-panner.png",
+      "sha256": "e20a2a3bf2ad10513de70a3b97f4da09ac1d9ac4ebc23c0615bac702ecd2b806",
+      "bytes": 10699
+    },
+    {
+      "path": "sprites/prop-chocolatier-dragee-panner.svg",
+      "sha256": "359c1b26222744cb4c5e5ce422227c84da402b5d7e9ebd96a4ef2028b0863569",
+      "bytes": 3487
+    },
+    {
+      "path": "sprites/prop-chocolatier-ganache-spillspire.png",
+      "sha256": "856ebed2305fddb8c964d8b2ea72335dfbd61c3c9779e742de7aed7091ae7834",
+      "bytes": 9864
+    },
+    {
+      "path": "sprites/prop-chocolatier-ganache-spillspire.svg",
+      "sha256": "43f1f812fdcd420f516945e3573b95343c210b4dd54c88d650270eacce20c782",
+      "bytes": 3047
+    },
+    {
+      "path": "sprites/prop-chocolatier-molinillo-warmer.png",
+      "sha256": "36a33e81855747ed7dfe5ca175e36bfcd8fbd435524842498f90a488add62804",
+      "bytes": 8001
+    },
+    {
+      "path": "sprites/prop-chocolatier-molinillo-warmer.svg",
+      "sha256": "0ba40cf4ac518a71fc14457f9664d9816b3bd9700defd07d70e4e3f511e323fa",
+      "bytes": 3945
+    },
+    {
+      "path": "sprites/prop-chocolatier-taffy-puller.png",
+      "sha256": "4f88b699b168712ab121b8dff854229a55abb2399f06f42476e7e5ecaad804fd",
+      "bytes": 8769
+    },
+    {
+      "path": "sprites/prop-chocolatier-taffy-puller.svg",
+      "sha256": "0d0f696e16b6803b974ab95103c9dfef88af630f8e49a6a6895787f45c7d411a",
+      "bytes": 3583
+    },
+    {
+      "path": "sprites/prop-chocolatier-tempering-tablestone.png",
+      "sha256": "059afcfeb5330236b19da866e18af057fde3173ad1d98d4cac348105041e89db",
+      "bytes": 6328
+    },
+    {
+      "path": "sprites/prop-chocolatier-tempering-tablestone.svg",
+      "sha256": "40bc10375cf254c696b0b78d99982a4cc6b14b028bc843000fe91ea0e8c0d37a",
+      "bytes": 3325
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-paint-table-easel">
+  <!-- Open Kit CC0 original geometry: compact three-legged tabletop A-frame wooden studio easel holding a small cream linen canvas with a simple sunlit mountain-and-horizon colour block study. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-paint-table-easel</title>
+  <g transform="translate(-6 0) translate(128 128) scale(0.96) translate(-128 -128)">
+  <path d="M132 40 L214 228" fill="none" stroke="#1c161e" stroke-width="20" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M132 40 L214 228" fill="none" stroke="#3a2214" stroke-width="11" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M124 38 L58 228" fill="none" stroke="#1c161e" stroke-width="22" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M132 38 L192 228" fill="none" stroke="#1c161e" stroke-width="22" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M124 38 L58 228" fill="none" stroke="#6a4026" stroke-width="13" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M132 38 L192 228" fill="none" stroke="#6a4026" stroke-width="13" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M120 46 L62 222" fill="none" stroke="#bc8656" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+  <path d="M110 30 H146 V46 H110 Z" fill="#946238" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M114 34 H132 V38 H114 Z" fill="#bc8656" opacity="0.9"/>
+  <path d="M64 62 H192 V176 H64 Z" fill="#e8d8b0" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M68 66 H188 V70 H68 Z" fill="#fff4d8" opacity="0.9"/>
+  <path d="M78 76 H178 V150 H78 Z" fill="#ffe870" />
+  <path d="M78 76 H178 V104 H78 Z" fill="#8ad4d8" />
+  <circle cx="150" cy="98" r="11" fill="#f8c820" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <path d="M78 140 L78 118 L104 94 L126 124 L146 108 L178 138 L178 140 Z" fill="#5a7aea" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <path d="M78 140 L78 126 L96 110 L112 140 Z" fill="#2a46c8" opacity="0.85"/>
+  <path d="M78 138 H178 V150 H78 Z" fill="#1ea078" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <path d="M78 146 H178 V150 H78 Z" fill="#0e6a4c" opacity="0.55"/>
+  <path d="M78 76 H178 V150 H78 Z" fill="none" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M60 176 H196 V192 H60 Z" fill="#946238" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M64 180 H192 V184 H64 Z" fill="#bc8656" opacity="0.9"/>
+  </g>
+</svg>

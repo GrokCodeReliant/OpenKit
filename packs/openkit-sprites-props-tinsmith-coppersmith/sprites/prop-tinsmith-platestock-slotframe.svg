@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-tinsmith-platestock-slotframe">
+  <!-- Open Kit CC0 original geometry: low oak slot frame of parallel leaning tinplate and rosy copper sheets with a coiled roll of copper strip on its end post. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-tinsmith-platestock-slotframe</title>
+  <ellipse cx="128" cy="222" rx="104" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <polygon points="220,180 230,175 230,201 220,206" fill="#7a5228" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="36,180 46,175 230,175 220,180" fill="#d8a468" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="36" y="180" width="184" height="26" rx="0" fill="#b07c44" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="40" y="120" width="14" height="60" rx="1" fill="#7a5228" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="202" y="120" width="14" height="60" rx="1" fill="#7a5228" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M62 180 L80 88 L102 88 L84 180 Z" fill="#d4dbe2" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M82 98 L74 140" fill="none" stroke="#f6faff" stroke-width="1.8" stroke-opacity="1" stroke-linecap="round"/>
+  <path d="M80 180 L98 88 L120 88 L102 180 Z" fill="#d88466" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M100 98 L92 140" fill="none" stroke="#f4b49a" stroke-width="1.8" stroke-opacity="1" stroke-linecap="round"/>
+  <path d="M98 180 L116 88 L138 88 L120 180 Z" fill="#d4dbe2" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M118 98 L110 140" fill="none" stroke="#f6faff" stroke-width="1.8" stroke-opacity="1" stroke-linecap="round"/>
+  <path d="M116 180 L134 88 L156 88 L138 180 Z" fill="#d88466" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M136 98 L128 140" fill="none" stroke="#f4b49a" stroke-width="1.8" stroke-opacity="1" stroke-linecap="round"/>
+  <path d="M134 180 L152 88 L174 88 L156 180 Z" fill="#d4dbe2" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M154 98 L146 140" fill="none" stroke="#f6faff" stroke-width="1.8" stroke-opacity="1" stroke-linecap="round"/>
+  <path d="M152 180 L170 88 L192 88 L174 180 Z" fill="#d4dbe2" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M172 98 L164 140" fill="none" stroke="#f6faff" stroke-width="1.8" stroke-opacity="1" stroke-linecap="round"/>
+  <path d="M170 180 L188 88 L210 88 L192 180 Z" fill="#d88466" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M190 98 L182 140" fill="none" stroke="#f4b49a" stroke-width="1.8" stroke-opacity="1" stroke-linecap="round"/>
+  <ellipse cx="47" cy="102" rx="24" ry="24" fill="#d88466" stroke="#1c161e" stroke-width="2.4" />
+  <ellipse cx="47" cy="102" rx="18" ry="18" fill="#9a5038" stroke="#1c161e" stroke-width="2.4" />
+  <ellipse cx="47" cy="102" rx="12" ry="12" fill="#d88466" stroke="#1c161e" stroke-width="2.4" />
+  <ellipse cx="47" cy="102" rx="6" ry="6" fill="#9a5038" stroke="#1c161e" stroke-width="2.4" />
+  <ellipse cx="47" cy="102" rx="3" ry="3" fill="#24242c" stroke="#1c161e" stroke-width="1.6" />
+  </g>
+</svg>

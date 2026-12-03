@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-tinsmith-wares-shopboard">
+  <!-- Open Kit CC0 original geometry: oak shop counter showing a rosy hammered copper pitcher a tin coffee pot and three nested tin measures in a row. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-tinsmith-wares-shopboard</title>
+  <ellipse cx="128" cy="222" rx="104" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <polygon points="216,136 226,131 226,201 216,206" fill="#7a5228" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="36,136 46,131 226,131 216,136" fill="#d8a468" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="36" y="136" width="180" height="70" rx="0" fill="#b07c44" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="46" y="148" width="48" height="48" rx="2" fill="#d8a468" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round"/>
+  <rect x="106" y="148" width="48" height="48" rx="2" fill="#d8a468" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round"/>
+  <rect x="160" y="148" width="46" height="48" rx="2" fill="#d8a468" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round"/>
+  <rect x="32" y="128" width="190" height="10" rx="2" fill="#7a5228" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M60 128 Q52 104 66 90 L64 78 L54 70 L88 72 L86 90 Q100 104 92 128 Z" fill="#d88466" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M88 80 Q106 90 95 116" fill="none" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M88 80 Q106 90 95 116" fill="none" stroke="#9a5038" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="70" cy="100" rx="2.4" ry="1.6" fill="#f4b49a" />
+  <ellipse cx="82" cy="108" rx="2.4" ry="1.6" fill="#f4b49a" />
+  <ellipse cx="74" cy="118" rx="2.4" ry="1.6" fill="#f4b49a" />
+  <ellipse cx="86" cy="94" rx="2.4" ry="1.6" fill="#f4b49a" />
+  <path d="M114 128 L118 72 L146 72 L150 128 Z" fill="#d4dbe2" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M124 72 Q132 60 140 72 Z" fill="#8e98a4" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="132" cy="62" rx="3" ry="3" fill="#d8aa44" stroke="#1c161e" stroke-width="1.6" />
+  <path d="M116 112 L100 84" fill="none" stroke="#1c161e" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M116 112 L100 84" fill="none" stroke="#d4dbe2" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M148 82 Q164 96 149 118" fill="none" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M148 82 Q164 96 149 118" fill="none" stroke="#8e98a4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M124 80 L122 120" fill="none" stroke="#f6faff" stroke-width="2.4" stroke-opacity="1" stroke-linecap="round"/>
+  <path d="M166.0 128 L166.0 98 L206.0 98 L206.0 128 Z" fill="#d4dbe2" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="186" cy="98" rx="20" ry="3" fill="#8e98a4" stroke="#1c161e" stroke-width="2" />
+  <path d="M171.0 128 L171.0 86 L201.0 86 L201.0 128 Z" fill="#d4dbe2" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="186" cy="86" rx="15" ry="3" fill="#8e98a4" stroke="#1c161e" stroke-width="2" />
+  <path d="M176.0 128 L176.0 74 L196.0 74 L196.0 128 Z" fill="#d4dbe2" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="186" cy="74" rx="10" ry="3" fill="#8e98a4" stroke="#1c161e" stroke-width="2" />
+  </g>
+</svg>

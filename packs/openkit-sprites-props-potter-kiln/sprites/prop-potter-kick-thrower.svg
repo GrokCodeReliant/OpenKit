@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-potter-kick-thrower">
+  <!-- Open Kit CC0 original geometry: traditional pine kick wheel frame with a heavy stone flywheel below a splash pan and slate wheelhead holding a half thrown terracotta vase with an attached seat. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-potter-kick-thrower</title>
+  <ellipse cx="126" cy="222" rx="104" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <rect x="40" y="150" width="10" height="56" rx="1" fill="#a88c5c" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <polygon points="72,140 78,137 78,147 72,150" fill="#a88c5c" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round" />
+  <polygon points="30,140 36,137 78,137 72,140" fill="#f4e0b8" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round" />
+  <rect x="30" y="140" width="42" height="10" rx="0" fill="#e0c494" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <rect x="72" y="120" width="12" height="86" rx="1" fill="#a88c5c" stroke="#1c161e" stroke-width="4.2" stroke-linejoin="round"/>
+  <rect x="192" y="120" width="12" height="86" rx="1" fill="#a88c5c" stroke="#1c161e" stroke-width="4.2" stroke-linejoin="round"/>
+  <rect x="132" y="132" width="10" height="42" rx="1" fill="#5e6670" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M88 176 L88 188 A49 11 0 0 0 186 188 L186 176 Z" fill="#6c6c7a" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="137" cy="176" rx="49" ry="11" fill="#9c9ca8" stroke="#1c161e" stroke-width="4.4" />
+  <ellipse cx="124" cy="174" rx="22" ry="3.4" fill="#c2c2cc" fill-opacity="0.7"/>
+  <polygon points="200,118 208,114 208,126 200,130" fill="#a88c5c" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round" />
+  <polygon points="64,118 72,114 208,114 200,118" fill="#f4e0b8" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round" />
+  <rect x="64" y="118" width="136" height="12" rx="0" fill="#e0c494" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round"/>
+  <path d="M94 94 L182 94 L176 120 L100 120 Z" fill="#a88c5c" stroke="#1c161e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="138" cy="94" rx="44" ry="7" fill="#6a5040" stroke="#1c161e" stroke-width="3.6" />
+  <ellipse cx="138" cy="92" rx="30" ry="5" fill="#5e6670" stroke="#1c161e" stroke-width="3" />
+  <path d="M124 91 Q112 74 126 62 Q130 56 126 50 L150 50 Q146 56 150 62 Q164 74 152 91 Z" fill="#c4683c" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 84 Q120 74 130 64" fill="none" stroke="#e8946a" stroke-width="2.4"/>
+  <ellipse cx="138" cy="50" rx="12" ry="2.6" fill="#8a4222" stroke="#1c161e" stroke-width="2" />
+  <path d="M132 70 L134 70" stroke="#8a4222" stroke-width="0"/>
+  <path d="M138 70 L140 70" stroke="#8a4222" stroke-width="0"/>
+  <path d="M144 70 L146 70" stroke="#8a4222" stroke-width="0"/>
+  </g>
+</svg>

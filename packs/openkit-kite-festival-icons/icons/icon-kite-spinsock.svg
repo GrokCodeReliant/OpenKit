@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-kite-spinsock">
+  <!-- Open Kit CC0 original geometry: hanging spinsock line ornament, a cream fabric tube wrapped in parallel helical stripes of vermilion, cobalt, marigold and emerald, on a bamboo hoop and a swivel ring. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-kite-spinsock</title>
+  <g transform="translate(0 4) translate(128 128) scale(0.96) translate(-128 -128)">
+  <path d="M84 70 L172 70 L180 206 L76 206 Z" fill="#fffaec" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M82.2 100 L172.4 76 L173.4 94 L81.2 118 Z" fill="#e8481e" />
+  <path d="M80.6 128 L174 104 L175.1 122 L79.5 146 Z" fill="#2a5ad0" />
+  <path d="M78.9 156 L175.6 132 L176.7 150 L77.9 174 Z" fill="#ffc21e" />
+  <path d="M77.3 184 L177.3 160 L178.4 178 L76.2 202 Z" fill="#28a85a" />
+  <path d="M84 70 L172 70 L180 206 L76 206 Z" fill="none" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <ellipse cx="128" cy="206" rx="52" ry="12" fill="#14388a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <ellipse cx="128" cy="70" rx="44" ry="10" fill="#d8b060" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M128 60 L128 40" fill="none" stroke="#1c161e" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <circle cx="128" cy="34" r="8" fill="none" stroke="#1c161e" stroke-width="5"/>
+  <path d="M128 26 L128 14" fill="none" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+</svg>

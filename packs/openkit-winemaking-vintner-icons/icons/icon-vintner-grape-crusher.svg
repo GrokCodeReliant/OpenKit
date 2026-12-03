@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-vintner-grape-crusher">
+  <!-- Open Kit CC0 original geometry: wooden basket wine press with vertical slatted oak staves, iron bands, a central threaded screw with a hand wheel, and a tray spout for ruby juice. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-vintner-grape-crusher</title>
+  <g transform="translate(-2 -8) translate(128 128) scale(0.84) translate(-128 -128)">
+  <path d="M26 206 Q26 190 40 190 H216 Q230 190 230 206 V214 Q230 226 216 226 H40 Q26 226 26 214 Z" fill="#7a4a1c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M36 196 H212 V201 H36 Z" fill="#dcaa5e" opacity="0.7"/>
+  <path d="M200 206 L236 218 Q242 222 238 228 L232 232 L196 222 Z" fill="#4a505c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M204 210 L230 220 V222 L204 214 Z" fill="#7a8290" opacity="0.9"/>
+  <path d="M62 96 H194 V196 Q128 212 62 196 Z" fill="#b07a38" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <path d="M84 104 V202" fill="none" stroke="#7a4a1c" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" opacity="0.85"/>
+  <path d="M106 104 V202" fill="none" stroke="#7a4a1c" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" opacity="0.85"/>
+  <path d="M128 104 V202" fill="none" stroke="#7a4a1c" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" opacity="0.85"/>
+  <path d="M150 104 V202" fill="none" stroke="#7a4a1c" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" opacity="0.85"/>
+  <path d="M172 104 V202" fill="none" stroke="#7a4a1c" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" opacity="0.85"/>
+  <path d="M68 104 H84 V198 Q74 196 68 194 Z" fill="#dcaa5e" opacity="0.7"/>
+  <path d="M178 104 H190 V196 Q184 198 178 199 Z" fill="#7a4a1c" opacity="0.35"/>
+  <path d="M60 118 Q128 132 196 118 V130 Q128 144 60 130 Z" fill="#4a505c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M66 121 Q128 134 190 121 V123 Q128 136 66 123 Z" fill="#7a8290" opacity="0.9"/>
+  <path d="M60 150 Q128 164 196 150 V162 Q128 176 60 162 Z" fill="#4a505c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M66 153 Q128 166 190 153 V155 Q128 168 66 155 Z" fill="#7a8290" opacity="0.9"/>
+  <path d="M60 182 Q128 196 196 182 V194 Q128 208 60 194 Z" fill="#4a505c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M66 185 Q128 198 190 185 V187 Q128 200 66 187 Z" fill="#7a8290" opacity="0.9"/>
+  <ellipse cx="128" cy="96" rx="66" ry="16" fill="#dcaa5e" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <ellipse cx="128" cy="96" rx="54" ry="11" fill="#7a4a1c" />
+  <path d="M118 96 V44 H138 V96 Z" fill="#4a505c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M120 58 L136 52" fill="none" stroke="#2a2e38" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity="0.85"/>
+  <path d="M120 68 L136 62" fill="none" stroke="#2a2e38" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity="0.85"/>
+  <path d="M120 78 L136 72" fill="none" stroke="#2a2e38" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity="0.85"/>
+  <path d="M120 88 L136 82" fill="none" stroke="#2a2e38" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity="0.85"/>
+  <path d="M120 50 H126 V94 H120 Z" fill="#7a8290" opacity="0.7"/>
+  <ellipse cx="128" cy="40" rx="46" ry="13" fill="#b07a38" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <ellipse cx="128" cy="38" rx="36" ry="8" fill="#dcaa5e" />
+  <circle cx="128" cy="38" r="7" fill="#4a505c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  </g>
+  <path d="M208 213.0 C210.0 219.0 214.0 222.0 214.0 227.0 C214.0 232.0 202.0 232.0 202.0 227.0 C202.0 222.0 206.0 219.0 208 213.0 Z" fill="#a80f2c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M205.0 224 C204.5 227.0 206.5 229.0 208 229.0 C206.0 227.0 206.0 225.0 205.0 224 Z" fill="#e04058" />
+</svg>

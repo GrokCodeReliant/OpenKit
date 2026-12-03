@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-tea-dora-gong">
+  <!-- Open Kit CC0 original geometry: bronze tea-house gong with a raised central boss hanging on cinnabar cords from a black lacquer beam with upturned ends on two wooden posts. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-tea-dora-gong</title>
+  <g transform="translate(0 -2) translate(128 128) scale(0.92) translate(-128 -128)">
+  <path d="M30 220 H90 V236 H30 Z" fill="#4a2c16" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M166 220 H226 V236 H166 Z" fill="#4a2c16" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M52 64 H68 V222 H52 Z" fill="#7a4c28" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M188 64 H204 V222 H188 Z" fill="#7a4c28" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M55 70 H59 V218 H55 Z" fill="#a8743e" opacity="0.8"/>
+  <path d="M191 70 H195 V218 H191 Z" fill="#a8743e" opacity="0.8"/>
+  <path d="M34 52 H222 Q228 52 228 58 V66 Q228 72 222 72 H34 Q28 72 28 66 V58 Q28 52 34 52 Z" fill="#24202a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M40 56 H216 V61 H40 Z" fill="#4a4452" opacity="0.8"/>
+  <path d="M104 72 L116 96 M152 72 L140 96" fill="none" stroke="#1c161e" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M104 72 L116 96 M152 72 L140 96" fill="none" stroke="#c8321e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <circle cx="128" cy="148" r="56" fill="#a87a34" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <circle cx="128" cy="148" r="44" fill="none" stroke="#6a4418" stroke-width="4" opacity="0.7"/>
+  <path d="M84 132 C90 110 106 98 124 96 C106 108 96 122 94 140 Z" fill="#dcb060" opacity="0.95"/>
+  <circle cx="128" cy="148" r="16" fill="#dcb060" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <circle cx="124" cy="144" r="5" fill="#fff0b0" />
+  </g>
+</svg>

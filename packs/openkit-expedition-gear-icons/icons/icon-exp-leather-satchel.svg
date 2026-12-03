@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-exp-leather-satchel">
+  <!-- Open Kit CC0 original geometry: stitched brown leather explorer messenger bag with a brass buckle flap and a shoulder strap. Inventory icon; visual center alignment on 256 canvas (not an engine ground pivot). No fonts/scripts/external refs. -->
+  <title>icon-exp-leather-satchel</title>
+  <g transform="translate(0 4) translate(128 128) scale(0.9) translate(-128 -128)">
+  <path d="M60 104 C54 6 202 6 196 104" fill="none" stroke="#1c161e" stroke-width="24" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M60 104 C54 6 202 6 196 104" fill="none" stroke="#84502c" stroke-width="14" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M62 96 C58 20 198 20 194 96" fill="none" stroke="#f0d8a8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 5"/>
+  <path d="M70 60 C86 22 140 14 170 24" fill="none" stroke="#dca86c" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M36 100 H220 L212 206 Q208 218 196 218 H60 Q48 218 44 206 Z" fill="#84502c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <path d="M44 112 H70 L72 208 H52 Z" fill="#b27a46" />
+  <path d="M200 112 H216 L210 204 H196 Z" fill="#46281a" />
+  <path d="M52 200 H204" fill="none" stroke="#f0d8a8" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+  <path d="M64 150 H192 V198 H64 Z" fill="#b27a46" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M70 156 H186" fill="none" stroke="#f4e0b8" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+  <path d="M32 94 H224 L214 150 Q128 186 42 150 Z" fill="#b27a46" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <path d="M44 102 H96 Q80 132 54 142 Z" fill="#dca86c" />
+  <path d="M46 106 H210 L204 142 Q128 172 52 142 Z" fill="none" stroke="#fff0cc" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+  <path d="M116 150 H140 V196 H116 Z" fill="#46281a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M104 148 H152 V178 H104 Z" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M112 156 H144 V170 H112 Z" fill="#46281a" />
+  <path d="M108 152 H148 V158 H108 Z" fill="#f0d890" />
+  <circle cx="128" cy="163" r="4" fill="#d4aa58" />
+  <circle cx="60" cy="110" r="6" fill="#d4aa58" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <circle cx="196" cy="110" r="6" fill="#d4aa58" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  </g>
+</svg>

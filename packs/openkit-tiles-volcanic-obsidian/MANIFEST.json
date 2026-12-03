@@ -1,0 +1,311 @@
+{
+  "pack": "openkit-tiles-volcanic-obsidian",
+  "family": "tiles-volcanic-obsidian",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "tiling_convention": "world-grid tiles on an untrimmed 256x256 canvas; seamless-xy tiles wrap on both axes, seamless-x tiles wrap on the horizontal axis, overlay tiles keep alpha for placement on any floor; not inventory icons",
+  "layout": "tiles/<name>.svg + tiles/<name>.png; sheet/CONTACT_SHEET.png; sheet/SEAM_PREVIEW.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and are not listed in files[]",
+  "items": [
+    {
+      "id": "tile-volc-basalt-floor",
+      "kind": "tile",
+      "function": "seamless dark charcoal-slate basalt ground with polygonal cooling fractures and warm grey ash dust",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-volc-basalt-floor.svg",
+      "png": "tiles/tile-volc-basalt-floor.png",
+      "sha256_svg": "8e8708378af4fcfa5ca4556bc47d3f88e2720722bc7c9be2494d5d63966a02c5",
+      "bytes_svg": 73334,
+      "sha256_png": "3a5f0d423655fb9d11841b3884bc889e85794285f541262bea433ef5951c5239",
+      "bytes_png": 52593
+    },
+    {
+      "id": "tile-volc-ash-ground",
+      "kind": "tile",
+      "function": "seamless soft charcoal ash plain with wind-swept cinder ripples and scattered tiny pumice pebbles",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-volc-ash-ground.svg",
+      "png": "tiles/tile-volc-ash-ground.png",
+      "sha256_svg": "dbe53413b9e92b9f5c9d1d57331445e71af668cf035b73f3dde7716d5afaf233",
+      "bytes_svg": 146697,
+      "sha256_png": "fa39841c2a2a58888e68f24ddd77ff596417f46cc40b8ff02d8f23f261347ecc",
+      "bytes_png": 52319
+    },
+    {
+      "id": "tile-volc-obsidian-flagstone",
+      "kind": "tile",
+      "function": "seamless staggered glassy obsidian paving slabs with pale-violet edge highlights and ash-filled joints",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-volc-obsidian-flagstone.svg",
+      "png": "tiles/tile-volc-obsidian-flagstone.png",
+      "sha256_svg": "e7c501f0b1d235b1d6f4da78a364d9b8b00ea4d71ae3271809d220d6fae0cd3e",
+      "bytes_svg": 82702,
+      "sha256_png": "f844e88de47e15ab0d6b5e9af692537bed263c4de4b50b4deefc87c9a53089fb",
+      "bytes_png": 36883
+    },
+    {
+      "id": "tile-volc-lava-flow",
+      "kind": "tile",
+      "function": "seamless molten magma stream with bright yellow-orange hot channels, deep crimson-orange crust, and floating dark slag islands",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-volc-lava-flow.svg",
+      "png": "tiles/tile-volc-lava-flow.png",
+      "sha256_svg": "69b1de77b79d20404b1548f41eb71fd13afda89169ebb5d72d4c1fb4edb2583d",
+      "bytes_svg": 135013,
+      "sha256_png": "c2a8cdbe82209cc25d552c02d99f632d4e67fa6966b9806d0a4e433971fb02d5",
+      "bytes_png": 70289
+    },
+    {
+      "id": "tile-volc-lava-bank",
+      "kind": "tile",
+      "function": "craggy cooled basalt bank on a transparent ground, with a glowing ember crust meeting lava that settles to the lava-flow base colour at the bottom edge; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-volc-lava-bank.svg",
+      "png": "tiles/tile-volc-lava-bank.png",
+      "sha256_svg": "ee3413ceed68d31c640981f3571521215fe386cde47b6f9b62504d1818ee2366",
+      "bytes_svg": 52662,
+      "sha256_png": "e1a025e6fa2935f95a39065cdb6884f0d01d17c19c849ab7e11761c3f9835cb4",
+      "bytes_png": 27232
+    },
+    {
+      "id": "tile-volc-basalt-wall-top",
+      "kind": "tile",
+      "function": "seamless columnar basalt plateau top of hexagonal plates with warm soot-rimmed seams",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-volc-basalt-wall-top.svg",
+      "png": "tiles/tile-volc-basalt-wall-top.png",
+      "sha256_svg": "535cf07ea1f71f266465160616f31c1728dedcd45b9dff303d73f2d5d513590c",
+      "bytes_svg": 85241,
+      "sha256_png": "185e559a5353ce9a43ad2250988adb9379a1f8f3346457839129854018d19d1f",
+      "bytes_png": 65364
+    },
+    {
+      "id": "tile-volc-basalt-wall-face",
+      "kind": "tile",
+      "function": "seamless columnar basalt cliff face with vertical flutes, staggered horizontal ledges, and ember-glowing undersides",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-volc-basalt-wall-face.svg",
+      "png": "tiles/tile-volc-basalt-wall-face.png",
+      "sha256_svg": "e3f63fdeb9cebbe2dbc16ab651c4f4a18aa48b1354d07dc4e1cb6be9bd6c1aca",
+      "bytes_svg": 126972,
+      "sha256_png": "9de1005ccb718ba63eb7df3111a4ef1259a18319440079e1f9a48303d53bc4ad",
+      "bytes_png": 47136
+    },
+    {
+      "id": "tile-volc-basalt-wall-corner",
+      "kind": "tile",
+      "function": "outer basalt corner with a rounded transparent top-left; the right and bottom edges carry the basalt-wall-top plates",
+      "tiling": "edge-piece",
+      "svg": "tiles/tile-volc-basalt-wall-corner.svg",
+      "png": "tiles/tile-volc-basalt-wall-corner.png",
+      "sha256_svg": "32ac2725a28335ebe89be66e6cb22bb997573db17624b224b148c75f20b78bc3",
+      "bytes_svg": 90109,
+      "sha256_png": "86ea6afb71890e01ccabbdcdcf8138c814d081fc2bdf6da95f7b1dd15f570239",
+      "bytes_png": 66724
+    },
+    {
+      "id": "tile-volc-cracked-ember",
+      "kind": "tile",
+      "function": "seamless dark volcanic crust of plates split by separate glowing orange-amber heat fissures",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-volc-cracked-ember.svg",
+      "png": "tiles/tile-volc-cracked-ember.png",
+      "sha256_svg": "e938084ef6bb3d448f1296f7f3d442d59924036a97f1d7c8aeafe6666df7e993",
+      "bytes_svg": 87670,
+      "sha256_png": "617d5021ba24316de13fdf695ec2a7f0871f81c4fc60726ad48fc30f9ce7531e",
+      "bytes_png": 56336
+    },
+    {
+      "id": "tile-volc-magma-vent",
+      "kind": "tile",
+      "function": "top-down volcanic fumarole with a craggy dark stone rim, a glowing orange core, and soft pale-ash heat puffs on a transparent ground; a floor overlay",
+      "tiling": "overlay",
+      "svg": "tiles/tile-volc-magma-vent.svg",
+      "png": "tiles/tile-volc-magma-vent.png",
+      "sha256_svg": "a3f45f4b870993bc5184047095723e3e7f2d7826997495573d4836679691121b",
+      "bytes_svg": 21319,
+      "sha256_png": "3f3bc65183ffae397ceb4c783ec684c5f859000ff2ec72447247ecf4ebeea660",
+      "bytes_png": 33196
+    },
+    {
+      "id": "tile-volc-obsidian-spire",
+      "kind": "tile",
+      "function": "cluster of jagged glossy black-violet obsidian shards rising from dark basalt rubble on a transparent ground with a soft shadow disc; a floor overlay",
+      "tiling": "overlay",
+      "svg": "tiles/tile-volc-obsidian-spire.svg",
+      "png": "tiles/tile-volc-obsidian-spire.png",
+      "sha256_svg": "4a6c47aa7efb0ff7c5cbe1b477fbd2010c8e001c5afe90272d3ac6caad828d28",
+      "bytes_svg": 22121,
+      "sha256_png": "b149ed5847eafebd52fb1af270c32798a4633f6bb81192f1d433370cc7cc9c7b",
+      "bytes_png": 40958
+    },
+    {
+      "id": "tile-volc-cinder-bridge",
+      "kind": "tile",
+      "function": "weathered dark-iron planks with iron rivets resting on two stone bearers with iron straps, over a transparent gap; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-volc-cinder-bridge.svg",
+      "png": "tiles/tile-volc-cinder-bridge.png",
+      "sha256_svg": "ff2d7c1184b5fed650de4cac00c62a16a4ade8d6e85f9c765207ff13f43493df",
+      "bytes_svg": 53937,
+      "sha256_png": "100be8e44e29fa063979f6522571631c92cf6839de8a407f74f9815de6034d58",
+      "bytes_png": 19292
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "2c76c62a254fef29d1bb51cfca8a0b3b5c4d6989025f4cab19ace27229511d82",
+      "bytes": 77
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "80812ebe7ac76bf79b7e7e73815a27048f67d378cadcc9add16fca4e19e7633c",
+      "bytes": 4623
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "a714d75e90bbdbadbcecb4f9a8a07753228fdc32712ec81b3bc631d53fe3eb4e",
+      "bytes": 1219
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "e263bac78009679d25570870658664b9786e377cab64491a5aa9c422e7471ce2",
+      "bytes": 4764
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "7941012dab670bda563410688e6fb79fbbed13c6381ae53a22db34db4760d2dd",
+      "bytes": 499246
+    },
+    {
+      "path": "sheet/SEAM_PREVIEW.png",
+      "sha256": "5ddb72a4cf4bbd5468c22480e7b9a4acd609df28c81e15e5bb9c62a627152696",
+      "bytes": 661780
+    },
+    {
+      "path": "tiles/tile-volc-ash-ground.png",
+      "sha256": "fa39841c2a2a58888e68f24ddd77ff596417f46cc40b8ff02d8f23f261347ecc",
+      "bytes": 52319
+    },
+    {
+      "path": "tiles/tile-volc-ash-ground.svg",
+      "sha256": "dbe53413b9e92b9f5c9d1d57331445e71af668cf035b73f3dde7716d5afaf233",
+      "bytes": 146697
+    },
+    {
+      "path": "tiles/tile-volc-basalt-floor.png",
+      "sha256": "3a5f0d423655fb9d11841b3884bc889e85794285f541262bea433ef5951c5239",
+      "bytes": 52593
+    },
+    {
+      "path": "tiles/tile-volc-basalt-floor.svg",
+      "sha256": "8e8708378af4fcfa5ca4556bc47d3f88e2720722bc7c9be2494d5d63966a02c5",
+      "bytes": 73334
+    },
+    {
+      "path": "tiles/tile-volc-basalt-wall-corner.png",
+      "sha256": "86ea6afb71890e01ccabbdcdcf8138c814d081fc2bdf6da95f7b1dd15f570239",
+      "bytes": 66724
+    },
+    {
+      "path": "tiles/tile-volc-basalt-wall-corner.svg",
+      "sha256": "32ac2725a28335ebe89be66e6cb22bb997573db17624b224b148c75f20b78bc3",
+      "bytes": 90109
+    },
+    {
+      "path": "tiles/tile-volc-basalt-wall-face.png",
+      "sha256": "9de1005ccb718ba63eb7df3111a4ef1259a18319440079e1f9a48303d53bc4ad",
+      "bytes": 47136
+    },
+    {
+      "path": "tiles/tile-volc-basalt-wall-face.svg",
+      "sha256": "e3f63fdeb9cebbe2dbc16ab651c4f4a18aa48b1354d07dc4e1cb6be9bd6c1aca",
+      "bytes": 126972
+    },
+    {
+      "path": "tiles/tile-volc-basalt-wall-top.png",
+      "sha256": "185e559a5353ce9a43ad2250988adb9379a1f8f3346457839129854018d19d1f",
+      "bytes": 65364
+    },
+    {
+      "path": "tiles/tile-volc-basalt-wall-top.svg",
+      "sha256": "535cf07ea1f71f266465160616f31c1728dedcd45b9dff303d73f2d5d513590c",
+      "bytes": 85241
+    },
+    {
+      "path": "tiles/tile-volc-cinder-bridge.png",
+      "sha256": "100be8e44e29fa063979f6522571631c92cf6839de8a407f74f9815de6034d58",
+      "bytes": 19292
+    },
+    {
+      "path": "tiles/tile-volc-cinder-bridge.svg",
+      "sha256": "ff2d7c1184b5fed650de4cac00c62a16a4ade8d6e85f9c765207ff13f43493df",
+      "bytes": 53937
+    },
+    {
+      "path": "tiles/tile-volc-cracked-ember.png",
+      "sha256": "617d5021ba24316de13fdf695ec2a7f0871f81c4fc60726ad48fc30f9ce7531e",
+      "bytes": 56336
+    },
+    {
+      "path": "tiles/tile-volc-cracked-ember.svg",
+      "sha256": "e938084ef6bb3d448f1296f7f3d442d59924036a97f1d7c8aeafe6666df7e993",
+      "bytes": 87670
+    },
+    {
+      "path": "tiles/tile-volc-lava-bank.png",
+      "sha256": "e1a025e6fa2935f95a39065cdb6884f0d01d17c19c849ab7e11761c3f9835cb4",
+      "bytes": 27232
+    },
+    {
+      "path": "tiles/tile-volc-lava-bank.svg",
+      "sha256": "ee3413ceed68d31c640981f3571521215fe386cde47b6f9b62504d1818ee2366",
+      "bytes": 52662
+    },
+    {
+      "path": "tiles/tile-volc-lava-flow.png",
+      "sha256": "c2a8cdbe82209cc25d552c02d99f632d4e67fa6966b9806d0a4e433971fb02d5",
+      "bytes": 70289
+    },
+    {
+      "path": "tiles/tile-volc-lava-flow.svg",
+      "sha256": "69b1de77b79d20404b1548f41eb71fd13afda89169ebb5d72d4c1fb4edb2583d",
+      "bytes": 135013
+    },
+    {
+      "path": "tiles/tile-volc-magma-vent.png",
+      "sha256": "3f3bc65183ffae397ceb4c783ec684c5f859000ff2ec72447247ecf4ebeea660",
+      "bytes": 33196
+    },
+    {
+      "path": "tiles/tile-volc-magma-vent.svg",
+      "sha256": "a3f45f4b870993bc5184047095723e3e7f2d7826997495573d4836679691121b",
+      "bytes": 21319
+    },
+    {
+      "path": "tiles/tile-volc-obsidian-flagstone.png",
+      "sha256": "f844e88de47e15ab0d6b5e9af692537bed263c4de4b50b4deefc87c9a53089fb",
+      "bytes": 36883
+    },
+    {
+      "path": "tiles/tile-volc-obsidian-flagstone.svg",
+      "sha256": "e7c501f0b1d235b1d6f4da78a364d9b8b00ea4d71ae3271809d220d6fae0cd3e",
+      "bytes": 82702
+    },
+    {
+      "path": "tiles/tile-volc-obsidian-spire.png",
+      "sha256": "b149ed5847eafebd52fb1af270c32798a4633f6bb81192f1d433370cc7cc9c7b",
+      "bytes": 40958
+    },
+    {
+      "path": "tiles/tile-volc-obsidian-spire.svg",
+      "sha256": "4a6c47aa7efb0ff7c5cbe1b477fbd2010c8e001c5afe90272d3ac6caad828d28",
+      "bytes": 22121
+    }
+  ]
+}

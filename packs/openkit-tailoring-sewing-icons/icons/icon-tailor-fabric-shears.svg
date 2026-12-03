@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-tailor-fabric-shears">
+  <!-- Open Kit CC0 original geometry: classic heavy tailor shears with closed blades pointing diagonally together and twin brass finger bows. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-tailor-fabric-shears</title>
+  <g transform="translate(12 -28) rotate(-30 128 128) translate(128 128) scale(0.76) translate(-128 -128)">
+  <path d="M104 112 L58 82" fill="none" stroke="#1c161e" stroke-width="22" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M104 112 L58 82" fill="none" stroke="#7e8894" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M104 146 L54 176" fill="none" stroke="#1c161e" stroke-width="22" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M104 146 L54 176" fill="none" stroke="#7e8894" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="38" cy="62" rx="28" ry="22" fill="none" transform="rotate(-20 38 62)" stroke="#1c161e" stroke-width="22"/>
+  <ellipse cx="38" cy="62" rx="28" ry="22" fill="none" transform="rotate(-20 38 62)" stroke="#a88040" stroke-width="12"/>
+  <ellipse cx="34" cy="58" rx="28" ry="22" fill="none" transform="rotate(-20 34 58)" stroke="#f0d890" stroke-width="2.5" stroke-dasharray="40 400" opacity="0.9"/>
+  <ellipse cx="32" cy="196" rx="34" ry="26" fill="none" transform="rotate(18 32 196)" stroke="#1c161e" stroke-width="22"/>
+  <ellipse cx="32" cy="196" rx="34" ry="26" fill="none" transform="rotate(18 32 196)" stroke="#a88040" stroke-width="12"/>
+  <ellipse cx="28" cy="190" rx="34" ry="26" fill="none" transform="rotate(18 28 190)" stroke="#f0d890" stroke-width="2.5" stroke-dasharray="46 400" opacity="0.9"/>
+  <path d="M94 128 L246 130 L238 136 L94 162 Z" fill="#7e8894" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M104 142 L228 135 L228 138 L104 154 Z" fill="#4a525c" opacity="0.45"/>
+  <path d="M94 98 L240 122 L246 130 L94 128 Z" fill="#b4bcc8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M106 108 L226 125 L226 128 L106 120 Z" fill="#eef2f8" opacity="0.95"/>
+  <circle cx="110" cy="128" r="12" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <circle cx="110" cy="128" r="5" fill="#6a4a24" />
+  <circle cx="106" cy="124" r="2.6" fill="#f0d890" />
+  </g>
+</svg>

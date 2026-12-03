@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-tavern-keg-stand">
+  <!-- Open Kit CC0 original geometry: horizontal banded oak ale keg resting on a timber cradle with a brass spigot and a wooden mug beneath. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. No fonts/scripts/external refs. -->
+  <title>prop-tavern-keg-stand</title>
+  <defs><clipPath id="kc"><path d="M44 106 C70 92 150 92 176 106 L176 166 C150 180 70 180 44 166 Z"/></clipPath></defs>
+  <ellipse cx="122" cy="219" rx="92" ry="9" fill="#1c161e" fill-opacity="0.32"/>
+  <polygon points="180,204 188,204 188,216 180,216" fill="#48291a" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="38,204 46,204 188,204 180,204" fill="#8a5a38" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="38" y="204" width="142" height="12" rx="0" fill="#6a4328" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <polygon points="58,150 104,150 98,206 64,206" fill="#6a4328" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="136,150 172,150 168,206 140,206" fill="#6a4328" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <path d="M44 106 C70 92 150 92 176 106 L176 166 C150 180 70 180 44 166 Z" fill="#b8854e"/>
+  <path d="M44 121 C70 114 150 114 176 121" fill="none" stroke="#8a5e34" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M44 136 C70 136 150 136 176 136" fill="none" stroke="#8a5e34" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M44 151 C70 158 150 158 176 151" fill="none" stroke="#8a5e34" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <g clip-path="url(#kc)">
+  <rect x="52" y="80" width="11" height="110" fill="#3c3c48" stroke="#1c161e" stroke-width="2.5"/>
+  <rect x="54" y="80" width="2.5" height="110" fill="#6a6a78"/>
+  <rect x="72" y="80" width="11" height="110" fill="#3c3c48" stroke="#1c161e" stroke-width="2.5"/>
+  <rect x="74" y="80" width="2.5" height="110" fill="#6a6a78"/>
+  <rect x="148" y="80" width="11" height="110" fill="#3c3c48" stroke="#1c161e" stroke-width="2.5"/>
+  <rect x="150" y="80" width="2.5" height="110" fill="#6a6a78"/>
+  <rect x="166" y="80" width="11" height="110" fill="#3c3c48" stroke="#1c161e" stroke-width="2.5"/>
+  <rect x="168" y="80" width="2.5" height="110" fill="#6a6a78"/>
+  <ellipse cx="110" cy="112" rx="40" ry="6" fill="#ffffff" fill-opacity="0.16"/>
+  </g>
+  <ellipse cx="110" cy="106" rx="6" ry="3" fill="#5a3a1e" stroke="#1c161e" stroke-width="2" />
+  <path d="M44 106 C70 92 150 92 176 106 L176 166 C150 180 70 180 44 166 Z" fill="none" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <ellipse cx="180" cy="136" rx="12" ry="31" fill="#dcae70" stroke="#1c161e" stroke-width="5" />
+  <ellipse cx="180" cy="136" rx="7.5" ry="21" fill="none" />
+  <ellipse cx="180" cy="136" rx="7.5" ry="21" fill="none" stroke="#5a3a1e" stroke-width="2"/>
+  <rect x="196" y="147" width="4" height="0.1" rx="0" fill="#d8a93c"/>
+  <rect x="180" y="146" width="20" height="9" rx="0" fill="#d8a93c" stroke="#1c161e" stroke-width="3.5" stroke-linejoin="round"/>
+  <ellipse cx="200" cy="150.5" rx="3" ry="7" fill="#9a6e1a" stroke="#1c161e" stroke-width="3" />
+  <rect x="186" y="133" width="6" height="14" rx="0" fill="#d8a93c" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="189" cy="133" rx="5" ry="3" fill="#f4d57c" stroke="#1c161e" stroke-width="2.5" />
+  <ellipse cx="202" cy="215" rx="17" ry="4" fill="#1c161e" fill-opacity="0.3"/>
+  <path d="M210 192 C226 192 226 207 210 207" fill="none" stroke="#1c161e" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M210 192 C226 192 226 207 210 207" fill="none" stroke="#8a5e34" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round" />
+  <polygon points="189,188 211,188 212,215 188,215" fill="#b8854e" stroke="#1c161e" stroke-width="4" stroke-linejoin="round" />
+  <rect x="188.5" y="193" width="23" height="4" rx="0" fill="#3c3c48" stroke="#1c161e" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="188.2" y="205" width="24" height="4" rx="0" fill="#3c3c48" stroke="#1c161e" stroke-width="2.5" stroke-linejoin="round"/>
+  <ellipse cx="200" cy="188" rx="11" ry="3.6" fill="#3f2813" stroke="#1c161e" stroke-width="3.5" />
+  <ellipse cx="200" cy="188.6" rx="7.5" ry="2" fill="#f3e3b0" />
+</svg>

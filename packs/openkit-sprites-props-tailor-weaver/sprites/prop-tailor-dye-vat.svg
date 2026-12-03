@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-tailor-dye-vat">
+  <!-- Open Kit CC0 original geometry: wide iron-hooped oak dye tub filled with deep indigo dye and a wooden stirring paddle resting in the rim. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. No fonts/scripts/external refs. -->
+  <title>prop-tailor-dye-vat</title>
+  <defs><clipPath id="vc"><path d="M48 112 L204 112 C208 140 206 176 198 204 A66 12 0 0 1 56 204 C48 176 44 140 48 112 Z"/></clipPath></defs>
+  <ellipse cx="126" cy="221" rx="100" ry="9" fill="#1c161e" fill-opacity="0.32"/>
+  <path d="M48 112 L204 112 C208 140 206 176 198 204 A66 12 0 0 1 56 204 C48 176 44 140 48 112 Z" fill="#b8854e"/>
+  <g clip-path="url(#vc)">
+  <line x1="63.6" y1="112" x2="70" y2="218" stroke="#8a5e34" stroke-width="2.2"/>
+  <line x1="94.8" y1="112" x2="98" y2="218" stroke="#8a5e34" stroke-width="2.2"/>
+  <line x1="126" y1="112" x2="126" y2="218" stroke="#8a5e34" stroke-width="2.2"/>
+  <line x1="157.2" y1="112" x2="154" y2="218" stroke="#8a5e34" stroke-width="2.2"/>
+  <line x1="188.4" y1="112" x2="182" y2="218" stroke="#8a5e34" stroke-width="2.2"/>
+  <ellipse cx="78" cy="160" rx="9" ry="46" fill="#ffffff" fill-opacity="0.15"/>
+  <rect x="170" y="112" width="60" height="110" fill="#1c161e" fill-opacity="0.16"/>
+  <path d="M70 120 C77 120 77 144.4 73.5 158 C70 162 66.5 147.8 66.5 137.6 C66.5 132 66 120 70 120 Z" fill="#26307a" fill-opacity="0.85"/>
+  <path d="M118 120 C125 120 125 137.2 121.5 146 C118 150 114.5 139.4 114.5 132.8 C114.5 132 114 120 118 120 Z" fill="#26307a" fill-opacity="0.85"/>
+  <path d="M158 120 C165 120 165 148.0 161.5 164 C158 168 154.5 152.0 154.5 140.0 C154.5 132 154 120 158 120 Z" fill="#26307a" fill-opacity="0.85"/>
+  </g>
+  <path d="M47.1 134 A79.9 12 0 0 0 204.9 134" fill="none" stroke="#1c161e" stroke-width="10.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M47.1 134 A79.9 12 0 0 0 204.9 134" fill="none" stroke="#3c3c48" stroke-width="5.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M47.1 134 A79.9 12 0 0 0 204.9 134" fill="none" stroke="#6a6a78" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" transform="translate(0,-1.5)"/>
+  <path d="M46.3 176 A80.7 12 0 0 0 205.7 176" fill="none" stroke="#1c161e" stroke-width="10.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M46.3 176 A80.7 12 0 0 0 205.7 176" fill="none" stroke="#3c3c48" stroke-width="5.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M46.3 176 A80.7 12 0 0 0 205.7 176" fill="none" stroke="#6a6a78" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" transform="translate(0,-1.5)"/>
+  <path d="M48 112 L204 112 C208 140 206 176 198 204 A66 12 0 0 1 56 204 C48 176 44 140 48 112 Z" fill="none" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <ellipse cx="126" cy="112" rx="82" ry="22" fill="#dcae70" stroke="#1c161e" stroke-width="5" />
+  <ellipse cx="126" cy="113" rx="72" ry="17" fill="#1c2468" stroke="#1c161e" stroke-width="4" />
+  <ellipse cx="126" cy="113" rx="66" ry="14" fill="#2c3a96" />
+  <ellipse cx="112" cy="109" rx="30" ry="4" fill="#6a7ad0" fill-opacity="0.55"/>
+  <ellipse cx="160" cy="118" rx="14" ry="2.6" fill="none" stroke="#6a7ad0" stroke-opacity="0.7" stroke-width="1.6"/>
+  <polygon points="90,112 102,106 106,116 94,122" fill="#2a2f80" stroke="#1c161e" stroke-width="3.5" stroke-linejoin="round" />
+  <path d="M100 112 L196 36" fill="none" stroke="#1c161e" stroke-width="11" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M100 112 L196 36" fill="none" stroke="#b8854e" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M100 112 L124 93" fill="none" stroke="#2a2f80" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="196" cy="36" rx="4.5" ry="4.5" fill="#dcae70" stroke="#1c161e" stroke-width="3" />
+</svg>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-print-inking-sideboard">
+  <!-- Open Kit CC0 original geometry: walnut inking sideboard with a grey stone ink slab and a rack holding three black rubber brayer rollers on brass ends. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-print-inking-sideboard</title>
+  <ellipse cx="126" cy="222" rx="104" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <rect x="50" y="150" width="14" height="56" rx="1" fill="#4a2a16" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round"/>
+  <rect x="188" y="150" width="14" height="56" rx="1" fill="#4a2a16" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round"/>
+  <polygon points="206,134 218,128 218,146 206,152" fill="#4a2a16" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="42,134 54,128 218,128 206,134" fill="#a06c44" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="42" y="134" width="164" height="18" rx="0" fill="#7a4a2a" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <polygon points="192,124 202,119 202,129 192,134" fill="#6a6a6e" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round" />
+  <polygon points="52,124 62,119 202,119 192,124" fill="#c4c4c4" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round" />
+  <rect x="52" y="124" width="140" height="10" rx="0" fill="#9a9a9a" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round"/>
+  <polygon points="100,124 160,124 164,121 104,121" fill="#1c1a22" stroke="#1c161e" stroke-width="0" stroke-linejoin="round" />
+  <rect x="108" y="122" width="30" height="1.4" fill="#ffffff" fill-opacity="0.4"/>
+  <rect x="60" y="64" width="12" height="62" rx="1" fill="#7a4a2a" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round"/>
+  <rect x="182" y="64" width="12" height="62" rx="1" fill="#7a4a2a" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round"/>
+  <rect x="72" y="74" width="110" height="12" rx="6" fill="#1c1a22" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <rect x="80" y="76.6" width="92" height="2" fill="#5a5a6e" fill-opacity="0.8"/>
+  <rect x="72" y="75" width="6" height="10" rx="1" fill="#d8aa44" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round"/>
+  <rect x="176" y="75" width="6" height="10" rx="1" fill="#d8aa44" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round"/>
+  <rect x="72" y="92" width="110" height="12" rx="6" fill="#1c1a22" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <rect x="80" y="94.6" width="92" height="2" fill="#5a5a6e" fill-opacity="0.8"/>
+  <rect x="72" y="93" width="6" height="10" rx="1" fill="#d8aa44" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round"/>
+  <rect x="176" y="93" width="6" height="10" rx="1" fill="#d8aa44" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round"/>
+  <rect x="72" y="110" width="110" height="12" rx="6" fill="#1c1a22" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <rect x="80" y="112.6" width="92" height="2" fill="#5a5a6e" fill-opacity="0.8"/>
+  <rect x="72" y="111" width="6" height="10" rx="1" fill="#d8aa44" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round"/>
+  <rect x="176" y="111" width="6" height="10" rx="1" fill="#d8aa44" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round"/>
+  </g>
+</svg>

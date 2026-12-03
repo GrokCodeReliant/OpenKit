@@ -1,0 +1,402 @@
+{
+ "item_counts": {
+  "PASS": 8,
+  "FAIL": 0,
+  "denominator_items": 8
+ },
+ "atomic_checks": {
+  "per_item": 13,
+  "total": 104,
+  "global": {
+   "unique_png_hashes": true,
+   "unique_svg_hashes": true,
+   "item_count_8": true,
+   "credits_exact_line": true,
+   "readme_line1_exact": true,
+   "negation_words_zero": true,
+   "no_batch_ids_or_internal_names": true,
+   "manifest_lists_every_asset_and_doc_file": true,
+   "manifest_hashes_and_sizes_match": true
+  }
+ },
+ "results": [
+  {
+   "name": "icon-tropfruit-carambola",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    24,
+    27,
+    231,
+    227
+   ],
+   "margin_min": 24,
+   "bbox_centre": [
+    127.5,
+    127.0
+   ],
+   "coverage": {
+    "32": 0.412,
+    "48": 0.408,
+    "64": 0.404
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "ab4de1d2d3db7af5e419165de32fc9d31429f0e2dd2901e742629886dec383ed",
+   "sha256_png": "8656f2982ab0fe24e4212d04ab85ef1892c6a42bb69f6c88ecbf1fd4edf3cb37"
+  },
+  {
+   "name": "icon-tropfruit-guava",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    43,
+    27,
+    214,
+    215
+   ],
+   "margin_min": 27,
+   "bbox_centre": [
+    128.5,
+    121.0
+   ],
+   "coverage": {
+    "32": 0.311,
+    "48": 0.305,
+    "64": 0.3
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "66d9dfb9fb0224c11116543038b089c460ef115ee09a8daa00931b8db0510c72",
+   "sha256_png": "5d1df5f6b369d9bfbf364f1e9f9d15516ddd1e55be13ca9c6894e905fdfefbff"
+  },
+  {
+   "name": "icon-tropfruit-mango",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    49,
+    28,
+    210,
+    225
+   ],
+   "margin_min": 28,
+   "bbox_centre": [
+    129.5,
+    126.5
+   ],
+   "coverage": {
+    "32": 0.336,
+    "48": 0.33,
+    "64": 0.328
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "12235ec24016653173d30989abfbe490f0432c7e2d851634798ad4536d6ecf3f",
+   "sha256_png": "329623aee5a9330d8e9c8471360d78fc94ae1ab1d3e5d2abe26a483b06e40d8a"
+  },
+  {
+   "name": "icon-tropfruit-mangosteen",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    34,
+    47,
+    221,
+    215
+   ],
+   "margin_min": 34,
+   "bbox_centre": [
+    127.5,
+    131.0
+   ],
+   "coverage": {
+    "32": 0.327,
+    "48": 0.32,
+    "64": 0.316
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "a96730089929ab073a056aa0cb86b5b4da218fac72db153382915a2d09791e92",
+   "sha256_png": "5674a231731c812abcf53fd08d0d61254e5eeca75a9882f54bc269c7db8e743a"
+  },
+  {
+   "name": "icon-tropfruit-maracuja",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    31,
+    27,
+    230,
+    226
+   ],
+   "margin_min": 25,
+   "bbox_centre": [
+    130.5,
+    126.5
+   ],
+   "coverage": {
+    "32": 0.425,
+    "48": 0.419,
+    "64": 0.416
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "7ab4ecdc14d04432f536cdd5b2ebd2f2d3b317b47c1b4604e7ae0f83de7e7dbc",
+   "sha256_png": "82f0a167498512f28164616347c305667d489f25b1d02e4795e6a5730dd6267b"
+  },
+  {
+   "name": "icon-tropfruit-papaya",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    69,
+    19,
+    186,
+    228
+   ],
+   "margin_min": 19,
+   "bbox_centre": [
+    127.5,
+    123.5
+   ],
+   "coverage": {
+    "32": 0.305,
+    "48": 0.296,
+    "64": 0.294
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "dacd7f301b8aae24a86ec47a4a1380abb74ba109d4bcee50c606b9d20004d78a",
+   "sha256_png": "4c7090485ecd5515d158759d3c298ddbb854d0865fc2119c6e07fb37f8d87dab"
+  },
+  {
+   "name": "icon-tropfruit-pitaya",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    35,
+    25,
+    219,
+    231
+   ],
+   "margin_min": 24,
+   "bbox_centre": [
+    127.0,
+    128.0
+   ],
+   "coverage": {
+    "32": 0.341,
+    "48": 0.336,
+    "64": 0.334
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "3b3075025e1c1a40b78f0b5e99d616eec5b4d27a39a8a20e293dd75c54155c1f",
+   "sha256_png": "fa9e2d0c50482d372ef32bfb403fa58c57aa731bfe810606d2fcd9a662b93266"
+  },
+  {
+   "name": "icon-tropfruit-rambutan",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    30,
+    29,
+    226,
+    226
+   ],
+   "margin_min": 29,
+   "bbox_centre": [
+    128.0,
+    127.5
+   ],
+   "coverage": {
+    "32": 0.366,
+    "48": 0.362,
+    "64": 0.348
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "0fe6374581d61e05c71187795cef413dfe37696db79680c8f4a0ff2c72b326ff",
+   "sha256_png": "6ce97be110cfee6cfb44c3a86c5259d39c781e096e63d361d405c613cb3ec19a"
+  }
+ ],
+ "manifest_sha256": "b2085552191f853416622e71bffda70048f3489c6d1397348a5172425aab04da"
+}

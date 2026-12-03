@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-dairy-milk-churn">
+  <!-- Open Kit CC0 original geometry: tall tin and steel creamery milk can with a tapered neck, a fitted domed lid, two curved side handles and a painted blue band. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-dairy-milk-churn</title>
+  <g transform="translate(0 10) translate(128 128) scale(0.9) translate(-128 -128)">
+  <path d="M76 104 C42 98 42 150 76 148" fill="none" stroke="#1c161e" stroke-width="18" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M76 104 C42 98 42 150 76 148" fill="none" stroke="#a4afbd" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M70 106 C46 106 46 128 50 138" fill="none" stroke="#f6f9fc" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" opacity="0.9"/>
+  <path d="M180 104 C214 98 214 150 180 148" fill="none" stroke="#1c161e" stroke-width="18" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M180 104 C214 98 214 150 180 148" fill="none" stroke="#a4afbd" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M186 106 C210 106 210 128 206 138" fill="none" stroke="#f6f9fc" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" opacity="0.9"/>
+  <path d="M108 72 H148 L152 80 C176 88 178 100 178 112 V206 Q178 224 162 224 H94 Q78 224 78 206 V112 C78 100 80 88 104 80 Z" fill="#a4afbd" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M86 114 C86 102 90 94 106 88 L110 90 C98 98 96 106 96 116 V204 Q96 214 100 218 Q86 214 86 204 Z" fill="#f6f9fc" opacity="0.95"/>
+  <path d="M168 114 C168 104 164 96 150 90 L152 82 C172 90 176 100 176 112 V206 Q176 218 166 222 Q168 214 168 204 Z" fill="#66707e" opacity="0.55"/>
+  <path d="M78 132 H178 V162 H78 Z" fill="#5a86e0" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M84 136 H96 V158 H84 Z" fill="#a8c4ff" opacity="0.85"/>
+  <path d="M160 136 H174 V158 H160 Z" fill="#2a52a8" opacity="0.5"/>
+  <path d="M80 124 Q128 130 176 124" fill="none" stroke="#66707e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity="0.6"/>
+  <path d="M80 196 Q128 202 176 196" fill="none" stroke="#66707e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity="0.6"/>
+  <path d="M78 208 H178 V224 H78 Z" fill="#66707e" opacity="0.0"/>
+  <path d="M104 66 H152 V78 H104 Z" fill="#d6dfe9" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M96 44 Q96 30 128 30 Q160 30 160 44 V60 H96 Z" fill="#a4afbd" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M102 46 Q104 36 124 34 Q110 40 108 56 V58 H102 Z" fill="#f6f9fc" opacity="0.95"/>
+  <path d="M94 56 H162 V68 H94 Z" fill="#d6dfe9" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <circle cx="128" cy="22" r="9" fill="#d6dfe9" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <circle cx="125" cy="19" r="2.6" fill="#f6f9fc" />
+  </g>
+</svg>

@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-sprites-props-castle-armory",
+  "family": "castle-armory-props",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "world-prop footing: floor-contact centre near x=128, y=216 on the untrimmed 256x256 canvas; pivot (128, 216); the soft contact shadow sits under the footing",
+  "layout": "sprites/<name>.svg + sprites/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and are listed in the checksum file",
+  "items": [
+    {
+      "id": "prop-armory-weapon-rack",
+      "kind": "sprite",
+      "function": "sturdy dark oak timber armory rack holding three upright parallel polearms, a spear, a glaive and a halberd, with gleaming burnished steel heads",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-armory-weapon-rack.svg",
+      "png": "sprites/prop-armory-weapon-rack.png",
+      "sha256_svg": "eb0890ab772c74cb1efca6e0c91fd874a2aeca41c9be7ac6d7d80726c91c8d85",
+      "bytes_svg": 6175,
+      "sha256_png": "3485d65f8ea2ab424f7286e9838d5db5f1c73d45296f60f41521aa826c70c06b",
+      "bytes_png": 9949
+    },
+    {
+      "id": "prop-armory-shield-stand",
+      "kind": "sprite",
+      "function": "wooden floor cradle stand displaying a steel-rimmed royal crimson heater shield with a raised golden six-petal rosette boss at its center",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-armory-shield-stand.svg",
+      "png": "sprites/prop-armory-shield-stand.png",
+      "sha256_svg": "91f7547f819cfea67dc4b645313ef1e0e6c5c8e80384e0f24e682f5a587ec2a1",
+      "bytes_svg": 3742,
+      "sha256_png": "ca86cddbe8254a5f5ccfc5cbe155383455f68f0a07e03bde5d250743097d8f14",
+      "bytes_png": 14472
+    },
+    {
+      "id": "prop-armory-armor-dummy",
+      "kind": "sprite",
+      "function": "turned oak armor stand wearing a polished steel breastplate cuirass, curved pauldrons and a rounded open-faced steel kettle helm",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-armory-armor-dummy.svg",
+      "png": "sprites/prop-armory-armor-dummy.png",
+      "sha256_svg": "b9bebe3ec1a91d6707c7ca4467191409dfebb01886d237840f5d8d284a04cd84",
+      "bytes_svg": 3461,
+      "sha256_png": "c3257336e855464b6b1e3e2d4281ecf990625f62f398d75a26eedae416acf6ef",
+      "bytes_png": 15785
+    },
+    {
+      "id": "prop-armory-iron-brazier",
+      "kind": "sprite",
+      "function": "heavy tripod wrought-iron castle guardroom fire brazier basket glowing with bright red coals and golden leaping flames",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-armory-iron-brazier.svg",
+      "png": "sprites/prop-armory-iron-brazier.png",
+      "sha256_svg": "827bc3c9bb00792b1a9f012477131a9980514f7833ac2bc12f992d69236a2f98",
+      "bytes_svg": 5140,
+      "sha256_png": "c567047d204a84a20b48a740112b1e6076481091d2cbdd6daa2a750cef786161",
+      "bytes_png": 27985
+    },
+    {
+      "id": "prop-armory-war-drum",
+      "kind": "sprite",
+      "function": "stout brass-studded crimson and oak military signal drum resting on a low timber ring cradle with two parallel wooden drumsticks tucked along its rim",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-armory-war-drum.svg",
+      "png": "sprites/prop-armory-war-drum.png",
+      "sha256_svg": "0a5e973445c34a7467909c89aaafd021ad932ed384813695731d11a931ab6db4",
+      "bytes_svg": 5789,
+      "sha256_png": "8f6c0aa1680f7b8ee53e6cd0fba8d819ec268a751b80dc2b29cd644cf2bee557",
+      "bytes_png": 16249
+    },
+    {
+      "id": "prop-armory-banner-stand",
+      "kind": "sprite",
+      "function": "free-standing carved oak floor standard pole with a hanging royal crimson swallowtail pennant banner trimmed in gold fringe and a golden six-petal rosette medallion under a flush T-cap hanger bar with ball finials",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-armory-banner-stand.svg",
+      "png": "sprites/prop-armory-banner-stand.png",
+      "sha256_svg": "d0dd07c56d3f0251c86ea9dd7c969a74e78a5e00ed9dd28534da88a74e5081c0",
+      "bytes_svg": 4617,
+      "sha256_png": "319c0c585ff040cb7980ac645a1c18848f11de514e2d12cdbd3ec42361d851ca",
+      "bytes_png": 11158
+    },
+    {
+      "id": "prop-armory-arrow-barrel",
+      "kind": "sprite",
+      "function": "iron-hooped dark oak armory barrel packed upright with a neat bundle of parallel crimson-fletched guard arrows peeking out of the open top",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-armory-arrow-barrel.svg",
+      "png": "sprites/prop-armory-arrow-barrel.png",
+      "sha256_svg": "b9165841958f64c4d9287b64ed620e5169ebf4af7153447f6ae6f294cd20b936",
+      "bytes_svg": 4500,
+      "sha256_png": "14b21450dccae59db956f3905fa465cc0952e20e770a5f1bb9d4cc0a5b3bf26a",
+      "bytes_png": 15378
+    },
+    {
+      "id": "prop-armory-stone-pedestal",
+      "kind": "sprite",
+      "function": "carved grey castle stone display plinth with stepped molding holding a polished steel knight's helm on a small crimson velvet cushion",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-armory-stone-pedestal.svg",
+      "png": "sprites/prop-armory-stone-pedestal.png",
+      "sha256_svg": "dfa3e12208790ad17709818eebb81936b176cf6d74eb939e6b8c0f18cc9a2780",
+      "bytes_svg": 3961,
+      "sha256_png": "865a909ea750af4e931fbd22cef78e020330692b5047a68146235a683192534f",
+      "bytes_png": 9655
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "10b35f66ae008d0d518621459e4fd2d9ebd69150d33c7502711e49d97ab222d7",
+      "bytes": 3406
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "6ec24bcdf0b44eda53062090fbbf2031b889de7dd8b670fae91b0a128f57851e",
+      "bytes": 980
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "d366fc719c953fcd7919190bdd6747f7b61022c24d3ba70798563a5564000ea3",
+      "bytes": 4042
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "ba029b66e349247c9b357b82ae97142d9000601ebd52f8f9006562e9c9412c52",
+      "bytes": 115209
+    },
+    {
+      "path": "sprites/prop-armory-armor-dummy.png",
+      "sha256": "c3257336e855464b6b1e3e2d4281ecf990625f62f398d75a26eedae416acf6ef",
+      "bytes": 15785
+    },
+    {
+      "path": "sprites/prop-armory-armor-dummy.svg",
+      "sha256": "b9bebe3ec1a91d6707c7ca4467191409dfebb01886d237840f5d8d284a04cd84",
+      "bytes": 3461
+    },
+    {
+      "path": "sprites/prop-armory-arrow-barrel.png",
+      "sha256": "14b21450dccae59db956f3905fa465cc0952e20e770a5f1bb9d4cc0a5b3bf26a",
+      "bytes": 15378
+    },
+    {
+      "path": "sprites/prop-armory-arrow-barrel.svg",
+      "sha256": "b9165841958f64c4d9287b64ed620e5169ebf4af7153447f6ae6f294cd20b936",
+      "bytes": 4500
+    },
+    {
+      "path": "sprites/prop-armory-banner-stand.png",
+      "sha256": "319c0c585ff040cb7980ac645a1c18848f11de514e2d12cdbd3ec42361d851ca",
+      "bytes": 11158
+    },
+    {
+      "path": "sprites/prop-armory-banner-stand.svg",
+      "sha256": "d0dd07c56d3f0251c86ea9dd7c969a74e78a5e00ed9dd28534da88a74e5081c0",
+      "bytes": 4617
+    },
+    {
+      "path": "sprites/prop-armory-iron-brazier.png",
+      "sha256": "c567047d204a84a20b48a740112b1e6076481091d2cbdd6daa2a750cef786161",
+      "bytes": 27985
+    },
+    {
+      "path": "sprites/prop-armory-iron-brazier.svg",
+      "sha256": "827bc3c9bb00792b1a9f012477131a9980514f7833ac2bc12f992d69236a2f98",
+      "bytes": 5140
+    },
+    {
+      "path": "sprites/prop-armory-shield-stand.png",
+      "sha256": "ca86cddbe8254a5f5ccfc5cbe155383455f68f0a07e03bde5d250743097d8f14",
+      "bytes": 14472
+    },
+    {
+      "path": "sprites/prop-armory-shield-stand.svg",
+      "sha256": "91f7547f819cfea67dc4b645313ef1e0e6c5c8e80384e0f24e682f5a587ec2a1",
+      "bytes": 3742
+    },
+    {
+      "path": "sprites/prop-armory-stone-pedestal.png",
+      "sha256": "865a909ea750af4e931fbd22cef78e020330692b5047a68146235a683192534f",
+      "bytes": 9655
+    },
+    {
+      "path": "sprites/prop-armory-stone-pedestal.svg",
+      "sha256": "dfa3e12208790ad17709818eebb81936b176cf6d74eb939e6b8c0f18cc9a2780",
+      "bytes": 3961
+    },
+    {
+      "path": "sprites/prop-armory-war-drum.png",
+      "sha256": "8f6c0aa1680f7b8ee53e6cd0fba8d819ec268a751b80dc2b29cd644cf2bee557",
+      "bytes": 16249
+    },
+    {
+      "path": "sprites/prop-armory-war-drum.svg",
+      "sha256": "0a5e973445c34a7467909c89aaafd021ad932ed384813695731d11a931ab6db4",
+      "bytes": 5789
+    },
+    {
+      "path": "sprites/prop-armory-weapon-rack.png",
+      "sha256": "3485d65f8ea2ab424f7286e9838d5db5f1c73d45296f60f41521aa826c70c06b",
+      "bytes": 9949
+    },
+    {
+      "path": "sprites/prop-armory-weapon-rack.svg",
+      "sha256": "eb0890ab772c74cb1efca6e0c91fd874a2aeca41c9be7ac6d7d80726c91c8d85",
+      "bytes": 6175
+    }
+  ]
+}

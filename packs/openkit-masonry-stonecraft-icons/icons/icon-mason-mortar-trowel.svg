@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-mason-mortar-trowel">
+  <!-- Open Kit CC0 original geometry: angled pointed-leaf forged steel bricklayer mortar trowel with a cranked brass ferrule, a turned ash-wood grip and a fresh scoop of creamy lime mortar on the blade. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-mason-mortar-trowel</title>
+  <g transform="translate(2 2) rotate(-28 128 128) translate(128 128) scale(0.98) translate(-128 -128)">
+  <path d="M12 132 C40 90 92 82 128 98 L128 164 C92 178 40 172 12 132 Z" fill="#a4afbd" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M26 128 C52 100 94 94 124 106 L124 116 C92 108 54 112 30 134 Z" fill="#d6dfe9" opacity="0.85"/>
+  <path d="M30 140 C56 164 94 168 124 158 L124 164 C92 174 52 170 28 142 Z" fill="#68727f" opacity="0.6"/>
+  <path d="M18 132 H120" fill="none" stroke="#68727f" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.6"/>
+  <circle cx="62" cy="120" r="20" fill="#f4f1e4" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <circle cx="84" cy="112" r="22" fill="#f4f1e4" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <circle cx="106" cy="120" r="20" fill="#f4f1e4" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <circle cx="74" cy="104" r="14" fill="#f4f1e4" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <circle cx="96" cy="102" r="13" fill="#f4f1e4" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <circle cx="62" cy="120" r="16" fill="#f4f1e4" />
+  <circle cx="84" cy="112" r="18" fill="#f4f1e4" />
+  <circle cx="106" cy="120" r="16" fill="#f4f1e4" />
+  <circle cx="74" cy="104" r="10" fill="#f4f1e4" />
+  <circle cx="96" cy="102" r="9" fill="#f4f1e4" />
+  <circle cx="76" cy="100" r="6" fill="#ffffff" opacity="0.9"/>
+  <circle cx="98" cy="104" r="5" fill="#ffffff" opacity="0.9"/>
+  <circle cx="60" cy="114" r="5" fill="#ffffff" />
+  <ellipse cx="100" cy="128" rx="14" ry="5" fill="#d6d2c0" opacity="0.8"/>
+  <path d="M126 130 H142 L158 106 H176" fill="none" stroke="#1c161e" stroke-width="16" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M126 130 H142 L158 106 H176" fill="none" stroke="#a4afbd" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 127 H144" fill="none" stroke="#f4f8fc" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M172 92 H198 V122 H172 Z" fill="#c8963a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M176 96 H182 V118 H176 Z" fill="#fff0b0" opacity="0.9"/>
+  <path d="M188 98 H194 V118 H188 Z" fill="#7a5218" opacity="0.5"/>
+  <path d="M198 98 H208 C216 90 226 90 232 96 C240 98 248 102 250 108 C250 116 242 120 232 122 C226 128 216 128 208 122 H198 Z" fill="#dcb882" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M204 98 C214 94 224 94 230 99 L226 104 C220 100 212 100 206 104 Z" fill="#f4deb0" opacity="0.9"/>
+  <path d="M210 100 V120" fill="none" stroke="#b48c58" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+  <path d="M226 99 V121" fill="none" stroke="#b48c58" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+  </g>
+</svg>

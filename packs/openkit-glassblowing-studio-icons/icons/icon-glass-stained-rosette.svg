@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-glass-stained-rosette">
+  <!-- Open Kit CC0 original geometry: circular six-petal stained-glass sun-catcher medallion leaded in dark pewter with alternating cobalt, amber, emerald, and ruby glass segments. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-glass-stained-rosette</title>
+  <g transform="translate(128 128) scale(0.98) translate(-128 -128)">
+  <ellipse cx="128" cy="34" rx="11" ry="13" fill="none" stroke="#1c161e" stroke-width="11"/>
+  <ellipse cx="128" cy="34" rx="11" ry="13" fill="none" stroke="#7a808c" stroke-width="5"/>
+  <circle cx="128" cy="138" r="90" fill="#7a808c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <path d="M212 138 L211.7 145.3 L210.7 152.6 L209.1 159.7 L206.9 166.7 L204.1 173.5 L200.7 180 L196.8 186.2 L192.3 192 L187.4 197.4 L182 202.3 L176.2 206.8 L170 210.7 L141 160.5 L142.9 159.3 L144.7 157.9 L146.4 156.4 L147.9 154.7 L149.3 152.9 L150.5 151 L151.6 149 L152.4 146.9 L153.1 144.7 L153.6 142.5 L153.9 140.3 L154 138 Z" fill="#f0a818" stroke="#4a4e58" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M170 210.7 L163.5 214.1 L156.7 216.9 L149.7 219.1 L142.6 220.7 L135.3 221.7 L128 222 L120.7 221.7 L113.4 220.7 L106.3 219.1 L99.3 216.9 L92.5 214.1 L86 210.7 L115 160.5 L117 161.6 L119.1 162.4 L121.3 163.1 L123.5 163.6 L125.7 163.9 L128 164 L130.3 163.9 L132.5 163.6 L134.7 163.1 L136.9 162.4 L139 161.6 L141 160.5 Z" fill="#18a050" stroke="#4a4e58" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M86 210.7 L79.8 206.8 L74 202.3 L68.6 197.4 L63.7 192 L59.2 186.2 L55.3 180 L51.9 173.5 L49.1 166.7 L46.9 159.7 L45.3 152.6 L44.3 145.3 L44 138 L102 138 L102.1 140.3 L102.4 142.5 L102.9 144.7 L103.6 146.9 L104.4 149 L105.5 151 L106.7 152.9 L108.1 154.7 L109.6 156.4 L111.3 157.9 L113.1 159.3 L115 160.5 Z" fill="#f0a818" stroke="#4a4e58" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M44 138 L44.3 130.7 L45.3 123.4 L46.9 116.3 L49.1 109.3 L51.9 102.5 L55.3 96 L59.2 89.8 L63.7 84 L68.6 78.6 L74 73.7 L79.8 69.2 L86 65.3 L115 115.5 L113.1 116.7 L111.3 118.1 L109.6 119.6 L108.1 121.3 L106.7 123.1 L105.5 125 L104.4 127 L103.6 129.1 L102.9 131.3 L102.4 133.5 L102.1 135.7 L102 138 Z" fill="#18a050" stroke="#4a4e58" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M86 65.3 L92.5 61.9 L99.3 59.1 L106.3 56.9 L113.4 55.3 L120.7 54.3 L128 54 L135.3 54.3 L142.6 55.3 L149.7 56.9 L156.7 59.1 L163.5 61.9 L170 65.3 L141 115.5 L139 114.4 L136.9 113.6 L134.7 112.9 L132.5 112.4 L130.3 112.1 L128 112 L125.7 112.1 L123.5 112.4 L121.3 112.9 L119.1 113.6 L117 114.4 L115 115.5 Z" fill="#f0a818" stroke="#4a4e58" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M170 65.3 L176.2 69.2 L182 73.7 L187.4 78.6 L192.3 84 L196.8 89.8 L200.7 96 L204.1 102.5 L206.9 109.3 L209.1 116.3 L210.7 123.4 L211.7 130.7 L212 138 L154 138 L153.9 135.7 L153.6 133.5 L153.1 131.3 L152.4 129.1 L151.6 127 L150.5 125 L149.3 123.1 L147.9 121.3 L146.4 119.6 L144.7 118.1 L142.9 116.7 L141 115.5 Z" fill="#18a050" stroke="#4a4e58" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M147.1 149 Q157.6 182.8 192.1 175 Q181.6 141.2 147.1 149 Z" fill="#2250b8" stroke="#4a4e58" stroke-width="5" stroke-linejoin="round"/>
+  <ellipse cx="176.2" cy="157.5" rx="7" ry="2.6" fill="#ffffff" transform="rotate(30 176.2 157.5)" opacity="0.85"/>
+  <path d="M128 160 Q104 186 128 212 Q152 186 128 160 Z" fill="#d0182e" stroke="#4a4e58" stroke-width="5" stroke-linejoin="round"/>
+  <ellipse cx="135.2" cy="189.5" rx="7" ry="2.6" fill="#ffffff" transform="rotate(90 135.2 189.5)" opacity="0.85"/>
+  <path d="M108.9 149 Q74.4 141.2 63.9 175 Q98.4 182.8 108.9 149 Z" fill="#2250b8" stroke="#4a4e58" stroke-width="5" stroke-linejoin="round"/>
+  <ellipse cx="87" cy="170" rx="7" ry="2.6" fill="#ffffff" transform="rotate(150 87 170)" opacity="0.85"/>
+  <path d="M108.9 127 Q98.4 93.2 63.9 101 Q74.4 134.8 108.9 127 Z" fill="#d0182e" stroke="#4a4e58" stroke-width="5" stroke-linejoin="round"/>
+  <ellipse cx="79.8" cy="118.5" rx="7" ry="2.6" fill="#ffffff" transform="rotate(210 79.8 118.5)" opacity="0.85"/>
+  <path d="M128 116 Q152 90 128 64 Q104 90 128 116 Z" fill="#2250b8" stroke="#4a4e58" stroke-width="5" stroke-linejoin="round"/>
+  <ellipse cx="120.8" cy="86.5" rx="7" ry="2.6" fill="#ffffff" transform="rotate(270 120.8 86.5)" opacity="0.85"/>
+  <path d="M147.1 127 Q181.6 134.8 192.1 101 Q157.6 93.2 147.1 127 Z" fill="#d0182e" stroke="#4a4e58" stroke-width="5" stroke-linejoin="round"/>
+  <ellipse cx="169" cy="106" rx="7" ry="2.6" fill="#ffffff" transform="rotate(330 169 106)" opacity="0.85"/>
+  <circle cx="128" cy="138" r="20" fill="#20b8b8" stroke="#4a4e58" stroke-width="6"/>
+  <circle cx="123" cy="133" r="5" fill="#8af0e4" />
+  <circle cx="128" cy="138" r="90" fill="none" stroke="#b4bac4" stroke-width="3" stroke-dasharray="110 900" transform="rotate(200 128 138)" opacity="0.9"/>
+  </g>
+</svg>

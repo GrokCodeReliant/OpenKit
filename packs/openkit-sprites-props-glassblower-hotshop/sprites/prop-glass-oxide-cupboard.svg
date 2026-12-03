@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-glass-oxide-cupboard">
+  <!-- Open Kit CC0 original geometry: open front beechwood oxide cupboard with two straight shelves of cobalt ruby emerald and amber glass colour jars with cork lids. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-glass-oxide-cupboard</title>
+  <ellipse cx="126" cy="222" rx="100" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <rect x="58" y="46" width="140" height="150" rx="0" fill="#4a3a2a"/>
+  <rect x="46" y="40" width="12" height="166" rx="1" fill="#c8a070" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round"/>
+  <rect x="48" y="44" width="3" height="158" fill="#ffffff" fill-opacity="0.3"/>
+  <rect x="198" y="40" width="12" height="166" rx="1" fill="#c8a070" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round"/>
+  <rect x="200" y="44" width="3" height="158" fill="#ffffff" fill-opacity="0.3"/>
+  <polygon points="212,30 220,26 220,38 212,42" fill="#8a6a40" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round" />
+  <polygon points="40,30 48,26 220,26 212,30" fill="#e4c49a" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round" />
+  <rect x="40" y="30" width="172" height="12" rx="0" fill="#c8a070" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round"/>
+  <rect x="66" y="72" width="26" height="40" rx="4" fill="#1e4ab8" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <rect x="69" y="90" width="20" height="19" rx="2" fill="#0e2a70"/>
+  <rect x="70" y="76" width="4" height="30" fill="#ffffff" fill-opacity="0.5"/>
+  <rect x="70" y="64" width="18" height="9" rx="2" fill="#e4c49a" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  <rect x="99" y="72" width="26" height="40" rx="4" fill="#b81e3a" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <rect x="102" y="90" width="20" height="19" rx="2" fill="#700e1e"/>
+  <rect x="103" y="76" width="4" height="30" fill="#ffffff" fill-opacity="0.5"/>
+  <rect x="103" y="64" width="18" height="9" rx="2" fill="#e4c49a" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  <rect x="132" y="72" width="26" height="40" rx="4" fill="#1e9a5a" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <rect x="135" y="90" width="20" height="19" rx="2" fill="#0e5a32"/>
+  <rect x="136" y="76" width="4" height="30" fill="#ffffff" fill-opacity="0.5"/>
+  <rect x="136" y="64" width="18" height="9" rx="2" fill="#e4c49a" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  <rect x="165" y="72" width="26" height="40" rx="4" fill="#e09a20" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <rect x="168" y="90" width="20" height="19" rx="2" fill="#9a5a08"/>
+  <rect x="169" y="76" width="4" height="30" fill="#ffffff" fill-opacity="0.5"/>
+  <rect x="169" y="64" width="18" height="9" rx="2" fill="#e4c49a" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  <rect x="58" y="112" width="140" height="8" rx="1" fill="#c8a070" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="66" y="146" width="26" height="40" rx="4" fill="#b81e3a" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <rect x="69" y="164" width="20" height="19" rx="2" fill="#700e1e"/>
+  <rect x="70" y="150" width="4" height="30" fill="#ffffff" fill-opacity="0.5"/>
+  <rect x="70" y="138" width="18" height="9" rx="2" fill="#e4c49a" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  <rect x="99" y="146" width="26" height="40" rx="4" fill="#1e9a5a" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <rect x="102" y="164" width="20" height="19" rx="2" fill="#0e5a32"/>
+  <rect x="103" y="150" width="4" height="30" fill="#ffffff" fill-opacity="0.5"/>
+  <rect x="103" y="138" width="18" height="9" rx="2" fill="#e4c49a" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  <rect x="132" y="146" width="26" height="40" rx="4" fill="#e09a20" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <rect x="135" y="164" width="20" height="19" rx="2" fill="#9a5a08"/>
+  <rect x="136" y="150" width="4" height="30" fill="#ffffff" fill-opacity="0.5"/>
+  <rect x="136" y="138" width="18" height="9" rx="2" fill="#e4c49a" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  <rect x="165" y="146" width="26" height="40" rx="4" fill="#1e4ab8" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <rect x="168" y="164" width="20" height="19" rx="2" fill="#0e2a70"/>
+  <rect x="169" y="150" width="4" height="30" fill="#ffffff" fill-opacity="0.5"/>
+  <rect x="169" y="138" width="18" height="9" rx="2" fill="#e4c49a" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  <rect x="58" y="186" width="140" height="8" rx="1" fill="#c8a070" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  </g>
+</svg>

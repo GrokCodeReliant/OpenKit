@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-bonsai-deer-scarer">
+  <!-- Open Kit CC0 original geometry: blonde bamboo rocker water feature tilting on its pivot under a bamboo spout pouring a blue stream, set on a grey garden rock. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-bonsai-deer-scarer</title>
+  <g transform="translate(6 -8) translate(128 128) scale(0.92) translate(-128 -128)">
+  <path d="M56 228 C50 204 74 186 112 186 C150 182 196 188 208 212 C214 226 200 234 180 234 H76 C62 234 58 232 56 228 Z" fill="#7a8088" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M74 206 C90 194 120 192 146 194 C118 198 94 204 80 214 Z" fill="#a8aeb6" opacity="0.8"/>
+  <rect x="118" y="150" width="16" height="44" rx="4" fill="#9a7430" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M18 52 H40 Q52 52 56 64 L60 76 H48 L44 68 Q42 64 38 64 H18 Z" fill="#d8b060" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <rect x="22" y="56" width="18" height="4" rx="2" fill="#f4dc98" opacity="0.9"/>
+  <path d="M54 80 C55 88 55 94 54 100" fill="none" stroke="#5ab0e8" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+  <g transform="translate(126 146) rotate(22)">
+  <rect x="-80" y="-14" width="160" height="28" rx="12" fill="#d8b060" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <rect x="-74" y="-10" width="148" height="6" rx="3" fill="#f4dc98" opacity="0.9"/>
+  <rect x="-6" y="-14" width="6" height="28" rx="0" fill="#9a7430" />
+  <ellipse cx="-80" cy="0" rx="7" ry="14" fill="#bce4fa" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  </g>
+  <circle cx="126" cy="150" r="7" fill="#9a7430" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <path d="M214 162 C221 172 221 178 214 178 C207 178 207 172 214 162 Z" fill="#5ab0e8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  <path d="M226 144 C233 154 233 160 226 160 C219 160 219 154 226 144 Z" fill="#5ab0e8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  </g>
+</svg>

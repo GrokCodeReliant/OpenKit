@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-cooking-spices-icons",
+  "family": "cooking-spices-icons",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "inventory icon visual-center on an untrimmed 256x256 canvas",
+  "layout": "icons/<name>.svg + icons/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and carry their own listing",
+  "items": [
+    {
+      "id": "icon-cook-cast-skillet",
+      "kind": "icon",
+      "function": "angled dark cast-iron frying skillet with a curved handle holding a sunny fried egg with a white and a bright golden yolk",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-cook-cast-skillet.svg",
+      "png": "icons/icon-cook-cast-skillet.png",
+      "sha256_svg": "e655e7f744b0e48525115bd670a9d6f9c0924797f2ccc486bf336cd5b1ffdd8e",
+      "bytes_svg": 2084,
+      "sha256_png": "1b7c0ce2b32577f0d0df93d04556afe262c8cf9594ed465d9396f6817cdbaabf",
+      "bytes_png": 17516
+    },
+    {
+      "id": "icon-cook-chef-cleaver",
+      "kind": "icon",
+      "function": "broad polished-steel rectangular kitchen cleaver angled cleanly with a round hanging hole near the spine tip and a riveted walnut handle",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-cook-chef-cleaver.svg",
+      "png": "icons/icon-cook-chef-cleaver.png",
+      "sha256_svg": "48944db2fb999a6f5d6a097e9196793b72ebbff1fe15f47b88127bb4c1c5f00c",
+      "bytes_svg": 2331,
+      "sha256_png": "3f3941b447f7834bd06aa0b0f9cf03c0c55ff5139e1c824f2b970f79804494af",
+      "bytes_png": 14706
+    },
+    {
+      "id": "icon-cook-copper-kettle",
+      "kind": "icon",
+      "function": "gleaming burnished-copper stovetop kettle with an S-curved spout, a domed lid knob, and an arched top carry handle",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-cook-copper-kettle.svg",
+      "png": "icons/icon-cook-copper-kettle.png",
+      "sha256_svg": "7d753c640bfe955794f9a5757aa4fa4c1d359d6119a7f6ba5004e40a8a08ac74",
+      "bytes_svg": 2696,
+      "sha256_png": "eb91ffaec5a02e598b80afee1c1141b06b020fa7d01e9c9ab1e536eb6efb4743",
+      "bytes_png": 17781
+    },
+    {
+      "id": "icon-cook-cutting-board",
+      "kind": "icon",
+      "function": "paddle-shaped warm oak chopping board with a round handle hole and two bright crimson sliced tomato rounds resting on the board",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-cook-cutting-board.svg",
+      "png": "icons/icon-cook-cutting-board.png",
+      "sha256_svg": "7f77a7ce7f8a5e516e2db238f1dc79179c0448a3275bcd1489ce59a5a082e251",
+      "bytes_svg": 5531,
+      "sha256_png": "a9b64e5cb7f8be3a9b4273e5f9fec493e01a0f6924eafc0ce721e29c0a00af35",
+      "bytes_png": 23663
+    },
+    {
+      "id": "icon-cook-honey-dipper",
+      "kind": "icon",
+      "function": "angled turned beechwood grooved honey dipper coated in glossy golden honey with a falling amber honey drop",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-cook-honey-dipper.svg",
+      "png": "icons/icon-cook-honey-dipper.png",
+      "sha256_svg": "90bf5665e1abd6baa8fa2ee3ccf88daf8a38b6dce72069165296cfd5665aa56a",
+      "bytes_svg": 3239,
+      "sha256_png": "0edfa38ad794d0b572102a268f0fd2f5986f2ebc9a85c7ee796044a2eb67fdb6",
+      "bytes_png": 16199
+    },
+    {
+      "id": "icon-cook-pepper-mill",
+      "kind": "icon",
+      "function": "turned walnut wooden pepper grinder mill with a brass top finial knob and three tiny dark peppercorns scattered beside the base",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-cook-pepper-mill.svg",
+      "png": "icons/icon-cook-pepper-mill.png",
+      "sha256_svg": "7c01d85b39ce99d48161654d810397ba08fed0842b2225813604af66a4c13bcd",
+      "bytes_svg": 3496,
+      "sha256_png": "a19498189f196ffded1e08ea3f2542cbed6be3f9c2c574f24022795323e937ee",
+      "bytes_png": 13351
+    },
+    {
+      "id": "icon-cook-salt-cellar",
+      "kind": "icon",
+      "function": "rounded glazed cobalt-blue ceramic pinch salt cellar with a snowy salt mound peeking out and a small beechwood pinch spoon resting beside it",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-cook-salt-cellar.svg",
+      "png": "icons/icon-cook-salt-cellar.png",
+      "sha256_svg": "35999da78c8e70a6b7bea39ac9fe16b9a357a8d948cd4dabffa53d6227a51127",
+      "bytes_svg": 2565,
+      "sha256_png": "42404e849711c4f653e5f2af82d8aae8bf6a139cc35a5f253191475bfc91d05e",
+      "bytes_png": 15182
+    },
+    {
+      "id": "icon-cook-soup-ladle",
+      "kind": "icon",
+      "function": "angled pewter-and-walnut deep soup ladle brimming with warm golden broth",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-cook-soup-ladle.svg",
+      "png": "icons/icon-cook-soup-ladle.png",
+      "sha256_svg": "32c9bdbe80064cc476299138e167d3518408ebafee847639008f25a936301a0c",
+      "bytes_svg": 2465,
+      "sha256_png": "36f827f492fa0309cde13ffc555367742d80cec93483c3c1585e33fbc1bcad6d",
+      "bytes_png": 12001
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "a9ac68108b3c41382a8ff37fda1f55037e82577a3bbd0358cbfb193a4bccbcfa",
+      "bytes": 2601
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "11d6f0416e15f8d9ab335e243572f8d85f58b1395f3f9d69bae8c97590b315df",
+      "bytes": 963
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "4047290223f4b1d4cb079d3713a06697da263cf3edc12b2812521f74a2076536",
+      "bytes": 3680
+    },
+    {
+      "path": "icons/icon-cook-cast-skillet.png",
+      "sha256": "1b7c0ce2b32577f0d0df93d04556afe262c8cf9594ed465d9396f6817cdbaabf",
+      "bytes": 17516
+    },
+    {
+      "path": "icons/icon-cook-cast-skillet.svg",
+      "sha256": "e655e7f744b0e48525115bd670a9d6f9c0924797f2ccc486bf336cd5b1ffdd8e",
+      "bytes": 2084
+    },
+    {
+      "path": "icons/icon-cook-chef-cleaver.png",
+      "sha256": "3f3941b447f7834bd06aa0b0f9cf03c0c55ff5139e1c824f2b970f79804494af",
+      "bytes": 14706
+    },
+    {
+      "path": "icons/icon-cook-chef-cleaver.svg",
+      "sha256": "48944db2fb999a6f5d6a097e9196793b72ebbff1fe15f47b88127bb4c1c5f00c",
+      "bytes": 2331
+    },
+    {
+      "path": "icons/icon-cook-copper-kettle.png",
+      "sha256": "eb91ffaec5a02e598b80afee1c1141b06b020fa7d01e9c9ab1e536eb6efb4743",
+      "bytes": 17781
+    },
+    {
+      "path": "icons/icon-cook-copper-kettle.svg",
+      "sha256": "7d753c640bfe955794f9a5757aa4fa4c1d359d6119a7f6ba5004e40a8a08ac74",
+      "bytes": 2696
+    },
+    {
+      "path": "icons/icon-cook-cutting-board.png",
+      "sha256": "a9b64e5cb7f8be3a9b4273e5f9fec493e01a0f6924eafc0ce721e29c0a00af35",
+      "bytes": 23663
+    },
+    {
+      "path": "icons/icon-cook-cutting-board.svg",
+      "sha256": "7f77a7ce7f8a5e516e2db238f1dc79179c0448a3275bcd1489ce59a5a082e251",
+      "bytes": 5531
+    },
+    {
+      "path": "icons/icon-cook-honey-dipper.png",
+      "sha256": "0edfa38ad794d0b572102a268f0fd2f5986f2ebc9a85c7ee796044a2eb67fdb6",
+      "bytes": 16199
+    },
+    {
+      "path": "icons/icon-cook-honey-dipper.svg",
+      "sha256": "90bf5665e1abd6baa8fa2ee3ccf88daf8a38b6dce72069165296cfd5665aa56a",
+      "bytes": 3239
+    },
+    {
+      "path": "icons/icon-cook-pepper-mill.png",
+      "sha256": "a19498189f196ffded1e08ea3f2542cbed6be3f9c2c574f24022795323e937ee",
+      "bytes": 13351
+    },
+    {
+      "path": "icons/icon-cook-pepper-mill.svg",
+      "sha256": "7c01d85b39ce99d48161654d810397ba08fed0842b2225813604af66a4c13bcd",
+      "bytes": 3496
+    },
+    {
+      "path": "icons/icon-cook-salt-cellar.png",
+      "sha256": "42404e849711c4f653e5f2af82d8aae8bf6a139cc35a5f253191475bfc91d05e",
+      "bytes": 15182
+    },
+    {
+      "path": "icons/icon-cook-salt-cellar.svg",
+      "sha256": "35999da78c8e70a6b7bea39ac9fe16b9a357a8d948cd4dabffa53d6227a51127",
+      "bytes": 2565
+    },
+    {
+      "path": "icons/icon-cook-soup-ladle.png",
+      "sha256": "36f827f492fa0309cde13ffc555367742d80cec93483c3c1585e33fbc1bcad6d",
+      "bytes": 12001
+    },
+    {
+      "path": "icons/icon-cook-soup-ladle.svg",
+      "sha256": "32c9bdbe80064cc476299138e167d3518408ebafee847639008f25a936301a0c",
+      "bytes": 2465
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "57495729aa09f304a1ea186fc89f2827f51417575bcaf6aeb506b2201fedc839",
+      "bytes": 192062
+    }
+  ]
+}

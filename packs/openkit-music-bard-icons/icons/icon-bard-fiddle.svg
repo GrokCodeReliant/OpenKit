@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-bard-fiddle">
+  <!-- Open Kit CC0 original geometry: warm amber-varnished folk fiddle angled diagonally with a scrolled peghead, curved sound slots, a dark tailpiece, and a parallel bow beside it. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-bard-fiddle</title>
+  <g transform="translate(-8 0) rotate(22 128 128) translate(128 128) scale(0.8) translate(-128 -128)">
+  <path d="M196 30 C204 90 204 170 196 230" fill="none" stroke="#1c161e" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M196 30 C204 90 204 170 196 230" fill="none" stroke="#74421e" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M194 40 C200 96 200 170 194 222" fill="none" stroke="#f8d090" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+  <path d="M184 34 C184 100 184 170 184 224" fill="none" stroke="#1c161e" stroke-width="10" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M184 34 C184 100 184 170 184 224" fill="none" stroke="#f4ead0" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M188 214 H206 V240 H188 Z" fill="#4a2812" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <circle cx="197" cy="226" r="3.2" fill="#d4aa58" />
+  <path d="M188 22 H204 L200 38 H188 Z" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M116 30 H136 V110 H116 Z" fill="#4a2812" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M112 32 H140 L136 8 Q126 -4 114 6 Z" fill="#b8702c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <circle cx="110" cy="12" r="9" fill="#e0a050" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <circle cx="110" cy="12" r="3" fill="#6a3412" />
+  <circle cx="142" cy="20" r="5" fill="#d8b460" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  <circle cx="112" cy="30" r="5" fill="#d8b460" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  <path d="M126 96 C98 96 82 108 84 132 C86 150 98 154 100 164 C98 178 76 186 76 206 C76 226 100 238 126 238 C152 238 176 226 176 206 C176 186 154 178 152 164 C154 154 166 150 168 132 C170 108 154 96 126 96 Z" fill="#e08018" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <path d="M92 112 C98 104 108 102 116 102 C100 108 96 124 98 140 C92 134 88 124 92 112 Z" fill="#ffc050" opacity="0.9"/>
+  <path d="M84 196 C84 184 96 178 104 170 C98 184 94 196 98 212 C90 214 84 208 84 196 Z" fill="#ffc050" opacity="0.8"/>
+  <path d="M150 176 C166 186 172 202 166 218 C162 226 152 232 140 234 C162 220 160 196 150 176 Z" fill="#a8480c" opacity="0.65"/>
+  <path d="M104 146 Q98 160 106 176 Q104 160 108 148 Z" fill="#2a160c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  <path d="M148 146 Q154 160 146 176 Q148 160 144 148 Z" fill="#2a160c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  <path d="M112 186 H140 V192 H112 Z" fill="#4a2812" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <path d="M118 206 H134 L132 232 H120 Z" fill="#2a160c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M121 34 V206" fill="none" stroke="#1c161e" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M121 34 V206" fill="none" stroke="#f6ecc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M126 34 V206" fill="none" stroke="#1c161e" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M126 34 V206" fill="none" stroke="#f6ecc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M131 34 V206" fill="none" stroke="#1c161e" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M131 34 V206" fill="none" stroke="#f6ecc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+</svg>

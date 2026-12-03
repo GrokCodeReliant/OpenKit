@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-sprites-props-dyehouse-textile",
+  "family": "dyehouse-textile-props",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "world-prop footing: floor-contact centre near x=128, y=216 on the untrimmed 256x256 canvas; pivot (128, 216); the soft contact shadow sits under the footing",
+  "layout": "sprites/<name>.svg + sprites/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and are listed in the checksum file",
+  "items": [
+    {
+      "id": "prop-dyehouse-woadball-dryshelf",
+      "kind": "sprite",
+      "function": "open stained oak drying shelves with three level boards of rolled woad balls in deep teal and indigo",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-dyehouse-woadball-dryshelf.svg",
+      "png": "sprites/prop-dyehouse-woadball-dryshelf.png",
+      "sha256_svg": "8eed13c05d174c16f3607f7fe38442a9e53371b1ee9475c0e4e23d627f0ff88b",
+      "bytes_svg": 4196,
+      "sha256_png": "a87f0bd0ba2ddeaf0829f791dea8508a26d9fc026ced3fecb69c447364d9ddac",
+      "bytes_png": 13142
+    },
+    {
+      "id": "prop-dyehouse-tenter-rails",
+      "kind": "sprite",
+      "function": "long stained oak tenter frame with top and bottom rails stretching a length of madder crimson cloth on rows of iron tenterhooks",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-dyehouse-tenter-rails.svg",
+      "png": "sprites/prop-dyehouse-tenter-rails.png",
+      "sha256_svg": "7a0b42a6a389cd38929e4b333bd003eb0ff553df121dbdabecf261d35270ff72",
+      "bytes_svg": 3576,
+      "sha256_png": "0033ae49cfbc098a485788d9b0626e93fc7a091745bce90c8fecd4af8af3fd50",
+      "bytes_png": 4814
+    },
+    {
+      "id": "prop-dyehouse-madder-quern",
+      "kind": "sprite",
+      "function": "stained oak stand holding a two stone hand quern with an upright handle grinding madder root into a crimson heap in a walnut bowl beside a bundle of dried roots",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-dyehouse-madder-quern.svg",
+      "png": "sprites/prop-dyehouse-madder-quern.png",
+      "sha256_svg": "192304f547e6ccfdcddb20d6e07fae45bd7b32659fc66462b37ccae83ec4f1a2",
+      "bytes_svg": 3602,
+      "sha256_png": "847bd82cc59078075bd5edeb0cbfd62efdc08c26a641db06f0e29b6da6e85c17",
+      "bytes_png": 8460
+    },
+    {
+      "id": "prop-dyehouse-dyestuff-coffers",
+      "kind": "sprite",
+      "function": "low stained oak dyestuff coffer with three open bays heaped with indigo cakes madder root chips and dried weld blossoms",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-dyehouse-dyestuff-coffers.svg",
+      "png": "sprites/prop-dyehouse-dyestuff-coffers.png",
+      "sha256_svg": "326f3760c99f8e0b69ccdef482a7e3fdc0f33a1c2a9206afd8883e44f8668ff5",
+      "bytes_svg": 6091,
+      "sha256_png": "a0dbd8c6d08ffa1e5c5accb06800ff8af59a15d258d3659fd858739f79273b83",
+      "bytes_png": 7142
+    },
+    {
+      "id": "prop-dyehouse-swatch-shadeboard",
+      "kind": "sprite",
+      "function": "leaning stained oak shade board with five level rows of dyed yarn sample tufts from pale to deep in indigo verdigris sage weld and madder",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-dyehouse-swatch-shadeboard.svg",
+      "png": "sprites/prop-dyehouse-swatch-shadeboard.png",
+      "sha256_svg": "80d602cfbe81950c5eb6dcef9df59db71c827f7757ea254072730952c30732da",
+      "bytes_svg": 6886,
+      "sha256_png": "14badb7822e4771d83e63570768051c79f247f46833ea3261e2f27574b2a5b50",
+      "bytes_png": 20414
+    },
+    {
+      "id": "prop-dyehouse-wringing-twistpeg",
+      "kind": "sprite",
+      "function": "stout stained oak wringing frame with a twisted rope of wet indigo cloth held between an iron peg and an upright oak twist bar over a dripping tray",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-dyehouse-wringing-twistpeg.svg",
+      "png": "sprites/prop-dyehouse-wringing-twistpeg.png",
+      "sha256_svg": "4abdcff9ae0664aef1c0dbeb95e29562e3c5820a40033a54b66a1c5d534f6efb",
+      "bytes_svg": 3606,
+      "sha256_png": "ee0c97a78d6a381c192ac6ee841b0b94fc6050952de784824f21b3e34a45e90e",
+      "bytes_png": 6340
+    },
+    {
+      "id": "prop-dyehouse-fleece-carder",
+      "kind": "sprite",
+      "function": "oak bench drum fleece carder with a walnut side frame a small toothed licker drum a large drum wrapped in a layered madder weld and indigo batt and an iron crank",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-dyehouse-fleece-carder.svg",
+      "png": "sprites/prop-dyehouse-fleece-carder.png",
+      "sha256_svg": "1c2a8fb5b5dd3b82067b270600b19b5aac4122e5d47e5f25d676e475ab4605f3",
+      "bytes_svg": 3541,
+      "sha256_png": "fcc7ba3de3a6e841c24cffddd8ff4384fb7c6838a9f43c50f41bf02e4f0b6d5c",
+      "bytes_png": 13878
+    },
+    {
+      "id": "prop-dyehouse-fixing-steambox",
+      "kind": "sprite",
+      "function": "stained oak fabric fixing steambox on straight legs with verdigris copper bands a brass pressure gauge a vent pipe and rising steam wisps",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-dyehouse-fixing-steambox.svg",
+      "png": "sprites/prop-dyehouse-fixing-steambox.png",
+      "sha256_svg": "34177a48ef65bc964253f1ac9582c8a7a4e01e1cabb94fc0c55b0e847124a9ba",
+      "bytes_svg": 3922,
+      "sha256_png": "b8d2ba91ed02b12c077bf17cf981200b7a54864e2f34c980de4362feba62e1d7",
+      "bytes_png": 6740
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "c4d24e95c8876fd509191302feff8675e43604cc35fd03997cea38e07cb50969",
+      "bytes": 2390
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "440fb7bb5ad2081e6685ca1bf4fb866bd9b9eb1d43c7cf2f29bd703720969556",
+      "bytes": 1035
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "00d9f84bf17136bcbdc1276a8b4ba26bef84ad34311516a528a4858c78951494",
+      "bytes": 3759
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "da34d20d14585e9cd2b8651f541113d1753e3bbeeb1dd8604099951b29b16395",
+      "bytes": 89891
+    },
+    {
+      "path": "sprites/prop-dyehouse-dyestuff-coffers.png",
+      "sha256": "a0dbd8c6d08ffa1e5c5accb06800ff8af59a15d258d3659fd858739f79273b83",
+      "bytes": 7142
+    },
+    {
+      "path": "sprites/prop-dyehouse-dyestuff-coffers.svg",
+      "sha256": "326f3760c99f8e0b69ccdef482a7e3fdc0f33a1c2a9206afd8883e44f8668ff5",
+      "bytes": 6091
+    },
+    {
+      "path": "sprites/prop-dyehouse-fixing-steambox.png",
+      "sha256": "b8d2ba91ed02b12c077bf17cf981200b7a54864e2f34c980de4362feba62e1d7",
+      "bytes": 6740
+    },
+    {
+      "path": "sprites/prop-dyehouse-fixing-steambox.svg",
+      "sha256": "34177a48ef65bc964253f1ac9582c8a7a4e01e1cabb94fc0c55b0e847124a9ba",
+      "bytes": 3922
+    },
+    {
+      "path": "sprites/prop-dyehouse-fleece-carder.png",
+      "sha256": "fcc7ba3de3a6e841c24cffddd8ff4384fb7c6838a9f43c50f41bf02e4f0b6d5c",
+      "bytes": 13878
+    },
+    {
+      "path": "sprites/prop-dyehouse-fleece-carder.svg",
+      "sha256": "1c2a8fb5b5dd3b82067b270600b19b5aac4122e5d47e5f25d676e475ab4605f3",
+      "bytes": 3541
+    },
+    {
+      "path": "sprites/prop-dyehouse-madder-quern.png",
+      "sha256": "847bd82cc59078075bd5edeb0cbfd62efdc08c26a641db06f0e29b6da6e85c17",
+      "bytes": 8460
+    },
+    {
+      "path": "sprites/prop-dyehouse-madder-quern.svg",
+      "sha256": "192304f547e6ccfdcddb20d6e07fae45bd7b32659fc66462b37ccae83ec4f1a2",
+      "bytes": 3602
+    },
+    {
+      "path": "sprites/prop-dyehouse-swatch-shadeboard.png",
+      "sha256": "14badb7822e4771d83e63570768051c79f247f46833ea3261e2f27574b2a5b50",
+      "bytes": 20414
+    },
+    {
+      "path": "sprites/prop-dyehouse-swatch-shadeboard.svg",
+      "sha256": "80d602cfbe81950c5eb6dcef9df59db71c827f7757ea254072730952c30732da",
+      "bytes": 6886
+    },
+    {
+      "path": "sprites/prop-dyehouse-tenter-rails.png",
+      "sha256": "0033ae49cfbc098a485788d9b0626e93fc7a091745bce90c8fecd4af8af3fd50",
+      "bytes": 4814
+    },
+    {
+      "path": "sprites/prop-dyehouse-tenter-rails.svg",
+      "sha256": "7a0b42a6a389cd38929e4b333bd003eb0ff553df121dbdabecf261d35270ff72",
+      "bytes": 3576
+    },
+    {
+      "path": "sprites/prop-dyehouse-woadball-dryshelf.png",
+      "sha256": "a87f0bd0ba2ddeaf0829f791dea8508a26d9fc026ced3fecb69c447364d9ddac",
+      "bytes": 13142
+    },
+    {
+      "path": "sprites/prop-dyehouse-woadball-dryshelf.svg",
+      "sha256": "8eed13c05d174c16f3607f7fe38442a9e53371b1ee9475c0e4e23d627f0ff88b",
+      "bytes": 4196
+    },
+    {
+      "path": "sprites/prop-dyehouse-wringing-twistpeg.png",
+      "sha256": "ee0c97a78d6a381c192ac6ee841b0b94fc6050952de784824f21b3e34a45e90e",
+      "bytes": 6340
+    },
+    {
+      "path": "sprites/prop-dyehouse-wringing-twistpeg.svg",
+      "sha256": "4abdcff9ae0664aef1c0dbeb95e29562e3c5820a40033a54b66a1c5d534f6efb",
+      "bytes": 3606
+    }
+  ]
+}

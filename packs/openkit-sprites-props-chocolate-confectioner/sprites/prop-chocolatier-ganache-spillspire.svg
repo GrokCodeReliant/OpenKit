@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-chocolatier-ganache-spillspire">
+  <!-- Open Kit CC0 original geometry: tall three tier polished brass spire cascading glossy milk chocolate curtains onto a cream marble pedestal. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-chocolatier-ganache-spillspire</title>
+  <ellipse cx="128" cy="222" rx="80" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <polygon points="176,168 186,163 186,201 176,206" fill="#c4b8a8" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="80,168 90,163 186,163 176,168" fill="#fffaf2" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="80" y="168" width="96" height="38" rx="0" fill="#eee6da" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M88 180 Q110 174 124 186" fill="none" stroke="#c4b8a8" stroke-width="1.6" stroke-linecap="round"/>
+  <ellipse cx="128" cy="166" rx="44" ry="8" fill="#d8aa44" stroke="#1c161e" stroke-width="4" />
+  <ellipse cx="128" cy="165" rx="38" ry="5" fill="#9a6038" />
+  <path d="M92 144 L94 162 Q128 168 162 162 L164 144 Z" fill="#9a6038" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M100 148 L101 160" fill="none" stroke="#c48a5a" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M88 140 Q90 148 128 148 Q166 148 168 140 Z" fill="#d8aa44" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="128" cy="140" rx="40" ry="8" fill="#6a3e22" stroke="#1c161e" stroke-width="3" />
+  <path d="M102 110 L104 136 Q128 142 152 136 L154 110 Z" fill="#9a6038" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M110 114 L111 134" fill="none" stroke="#c48a5a" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M98 106 Q100 114 128 114 Q156 114 158 106 Z" fill="#d8aa44" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="128" cy="106" rx="30" ry="6" fill="#6a3e22" stroke="#1c161e" stroke-width="3" />
+  <path d="M112 78 L114 102 Q128 108 142 102 L144 78 Z" fill="#9a6038" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M120 82 L121 100" fill="none" stroke="#c48a5a" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M108 74 Q110 82 128 82 Q146 82 148 74 Z" fill="#d8aa44" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="128" cy="74" rx="20" ry="4" fill="#6a3e22" stroke="#1c161e" stroke-width="3" />
+  <path d="M118 74 Q118 52 128 46 Q138 52 138 74 Z" fill="#d8aa44" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="128" cy="44" rx="5" ry="5" fill="#f6dc88" stroke="#1c161e" stroke-width="2.4" />
+  </g>
+</svg>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-shell-indigo-mussel">
+  <!-- Open Kit CC0 original geometry: pair of glossy indigo-black mussel shells with curved growth lines, a pearly blue inner edge and amber anchoring threads. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-shell-indigo-mussel</title>
+  <g transform="translate(0 -4) translate(128 128) scale(0.96) translate(-128 -128)">
+  <path d="M44 170 C30 184 30 200 40 214" fill="none" stroke="#1c161e" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M44 170 C30 184 30 200 40 214" fill="none" stroke="#d8902e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M48 172 C44 190 52 204 62 214" fill="none" stroke="#1c161e" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M48 172 C44 190 52 204 62 214" fill="none" stroke="#d8902e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M40 166 C24 172 16 186 20 200" fill="none" stroke="#1c161e" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M40 166 C24 172 16 186 20 200" fill="none" stroke="#d8902e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <g transform="translate(44 160) rotate(-30)">
+  <path d="M0 0 C30 -26 120 -44 168 -20 C188 -8 186 18 162 28 C116 46 34 34 0 0 Z" fill="#28366a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M6.2 0 C23.4 -18.7 90.5 -31.2 124.8 -14" fill="none" stroke="#4a5e9e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" opacity="0.7"/>
+  <path d="M4.5 0 C16.8 -13.4 65 -22.4 89.6 -10.1" fill="none" stroke="#4a5e9e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" opacity="0.7"/>
+  <path d="M2.7 0 C10.2 -8.2 39.4 -13.6 54.4 -6.1" fill="none" stroke="#4a5e9e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" opacity="0.7"/>
+  <path d="M16 -6 C50 -26 110 -34 150 -22 C110 -26 60 -18 24 -2 Z" fill="#4a5e9e" opacity="0.75"/>
+  </g>
+  <g transform="translate(52 172) rotate(-12)">
+  <path d="M0 0 C30 -26 120 -44 168 -20 C188 -8 186 18 162 28 C116 46 34 34 0 0 Z" fill="#141c3a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M6.2 0 C23.4 -18.7 90.5 -31.2 124.8 -14" fill="none" stroke="#4a5e9e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" opacity="0.7"/>
+  <path d="M4.5 0 C16.8 -13.4 65 -22.4 89.6 -10.1" fill="none" stroke="#4a5e9e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" opacity="0.7"/>
+  <path d="M2.7 0 C10.2 -8.2 39.4 -13.6 54.4 -6.1" fill="none" stroke="#4a5e9e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" opacity="0.7"/>
+  <path d="M16 -6 C50 -26 110 -34 150 -22 C110 -26 60 -18 24 -2 Z" fill="#4a5e9e" opacity="0.75"/>
+  </g>
+  <path d="M70 160 C110 140 160 128 200 120 C170 136 120 150 74 168 Z" fill="#c4d8f0" opacity="0.9"/>
+  </g>
+</svg>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-toyshop-dollhouse-facade">
+  <!-- Open Kit CC0 original geometry: two story painted wooden dollhouse facade with a pitched slate roof a red chimney an arched blue door and warm lit single pane windows. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-toyshop-dollhouse-facade</title>
+  <ellipse cx="126" cy="222" rx="100" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <polygon points="198,100 212,93 212,199 198,206" fill="#c8bca0" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="58,100 72,93 212,93 198,100" fill="#fffaf0" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="58" y="100" width="140" height="106" rx="0" fill="#f4ecd8" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="58" y="150" width="140" height="6" rx="0" fill="#c8283a" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round"/>
+  <rect x="170" y="34" width="16" height="34" rx="1" fill="#7a1422" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <polygon points="44,102 128,40 212,102" fill="#5a6478" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="212,102 128,40 142,34 224,96" fill="#3a4050" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round" />
+  <rect x="106.9" y="60" width="42.2" height="2.4" rx="0" fill="#8a94a8"/>
+  <rect x="87.9" y="74" width="80.1" height="2.4" rx="0" fill="#8a94a8"/>
+  <rect x="69" y="88" width="118.1" height="2.4" rx="0" fill="#8a94a8"/>
+  <ellipse cx="128" cy="82" rx="9" ry="9" fill="#ffd070" stroke="#1c161e" stroke-width="3.4" />
+  <rect x="74" y="112" width="30" height="26" rx="2" fill="#fffaf0" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round"/>
+  <rect x="78" y="116" width="22" height="18" rx="1" fill="#ffd070" stroke="#1c161e" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="71" y="138" width="36" height="4" rx="1" fill="#2850b0" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round"/>
+  <rect x="150" y="112" width="30" height="26" rx="2" fill="#fffaf0" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round"/>
+  <rect x="154" y="116" width="22" height="18" rx="1" fill="#ffd070" stroke="#1c161e" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="147" y="138" width="36" height="4" rx="1" fill="#2850b0" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round"/>
+  <rect x="150" y="168" width="30" height="26" rx="2" fill="#fffaf0" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round"/>
+  <rect x="154" y="172" width="22" height="18" rx="1" fill="#ffd070" stroke="#1c161e" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="147" y="194" width="36" height="4" rx="1" fill="#2850b0" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M78 206 L78 178 A14 14 0 0 1 106 178 L106 206 Z" fill="#2850b0" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="100" cy="190" rx="2.2" ry="2.2" fill="#d8aa44" />
+  </g>
+</svg>

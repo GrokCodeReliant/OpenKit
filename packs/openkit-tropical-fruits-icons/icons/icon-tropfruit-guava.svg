@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-tropfruit-guava">
+  <!-- Open Kit CC0 original geometry: round pale-green guava with a halved slice showing rosy coral flesh and a ring of pale seeds. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-tropfruit-guava</title>
+  <g transform="translate(-2 2) translate(128 128) scale(0.82) translate(-128 -128)">
+  <circle cx="168" cy="96" r="56" fill="#a8cc6a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <ellipse cx="152" cy="76" rx="18" ry="11" fill="#d4ec9a" transform="rotate(-30 152 76)" />
+  <path d="M176 42 C178 34 184 28 190 26" fill="none" stroke="#6a4426" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <g transform="translate(188 30) rotate(64)">
+  <path d="M0 0 C16 -15.0 12.8 -40.0 0 -50 C-12.8 -40.0 -16 -15.0 0 0 Z" fill="#34a050" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M0 -4 C2.4 -20.0 1.6 -35.0 0 -42" fill="none" stroke="#1e6a3a" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <circle cx="108" cy="152" r="76" fill="#7aa84a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <circle cx="108" cy="152" r="66" fill="#ffb0a0" />
+  <circle cx="108" cy="152" r="50" fill="#ff7e78" />
+  <circle cx="108" cy="152" r="24" fill="#e0505a" opacity="0.55"/>
+  <ellipse cx="145" cy="152" rx="5" ry="3.4" fill="#fffcf4" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" />
+  <ellipse cx="139.1" cy="172" rx="5" ry="3.4" fill="#fffcf4" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" transform="rotate(32.72727272727273 139.1 172)" />
+  <ellipse cx="123.4" cy="185.7" rx="5" ry="3.4" fill="#fffcf4" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" transform="rotate(65.45454545454545 123.4 185.7)" />
+  <ellipse cx="102.7" cy="188.6" rx="5" ry="3.4" fill="#fffcf4" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" transform="rotate(98.18181818181817 102.7 188.6)" />
+  <ellipse cx="83.8" cy="180" rx="5" ry="3.4" fill="#fffcf4" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" transform="rotate(130.9090909090909 83.8 180)" />
+  <ellipse cx="72.5" cy="162.4" rx="5" ry="3.4" fill="#fffcf4" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" transform="rotate(163.63636363636365 72.5 162.4)" />
+  <ellipse cx="72.5" cy="141.6" rx="5" ry="3.4" fill="#fffcf4" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" transform="rotate(196.36363636363635 72.5 141.6)" />
+  <ellipse cx="83.8" cy="124" rx="5" ry="3.4" fill="#fffcf4" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" transform="rotate(229.0909090909091 83.8 124)" />
+  <ellipse cx="102.7" cy="115.4" rx="5" ry="3.4" fill="#fffcf4" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" transform="rotate(261.8181818181818 102.7 115.4)" />
+  <ellipse cx="123.4" cy="118.3" rx="5" ry="3.4" fill="#fffcf4" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" transform="rotate(294.5454545454545 123.4 118.3)" />
+  <ellipse cx="139.1" cy="132" rx="5" ry="3.4" fill="#fffcf4" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" transform="rotate(327.2727272727273 139.1 132)" />
+  <ellipse cx="80" cy="122" rx="14" ry="8" fill="#ffffff" transform="rotate(-40 80 122)" opacity="0.4"/>
+  </g>
+</svg>

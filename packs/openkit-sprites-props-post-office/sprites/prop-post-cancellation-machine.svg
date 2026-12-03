@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-post-cancellation-machine">
+  <!-- Open Kit CC0 original geometry: heavy cast iron and brass manual postmark cancellation press on an oak stand with a brass die roller an ink roller a lever and stacked postcards. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-post-cancellation-machine</title>
+  <ellipse cx="126" cy="222" rx="94" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <polygon points="174,150 192,142 192,196 174,204" fill="#7a5632" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="62,150 80,142 192,142 174,150" fill="#d8a870" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="62" y="150" width="112" height="54" rx="0" fill="#b08454" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="72" y="160" width="92" height="30" rx="2" fill="#7a5632" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round"/>
+  <ellipse cx="118" cy="175" rx="3.4" ry="3.4" fill="#d8aa44" stroke="#1c161e" stroke-width="2.4" />
+  <rect x="86" y="140" width="48" height="6" rx="1" fill="#f6efd8" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round"/>
+  <rect x="89" y="135.5" width="48" height="6" rx="1" fill="#d8c8a0" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round"/>
+  <rect x="84" y="131" width="48" height="6" rx="1" fill="#f6efd8" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round"/>
+  <rect x="90" y="126.5" width="48" height="6" rx="1" fill="#d8c8a0" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round"/>
+  <rect x="82" y="144" width="56" height="7" rx="2" fill="#3a3a46" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round"/>
+  <rect x="146" y="54" width="24" height="96" rx="0" fill="#3a3a46" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="150" y="58" width="4" height="86" fill="#ffffff" fill-opacity="0.3"/>
+  <rect x="142" y="138" width="32" height="10" rx="2" fill="#9a6e1a" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round"/>
+  <rect x="142" y="80" width="32" height="8" rx="2" fill="#d8aa44" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round"/>
+  <rect x="84" y="52" width="90" height="24" rx="3" fill="#3a3a46" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="90" y="56" width="70" height="4" fill="#ffffff" fill-opacity="0.3"/>
+  <rect x="88" y="76" width="8" height="42" rx="2" fill="#22222c" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round"/>
+  <rect x="130" y="76" width="8" height="42" rx="2" fill="#22222c" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round"/>
+  <rect x="96" y="92" width="34" height="22" rx="5" fill="#d8aa44" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="99" y="95" width="3" height="16" fill="#ffffff" fill-opacity="0.5"/>
+  <ellipse cx="113" cy="103" rx="8" ry="8" fill="#9a6e1a" stroke="#1c161e" stroke-width="2.6" />
+  <ellipse cx="113" cy="98" rx="1.2" ry="1.2" fill="#f6dc88" />
+  <ellipse cx="117.8" cy="101.5" rx="1.2" ry="1.2" fill="#f6dc88" />
+  <ellipse cx="115.9" cy="107" rx="1.2" ry="1.2" fill="#f6dc88" />
+  <ellipse cx="110.1" cy="107" rx="1.2" ry="1.2" fill="#f6dc88" />
+  <ellipse cx="108.2" cy="101.5" rx="1.2" ry="1.2" fill="#f6dc88" />
+  <rect x="60" y="94" width="28" height="12" rx="5" fill="#14100f" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round"/>
+  <rect x="54" y="92" width="8" height="16" rx="2" fill="#d8aa44" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M64 100 L60 120" fill="none" stroke="#22222c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M168 60 L200 28" fill="none" stroke="#1c161e" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M168 60 L200 28" fill="none" stroke="#6a6a7a" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="204" cy="24" rx="9" ry="9" fill="#7a4a28" stroke="#1c161e" stroke-width="4" />
+  <ellipse cx="201" cy="21" rx="3" ry="2.6" fill="#ffffff" fill-opacity="0.6"/>
+  </g>
+</svg>

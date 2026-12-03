@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-coffee-cherry-branch">
+  <!-- Open Kit CC0 original geometry: leafy coffee branch carrying glossy ripe red and golden coffee cherries on green stems. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-coffee-cherry-branch</title>
+  <g transform="translate(2 12) translate(128 128) scale(0.86) translate(-128 -128)">
+  <path d="M24 78 C70 52 150 56 214 36" fill="none" stroke="#1c161e" stroke-width="17" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M24 78 C70 52 150 56 214 36" fill="none" stroke="#5e3a24" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M40 70 C80 56 140 56 190 42" fill="none" stroke="#8a5a38" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" opacity="0.9"/>
+  <g transform="translate(84 40) rotate(-28)">
+  <g transform="scale(1.0)">
+  <path d="M0 0 C14 -30 52 -30 70 0 C52 30 14 30 0 0 Z" fill="#4fa048" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M6 -2 C18 -20 44 -22 58 -4 C40 -8 20 -6 6 -2 Z" fill="#8ad070" opacity="0.9"/>
+  <path d="M2 0 H62" fill="none" stroke="#2e6a30" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  </g>
+  <g transform="translate(170 28) rotate(20)">
+  <g transform="scale(0.9)">
+  <path d="M0 0 C14 -30 52 -30 70 0 C52 30 14 30 0 0 Z" fill="#4fa048" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M6 -2 C18 -20 44 -22 58 -4 C40 -8 20 -6 6 -2 Z" fill="#8ad070" opacity="0.9"/>
+  <path d="M2 0 H62" fill="none" stroke="#2e6a30" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  </g>
+  <path d="M82 138 C82 110 90 66 96 64" fill="none" stroke="#1c161e" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M82 138 C82 110 90 66 96 64" fill="none" stroke="#4fa048" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M136 155 C136 127 144 61 150 59" fill="none" stroke="#1c161e" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M136 155 C136 127 144 61 150 59" fill="none" stroke="#4fa048" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M186 126 C186 98 194 56 200 54" fill="none" stroke="#1c161e" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M186 126 C186 98 194 56 200 54" fill="none" stroke="#4fa048" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <circle cx="82" cy="164" r="30" fill="#c81e3c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M63.4 179.0 A27.0 27.0 0 0 0 103.0 179.0 A27.0 21.0 0 0 1 63.4 179.0 Z" fill="#7a0c1c" opacity="0.55"/>
+  <ellipse cx="71.8" cy="153.8" rx="8.4" ry="5.4" fill="#ffffff" transform="rotate(-40 71.8 153.8)" opacity="0.85"/>
+  <circle cx="84" cy="140" r="3.2" fill="#7a0c1c" />
+  <circle cx="136" cy="182" r="31" fill="#c81e3c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M116.8 197.5 A27.9 27.9 0 0 0 157.7 197.5 A27.9 21.7 0 0 1 116.8 197.5 Z" fill="#7a0c1c" opacity="0.55"/>
+  <ellipse cx="125.5" cy="171.5" rx="8.7" ry="5.6" fill="#ffffff" transform="rotate(-40 125.5 171.5)" opacity="0.85"/>
+  <circle cx="138" cy="157" r="3.2" fill="#7a0c1c" />
+  <circle cx="186" cy="150" r="28" fill="#f0a02c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M168.6 164.0 A25.2 25.2 0 0 0 205.6 164.0 A25.2 19.6 0 0 1 168.6 164.0 Z" fill="#c05a0c" opacity="0.55"/>
+  <ellipse cx="176.5" cy="140.5" rx="7.8" ry="5" fill="#ffffff" transform="rotate(-40 176.5 140.5)" opacity="0.85"/>
+  <circle cx="188" cy="128" r="3.2" fill="#c05a0c" />
+  </g>
+</svg>

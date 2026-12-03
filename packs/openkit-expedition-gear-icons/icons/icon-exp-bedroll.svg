@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-exp-bedroll">
+  <!-- Open Kit CC0 original geometry: rolled olive canvas camp bedroll secured by two tan leather cinch straps with brass buckles. Inventory icon; visual center alignment on 256 canvas (not an engine ground pivot). No fonts/scripts/external refs. -->
+  <title>icon-exp-bedroll</title>
+  <g transform="translate(6 -18) translate(128 128) scale(0.94) translate(-128 -128)">
+  <path d="M44 96 H196 V190 H44 Z" fill="#78804a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <ellipse cx="44" cy="143" rx="22" ry="47" fill="#454c2c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <path d="M50 100 H190 V116 H50 Z" fill="#a8b074" />
+  <path d="M50 170 H190 V186 H50 Z" fill="#454c2c" />
+  <path d="M52 126 H188" fill="none" stroke="#454c2c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity="0.55"/>
+  <path d="M52 146 H188" fill="none" stroke="#454c2c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity="0.55"/>
+  <path d="M52 160 H188" fill="none" stroke="#454c2c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity="0.55"/>
+  <ellipse cx="196" cy="143" rx="22" ry="47" fill="#a8b074" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <ellipse cx="196" cy="143" rx="16" ry="36" fill="#78804a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <ellipse cx="196" cy="143" rx="10" ry="23" fill="#a8b074" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <ellipse cx="196" cy="143" rx="4" ry="10" fill="#454c2c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  <path d="M70 90 Q82 98 94 90 V196 Q82 204 70 196 Z" fill="#c8a470" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M74 96 Q78 100 80 96 V192 Q78 198 74 192 Z" fill="#e8cc98" />
+  <path d="M65 126 H99 V158 H65 Z" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M72 133 H92 V151 H72 Z" fill="#9a7a48" />
+  <path d="M79 128 H85 V156 H79 Z" fill="#d4aa58" />
+  <path d="M138 90 Q150 98 162 90 V196 Q150 204 138 196 Z" fill="#c8a470" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M142 96 Q146 100 148 96 V192 Q146 198 142 192 Z" fill="#e8cc98" />
+  <path d="M133 126 H167 V158 H133 Z" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M140 133 H160 V151 H140 Z" fill="#9a7a48" />
+  <path d="M147 128 H153 V156 H147 Z" fill="#d4aa58" />
+  <path d="M70 200 H96 V228 L83 220 L70 228 Z" fill="#c8a470" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M138 200 H164 V228 L151 220 L138 228 Z" fill="#c8a470" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  </g>
+</svg>

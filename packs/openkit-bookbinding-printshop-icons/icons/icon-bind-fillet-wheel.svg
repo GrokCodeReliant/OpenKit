@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-bind-fillet-wheel">
+  <!-- Open Kit CC0 original geometry: bookbinder gilding fillet wheel tool with a turned walnut handle, a brass shank, and a decorated brass wheel ringed with tooling dots. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-bind-fillet-wheel</title>
+  <g transform="translate(-4 4) rotate(-26 128 128) translate(128 128) scale(1.04) translate(-128 -128)">
+  <path d="M140 128 H202" fill="none" stroke="#1c161e" stroke-width="20" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M140 128 H202" fill="none" stroke="#c8963a" stroke-width="11" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M146 123 H198" fill="none" stroke="#fff0b0" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" opacity="0.9"/>
+  <path d="M24 115 L34 111 L46 109 L58 113 L66 116 L78 114 L92 108 L106 106 L120 111 L132 115 L132 141 L120 145 L106 150 L92 148 L78 142 L66 140 L58 143 L46 147 L34 145 L24 141 Z" fill="#5e3a24" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M24 119 L34 115 L46 113 L58 117 L66 120 L78 118 L92 112 L106 110 L120 115 L132 119 L132 124 L120 120 L106 115 L92 117 L78 123 L66 125 L58 122 L46 118 L34 120 L24 124 Z" fill="#8a5a38" opacity="0.85"/>
+  <path d="M66 112 V144" fill="none" stroke="#3a2418" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.6"/>
+  <path d="M78 112 V144" fill="none" stroke="#3a2418" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.6"/>
+  <path d="M120 112 V144" fill="none" stroke="#3a2418" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.6"/>
+  <path d="M128 112 H146 V144 H128 Z" fill="#c8963a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M131 115 H137 V141 H131 Z" fill="#fff0b0" opacity="0.9"/>
+  <circle cx="202" cy="128" r="40" fill="#c8963a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <circle cx="202" cy="128" r="34" fill="#f0c864" />
+  <circle cx="202" cy="128" r="34" fill="none" stroke="#7a5218" stroke-width="3"/>
+  <circle cx="227" cy="128" r="3.2" fill="#7a5218" />
+  <circle cx="225.5" cy="136.6" r="3.2" fill="#7a5218" />
+  <circle cx="221.2" cy="144.1" r="3.2" fill="#7a5218" />
+  <circle cx="214.5" cy="149.7" r="3.2" fill="#7a5218" />
+  <circle cx="206.3" cy="152.6" r="3.2" fill="#7a5218" />
+  <circle cx="197.7" cy="152.6" r="3.2" fill="#7a5218" />
+  <circle cx="189.5" cy="149.7" r="3.2" fill="#7a5218" />
+  <circle cx="182.8" cy="144.1" r="3.2" fill="#7a5218" />
+  <circle cx="178.5" cy="136.6" r="3.2" fill="#7a5218" />
+  <circle cx="177" cy="128" r="3.2" fill="#7a5218" />
+  <circle cx="178.5" cy="119.4" r="3.2" fill="#7a5218" />
+  <circle cx="182.8" cy="111.9" r="3.2" fill="#7a5218" />
+  <circle cx="189.5" cy="106.3" r="3.2" fill="#7a5218" />
+  <circle cx="197.7" cy="103.4" r="3.2" fill="#7a5218" />
+  <circle cx="206.3" cy="103.4" r="3.2" fill="#7a5218" />
+  <circle cx="214.5" cy="106.3" r="3.2" fill="#7a5218" />
+  <circle cx="221.2" cy="111.9" r="3.2" fill="#7a5218" />
+  <circle cx="225.5" cy="119.4" r="3.2" fill="#7a5218" />
+  <circle cx="202" cy="128" r="14" fill="#c8963a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <circle cx="200" cy="126" r="3.6" fill="#fff0b0" />
+  <circle cx="202" cy="128" r="40" fill="none" stroke="#fff0b0" stroke-width="3.4" stroke-dasharray="90 600" transform="rotate(200 202 128)" opacity="0.95"/>
+  </g>
+</svg>

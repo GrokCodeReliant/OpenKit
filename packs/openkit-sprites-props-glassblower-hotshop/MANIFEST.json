@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-sprites-props-glassblower-hotshop",
+  "family": "glassblower-hotshop-props",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "world-prop footing: floor-contact centre near x=128, y=216 on the untrimmed 256x256 canvas; pivot (128, 216); the soft contact shadow sits under the footing",
+  "layout": "sprites/<name>.svg + sprites/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and are listed in the checksum file",
+  "items": [
+    {
+      "id": "prop-glass-glory-furnace",
+      "kind": "sprite",
+      "function": "round firebrick glory hole reheating furnace with a steel banded drum a glowing molten amber port a steel flue and a staggered firebrick plinth",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-glass-glory-furnace.svg",
+      "png": "sprites/prop-glass-glory-furnace.png",
+      "sha256_svg": "9e5f8917e0c087806358312133eb6e2d9bbe58e927c845ed6ebc3c304d001e32",
+      "bytes_svg": 4563,
+      "sha256_png": "13d0e99d77687fc3ab68d1907f2de41cf70d90ae693d1261b8d993229925ca2a",
+      "bytes_png": 19132
+    },
+    {
+      "id": "prop-glass-rolling-marver",
+      "kind": "sprite",
+      "function": "heavy polished dark steel rolling marver on straight iron legs with a resting blowpipe tipped by a glowing molten orange gather",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-glass-rolling-marver.svg",
+      "png": "sprites/prop-glass-rolling-marver.png",
+      "sha256_svg": "428816e1bff61a672aa78974d8776bcadb1dffcfa05ec131b312e53e356065fa",
+      "bytes_svg": 2300,
+      "sha256_png": "e567134b2a2922a93ac26ef98cc7a70118a33217e4110afb386aec8a5b8882fe",
+      "bytes_png": 5198
+    },
+    {
+      "id": "prop-glass-annealing-lehr",
+      "kind": "sprite",
+      "function": "boxy cream and firebrick annealing lehr with a heavy arched iron chamber door a glowing amber peek slit a brass dial and a steel flue",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-glass-annealing-lehr.svg",
+      "png": "sprites/prop-glass-annealing-lehr.png",
+      "sha256_svg": "fdbce8298b9014c76c66c15c44c94901096f1470fd662a0880a9f7dc85ceb6c9",
+      "bytes_svg": 4325,
+      "sha256_png": "1f756cc7f02a57d02bfea74e1aa1f930f8f66ce9692d2fe9cf34fabd9f94ef87",
+      "bytes_png": 9757
+    },
+    {
+      "id": "prop-glass-punty-holder",
+      "kind": "sprite",
+      "function": "upright steel and oak punty holder with two oak cradles resting four parallel iron blowpipes with beechwood mouthpieces",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-glass-punty-holder.svg",
+      "png": "sprites/prop-glass-punty-holder.png",
+      "sha256_svg": "e436285901ff386c528884dfed8b5750f45c2ab30fbd9e157f6500e6e85c0667",
+      "bytes_svg": 3437,
+      "sha256_png": "afbda5a69a85e2142cc02487ea073650faa3001d6dde6d40546e7ad7e3dfc021",
+      "bytes_png": 4186
+    },
+    {
+      "id": "prop-glass-gaffer-armchair",
+      "kind": "sprite",
+      "function": "wide beechwood gaffer armchair with twin long iron topped pipe rolling arms on oak posts and straight upright legs",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-glass-gaffer-armchair.svg",
+      "png": "sprites/prop-glass-gaffer-armchair.png",
+      "sha256_svg": "fe8d7c5a4c2546ff6a537ced0cd96105aa81dee6f90e1eaba7c1432dac5d15f7",
+      "bytes_svg": 2776,
+      "sha256_png": "e1161884e6a32c6d728ffc3e1109507f3a52ea9452defe877ebb221abf1466a9",
+      "bytes_png": 6428
+    },
+    {
+      "id": "prop-glass-oxide-cupboard",
+      "kind": "sprite",
+      "function": "open front beechwood oxide cupboard with two straight shelves of cobalt ruby emerald and amber glass colour jars with cork lids",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-glass-oxide-cupboard.svg",
+      "png": "sprites/prop-glass-oxide-cupboard.png",
+      "sha256_svg": "2f38d603ebd7f2c88ccb767272dd67592b3c62ab33746df0a23546585b714714",
+      "bytes_svg": 5039,
+      "sha256_png": "19c596a5b1be871fac3a3ada340af4e8f4c51f026550394d353b48bad2f90a97",
+      "bytes_png": 5518
+    },
+    {
+      "id": "prop-glass-optic-mould",
+      "kind": "sprite",
+      "function": "heavy cast iron ribbed optic mould on a squat beechwood block beside a freshly ribbed amber glass bowl",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-glass-optic-mould.svg",
+      "png": "sprites/prop-glass-optic-mould.png",
+      "sha256_svg": "6dff2f8e005370cbb1cca59d06bcf6263f8ab595df23fc640b31aee7f88f0931",
+      "bytes_svg": 2800,
+      "sha256_png": "bccf1cf60267458b1c86ca47f5d99aeeb2de131619096c9cfc1d0e2a1966cc7e",
+      "bytes_png": 7109
+    },
+    {
+      "id": "prop-glass-vessel-gradin",
+      "kind": "sprite",
+      "function": "stepped open oak gradin displaying a blown emerald amphora a cobalt decanter an amber stemmed goblet and small ruby and blue vases",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-glass-vessel-gradin.svg",
+      "png": "sprites/prop-glass-vessel-gradin.png",
+      "sha256_svg": "92087fb28366591bc56f913d906f8b79685583bcbe05aa3625769f8f1d9d6a60",
+      "bytes_svg": 3798,
+      "sha256_png": "3c7d8f029baf95f58ea220aab1133fbf0bde678bc0006a3cc18bffa3e238734f",
+      "bytes_png": 10638
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "ae9742aefabcb941074e599446b141755c3a3f6a11a36ba6cbd3a422163a692f",
+      "bytes": 2659
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "2a41bee5ef7766f3be592ef6cf923cfe5ee790a1a4740dca68aa768cdac9f63f",
+      "bytes": 1010
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "888b7cdf15018530ce798c0e447d980d857212e0f428dd2c53b69c72017462e4",
+      "bytes": 3691
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "daf1ca8d302bcf29721adeb9c24eaea3dd05582afb4c9d697f31ce1c5a3b9fb5",
+      "bytes": 63808
+    },
+    {
+      "path": "sprites/prop-glass-annealing-lehr.png",
+      "sha256": "1f756cc7f02a57d02bfea74e1aa1f930f8f66ce9692d2fe9cf34fabd9f94ef87",
+      "bytes": 9757
+    },
+    {
+      "path": "sprites/prop-glass-annealing-lehr.svg",
+      "sha256": "fdbce8298b9014c76c66c15c44c94901096f1470fd662a0880a9f7dc85ceb6c9",
+      "bytes": 4325
+    },
+    {
+      "path": "sprites/prop-glass-gaffer-armchair.png",
+      "sha256": "e1161884e6a32c6d728ffc3e1109507f3a52ea9452defe877ebb221abf1466a9",
+      "bytes": 6428
+    },
+    {
+      "path": "sprites/prop-glass-gaffer-armchair.svg",
+      "sha256": "fe8d7c5a4c2546ff6a537ced0cd96105aa81dee6f90e1eaba7c1432dac5d15f7",
+      "bytes": 2776
+    },
+    {
+      "path": "sprites/prop-glass-glory-furnace.png",
+      "sha256": "13d0e99d77687fc3ab68d1907f2de41cf70d90ae693d1261b8d993229925ca2a",
+      "bytes": 19132
+    },
+    {
+      "path": "sprites/prop-glass-glory-furnace.svg",
+      "sha256": "9e5f8917e0c087806358312133eb6e2d9bbe58e927c845ed6ebc3c304d001e32",
+      "bytes": 4563
+    },
+    {
+      "path": "sprites/prop-glass-optic-mould.png",
+      "sha256": "bccf1cf60267458b1c86ca47f5d99aeeb2de131619096c9cfc1d0e2a1966cc7e",
+      "bytes": 7109
+    },
+    {
+      "path": "sprites/prop-glass-optic-mould.svg",
+      "sha256": "6dff2f8e005370cbb1cca59d06bcf6263f8ab595df23fc640b31aee7f88f0931",
+      "bytes": 2800
+    },
+    {
+      "path": "sprites/prop-glass-oxide-cupboard.png",
+      "sha256": "19c596a5b1be871fac3a3ada340af4e8f4c51f026550394d353b48bad2f90a97",
+      "bytes": 5518
+    },
+    {
+      "path": "sprites/prop-glass-oxide-cupboard.svg",
+      "sha256": "2f38d603ebd7f2c88ccb767272dd67592b3c62ab33746df0a23546585b714714",
+      "bytes": 5039
+    },
+    {
+      "path": "sprites/prop-glass-punty-holder.png",
+      "sha256": "afbda5a69a85e2142cc02487ea073650faa3001d6dde6d40546e7ad7e3dfc021",
+      "bytes": 4186
+    },
+    {
+      "path": "sprites/prop-glass-punty-holder.svg",
+      "sha256": "e436285901ff386c528884dfed8b5750f45c2ab30fbd9e157f6500e6e85c0667",
+      "bytes": 3437
+    },
+    {
+      "path": "sprites/prop-glass-rolling-marver.png",
+      "sha256": "e567134b2a2922a93ac26ef98cc7a70118a33217e4110afb386aec8a5b8882fe",
+      "bytes": 5198
+    },
+    {
+      "path": "sprites/prop-glass-rolling-marver.svg",
+      "sha256": "428816e1bff61a672aa78974d8776bcadb1dffcfa05ec131b312e53e356065fa",
+      "bytes": 2300
+    },
+    {
+      "path": "sprites/prop-glass-vessel-gradin.png",
+      "sha256": "3c7d8f029baf95f58ea220aab1133fbf0bde678bc0006a3cc18bffa3e238734f",
+      "bytes": 10638
+    },
+    {
+      "path": "sprites/prop-glass-vessel-gradin.svg",
+      "sha256": "92087fb28366591bc56f913d906f8b79685583bcbe05aa3625769f8f1d9d6a60",
+      "bytes": 3798
+    }
+  ]
+}

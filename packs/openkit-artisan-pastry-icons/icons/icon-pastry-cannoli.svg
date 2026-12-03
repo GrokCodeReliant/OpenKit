@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-pastry-cannoli">
+  <!-- Open Kit CC0 original geometry: crisp golden rolled cannoli shell with blistered texture, filled with sweet cream bulging at both ends and dotted with dark chocolate chips. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-pastry-cannoli</title>
+  <g transform="translate(0 -2) translate(128 128) scale(0.9) translate(-128 -128)">
+  <g transform="translate(128 132) rotate(-22)">
+  <path d="M-70 -30 L70 -30 C76 -30 80 -20 80 0 C80 20 76 30 70 30 L-70 30 C-76 30 -80 20 -80 0 C-80 -20 -76 -30 -70 -30 Z" fill="#d48a30" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M-66 -22 L66 -22 L66 -12 L-66 -12 Z" fill="#ffe29e" opacity="0.6"/>
+  <path d="M-66 16 L66 16 L66 24 L-66 24 Z" fill="#9a5a1a" opacity="0.6"/>
+  <circle cx="-40" cy="-2" r="3" fill="#9a5a1a" opacity="0.7"/>
+  <circle cx="-14" cy="8" r="3" fill="#9a5a1a" opacity="0.7"/>
+  <circle cx="12" cy="-6" r="3" fill="#9a5a1a" opacity="0.7"/>
+  <circle cx="36" cy="6" r="3" fill="#9a5a1a" opacity="0.7"/>
+  <circle cx="54" cy="-10" r="3" fill="#9a5a1a" opacity="0.7"/>
+  <circle cx="-56" cy="10" r="3" fill="#9a5a1a" opacity="0.7"/>
+  <path d="M-78 -30 C-104 -36 -118 -16 -116 0 C-118 16 -104 36 -78 30 Z" fill="#fff6dc" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <ellipse cx="-94" cy="-12" rx="4" ry="3" fill="#4a2a1c" />
+  <ellipse cx="-104" cy="4" rx="4" ry="3" fill="#4a2a1c" />
+  <ellipse cx="-92" cy="14" rx="4" ry="3" fill="#4a2a1c" />
+  <path d="M78 -30 C104 -36 118 -16 116 0 C118 16 104 36 78 30 Z" fill="#fff6dc" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <ellipse cx="94" cy="-12" rx="4" ry="3" fill="#4a2a1c" />
+  <ellipse cx="104" cy="4" rx="4" ry="3" fill="#4a2a1c" />
+  <ellipse cx="92" cy="14" rx="4" ry="3" fill="#4a2a1c" />
+  <circle cx="-30" cy="-26" r="2.6" fill="#fffaf2" />
+  <circle cx="6" cy="-28" r="2.6" fill="#fffaf2" />
+  <circle cx="44" cy="-24" r="2.6" fill="#fffaf2" />
+  </g>
+  </g>
+</svg>

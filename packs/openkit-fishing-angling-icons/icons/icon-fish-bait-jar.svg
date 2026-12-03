@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-fish-bait-jar">
+  <!-- Open Kit CC0 original geometry: round glass angler's bait jar with a perforated brass lid, dark rich soil inside, and two plump pink-brown earthworms curled against the glass. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-fish-bait-jar</title>
+  <g transform="translate(0 -2) translate(128 128) scale(0.98) translate(-128 -128)">
+  <path d="M64 100 C40 112 36 200 62 222 Q128 240 194 222 C220 200 216 112 192 100 Z" fill="#d8eef4" />
+  <path d="M46 150 Q80 138 128 146 Q176 154 210 140 C214 176 214 206 194 222 Q128 240 62 222 C42 206 42 176 46 150 Z" fill="#3a2214" />
+  <path d="M54 168 Q90 162 128 170 Q170 178 206 164 L204 176 Q168 188 128 180 Q90 172 56 180 Z" fill="#5a3a22" opacity="0.8"/>
+  <path d="M74 190 C84 168 104 170 112 186 C120 202 138 198 144 180" fill="none" stroke="#1c161e" stroke-width="17" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M74 190 C84 168 104 170 112 186 C120 202 138 198 144 180" fill="none" stroke="#c46a74" stroke-width="11" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M74 190 C84 168 104 170 112 186 C120 202 138 198 144 180" fill="none" stroke="#e89aa0" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" opacity="0.9"/>
+  <path d="M140 212 C168 214 188 196 176 176 C166 160 148 170 156 184 C160 192 172 190 172 184" fill="none" stroke="#1c161e" stroke-width="17" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M140 212 C168 214 188 196 176 176 C166 160 148 170 156 184 C160 192 172 190 172 184" fill="none" stroke="#c46a74" stroke-width="11" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M140 212 C168 214 188 196 176 176 C166 160 148 170 156 184 C160 192 172 190 172 184" fill="none" stroke="#e89aa0" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" opacity="0.9"/>
+  <path d="M88 170 L95 182" fill="none" stroke="#a85058" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M118 190 L125 202" fill="none" stroke="#a85058" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M160 207 L167 219" fill="none" stroke="#a85058" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M180 184 L187 196" fill="none" stroke="#a85058" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+  <circle cx="76" cy="188" r="3" fill="#1c161e" />
+  <path d="M64 100 C40 112 36 200 62 222 Q128 240 194 222 C220 200 216 112 192 100 Z" fill="#bfe2ee" opacity="0.25"/>
+  <path d="M184 108 C214 130 214 196 196 218 C204 190 202 140 184 108 Z" fill="#6aa0b8" opacity="0.5"/>
+  <path d="M60 116 C48 150 48 190 66 214" fill="none" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" opacity="0.85"/>
+  <path d="M72 112 C66 122 62 130 60 138" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity="0.9"/>
+  <path d="M64 100 C40 112 36 200 62 222 Q128 240 194 222 C220 200 216 112 192 100 Z" fill="none" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <ellipse cx="128" cy="100" rx="66" ry="12" fill="#e8f6fa" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M70 76 H186 L190 100 H66 Z" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M74 80 H182 L184 86 H72 Z" fill="#f0d890" opacity="0.9"/>
+  <ellipse cx="128" cy="76" rx="58" ry="12" fill="#d4aa58" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <circle cx="92" cy="77" r="3.2" fill="#6a4a24" />
+  <circle cx="110" cy="77" r="3.2" fill="#6a4a24" />
+  <circle cx="128" cy="77" r="3.2" fill="#6a4a24" />
+  <circle cx="146" cy="77" r="3.2" fill="#6a4a24" />
+  <circle cx="164" cy="77" r="3.2" fill="#6a4a24" />
+  <circle cx="82" cy="90" r="2.8" fill="#6a4a24" />
+  <circle cx="101" cy="90" r="2.8" fill="#6a4a24" />
+  <circle cx="120" cy="90" r="2.8" fill="#6a4a24" />
+  <circle cx="139" cy="90" r="2.8" fill="#6a4a24" />
+  <circle cx="158" cy="90" r="2.8" fill="#6a4a24" />
+  <circle cx="175" cy="90" r="2.8" fill="#6a4a24" />
+  </g>
+</svg>

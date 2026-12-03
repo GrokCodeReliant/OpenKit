@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-weather-thermometer">
+  <!-- Open Kit CC0 original geometry: classic wall-mounted wooden-backed glass thermometer with a crimson bulb, a rising red column, a cream scale plate and parallel scale ticks. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-weather-thermometer</title>
+  <g transform="translate(128 128) scale(0.94) translate(-128 -128)">
+  <path d="M90 22 H166 Q176 22 176 32 V224 Q176 234 166 234 H90 Q80 234 80 224 V32 Q80 22 90 22 Z" fill="#6a4228" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M86 30 H96 V226 H86 Z" fill="#9a6a42" opacity="0.8"/>
+  <path d="M162 30 H170 V226 H162 Z" fill="#3a2418" opacity="0.5"/>
+  <circle cx="128" cy="36" r="6" fill="#3a2418" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  <path d="M100 50 H156 V210 H100 Z" fill="#f6ecd2" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M138 64 H154" fill="none" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M138 74 H147" fill="none" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M138 84 H154" fill="none" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M138 94 H147" fill="none" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M138 104 H154" fill="none" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M138 114 H147" fill="none" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M138 124 H154" fill="none" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M138 134 H147" fill="none" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M138 144 H154" fill="none" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M138 154 H147" fill="none" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M138 164 H154" fill="none" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M138 174 H147" fill="none" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M138 184 H154" fill="none" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M114 54 H130 V196 H114 Z" fill="#f4fcff" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M118 100 H126 V200 H118 Z" fill="#d0302a" />
+  <path d="M119 102 H121 V198 H119 Z" fill="#f87064" opacity="0.9"/>
+  <circle cx="122" cy="206" r="15" fill="#d0302a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <ellipse cx="117" cy="201" rx="4.6" ry="3" fill="#ffffff" transform="rotate(-30 117 201)" opacity="0.85"/>
+  </g>
+</svg>

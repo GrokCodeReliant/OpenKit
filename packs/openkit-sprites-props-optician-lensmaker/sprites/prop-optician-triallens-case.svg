@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-optician-triallens-case">
+  <!-- Open Kit CC0 original geometry: stepped oiled walnut trial lens case with a raised emerald velvet lid panel of brass rimmed clear cobalt and amber test lenses above a velvet lens rail and two drawers. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-optician-triallens-case</title>
+  <ellipse cx="128" cy="222" rx="96" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <rect x="50" y="160" width="12" height="46" rx="1" fill="#442814" stroke="#1c161e" stroke-width="4.2" stroke-linejoin="round"/>
+  <rect x="194" y="160" width="12" height="46" rx="1" fill="#442814" stroke="#1c161e" stroke-width="4.2" stroke-linejoin="round"/>
+  <path d="M44 108 L56 44 L200 44 L212 108 Z" fill="#6a4228" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M56 104 L64 54 L192 54 L200 104 Z" fill="#2e7a52" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="84" cy="70" rx="7" ry="7" fill="#d8aa44" stroke="#1c161e" stroke-width="2" />
+  <ellipse cx="84" cy="70" rx="5" ry="5" fill="#cfe8e4" stroke="#1c161e" stroke-width="1.6" />
+  <path d="M81.1 69.3 Q81.5 67.2 83.4 66.8" fill="none" stroke="#f4fffc" stroke-width="1.8" stroke-opacity="1" stroke-linecap="round"/>
+  <ellipse cx="80" cy="92" rx="8" ry="8" fill="#d8aa44" stroke="#1c161e" stroke-width="2" />
+  <ellipse cx="80" cy="92" rx="5.8" ry="5.8" fill="#d89a3a" stroke="#1c161e" stroke-width="1.6" />
+  <path d="M76.6 91.2 Q77.1 88.8 79.4 88.3" fill="none" stroke="#f4c878" stroke-width="1.8" stroke-opacity="1" stroke-linecap="round"/>
+  <ellipse cx="106" cy="70" rx="7" ry="7" fill="#d8aa44" stroke="#1c161e" stroke-width="2" />
+  <ellipse cx="106" cy="70" rx="5" ry="5" fill="#cfe8e4" stroke="#1c161e" stroke-width="1.6" />
+  <path d="M103.1 69.3 Q103.5 67.2 105.4 66.8" fill="none" stroke="#f4fffc" stroke-width="1.8" stroke-opacity="1" stroke-linecap="round"/>
+  <ellipse cx="104" cy="92" rx="8" ry="8" fill="#d8aa44" stroke="#1c161e" stroke-width="2" />
+  <ellipse cx="104" cy="92" rx="5.8" ry="5.8" fill="#3a5aa8" stroke="#1c161e" stroke-width="1.6" />
+  <path d="M100.6 91.2 Q101.1 88.8 103.4 88.3" fill="none" stroke="#7a9ade" stroke-width="1.8" stroke-opacity="1" stroke-linecap="round"/>
+  <ellipse cx="128" cy="70" rx="7" ry="7" fill="#d8aa44" stroke="#1c161e" stroke-width="2" />
+  <ellipse cx="128" cy="70" rx="5" ry="5" fill="#cfe8e4" stroke="#1c161e" stroke-width="1.6" />
+  <path d="M125.1 69.3 Q125.5 67.2 127.4 66.8" fill="none" stroke="#f4fffc" stroke-width="1.8" stroke-opacity="1" stroke-linecap="round"/>
+  <ellipse cx="128" cy="92" rx="8" ry="8" fill="#d8aa44" stroke="#1c161e" stroke-width="2" />
+  <ellipse cx="128" cy="92" rx="5.8" ry="5.8" fill="#d89a3a" stroke="#1c161e" stroke-width="1.6" />
+  <path d="M124.6 91.2 Q125.1 88.8 127.4 88.3" fill="none" stroke="#f4c878" stroke-width="1.8" stroke-opacity="1" stroke-linecap="round"/>
+  <ellipse cx="150" cy="70" rx="7" ry="7" fill="#d8aa44" stroke="#1c161e" stroke-width="2" />
+  <ellipse cx="150" cy="70" rx="5" ry="5" fill="#cfe8e4" stroke="#1c161e" stroke-width="1.6" />
+  <path d="M147.1 69.3 Q147.5 67.2 149.4 66.8" fill="none" stroke="#f4fffc" stroke-width="1.8" stroke-opacity="1" stroke-linecap="round"/>
+  <ellipse cx="152" cy="92" rx="8" ry="8" fill="#d8aa44" stroke="#1c161e" stroke-width="2" />
+  <ellipse cx="152" cy="92" rx="5.8" ry="5.8" fill="#3a5aa8" stroke="#1c161e" stroke-width="1.6" />
+  <path d="M148.6 91.2 Q149.1 88.8 151.4 88.3" fill="none" stroke="#7a9ade" stroke-width="1.8" stroke-opacity="1" stroke-linecap="round"/>
+  <ellipse cx="172" cy="70" rx="7" ry="7" fill="#d8aa44" stroke="#1c161e" stroke-width="2" />
+  <ellipse cx="172" cy="70" rx="5" ry="5" fill="#cfe8e4" stroke="#1c161e" stroke-width="1.6" />
+  <path d="M169.1 69.3 Q169.5 67.2 171.4 66.8" fill="none" stroke="#f4fffc" stroke-width="1.8" stroke-opacity="1" stroke-linecap="round"/>
+  <ellipse cx="176" cy="92" rx="8" ry="8" fill="#d8aa44" stroke="#1c161e" stroke-width="2" />
+  <ellipse cx="176" cy="92" rx="5.8" ry="5.8" fill="#d89a3a" stroke="#1c161e" stroke-width="1.6" />
+  <path d="M172.6 91.2 Q173.1 88.8 175.4 88.3" fill="none" stroke="#f4c878" stroke-width="1.8" stroke-opacity="1" stroke-linecap="round"/>
+  <polygon points="218,108 228,103 228,121 218,126" fill="#442814" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="38,108 48,103 228,103 218,108" fill="#94643e" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="38" y="108" width="180" height="18" rx="0" fill="#6a4228" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <polygon points="218,126 228,121 228,157 218,162" fill="#442814" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="38,126 48,121 228,121 218,126" fill="#94643e" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="38" y="126" width="180" height="36" rx="0" fill="#6a4228" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="48" y="134" width="76" height="20" rx="2" fill="#94643e" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round"/>
+  <ellipse cx="86" cy="144" rx="3.4" ry="3.4" fill="#d8aa44" stroke="#1c161e" stroke-width="1.6" />
+  <rect x="132" y="134" width="76" height="20" rx="2" fill="#94643e" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round"/>
+  <ellipse cx="170" cy="144" rx="3.4" ry="3.4" fill="#d8aa44" stroke="#1c161e" stroke-width="1.6" />
+  <rect x="44" y="112" width="168" height="10" rx="1" fill="#1a4e34" stroke="#1c161e" stroke-width="2" stroke-linejoin="round"/>
+  <ellipse cx="60" cy="117" rx="5" ry="3" fill="#d8aa44" stroke="#1c161e" stroke-width="1.6" />
+  <ellipse cx="83" cy="117" rx="5" ry="3" fill="#d8aa44" stroke="#1c161e" stroke-width="1.6" />
+  <ellipse cx="106" cy="117" rx="5" ry="3" fill="#d8aa44" stroke="#1c161e" stroke-width="1.6" />
+  <ellipse cx="129" cy="117" rx="5" ry="3" fill="#d8aa44" stroke="#1c161e" stroke-width="1.6" />
+  <ellipse cx="152" cy="117" rx="5" ry="3" fill="#d8aa44" stroke="#1c161e" stroke-width="1.6" />
+  <ellipse cx="175" cy="117" rx="5" ry="3" fill="#d8aa44" stroke="#1c161e" stroke-width="1.6" />
+  <ellipse cx="198" cy="117" rx="5" ry="3" fill="#d8aa44" stroke="#1c161e" stroke-width="1.6" />
+  </g>
+</svg>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-lumber-skid-windlass">
+  <!-- Open Kit CC0 original geometry: heavy cast iron log hauling windlass drum wound with hemp cable on two timber skids with a side hand crank and a hook. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-lumber-skid-windlass</title>
+  <ellipse cx="126" cy="222" rx="104" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <path d="M40 186 L196 186 Q212 186 214 174 L216 180 Q216 196 198 196 L40 196 Z" fill="#5a4e3c" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M40 196 L196 196 Q212 196 214 184 L216 190 Q216 206 198 206 L40 206 Z" fill="#8a7a62" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round" stroke-linecap="round" />
+  <polygon points="66,186 76,104 100,104 110,186" fill="#3a3a46" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="88" y="116" width="84" height="50" rx="6" fill="#d8c08a" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M94 118 L102 164" fill="none" stroke="#a88c50" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M103 118 L111 164" fill="none" stroke="#a88c50" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M112 118 L120 164" fill="none" stroke="#a88c50" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M121 118 L129 164" fill="none" stroke="#a88c50" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M130 118 L138 164" fill="none" stroke="#a88c50" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M139 118 L147 164" fill="none" stroke="#a88c50" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M148 118 L156 164" fill="none" stroke="#a88c50" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M157 118 L165 164" fill="none" stroke="#a88c50" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M166 118 L174 164" fill="none" stroke="#a88c50" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="88" y="116" width="84" height="6" rx="2" fill="#3a3a46" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="88" y="160" width="84" height="6" rx="2" fill="#3a3a46" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <polygon points="150,186 160,104 184,104 194,186" fill="#3a3a46" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <ellipse cx="88" cy="140" rx="8" ry="8" fill="#6a6a7a" stroke="#1c161e" stroke-width="3.4" />
+  <ellipse cx="172" cy="140" rx="8" ry="8" fill="#6a6a7a" stroke="#1c161e" stroke-width="3.4" />
+  <path d="M172 140 L204 116" fill="none" stroke="#1c161e" stroke-width="10" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M172 140 L204 116" fill="none" stroke="#6a6a7a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="200" y="98" width="10" height="20" rx="3" fill="#7a4a28" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round"/>
+  <path d="M88 160 Q60 168 50 182" fill="none" stroke="#1c161e" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M88 160 Q60 168 50 182" fill="none" stroke="#d8c08a" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M50 182 Q42 186 46 174" fill="none" stroke="#1c161e" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M50 182 Q42 186 46 174" fill="none" stroke="#6a6a7a" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+</svg>

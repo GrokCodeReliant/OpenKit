@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-bath-tea-table">
+  <!-- Open Kit CC0 original geometry: low cedar tea table set with a sage jade celadon teapot and two matching tea cups. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-bath-tea-table</title>
+  <ellipse cx="126" cy="222" rx="104" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(-14 6)">
+  <path d="M52 156 L74 156 L74 206 L66 206 Q63 190 60 206 L52 206 Z" fill="#d8a050" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="55" y="160" width="3" height="40" fill="#ffffff" fill-opacity="0.3"/>
+  <path d="M180 156 L202 156 L202 206 L194 206 Q191 190 188 206 L180 206 Z" fill="#d8a050" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="183" y="160" width="3" height="40" fill="#ffffff" fill-opacity="0.3"/>
+  <rect x="60" y="158" width="132" height="8" rx="0" fill="#a8742c" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <polygon points="220,138 240,126 240,146 220,158" fill="#a8742c" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="36,138 56,126 240,126 220,138" fill="#f0c878" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="36" y="138" width="184" height="20" rx="0" fill="#d8a050" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="42" y="143" width="172" height="2.4" fill="#ffffff" fill-opacity="0.3"/>
+  <path d="M78 126 Q54 114 52 104 Q66 110 82 116 Z" fill="#9cc8a8" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M118 100 Q146 96 144 118 Q140 128 122 118" fill="none" stroke="#1c161e" stroke-width="11" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M118 100 Q146 96 144 118 Q140 128 122 118" fill="none" stroke="#6a9a7a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="100" cy="112" rx="30" ry="24" fill="#9cc8a8" stroke="#1c161e" stroke-width="5" />
+  <ellipse cx="88" cy="102" rx="10" ry="6" fill="#ffffff" fill-opacity="0.5" transform="rotate(-25 88 102)"/>
+  <path d="M72 114 Q100 124 128 114" fill="none" stroke="#6a9a7a" stroke-width="2.6"/>
+  <path d="M80 92 A20 10 0 0 1 120 92 Z" fill="#d0ecd8" stroke="#1c161e" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="100" cy="82" rx="6" ry="5" fill="#6a9a7a" stroke="#1c161e" stroke-width="3.6" />
+  <path d="M56 98 C48 90 62 84 54 72" fill="none" stroke="#ffffff" stroke-opacity="0.8" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M154 118 L178 118 L174 136 L158 136 Z" fill="#d0ecd8" stroke="#1c161e" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="166" cy="118" rx="12" ry="4" fill="#1a98a0" stroke="#1c161e" stroke-width="3.4" />
+  <ellipse cx="166" cy="118" rx="8" ry="2.4" fill="#e8b860" />
+  <path d="M182 118 L206 118 L202 136 L186 136 Z" fill="#d0ecd8" stroke="#1c161e" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="194" cy="118" rx="12" ry="4" fill="#1a98a0" stroke="#1c161e" stroke-width="3.4" />
+  <ellipse cx="194" cy="118" rx="8" ry="2.4" fill="#e8b860" />
+  </g>
+</svg>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-milliner-salon-slipperchair">
+  <!-- Open Kit CC0 original geometry: rose velvet tufted salon slipper chair on short mahogany legs with a cream straw sunhat with a navy band resting on the seat. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-milliner-salon-slipperchair</title>
+  <ellipse cx="128" cy="222" rx="80" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <path d="M88 176 L90 206 L96 206 L98 176 Z" fill="#8a3a26" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M158 176 L160 206 L166 206 L168 176 Z" fill="#8a3a26" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M80 140 L80 66 Q80 40 128 40 Q176 40 176 66 L176 140 Z" fill="#d89aa0" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="104" cy="64" rx="2.4" ry="2.4" fill="#a8686e" stroke="#1c161e" stroke-width="1.2" />
+  <ellipse cx="128" cy="58" rx="2.4" ry="2.4" fill="#a8686e" stroke="#1c161e" stroke-width="1.2" />
+  <ellipse cx="152" cy="64" rx="2.4" ry="2.4" fill="#a8686e" stroke="#1c161e" stroke-width="1.2" />
+  <ellipse cx="116" cy="88" rx="2.4" ry="2.4" fill="#a8686e" stroke="#1c161e" stroke-width="1.2" />
+  <ellipse cx="140" cy="88" rx="2.4" ry="2.4" fill="#a8686e" stroke="#1c161e" stroke-width="1.2" />
+  <ellipse cx="104" cy="112" rx="2.4" ry="2.4" fill="#a8686e" stroke="#1c161e" stroke-width="1.2" />
+  <ellipse cx="128" cy="112" rx="2.4" ry="2.4" fill="#a8686e" stroke="#1c161e" stroke-width="1.2" />
+  <ellipse cx="152" cy="112" rx="2.4" ry="2.4" fill="#a8686e" stroke="#1c161e" stroke-width="1.2" />
+  <path d="M90 130 L90 70 Q92 52 112 48" fill="none" stroke="#f4c4c8" stroke-width="3"/>
+  <polygon points="184,138 194,133 194,155 184,160" fill="#a8686e" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round" />
+  <polygon points="72,138 82,133 194,133 184,138" fill="#f4c4c8" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round" />
+  <rect x="72" y="138" width="112" height="22" rx="0" fill="#d89aa0" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round"/>
+  <rect x="72" y="160" width="112" height="18" rx="2" fill="#8a3a26" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <ellipse cx="146" cy="136" rx="30" ry="7" fill="#ecd8a0" stroke="#1c161e" stroke-width="3" />
+  <path d="M130 136 L131 122 Q146 116 161 122 L162 136 Z" fill="#ecd8a0" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="131" y="128" width="31" height="4" rx="0" fill="#2a3460"/>
+  </g>
+</svg>

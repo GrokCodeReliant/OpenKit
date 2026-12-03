@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-marine-shells-icons",
+  "family": "marine-shells-icons",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "inventory icon visual-center on an untrimmed 256x256 canvas",
+  "layout": "icons/<name>.svg + icons/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and carry their own listing",
+  "items": [
+    {
+      "id": "icon-shell-fluted-scallop",
+      "kind": "icon",
+      "function": "fan-shaped scallop shell with alternating coral-orange and ivory radial flutes, a scalloped edge, soft growth arcs, and twin hinge ears",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-shell-fluted-scallop.svg",
+      "png": "icons/icon-shell-fluted-scallop.png",
+      "sha256_svg": "fabc42898f150a8e05abd30e5f51082e051be9f3a5dc6beddeae499c45362d5d",
+      "bytes_svg": 2373,
+      "sha256_png": "289d44f22d7e87525320e3b3a281e5f29c8ba9db96ee3cc1f031c6148b2262cf",
+      "bytes_png": 16372
+    },
+    {
+      "id": "icon-shell-indigo-mussel",
+      "kind": "icon",
+      "function": "pair of glossy indigo-black mussel shells with curved growth lines, a pearly blue inner edge, and amber anchoring threads",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-shell-indigo-mussel.svg",
+      "png": "icons/icon-shell-indigo-mussel.png",
+      "sha256_svg": "dea7e6536fc9dfff98b07a1882bf336f01ddb627b853d741070122931afb9532",
+      "bytes_svg": 3122,
+      "sha256_png": "8d1768a80ee60523f46f352bfebed2ded67a70f54c4d3b6ca8b8162c055c9a36",
+      "bytes_png": 16061
+    },
+    {
+      "id": "icon-shell-ivory-dollar",
+      "kind": "icon",
+      "function": "round pale-ivory sand dollar disc with a five-petal flower imprint at the centre and five small slots between the petals",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-shell-ivory-dollar.svg",
+      "png": "icons/icon-shell-ivory-dollar.png",
+      "sha256_svg": "2a6f98df4da03b0a8578adfad56efbda59428f9d2f6bbc28336b5443b7100fec",
+      "bytes_svg": 2597,
+      "sha256_png": "d3d79fd843e50db680b43b7fef9cd61297cf1e37a5b2b9a71c58ab0cb09903b5",
+      "bytes_png": 22770
+    },
+    {
+      "id": "icon-shell-nacre-abalone",
+      "kind": "icon",
+      "function": "ear-shaped abalone shell with a rust-brown rim, a curved row of breathing holes, and a swirling teal, violet, and rose mother-of-pearl interior",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-shell-nacre-abalone.svg",
+      "png": "icons/icon-shell-nacre-abalone.png",
+      "sha256_svg": "defb994210e6e4735573d1d0220943c43754f6e5a6f0b68db8d0edf6a2c90ec6",
+      "bytes_svg": 2705,
+      "sha256_png": "e707bf95ec8d2fafa066b6cd63ba582d5d7c3f126d7e6fd43875dab940a78f23",
+      "bytes_png": 17865
+    },
+    {
+      "id": "icon-shell-pink-conch",
+      "kind": "icon",
+      "function": "flared queen conch shell with a glossy rose-pink lip, a knobby cream spire, and soft rust bands",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-shell-pink-conch.svg",
+      "png": "icons/icon-shell-pink-conch.png",
+      "sha256_svg": "d754c6e18c3971bc08ff49461c6a1f70b9ff24ba4d5de266afec0687d96498d9",
+      "bytes_svg": 2028,
+      "sha256_png": "2b415e8ac0c73d259dbc5380d49c810441255edae43a8e7c82e9a9d63365bad7",
+      "bytes_png": 17619
+    },
+    {
+      "id": "icon-shell-ribbed-limpet",
+      "kind": "icon",
+      "function": "low cone-shaped cream limpet shell with curved radial ribs, rust-brown rays, and a small apex clinging to a grey tide rock",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-shell-ribbed-limpet.svg",
+      "png": "icons/icon-shell-ribbed-limpet.png",
+      "sha256_svg": "ae9576a8407323d2876359daf855aedf9d48052d390b41099865c8441c549e4e",
+      "bytes_svg": 2821,
+      "sha256_png": "3661a423e4ed447a0d24b948f250ba52ed3eee52f7ea0541b22fda863be60646",
+      "bytes_png": 24282
+    },
+    {
+      "id": "icon-shell-tiger-cowrie",
+      "kind": "icon",
+      "function": "glossy oval tiger cowrie shell with dark umber spots on a warm caramel back and a cream underside edge with a toothed umber slit",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-shell-tiger-cowrie.svg",
+      "png": "icons/icon-shell-tiger-cowrie.png",
+      "sha256_svg": "9a81d2f0d5d8d6fc1668a911028d7fd75b1144d7d48026d9cf93a031ccf80bfd",
+      "bytes_svg": 4740,
+      "sha256_png": "eaa5259747b4a061af366711a88e3fd7f292ece8b2fb1fa90a8df94eb025c784",
+      "bytes_png": 26455
+    },
+    {
+      "id": "icon-shell-violet-urchin",
+      "kind": "icon",
+      "function": "round lavender-violet sea urchin test seen from above with five dotted radial bands, rows of tubercles, and a pale apical disc",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-shell-violet-urchin.svg",
+      "png": "icons/icon-shell-violet-urchin.png",
+      "sha256_svg": "cabb9b60f1269f3963f9fa20da0a5c020596bec0dd2088f0d136099834e06df0",
+      "bytes_svg": 5075,
+      "sha256_png": "4d1a5d7a55ebf5781b3c91db40838ae58924a7c1aaec8a40076cbb5f8a9d35d0",
+      "bytes_png": 22603
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "38595d8de955dcf25b53e9915cd6267f5f099090d3511e04e9315884ef6bbea6",
+      "bytes": 1909
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "b7f23dd50c20f5ba5c86f3bd5e635bbfeaf92f4b3a686bbfac5a91a968a95bf4",
+      "bytes": 973
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "ca189d9ee7b6945da65c253b7fc7c7971f5ab9514a9ec4ce6f41fc8678cc9372",
+      "bytes": 3496
+    },
+    {
+      "path": "icons/icon-shell-fluted-scallop.png",
+      "sha256": "289d44f22d7e87525320e3b3a281e5f29c8ba9db96ee3cc1f031c6148b2262cf",
+      "bytes": 16372
+    },
+    {
+      "path": "icons/icon-shell-fluted-scallop.svg",
+      "sha256": "fabc42898f150a8e05abd30e5f51082e051be9f3a5dc6beddeae499c45362d5d",
+      "bytes": 2373
+    },
+    {
+      "path": "icons/icon-shell-indigo-mussel.png",
+      "sha256": "8d1768a80ee60523f46f352bfebed2ded67a70f54c4d3b6ca8b8162c055c9a36",
+      "bytes": 16061
+    },
+    {
+      "path": "icons/icon-shell-indigo-mussel.svg",
+      "sha256": "dea7e6536fc9dfff98b07a1882bf336f01ddb627b853d741070122931afb9532",
+      "bytes": 3122
+    },
+    {
+      "path": "icons/icon-shell-ivory-dollar.png",
+      "sha256": "d3d79fd843e50db680b43b7fef9cd61297cf1e37a5b2b9a71c58ab0cb09903b5",
+      "bytes": 22770
+    },
+    {
+      "path": "icons/icon-shell-ivory-dollar.svg",
+      "sha256": "2a6f98df4da03b0a8578adfad56efbda59428f9d2f6bbc28336b5443b7100fec",
+      "bytes": 2597
+    },
+    {
+      "path": "icons/icon-shell-nacre-abalone.png",
+      "sha256": "e707bf95ec8d2fafa066b6cd63ba582d5d7c3f126d7e6fd43875dab940a78f23",
+      "bytes": 17865
+    },
+    {
+      "path": "icons/icon-shell-nacre-abalone.svg",
+      "sha256": "defb994210e6e4735573d1d0220943c43754f6e5a6f0b68db8d0edf6a2c90ec6",
+      "bytes": 2705
+    },
+    {
+      "path": "icons/icon-shell-pink-conch.png",
+      "sha256": "2b415e8ac0c73d259dbc5380d49c810441255edae43a8e7c82e9a9d63365bad7",
+      "bytes": 17619
+    },
+    {
+      "path": "icons/icon-shell-pink-conch.svg",
+      "sha256": "d754c6e18c3971bc08ff49461c6a1f70b9ff24ba4d5de266afec0687d96498d9",
+      "bytes": 2028
+    },
+    {
+      "path": "icons/icon-shell-ribbed-limpet.png",
+      "sha256": "3661a423e4ed447a0d24b948f250ba52ed3eee52f7ea0541b22fda863be60646",
+      "bytes": 24282
+    },
+    {
+      "path": "icons/icon-shell-ribbed-limpet.svg",
+      "sha256": "ae9576a8407323d2876359daf855aedf9d48052d390b41099865c8441c549e4e",
+      "bytes": 2821
+    },
+    {
+      "path": "icons/icon-shell-tiger-cowrie.png",
+      "sha256": "eaa5259747b4a061af366711a88e3fd7f292ece8b2fb1fa90a8df94eb025c784",
+      "bytes": 26455
+    },
+    {
+      "path": "icons/icon-shell-tiger-cowrie.svg",
+      "sha256": "9a81d2f0d5d8d6fc1668a911028d7fd75b1144d7d48026d9cf93a031ccf80bfd",
+      "bytes": 4740
+    },
+    {
+      "path": "icons/icon-shell-violet-urchin.png",
+      "sha256": "4d1a5d7a55ebf5781b3c91db40838ae58924a7c1aaec8a40076cbb5f8a9d35d0",
+      "bytes": 22603
+    },
+    {
+      "path": "icons/icon-shell-violet-urchin.svg",
+      "sha256": "cabb9b60f1269f3963f9fa20da0a5c020596bec0dd2088f0d136099834e06df0",
+      "bytes": 5075
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "5a779bbc69c80a43fca5ba1cdec0265f47ece48e011f36a7bd0b6016b7155a76",
+      "bytes": 257806
+    }
+  ]
+}

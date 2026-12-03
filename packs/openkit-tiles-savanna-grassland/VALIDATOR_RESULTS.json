@@ -1,0 +1,522 @@
+{
+ "item_counts": {
+  "PASS": 12,
+  "FAIL": 0,
+  "denominator_items": 12
+ },
+ "atomic_checks": {
+  "total": 158,
+  "global": {
+   "unique_png_hashes": true,
+   "unique_svg_hashes": true,
+   "item_count_12": true,
+   "credits_exact_line": true,
+   "inventory_source_line_exact": true,
+   "license_byte_identical_cc0": true,
+   "manifest_lists_every_asset_and_doc_file": true,
+   "manifest_hashes_and_sizes_match": true,
+   "mark_word_grep_word_boundary_zero": true,
+   "no_batch_ids_in_docs_manifest_svgs": true,
+   "readme_first_line_exact": true,
+   "docs_positive_wording_zero_negations": true,
+   "contact_sheet_present_4x3": true,
+   "seam_preview_present": true
+  }
+ },
+ "sheet_sizes_px": {
+  "CONTACT_SHEET": [
+   1158,
+   966
+  ],
+  "SEAM_PREVIEW": [
+   1652,
+   1720
+  ]
+ },
+ "max_seam_ratio_to_interior_p90": 0.82,
+ "results": [
+  {
+   "name": "tile-savanna-tall-grass",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 4.94,
+     "interior_median": 5.41,
+     "interior_p90": 7.25,
+     "ratio_to_p90": 0.68
+    },
+    "y": {
+     "joint": 4.75,
+     "interior_median": 5.09,
+     "interior_p90": 6.75,
+     "ratio_to_p90": 0.7
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "444d4ee0655219cb78a1014535ef47839d417305c1b560053dd026af33893f6a",
+   "sha256_png": "d4c0216c847c45792891d0c5a6558ee11df7091e565aab588cfd747fcaff56dd"
+  },
+  {
+   "name": "tile-savanna-red-earth",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 1.5,
+     "interior_median": 1.41,
+     "interior_p90": 2.56,
+     "ratio_to_p90": 0.59
+    },
+    "y": {
+     "joint": 1.32,
+     "interior_median": 2.53,
+     "interior_p90": 3.92,
+     "ratio_to_p90": 0.34
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "0d5c038454371a73be1b73bd19d08051c66b525ddbf96c687c54f10bbd302105",
+   "sha256_png": "d7b69cbf0a754753158ca47f7fd9d7a0d7afbfee4b78b6afff1651e8257ea56b"
+  },
+  {
+   "name": "tile-savanna-cracked-clay",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 8.61,
+     "interior_median": 5.26,
+     "interior_p90": 11.53,
+     "ratio_to_p90": 0.75
+    },
+    "y": {
+     "joint": 7.63,
+     "interior_median": 5.38,
+     "interior_p90": 9.51,
+     "ratio_to_p90": 0.8
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "b36c8f2e10c267532d428333041b4190a14c1350ff2568b95dc866d978647dbe",
+   "sha256_png": "614ede549430ea007999c90a75014d0e1d89453cd90bc8613464e8dd4ddfbea6"
+  },
+  {
+   "name": "tile-savanna-dry-scrub",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 3.26,
+     "interior_median": 2.82,
+     "interior_p90": 3.98,
+     "ratio_to_p90": 0.82
+    },
+    "y": {
+     "joint": 3.21,
+     "interior_median": 2.91,
+     "interior_p90": 4.49,
+     "ratio_to_p90": 0.72
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "94ba085a8bf65a16e98a609d845a2d9702fc38094a80fe335366887ec3f203a9",
+   "sha256_png": "42b713f889ea0150ee0c362137a7a60f7148e8306d357a21bdd9e7a5fa4a6bed"
+  },
+  {
+   "name": "tile-savanna-watering-hole",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 0.7,
+     "interior_median": 0.88,
+     "interior_p90": 1.11,
+     "ratio_to_p90": 0.63
+    },
+    "y": {
+     "joint": 0.17,
+     "interior_median": 4.53,
+     "interior_p90": 11.52,
+     "ratio_to_p90": 0.01
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "d78b64de202d607e95a03a9910753b1f42e03d056e091c39df7cefffdbf97522",
+   "sha256_png": "5030e6150b75e190c930f3cdc1ed592249101c726cb00033d430139ac6b1c88c"
+  },
+  {
+   "name": "tile-savanna-water-edge",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_corners": true,
+    "png_bottom_row_opaque": true,
+    "png_bottom_edge_near_hole_water_colour": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "bbox": [
+    0,
+    32,
+    255,
+    255
+   ],
+   "transparent_fraction": 0.206,
+   "bottom_edge_mean_rgb": [
+    82.0,
+    145.0,
+    123.0
+   ],
+   "seam": {
+    "x": {
+     "joint": 3.03,
+     "interior_median": 5.29,
+     "interior_p90": 8.28,
+     "ratio_to_p90": 0.37
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "b3b2715376232fd3a31bb723ab184bce778e67a91edab51cb6ac63c0e33d2cb1",
+   "sha256_png": "e00f1623123eb628f3084b5873d7ac3b94c1b30275321970b5a520c2b60df9fb"
+  },
+  {
+   "name": "tile-savanna-kopje-rock",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 2.0,
+     "interior_median": 3.3,
+     "interior_p90": 6.54,
+     "ratio_to_p90": 0.31
+    },
+    "y": {
+     "joint": 2.05,
+     "interior_median": 3.62,
+     "interior_p90": 6.74,
+     "ratio_to_p90": 0.3
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "d1c76b68d58ee0127145ed2b26731e1e97a97389571c20e51e6bc1cf31d92de0",
+   "sha256_png": "b6ec88ce918b06ad35ba2ea99097ea3e8373ab948ba46964e524642ec8069497"
+  },
+  {
+   "name": "tile-savanna-earth-wall",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 1.06,
+     "interior_median": 1.59,
+     "interior_p90": 2.55,
+     "ratio_to_p90": 0.42
+    },
+    "y": {
+     "joint": 3.23,
+     "interior_median": 6.09,
+     "interior_p90": 19.96,
+     "ratio_to_p90": 0.16
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "4cb2a6ed4e95553ec0c63b983d5e2f87864119cacfad7a8c7ab6bd6deb2c04bc",
+   "sha256_png": "a9464b7e3702f6e7de5faa72ee990e56adea6fc9729ed687a1770b43910e1196"
+  },
+  {
+   "name": "tile-savanna-kopje-corner",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_left_corner": true,
+    "png_right_and_bottom_edges_opaque": true,
+    "png_right_edge_matches_kopje_rock": true,
+    "png_bottom_edge_matches_kopje_rock": true
+   },
+   "bbox": [
+    0,
+    0,
+    255,
+    255
+   ],
+   "transparent_fraction": 0.056,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "d51b6240186809ee4d7e4c94be9d863aa52b0c7667373d6abb962a6cb4faf258",
+   "sha256_png": "920b9af8d24af56b480d405c56dc028363ba5471321c51957c4d429069614cd3"
+  },
+  {
+   "name": "tile-savanna-acacia-tree",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_8": true
+   },
+   "bbox": [
+    25,
+    33,
+    238,
+    235
+   ],
+   "transparent_fraction": 0.646,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "be3d7aad04d4f570128680abc66c9e30b989ecf4cb1c2a76daa5d5e2b95b185d",
+   "sha256_png": "6ddb4b7da9d47a08ba85bb00bddfa94aca68a5d02acce714adadb807cd7b8e85"
+  },
+  {
+   "name": "tile-savanna-termite-mound",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_8": true
+   },
+   "bbox": [
+    13,
+    33,
+    247,
+    237
+   ],
+   "transparent_fraction": 0.704,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "b52010f062d4e253aa34dbc14617e8874b44f5a48815c7b39ad7377e4e8cf9a4",
+   "sha256_png": "67201e4fd5341d4a102ad01a0ad094a9b9fd47ec44a5caa9a8c4d00b9ff2f653"
+  },
+  {
+   "name": "tile-savanna-log-bridge",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "bbox": [
+    0,
+    43,
+    255,
+    216
+   ],
+   "transparent_fraction": 0.32,
+   "seam": {
+    "x": {
+     "joint": 0.08,
+     "interior_median": 2.56,
+     "interior_p90": 7.76,
+     "ratio_to_p90": 0.01
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "abfd338203f6237683dccde2246d6f6cfd6943068e47629499417616adde884a",
+   "sha256_png": "2f8599f5abcf97626ddc95983f948f84abe5c43af6f1781d6c9c046d312fa20b"
+  }
+ ],
+ "manifest_sha256": "56e87d1a2349101a1a61f5d15d971b932771f0591154d72ae034ea611fef108f"
+}

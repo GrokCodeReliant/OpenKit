@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-weather-rain-gauge">
+  <!-- Open Kit CC0 original geometry: clear graduated glass rainfall cylinder with a tapered brass funnel mouth, a cobalt water level inside, parallel scale ticks and a brass foot. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-weather-rain-gauge</title>
+  <g transform="translate(0 2) translate(128 128) scale(0.96) translate(-128 -128)">
+  <path d="M96 84 H160 V214 H96 Z" fill="#d6eef4" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M99 150 H157 V212 H99 Z" fill="#2858d0" />
+  <ellipse cx="128" cy="150" rx="29" ry="5" fill="#7aa0f4" />
+  <path d="M99 196 H157 V212 H99 Z" fill="#14307a" opacity="0.5"/>
+  <path d="M104 88 H114 V210 H104 Z" fill="#f4fcff" opacity="0.85"/>
+  <path d="M150 88 H157 V210 H150 Z" fill="#9cc4d0" opacity="0.55"/>
+  <path d="M144 100 H157" fill="none" stroke="#1c161e" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M151 112 H157" fill="none" stroke="#1c161e" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M144 124 H157" fill="none" stroke="#1c161e" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M151 136 H157" fill="none" stroke="#1c161e" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M144 148 H157" fill="none" stroke="#1c161e" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M151 160 H157" fill="none" stroke="#1c161e" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M144 172 H157" fill="none" stroke="#1c161e" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M151 184 H157" fill="none" stroke="#1c161e" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M144 196 H157" fill="none" stroke="#1c161e" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M96 84 H160 V214 H96 Z" fill="none" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M70 50 H186 L162 90 H94 Z" fill="#c8963a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M78 54 H104 L112 86 H98 Z" fill="#f0c864" opacity="0.9"/>
+  <path d="M168 54 H180 L160 86 H152 Z" fill="#7a5218" opacity="0.5"/>
+  <ellipse cx="128" cy="48" rx="60" ry="10" fill="#f0c864" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <ellipse cx="128" cy="48" rx="50" ry="6" fill="#202833" />
+  <path d="M88 210 H168 V226 Q168 232 162 232 H94 Q88 232 88 226 Z" fill="#c8963a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M94 214 H110 V228 H94 Z" fill="#fff0b0" opacity="0.8"/>
+  </g>
+</svg>

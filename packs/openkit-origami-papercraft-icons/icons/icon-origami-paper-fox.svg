@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-origami-paper-fox">
+  <!-- Open Kit CC0 original geometry: folded vermilion origami fox face with pointed ears, cream cheek facets, an indigo nose tip and slanted eyes. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-origami-paper-fox</title>
+  <g transform="translate(0 -2) translate(128 128) scale(0.96) translate(-128 -128)">
+  <path d="M52 96 L64 30 L112 82 Z" fill="#e0402c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M204 96 L192 30 L144 82 Z" fill="#a8201a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M66 86 L68 48 L98 80 Z" fill="#f4e8cc" />
+  <path d="M190 86 L188 48 L158 80 Z" fill="#d8c8a0" />
+  <path d="M40 92 L216 92 L128 222 Z" fill="#e0402c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M40 92 L128 92 L128 222 Z" fill="#ff7a5c" opacity="0.9"/>
+  <path d="M128 92 L216 92 L128 222 Z" fill="#a8201a" opacity="0.45"/>
+  <path d="M40 92 L100 140 L128 222 Z" fill="#f4e8cc" opacity="0.95"/>
+  <path d="M216 92 L156 140 L128 222 Z" fill="#d8c8a0" opacity="0.95"/>
+  <path d="M40 92 L216 92 L128 222 Z" fill="none" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M116 200 L140 200 L128 222 Z" fill="#1a2050" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <path d="M92 124 L110 132" fill="none" stroke="#1c161e" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M164 124 L146 132" fill="none" stroke="#1c161e" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+</svg>

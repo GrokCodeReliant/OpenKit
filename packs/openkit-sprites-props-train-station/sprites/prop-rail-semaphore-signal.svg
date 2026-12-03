@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-rail-semaphore-signal">
+  <!-- Open Kit CC0 original geometry: tall cast iron railway semaphore signal on a stepped post with an angled red and white blade and a small amber and green lamp housing. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-rail-semaphore-signal</title>
+  <ellipse cx="126" cy="222" rx="90" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <rect x="100" y="190" width="56" height="18" rx="3" fill="#22222c" stroke="#1c161e" stroke-width="4.8" stroke-linejoin="round"/>
+  <path d="M108 192 L112 130 L144 130 L148 192 Z" fill="#3a3a46" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M114 132 L118 80 L138 80 L142 132 Z" fill="#3a3a46" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M119 82 L121 40 L135 40 L137 82 Z" fill="#3a3a46" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="112" y="134" width="3" height="52" fill="#ffffff" fill-opacity="0.28"/>
+  <rect x="119" y="84" width="3" height="44" fill="#ffffff" fill-opacity="0.28"/>
+  <rect x="100" y="181" width="56" height="8" rx="2" fill="#d8aa44" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <rect x="106" y="125" width="44" height="8" rx="2" fill="#d8aa44" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <rect x="112" y="75" width="32" height="8" rx="2" fill="#d8aa44" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <ellipse cx="128" cy="36" rx="9" ry="9" fill="#d8aa44" stroke="#1c161e" stroke-width="4" />
+  <ellipse cx="125" cy="33" rx="3" ry="2.4" fill="#ffffff" fill-opacity="0.7"/>
+  <rect x="138" y="92" width="26" height="30" rx="3" fill="#22222c" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round"/>
+  <ellipse cx="151" cy="102" rx="7" ry="7" fill="#ffb43a" stroke="#1c161e" stroke-width="3.2" />
+  <ellipse cx="151" cy="114" rx="7" ry="7" fill="#44c070" stroke="#1c161e" stroke-width="3.2" />
+  <rect x="160" y="98" width="4" height="18" rx="0" fill="#3a3a46" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round"/>
+  <g transform="translate(130 56) rotate(24)">
+  <polygon points="0,-9 70,-9 62,0 70,9 0,9" fill="#c8283c" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round" />
+  <polygon points="40,-9 52,-9 46,0 52,9 40,9" fill="#f4ecd4"/>
+  <polygon points="0,-9 70,-9 62,0 70,9 0,9" fill="none" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round" />
+  </g>
+  <ellipse cx="130" cy="56" rx="7" ry="7" fill="#d8aa44" stroke="#1c161e" stroke-width="3.6" />
+</svg>

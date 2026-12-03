@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-soapery-botanic-claybowls">
+  <!-- Open Kit CC0 original geometry: low pine trestle table with straight legs holding a grey stone grinding basin with a pestle tied lavender and chamomile bundles and three small terracotta bowls of oatmeal green clay and ochre. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-soapery-botanic-claybowls</title>
+  <ellipse cx="128" cy="222" rx="100" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <rect x="50" y="160" width="12" height="46" rx="1" fill="#a07a48" stroke="#1c161e" stroke-width="4.2" stroke-linejoin="round"/>
+  <rect x="194" y="160" width="12" height="46" rx="1" fill="#a07a48" stroke="#1c161e" stroke-width="4.2" stroke-linejoin="round"/>
+  <polygon points="218,148 228,143 228,157 218,162" fill="#a07a48" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="38,148 48,143 228,143 218,148" fill="#f0d0a0" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="38" y="148" width="180" height="14" rx="0" fill="#d8b07a" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M50 148 Q48 124 80 122 Q112 124 110 148 Z" fill="#b8b4ac" stroke="#1c161e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="80" cy="124" rx="30" ry="6" fill="#8a867e" stroke="#1c161e" stroke-width="3" />
+  <ellipse cx="80" cy="124" rx="24" ry="4" fill="#6a4e98" />
+  <path d="M88 122 L108 94" fill="none" stroke="#1c161e" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M88 122 L108 94" fill="none" stroke="#dcd8d0" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M116 136 L142 135" fill="none" stroke="#1c161e" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M116 136 L142 135" fill="none" stroke="#6e8a5e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="147" cy="134.5" rx="7" ry="4" fill="#9a7ac8" stroke="#1c161e" stroke-width="2" />
+  <rect x="124" y="133" width="4" height="6" rx="0" fill="#a07428" stroke="#1c161e" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M116 144 L142 143" fill="none" stroke="#1c161e" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M116 144 L142 143" fill="none" stroke="#6e8a5e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="147" cy="142.5" rx="7" ry="4" fill="#f4ecd6" stroke="#1c161e" stroke-width="2" />
+  <rect x="124" y="141" width="4" height="6" rx="0" fill="#a07428" stroke="#1c161e" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M157 136 Q159 148 168 148 Q177 148 179 136 Z" fill="#c06040" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="168" cy="136" rx="11" ry="3" fill="#e8e0cc" stroke="#1c161e" stroke-width="2" />
+  <path d="M179 136 Q181 148 190 148 Q199 148 201 136 Z" fill="#c06040" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="190" cy="136" rx="11" ry="3" fill="#a8c094" stroke="#1c161e" stroke-width="2" />
+  <path d="M201 136 Q203 148 212 148 Q221 148 223 136 Z" fill="#c06040" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="212" cy="136" rx="11" ry="3" fill="#d8a850" stroke="#1c161e" stroke-width="2" />
+  </g>
+</svg>

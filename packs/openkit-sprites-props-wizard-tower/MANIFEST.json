@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-sprites-props-wizard-tower",
+  "family": "wizard-tower-props",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "world-prop footing: floor-contact centre near x=128, y=216 on the untrimmed 256x256 canvas; pivot (128, 216); the soft contact shadow sits under the footing",
+  "layout": "sprites/<name>.svg + sprites/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and are listed in the checksum file",
+  "items": [
+    {
+      "id": "prop-wizard-crystal-orb-pedestal",
+      "kind": "sprite",
+      "function": "fluted midnight slate column pedestal crowned by a gilded three claw brass cradle holding a luminous glowing cyan crystal sphere with a swirling mist core",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-wizard-crystal-orb-pedestal.svg",
+      "png": "sprites/prop-wizard-crystal-orb-pedestal.png",
+      "sha256_svg": "5392dfe52a207a17e841075b6ee7ef9f538c82b5c05690fc070a2a7e4e7551c8",
+      "bytes_svg": 4255,
+      "sha256_png": "dc2271dd42491ff78b3159337722ed1131a8cbaaf187361aaceb454a5dc44d3a",
+      "bytes_png": 19933
+    },
+    {
+      "id": "prop-wizard-robe-stand",
+      "kind": "sprite",
+      "function": "turned oak robe stand wearing a plum velvet wizard robe with gold trim and a deep indigo pointed hat",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-wizard-robe-stand.svg",
+      "png": "sprites/prop-wizard-robe-stand.png",
+      "sha256_svg": "6717dea9d13b977b71a7ac2e62aa006f017648a055e83505233a1d6b801b6f05",
+      "bytes_svg": 2799,
+      "sha256_png": "037ada658aa7ae9ddcd34a691ff6c40fe8627c3570cf9d22d1e0e5cce1348c24",
+      "bytes_png": 14870
+    },
+    {
+      "id": "prop-wizard-floating-crystal",
+      "kind": "sprite",
+      "function": "faceted glowing amethyst spire crystal levitating above a stepped octagonal stone base ringed with tiny hovering crystal chips",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-wizard-floating-crystal.svg",
+      "png": "sprites/prop-wizard-floating-crystal.png",
+      "sha256_svg": "41a0d4ac8c63851dc65174363f01b12e37fd3055f5a0fcf539a1d8dbf0ae065b",
+      "bytes_svg": 3047,
+      "sha256_png": "a2f9348041b9f49b6c5e5571325114fbd7f88105d50cca9e54cddfabec8a63eb",
+      "bytes_png": 25597
+    },
+    {
+      "id": "prop-wizard-magic-mirror",
+      "kind": "sprite",
+      "function": "tall arched standing cheval mirror in an ornate gilded brass frame whose glass shimmers with a swirling twilight indigo and cyan starry portal glow",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-wizard-magic-mirror.svg",
+      "png": "sprites/prop-wizard-magic-mirror.png",
+      "sha256_svg": "27f0add3fb7d2faae70c8d54c68f18986eed9d0bf6f3e8ddfcaa9ccf59c42312",
+      "bytes_svg": 4140,
+      "sha256_png": "74220d221d0416381051df3ec970c14d0d2fa0b26bfc0117079e9d9aaeb3a3b8",
+      "bytes_png": 17278
+    },
+    {
+      "id": "prop-wizard-owl-perch",
+      "kind": "sprite",
+      "function": "carved oak familiar perch with a brass dish topped by a wise amber eyed owl and a small amethyst charm",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-wizard-owl-perch.svg",
+      "png": "sprites/prop-wizard-owl-perch.png",
+      "sha256_svg": "1cee7c12f690de08a18e17ede0d57d0e16cd1cfc403eb8a25eb7cfc27938db6b",
+      "bytes_svg": 4075,
+      "sha256_png": "5f682154e1730a36e532e909bfb14c13ebbd36d1da125e47acad8060bfb56423",
+      "bytes_png": 21121
+    },
+    {
+      "id": "prop-wizard-wand-rack",
+      "kind": "sprite",
+      "function": "tiered dark walnut display stand holding three parallel carved wooden wands each tipped with a distinct gem cyan ruby and amber on curved brass cradles",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-wizard-wand-rack.svg",
+      "png": "sprites/prop-wizard-wand-rack.png",
+      "sha256_svg": "771f1f797427d5cfc19f47da6432852c6b3a4bd031a052c74b03374f0be6508a",
+      "bytes_svg": 6995,
+      "sha256_png": "a9cc27d11e0a9ea65b7c18b3403534cf97e7327721fa6bec45616b6824390e5b",
+      "bytes_png": 6045
+    },
+    {
+      "id": "prop-wizard-tome-stack",
+      "kind": "sprite",
+      "function": "stack of three oversized plum indigo and amethyst spell tomes with gilded clasps and a hanging gold ribbon bookmark beneath a floating amber candle flame",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-wizard-tome-stack.svg",
+      "png": "sprites/prop-wizard-tome-stack.png",
+      "sha256_svg": "2391720ab34386df54795b3369cb7312b436aea51222978285acfb3b506aa9a1",
+      "bytes_svg": 4234,
+      "sha256_png": "f1a65ae038a6b6a87a505ea237a24960bdfc5a631b4e58b82d1a02aa1ca6a079",
+      "bytes_png": 15157
+    },
+    {
+      "id": "prop-wizard-teleport-pad",
+      "kind": "sprite",
+      "function": "low stepped circular midnight slate floor dais inlaid with concentric glowing cyan rings and six evenly spaced triangular stone pips around the rim",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-wizard-teleport-pad.svg",
+      "png": "sprites/prop-wizard-teleport-pad.png",
+      "sha256_svg": "d7592b6daf036c3365897b2b90ba05198c8bac7416c4723075edba57462760a6",
+      "bytes_svg": 3643,
+      "sha256_png": "a0c89e1368a4ef485b953981bcdc444d2c7b742ee5410408d383c2c94793be84",
+      "bytes_png": 18459
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "269da01e3625be4caf9a6478a61cc33610d1b92da4c19f73f4116b00b6acddd8",
+      "bytes": 3225
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "0f7c3b644e47f1142e93371e18ad77ca55c27e08ebd1f57ed5f25ab92fb142aa",
+      "bytes": 982
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "a9cd51b520cf4d6d9344fcbbd0585e9654cfc1427ae7e148be957874a27357f3",
+      "bytes": 3821
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "644143cab71a15656d0b4e4982ea368207945c6503c90050663f78d076d7434c",
+      "bytes": 124656
+    },
+    {
+      "path": "sprites/prop-wizard-crystal-orb-pedestal.png",
+      "sha256": "dc2271dd42491ff78b3159337722ed1131a8cbaaf187361aaceb454a5dc44d3a",
+      "bytes": 19933
+    },
+    {
+      "path": "sprites/prop-wizard-crystal-orb-pedestal.svg",
+      "sha256": "5392dfe52a207a17e841075b6ee7ef9f538c82b5c05690fc070a2a7e4e7551c8",
+      "bytes": 4255
+    },
+    {
+      "path": "sprites/prop-wizard-floating-crystal.png",
+      "sha256": "a2f9348041b9f49b6c5e5571325114fbd7f88105d50cca9e54cddfabec8a63eb",
+      "bytes": 25597
+    },
+    {
+      "path": "sprites/prop-wizard-floating-crystal.svg",
+      "sha256": "41a0d4ac8c63851dc65174363f01b12e37fd3055f5a0fcf539a1d8dbf0ae065b",
+      "bytes": 3047
+    },
+    {
+      "path": "sprites/prop-wizard-magic-mirror.png",
+      "sha256": "74220d221d0416381051df3ec970c14d0d2fa0b26bfc0117079e9d9aaeb3a3b8",
+      "bytes": 17278
+    },
+    {
+      "path": "sprites/prop-wizard-magic-mirror.svg",
+      "sha256": "27f0add3fb7d2faae70c8d54c68f18986eed9d0bf6f3e8ddfcaa9ccf59c42312",
+      "bytes": 4140
+    },
+    {
+      "path": "sprites/prop-wizard-owl-perch.png",
+      "sha256": "5f682154e1730a36e532e909bfb14c13ebbd36d1da125e47acad8060bfb56423",
+      "bytes": 21121
+    },
+    {
+      "path": "sprites/prop-wizard-owl-perch.svg",
+      "sha256": "1cee7c12f690de08a18e17ede0d57d0e16cd1cfc403eb8a25eb7cfc27938db6b",
+      "bytes": 4075
+    },
+    {
+      "path": "sprites/prop-wizard-robe-stand.png",
+      "sha256": "037ada658aa7ae9ddcd34a691ff6c40fe8627c3570cf9d22d1e0e5cce1348c24",
+      "bytes": 14870
+    },
+    {
+      "path": "sprites/prop-wizard-robe-stand.svg",
+      "sha256": "6717dea9d13b977b71a7ac2e62aa006f017648a055e83505233a1d6b801b6f05",
+      "bytes": 2799
+    },
+    {
+      "path": "sprites/prop-wizard-teleport-pad.png",
+      "sha256": "a0c89e1368a4ef485b953981bcdc444d2c7b742ee5410408d383c2c94793be84",
+      "bytes": 18459
+    },
+    {
+      "path": "sprites/prop-wizard-teleport-pad.svg",
+      "sha256": "d7592b6daf036c3365897b2b90ba05198c8bac7416c4723075edba57462760a6",
+      "bytes": 3643
+    },
+    {
+      "path": "sprites/prop-wizard-tome-stack.png",
+      "sha256": "f1a65ae038a6b6a87a505ea237a24960bdfc5a631b4e58b82d1a02aa1ca6a079",
+      "bytes": 15157
+    },
+    {
+      "path": "sprites/prop-wizard-tome-stack.svg",
+      "sha256": "2391720ab34386df54795b3369cb7312b436aea51222978285acfb3b506aa9a1",
+      "bytes": 4234
+    },
+    {
+      "path": "sprites/prop-wizard-wand-rack.png",
+      "sha256": "a9cc27d11e0a9ea65b7c18b3403534cf97e7327721fa6bec45616b6824390e5b",
+      "bytes": 6045
+    },
+    {
+      "path": "sprites/prop-wizard-wand-rack.svg",
+      "sha256": "771f1f797427d5cfc19f47da6432852c6b3a4bd031a052c74b03374f0be6508a",
+      "bytes": 6995
+    }
+  ]
+}

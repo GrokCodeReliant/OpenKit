@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-cook-copper-kettle">
+  <!-- Open Kit CC0 original geometry: gleaming burnished copper stovetop kettle with an S-curved spout, a domed lid knob, and an arched top carry handle. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-cook-copper-kettle</title>
+  <g transform="translate(10 -12) translate(128 128) scale(0.98) translate(-128 -128)">
+  <path d="M82 126 C70 40 186 40 174 126" fill="none" stroke="#1c161e" stroke-width="22" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M82 126 C70 40 186 40 174 126" fill="none" stroke="#5e3a24" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M82 126 C70 40 186 40 174 126" fill="none" stroke="#8a5a38" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity="0.8" transform="translate(-2 -2)"/>
+  <path d="M72 188 C34 190 60 140 30 106" fill="none" stroke="#1c161e" stroke-width="28" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M72 188 C34 190 60 140 30 106" fill="none" stroke="#c4601e" stroke-width="18" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M72 188 C34 190 60 140 30 106" fill="none" stroke="#ec9a52" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" transform="translate(-3 -1)" opacity="0.85"/>
+  <ellipse cx="28" cy="102" rx="12" ry="6" fill="#7a3410" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" transform="rotate(-50 28 102)" />
+  <path d="M58 206 C40 172 58 128 98 118 H158 C198 128 216 172 198 206 Q128 230 58 206 Z" fill="#c4601e" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <path d="M70 190 C58 166 70 138 98 128 C80 144 76 168 84 192 Z" fill="#ffd6a4" opacity="0.85"/>
+  <path d="M184 192 C196 168 190 142 164 128 C176 148 178 170 170 196 Z" fill="#7a3410" opacity="0.5"/>
+  <path d="M54 196 Q128 222 202 196 V208 Q128 232 54 208 Z" fill="#7a3410" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M62 190 Q128 214 194 190 V196 Q128 220 62 196 Z" fill="#ec9a52" opacity="0.8"/>
+  <path d="M90 122 C94 94 162 94 166 122 Z" fill="#ec9a52" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M102 114 C108 102 124 98 138 100 C122 104 112 108 108 118 Z" fill="#ffd6a4" opacity="0.9"/>
+  <circle cx="128" cy="92" r="10" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <circle cx="125" cy="89" r="3" fill="#f0d890" />
+  </g>
+</svg>

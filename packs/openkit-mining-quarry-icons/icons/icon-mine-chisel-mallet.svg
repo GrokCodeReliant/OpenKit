@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-mine-chisel-mallet">
+  <!-- Open Kit CC0 original geometry: stout wooden stonecutter's mallet resting parallel beside a flat steel cold chisel with a beveled tip. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-mine-chisel-mallet</title>
+  <g transform="translate(8 2) rotate(-12 128 128) translate(128 128) scale(0.86) translate(-128 -128)">
+  <path d="M62 112 H92 L96 232 Q77 244 58 232 Z" fill="#c28c48" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M66 120 H72 L72 228 H67 Z" fill="#fbe2a8" opacity="0.9"/>
+  <path d="M84 120 H90 L92 226 H86 Z" fill="#8a5a28" opacity="0.55"/>
+  <path d="M24 46 H130 V112 H24 Z" fill="#b8702c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <path d="M28 50 H126 V64 H28 Z" fill="#f8d090" opacity="0.85"/>
+  <path d="M28 98 H126 V108 H28 Z" fill="#6a3412" opacity="0.5"/>
+  <path d="M36 40 H50 V118 H36 Z" fill="#454c54" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M104 40 H118 V118 H104 Z" fill="#454c54" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M40 48 V108" fill="none" stroke="#a8b0ba" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M108 48 V108" fill="none" stroke="#a8b0ba" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M168 26 H196 V34 H168 Z" fill="#454c54" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M172 34 H192 V180 H172 Z" fill="#767e88" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M176 38 H182 V176 H176 Z" fill="#e4e8ee" opacity="0.9"/>
+  <path d="M186 38 H191 V176 H186 Z" fill="#454c54" opacity="0.5"/>
+  <path d="M172 176 H192 L210 220 H154 Z" fill="#a8b0ba" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M156 214 H208 L212 232 H152 Z" fill="#e4e8ee" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M172 180 H178 L168 214 H160 Z" fill="#ffffff" opacity="0.45"/>
+  <path d="M156 224 H208" fill="none" stroke="#454c54" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+</svg>

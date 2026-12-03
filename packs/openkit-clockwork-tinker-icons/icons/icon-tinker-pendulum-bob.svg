@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-tinker-pendulum-bob">
+  <!-- Open Kit CC0 original geometry: slender brass pendulum rod ending in a round polished brass bob, hanging from a small walnut bracket. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-tinker-pendulum-bob</title>
+  <g transform="translate(8 4) translate(128 128) scale(0.9) translate(-128 -128)">
+<g transform="rotate(12 128 62)">  <path d="M128 62 V164" fill="none" stroke="#1c161e" stroke-width="20" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 62 V164" fill="none" stroke="#c8963a" stroke-width="11" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M125 66 V166" fill="none" stroke="#fff0b0" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.9"/>
+  <path d="M116 100 H140 V112 H116 Z" fill="#f0c864" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M116 136 H140 V148 H116 Z" fill="#f0c864" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <circle cx="128" cy="202" r="43" fill="#c8963a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <circle cx="128" cy="202" r="34" fill="#f0c864" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  <circle cx="128" cy="202" r="34" fill="none" stroke="#7a5218" stroke-width="3" opacity="0.6"/>
+  <circle cx="128" cy="202" r="22" fill="#c8963a" />
+  <ellipse cx="114" cy="188" rx="12" ry="7" fill="#fff0b0" transform="rotate(-35 114 188)" opacity="0.95"/>
+  <path d="M148 214 C144 226 134 232 120 233 C140 236 154 226 154 206 Z" fill="#7a5218" opacity="0.45"/>
+</g>  <path d="M76 20 H180 Q186 20 186 26 V52 Q186 58 180 58 H76 Q70 58 70 52 V26 Q70 20 76 20 Z" fill="#5e3a24" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M80 26 H176 V32 H80 Z" fill="#8a5a38" opacity="0.9"/>
+  <path d="M82 46 C110 42 140 50 174 45" fill="none" stroke="#3a2418" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.7"/>
+  <circle cx="86" cy="40" r="4.5" fill="#c8963a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.4" />
+  <circle cx="170" cy="40" r="4.5" fill="#c8963a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.4" />
+  <circle cx="128" cy="62" r="11" fill="#c8963a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <circle cx="125" cy="59" r="3" fill="#fff0b0" />
+  </g>
+</svg>

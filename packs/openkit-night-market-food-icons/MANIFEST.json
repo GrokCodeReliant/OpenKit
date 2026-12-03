@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-night-market-food-icons",
+  "family": "night-market-food-icons",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "inventory icon visual-center on an untrimmed 256x256 canvas",
+  "layout": "icons/<name>.svg + icons/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and carry their own listing",
+  "items": [
+    {
+      "id": "icon-nmarket-baozi",
+      "kind": "icon",
+      "function": "plump pleated ivory steamed bao bun with swirling pleats around a small top knot, resting in a round woven bamboo steamer",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-nmarket-baozi.svg",
+      "png": "icons/icon-nmarket-baozi.png",
+      "sha256_svg": "63f1a75d7df891562c4bde7fec74cf51903eb46f62c5224813cc4e7952fd4573",
+      "bytes_svg": 3832,
+      "sha256_png": "da21c2e8b55dd11816c27f056c311591b0d1b08d45d8d5f40254ae2bfea0706e",
+      "bytes_png": 17708
+    },
+    {
+      "id": "icon-nmarket-boba",
+      "kind": "icon",
+      "function": "clear domed street-stall cup of creamy milk tea with dark tapioca pearls settled at the bottom and one wide red straw",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-nmarket-boba.svg",
+      "png": "icons/icon-nmarket-boba.png",
+      "sha256_svg": "32dba754c757bcccd990bac2f05f020df6abf6715ca5cd9f9fd9182439e8c4fd",
+      "bytes_svg": 2620,
+      "sha256_png": "c7865d05634004e957b8fa8c5d4eabff0625fdfb84d79883344ffdea6f67047b",
+      "bytes_png": 10812
+    },
+    {
+      "id": "icon-nmarket-dango",
+      "kind": "icon",
+      "function": "single straight bamboo skewer holding three round mochi dumplings in blush pink, ivory and matcha green",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-nmarket-dango.svg",
+      "png": "icons/icon-nmarket-dango.png",
+      "sha256_svg": "0c413aaeb8d415bb3e008e5369b79ac819f13d60fc4a59d32130a3f2972276e5",
+      "bytes_svg": 1326,
+      "sha256_png": "a15ff5065ad0e27cc9877cb8c07364d2b3a182af68f771ea96c58691357d0aed",
+      "bytes_png": 10805
+    },
+    {
+      "id": "icon-nmarket-gyoza",
+      "kind": "icon",
+      "function": "golden pan-seared gyoza crescent with a crimped scalloped top seam, curved pleat folds and a warm toasted underside",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-nmarket-gyoza.svg",
+      "png": "icons/icon-nmarket-gyoza.png",
+      "sha256_svg": "b76d7556e4790371f4caf3df55232854b4bf3a1356a56ea0260b8a09b0e9134f",
+      "bytes_svg": 3352,
+      "sha256_png": "1204d717ca862263a62a4d2d865886799a39048a5ea3d5a59268a9bce11afb8a",
+      "bytes_png": 10436
+    },
+    {
+      "id": "icon-nmarket-onigiri",
+      "kind": "icon",
+      "function": "plump rounded ivory rice triangle with grain flecks, wrapped at its base in a crisp dark-emerald nori band",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-nmarket-onigiri.svg",
+      "png": "icons/icon-nmarket-onigiri.png",
+      "sha256_svg": "f5d3134b4a6e5a58cd02c4bd0302774ced0d4ab84ba9da743ee067aa9d63ce21",
+      "bytes_svg": 1772,
+      "sha256_png": "b5cb6b9036a637d9066559382293b729cd1cbcdf0fe2a13b1970d0e094d990b2",
+      "bytes_png": 11549
+    },
+    {
+      "id": "icon-nmarket-ramen",
+      "kind": "icon",
+      "function": "deep lacquer-red ramen bowl of golden broth with noodles, a pink-swirl narutomaki slice, half a soft-boiled egg, scallion rings and three steam wisps",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-nmarket-ramen.svg",
+      "png": "icons/icon-nmarket-ramen.png",
+      "sha256_svg": "66fa47ade54e3332243b956e6bbabcd98766ec1c0e59f5f6772cc123ce1264a3",
+      "bytes_svg": 4970,
+      "sha256_png": "80fd21f68ca5c6dc5a5cc36d00c850e2d4282dea7fefd96becd6e24dd88b0e5c",
+      "bytes_png": 20360
+    },
+    {
+      "id": "icon-nmarket-taiyaki",
+      "kind": "icon",
+      "function": "golden baked fish-shaped taiyaki waffle with a round eye, a smile, a dorsal fin, a fan tail and rows of curved scale arcs",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-nmarket-taiyaki.svg",
+      "png": "icons/icon-nmarket-taiyaki.png",
+      "sha256_svg": "de3db37b91403a22a519cc4c3482efad0136457eca4b1632a9a658bba027db74",
+      "bytes_svg": 3515,
+      "sha256_png": "932dafcb5158838b71b7f53e9cf171938ced7efa37b7a5200ffa52632377be2b",
+      "bytes_png": 13996
+    },
+    {
+      "id": "icon-nmarket-takoyaki",
+      "kind": "icon",
+      "function": "warm cedar paper boat holding three glazed golden takoyaki balls with amber sauce, parallel wavy cream and soy drizzles and green flecks",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-nmarket-takoyaki.svg",
+      "png": "icons/icon-nmarket-takoyaki.png",
+      "sha256_svg": "ff62c5c5d6a3570af9a461049aaadcc75ec6410117671f79fb8d2656f5cfbbd7",
+      "bytes_svg": 3188,
+      "sha256_png": "bbb9a561a0a7b4d40a41da1a786d4e8e090eb71746467c610b2711d4ee1c6709",
+      "bytes_png": 17193
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "383c01d83ddaf9f8cde8865bd3891390ae12a322c3d73f32cd91b1d8b3d4fcbf",
+      "bytes": 1706
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "2dc3faa88369175ba83995f3f4eafd447c12a36bdf52cf24d8b937cc86b69d8b",
+      "bytes": 951
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "5dcdc145d9ad54104a0e495b6a89cf1260988dc1152fdf271b966591172964a7",
+      "bytes": 3391
+    },
+    {
+      "path": "icons/icon-nmarket-baozi.png",
+      "sha256": "da21c2e8b55dd11816c27f056c311591b0d1b08d45d8d5f40254ae2bfea0706e",
+      "bytes": 17708
+    },
+    {
+      "path": "icons/icon-nmarket-baozi.svg",
+      "sha256": "63f1a75d7df891562c4bde7fec74cf51903eb46f62c5224813cc4e7952fd4573",
+      "bytes": 3832
+    },
+    {
+      "path": "icons/icon-nmarket-boba.png",
+      "sha256": "c7865d05634004e957b8fa8c5d4eabff0625fdfb84d79883344ffdea6f67047b",
+      "bytes": 10812
+    },
+    {
+      "path": "icons/icon-nmarket-boba.svg",
+      "sha256": "32dba754c757bcccd990bac2f05f020df6abf6715ca5cd9f9fd9182439e8c4fd",
+      "bytes": 2620
+    },
+    {
+      "path": "icons/icon-nmarket-dango.png",
+      "sha256": "a15ff5065ad0e27cc9877cb8c07364d2b3a182af68f771ea96c58691357d0aed",
+      "bytes": 10805
+    },
+    {
+      "path": "icons/icon-nmarket-dango.svg",
+      "sha256": "0c413aaeb8d415bb3e008e5369b79ac819f13d60fc4a59d32130a3f2972276e5",
+      "bytes": 1326
+    },
+    {
+      "path": "icons/icon-nmarket-gyoza.png",
+      "sha256": "1204d717ca862263a62a4d2d865886799a39048a5ea3d5a59268a9bce11afb8a",
+      "bytes": 10436
+    },
+    {
+      "path": "icons/icon-nmarket-gyoza.svg",
+      "sha256": "b76d7556e4790371f4caf3df55232854b4bf3a1356a56ea0260b8a09b0e9134f",
+      "bytes": 3352
+    },
+    {
+      "path": "icons/icon-nmarket-onigiri.png",
+      "sha256": "b5cb6b9036a637d9066559382293b729cd1cbcdf0fe2a13b1970d0e094d990b2",
+      "bytes": 11549
+    },
+    {
+      "path": "icons/icon-nmarket-onigiri.svg",
+      "sha256": "f5d3134b4a6e5a58cd02c4bd0302774ced0d4ab84ba9da743ee067aa9d63ce21",
+      "bytes": 1772
+    },
+    {
+      "path": "icons/icon-nmarket-ramen.png",
+      "sha256": "80fd21f68ca5c6dc5a5cc36d00c850e2d4282dea7fefd96becd6e24dd88b0e5c",
+      "bytes": 20360
+    },
+    {
+      "path": "icons/icon-nmarket-ramen.svg",
+      "sha256": "66fa47ade54e3332243b956e6bbabcd98766ec1c0e59f5f6772cc123ce1264a3",
+      "bytes": 4970
+    },
+    {
+      "path": "icons/icon-nmarket-taiyaki.png",
+      "sha256": "932dafcb5158838b71b7f53e9cf171938ced7efa37b7a5200ffa52632377be2b",
+      "bytes": 13996
+    },
+    {
+      "path": "icons/icon-nmarket-taiyaki.svg",
+      "sha256": "de3db37b91403a22a519cc4c3482efad0136457eca4b1632a9a658bba027db74",
+      "bytes": 3515
+    },
+    {
+      "path": "icons/icon-nmarket-takoyaki.png",
+      "sha256": "bbb9a561a0a7b4d40a41da1a786d4e8e090eb71746467c610b2711d4ee1c6709",
+      "bytes": 17193
+    },
+    {
+      "path": "icons/icon-nmarket-takoyaki.svg",
+      "sha256": "ff62c5c5d6a3570af9a461049aaadcc75ec6410117671f79fb8d2656f5cfbbd7",
+      "bytes": 3188
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "ed6a231cd16b7769bf3161020a1df6520d269efb4b2a1a3f6c98daba64ec8f9f",
+      "bytes": 179512
+    }
+  ]
+}

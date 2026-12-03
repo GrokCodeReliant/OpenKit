@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-deck-binnacle">
+  <!-- Open Kit CC0 original geometry: turned teak binnacle stand with a domed brass compass housing and two round side spheres. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-deck-binnacle</title>
+  <ellipse cx="126" cy="222" rx="92" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <ellipse cx="128" cy="206" rx="46" ry="11" fill="#7a4c28" stroke="#1c161e" stroke-width="5" />
+  <ellipse cx="128" cy="202" rx="46" ry="11" fill="#a87040" stroke="#1c161e" stroke-width="5" />
+  <polygon points="102,198 110,160 108,128 148,128 146,160 154,198" fill="#a87040" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="112" y="134" width="3" height="58" fill="#ffffff" fill-opacity="0.3"/>
+  <rect x="108" y="150" width="40" height="3" fill="#7a4c28"/>
+  <ellipse cx="128" cy="150" rx="22" ry="5" fill="#c89460" stroke="#1c161e" stroke-width="4" />
+  <ellipse cx="128" cy="178" rx="28" ry="5" fill="#c89460" stroke="#1c161e" stroke-width="4" />
+  <rect x="98" y="124" width="60" height="10" rx="2" fill="#7a4c28" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round"/>
+  <path d="M92 124 L92 100 A36 12 0 0 1 164 100 L164 124 A36 12 0 0 1 92 124 Z" fill="#d8a93c" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="128" cy="100" rx="36" ry="12" fill="#f4d57c" stroke="#1c161e" stroke-width="4" />
+  <path d="M98 100 C98 70 116 56 128 56 C140 56 158 70 158 100 C146 108 110 108 98 100 Z" fill="#d8a93c" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M104 94 C104 76 114 64 124 62 C116 72 114 84 116 98 Z" fill="#ffffff" fill-opacity="0.45"/>
+  <rect x="108" y="78" width="40" height="22" rx="7" fill="#1a2c52" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round"/>
+  <rect x="112" y="82" width="32" height="14" rx="4" fill="#f2e8cc" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round"/>
+  <polygon points="116,89 128,85 140,89 128,93" fill="#b02a3c" stroke="#1c161e" stroke-width="2" stroke-linejoin="round" />
+  <rect x="80" y="108" width="14" height="7" fill="#9a6e1a" stroke="#1c161e" stroke-width="3"/>
+  <ellipse cx="60" cy="112" rx="15" ry="15" fill="#2c2c34" stroke="#1c161e" stroke-width="4.2" />
+  <ellipse cx="54.8" cy="106.8" rx="5.1" ry="3.6" fill="#ffffff" fill-opacity="0.55" transform="rotate(-30 54.8 106.8)"/>
+  <rect x="162" y="108" width="14" height="7" fill="#9a6e1a" stroke="#1c161e" stroke-width="3"/>
+  <ellipse cx="196" cy="112" rx="15" ry="15" fill="#2c2c34" stroke="#1c161e" stroke-width="4.2" />
+  <ellipse cx="190.8" cy="106.8" rx="5.1" ry="3.6" fill="#ffffff" fill-opacity="0.55" transform="rotate(-30 190.8 106.8)"/>
+</svg>

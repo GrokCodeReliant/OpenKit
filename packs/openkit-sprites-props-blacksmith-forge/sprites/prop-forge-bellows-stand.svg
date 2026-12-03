@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-forge-bellows-stand">
+  <!-- Open Kit CC0 original geometry: large tear-drop leather-and-oak smithy bellows with brass studs, pleated crimson-brown leather sides, a tapered iron nozzle and a pull lever, mounted on a sturdy timber stand. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-forge-bellows-stand</title>
+  <defs><clipPath id="tb"><path d="M62 112 C90 100 110 56 150 56 C190 56 214 80 214 104 C214 128 190 146 150 146 C110 146 90 124 62 112 Z"/></clipPath></defs>
+  <ellipse cx="126" cy="221" rx="100" ry="9" fill="#1c161e" fill-opacity="0.32"/>
+  <rect x="90" y="176" width="18" height="40" rx="0" fill="#b8854e" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="94" y="180" width="2.8" height="32" fill="#dcae70"/>
+  <rect x="180" y="176" width="18" height="40" rx="0" fill="#b8854e" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="184" y="180" width="2.8" height="32" fill="#dcae70"/>
+  <rect x="80" y="170" width="128" height="14" rx="0" fill="#8a5e34" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="88" y="198" width="112" height="9" rx="0" fill="#8a5e34" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="82" y="210" width="30" height="8" rx="0" fill="#6a4328" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="176" y="210" width="30" height="8" rx="0" fill="#6a4328" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M62 116 C90 146 110 186 150 186 C190 186 214 168 214 144 L214 138 C214 162 190 180 150 180 C110 180 90 140 62 112 Z" fill="#8a5e34" stroke="#1c161e" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M62 112 C90 124 110 146 150 146 C190 146 214 128 214 104 L214 138 C214 162 190 180 150 180 C110 180 90 140 62 112 Z" fill="#8a3a30" stroke="#1c161e" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M62 112 C90 128.8 110 156.2 150 156.2 C190 156.2 214 138.2 214 114.2" fill="none" stroke="#b0554a" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M62 112 C90 132.8 110 164.7 150 164.7 C190 164.7 214 146.7 214 122.7" fill="none" stroke="#6a2a24" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M62 112 C90 136.8 110 173.2 150 173.2 C190 173.2 214 155.2 214 131.2" fill="none" stroke="#b0554a" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M62 112 C90 100 110 56 150 56 C190 56 214 80 214 104 C214 128 190 146 150 146 C110 146 90 124 62 112 Z" fill="#b8854e" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <g clip-path="url(#tb)"><ellipse cx="128" cy="76" rx="52" ry="12" fill="#ffffff" fill-opacity="0.18"/>
+  <ellipse cx="156" cy="102" rx="38" ry="28" fill="none" stroke="#8a5e34" stroke-width="2.4"/><ellipse cx="156" cy="102" rx="22" ry="15" fill="none" stroke="#8a5e34" stroke-width="2"/></g>
+  <circle cx="112.5" cy="92.2" r="3" fill="#d8a93c" stroke="#1c161e" stroke-width="1.4"/>
+  <circle cx="127.6" cy="74.6" r="3" fill="#d8a93c" stroke="#1c161e" stroke-width="1.4"/>
+  <circle cx="153.6" cy="67" r="3" fill="#d8a93c" stroke="#1c161e" stroke-width="1.4"/>
+  <circle cx="180.6" cy="72.5" r="3" fill="#d8a93c" stroke="#1c161e" stroke-width="1.4"/>
+  <circle cx="198.1" cy="88.8" r="3" fill="#d8a93c" stroke="#1c161e" stroke-width="1.4"/>
+  <circle cx="199.5" cy="109.8" r="3" fill="#d8a93c" stroke="#1c161e" stroke-width="1.4"/>
+  <circle cx="184.4" cy="127.4" r="3" fill="#d8a93c" stroke="#1c161e" stroke-width="1.4"/>
+  <circle cx="158.4" cy="135" r="3" fill="#d8a93c" stroke="#1c161e" stroke-width="1.4"/>
+  <circle cx="131.4" cy="129.5" r="3" fill="#d8a93c" stroke="#1c161e" stroke-width="1.4"/>
+  <circle cx="113.9" cy="113.2" r="3" fill="#d8a93c" stroke="#1c161e" stroke-width="1.4"/>
+  <ellipse cx="156" cy="102" rx="7" ry="7" fill="#d8a93c" stroke="#1c161e" stroke-width="3" />
+  <ellipse cx="156" cy="102" rx="2.6" ry="2.6" fill="#9a6e1a" stroke="#1c161e" stroke-width="1.2" />
+  <polygon points="70,104 70,122 32,119 32,112" fill="#4a4e5c" stroke="#1c161e" stroke-width="4" stroke-linejoin="round" />
+  <rect x="64" y="100" width="10" height="26" rx="0" fill="#2c2f3a" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round"/>
+  <rect x="38" y="113" width="26" height="2" fill="#7a8094"/>
+  <rect x="207" y="30" width="9" height="78" rx="0" fill="#8a5e34" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <ellipse cx="211.5" cy="28" rx="10" ry="10" fill="#b8854e" stroke="#1c161e" stroke-width="3.6" />
+</svg>

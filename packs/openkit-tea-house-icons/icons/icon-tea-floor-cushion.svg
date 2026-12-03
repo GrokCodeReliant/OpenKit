@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-tea-floor-cushion">
+  <!-- Open Kit CC0 original geometry: plump square jade-green floor cushion seen at an angle with a round centre tuft and brass corner tassels. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-tea-floor-cushion</title>
+  <g transform="translate(0 -10) translate(128 128) scale(0.96) translate(-128 -128)">
+  <path d="M30 112 L128 164 L226 112 L226 140 Q226 146 220 150 L134 196 Q128 199 122 196 L36 150 Q30 146 30 140 Z" fill="#2e5a1e" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M36 128 L128 176 L128 190 L36 142 Z" fill="#5a9a34" opacity="0.6"/>
+  <path d="M128 60 Q140 60 226 112 Q140 164 128 164 Q116 164 30 112 Q116 60 128 60 Z" fill="#5a9a34" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M128 70 Q120 72 52 112 Q90 128 108 120 Q86 104 128 70 Z" fill="#9ad060" opacity="0.7"/>
+  <ellipse cx="128" cy="112" rx="10" ry="6" fill="#2e5a1e" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <ellipse cx="126" cy="110" rx="3" ry="2" fill="#d8f4a8" />
+  <path d="M34 146 L34 158" fill="none" stroke="#1c161e" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M34 146 L34 158" fill="none" stroke="#c8963a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M28 158 H40 L44 178 H24 Z" fill="#f0c864" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M222 146 L222 158" fill="none" stroke="#1c161e" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M222 146 L222 158" fill="none" stroke="#c8963a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M216 158 H228 L232 178 H212 Z" fill="#f0c864" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M128 196 L128 208" fill="none" stroke="#1c161e" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 196 L128 208" fill="none" stroke="#c8963a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M122 208 H134 L138 228 H118 Z" fill="#f0c864" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  </g>
+</svg>

@@ -1,0 +1,533 @@
+{
+ "item_counts": {
+  "PASS": 12,
+  "FAIL": 0,
+  "denominator_items": 12
+ },
+ "atomic_checks": {
+  "total": 172,
+  "global": {
+   "unique_png_hashes": true,
+   "unique_svg_hashes": true,
+   "item_count_12": true,
+   "credits_exact_line": true,
+   "inventory_source_line_exact": true,
+   "license_byte_identical_cc0": true,
+   "running_bond_min_wrap_sep_ge_20px": true,
+   "manifest_lists_every_asset_and_doc_file": true,
+   "manifest_hashes_and_sizes_match": true,
+   "mark_word_grep_word_boundary_zero": true,
+   "no_batch_ids_in_docs_manifest_svgs": true,
+   "readme_first_line_exact": true,
+   "docs_positive_wording_zero_negations": true,
+   "contact_sheet_present_4x3": true,
+   "seam_preview_present": true
+  }
+ },
+ "sheet_sizes_px": {
+  "CONTACT_SHEET": [
+   1158,
+   966
+  ],
+  "SEAM_PREVIEW": [
+   1652,
+   1720
+  ]
+ },
+ "max_seam_ratio_to_interior_p90": 0.86,
+ "results": [
+  {
+   "name": "tile-karst-clint-pavement",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 1.92,
+     "interior_median": 3.59,
+     "interior_p90": 10.09,
+     "ratio_to_p90": 0.19
+    },
+    "y": {
+     "joint": 1.93,
+     "interior_median": 5.69,
+     "interior_p90": 10.01,
+     "ratio_to_p90": 0.19
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "237aae94c46c4de901c40afc6e78784d100095bdddb5d70bc39cc16e7b5de2b0",
+   "sha256_png": "467f79cf668bb959d2db85ba2159227aad6cf1e10129595d357bec45f866af50"
+  },
+  {
+   "name": "tile-karst-sinter-ripples",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 1.38,
+     "interior_median": 1.43,
+     "interior_p90": 1.68,
+     "ratio_to_p90": 0.82
+    },
+    "y": {
+     "joint": 0.14,
+     "interior_median": 4.09,
+     "interior_p90": 15.59,
+     "ratio_to_p90": 0.01
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "3d0fadeb8e78f2efb741a2821193959d324efd289491da2a44a298039633ac41",
+   "sha256_png": "e742f726632c01252d139509e4c869e69fc401ae771b942d062ca98ef6defab2"
+  },
+  {
+   "name": "tile-karst-sedum-fissures",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 3.38,
+     "interior_median": 3.08,
+     "interior_p90": 10.62,
+     "ratio_to_p90": 0.32
+    },
+    "y": {
+     "joint": 1.25,
+     "interior_median": 3.38,
+     "interior_p90": 9.58,
+     "ratio_to_p90": 0.13
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "2be0394748229b9e58c3658cb313215301c650c5c3421ec8aba9334a6a7bf587",
+   "sha256_png": "0f5177018167b2b521a839efc36adb37333f1c1b4f1db4e960cb1887f48e3645"
+  },
+  {
+   "name": "tile-karst-chalk-spall",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 4.06,
+     "interior_median": 3.51,
+     "interior_p90": 4.72,
+     "ratio_to_p90": 0.86
+    },
+    "y": {
+     "joint": 3.68,
+     "interior_median": 3.67,
+     "interior_p90": 4.6,
+     "ratio_to_p90": 0.8
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "8d5d0b6c6dcc5f35a7ff27de466f9b85a97dbc9ec1df57583679fb2151d4ed49",
+   "sha256_png": "35373556c664a2ac5b1e46952dfb5e032f271d9525c0933735423a0ac51211b1"
+  },
+  {
+   "name": "tile-karst-dressed-escarpment",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 0.64,
+     "interior_median": 0.15,
+     "interior_p90": 4.09,
+     "ratio_to_p90": 0.16
+    },
+    "y": {
+     "joint": 0.65,
+     "interior_median": 0.22,
+     "interior_p90": 2.28,
+     "ratio_to_p90": 0.28
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "17b5837baeb5203a4b5067dc072d139958b7ddb572c01b00bad756d633df53c8",
+   "sha256_png": "7055f82c0e3d2cc793235131fe5912f62e77035cf7cc21e501d53fe73009cb23"
+  },
+  {
+   "name": "tile-karst-rimstone-verge",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_corners": true,
+    "png_bottom_row_opaque": true,
+    "png_bottom_edge_near_turquoise_spring_colour": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "bbox": [
+    0,
+    40,
+    255,
+    255
+   ],
+   "transparent_fraction": 0.167,
+   "bottom_edge_mean_rgb": [
+    62.0,
+    189.0,
+    185.0
+   ],
+   "seam": {
+    "x": {
+     "joint": 0.24,
+     "interior_median": 0.71,
+     "interior_p90": 1.15,
+     "ratio_to_p90": 0.21
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "2f56d9eaed236eebba468ec606d551bc5d2be05c958358257ff40b4121bb9cd1",
+   "sha256_png": "3a7fb10bcfb572608d6f4640ca3760216adf1fc433417e52c204dd6960fe2b19"
+  },
+  {
+   "name": "tile-karst-rimstone-ledges",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 0.81,
+     "interior_median": 0.68,
+     "interior_p90": 7.16,
+     "ratio_to_p90": 0.11
+    },
+    "y": {
+     "joint": 2.02,
+     "interior_median": 1.12,
+     "interior_p90": 19.25,
+     "ratio_to_p90": 0.1
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "eae38034df325ac1eaf746863deafd60284f7bdbe7763b7de8bac140afec8a4a",
+   "sha256_png": "0d0174658120596bff05c2c0de433e1da71ecc1d86f50793c2b28b73566d2a73"
+  },
+  {
+   "name": "tile-karst-turquoise-spring",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 1.56,
+     "interior_median": 1.11,
+     "interior_p90": 1.98,
+     "ratio_to_p90": 0.79
+    },
+    "y": {
+     "joint": 2.23,
+     "interior_median": 1.53,
+     "interior_p90": 6.19,
+     "ratio_to_p90": 0.36
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "ae2028b0bef9e2c44bb4d5b1436a10adcf7c8b9f98a1365350366e1e541ada1f",
+   "sha256_png": "1be0add64a78d068f29d25097cb4a6f1fbc6085e37c5e161421218dd6004dadf"
+  },
+  {
+   "name": "tile-karst-clint-corner",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_left_corner": true,
+    "png_right_and_bottom_edges_opaque": true,
+    "png_right_edge_matches_clint_pavement": true,
+    "png_bottom_edge_matches_clint_pavement": true
+   },
+   "bbox": [
+    0,
+    0,
+    255,
+    255
+   ],
+   "transparent_fraction": 0.062,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "04f3846797df724b76d1e5853201567ad818584187310f053e3b00728cdc5778",
+   "sha256_png": "859a804645fb164d963c650117466d2b935cd12cbedd42fcd85f4aaf476201bc"
+  },
+  {
+   "name": "tile-karst-sinkhole-doline",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_8": true
+   },
+   "bbox": [
+    23,
+    25,
+    238,
+    231
+   ],
+   "transparent_fraction": 0.46,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "35290178268bbe5d80ced81d64f40307d20e58da2d0a777b98ef86944b27ba6a",
+   "sha256_png": "779c974363250bcf6ab7c4063e94aaf4059252aed580c849337da9d49faf2e0f"
+  },
+  {
+   "name": "tile-karst-tufa-cupola",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_8": true
+   },
+   "bbox": [
+    31,
+    35,
+    236,
+    234
+   ],
+   "transparent_fraction": 0.536,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "c1ce131d2ff3ac87ba551500dc8c23c9a2490d654808bc59175bdcd9706b3338",
+   "sha256_png": "41f0298e40821f6d0432f7ad51115bd120142a4af514da731ec59d8b633cff10"
+  },
+  {
+   "name": "tile-karst-lintel-overpass",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_and_bottom_rows": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "bbox": [
+    0,
+    13,
+    255,
+    242
+   ],
+   "transparent_fraction": 0.102,
+   "seam": {
+    "x": {
+     "joint": 0.13,
+     "interior_median": 0.56,
+     "interior_p90": 1.75,
+     "ratio_to_p90": 0.07
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "3fb2c466177c32d6ed61ae0df33a7bae022c995f5d233aae187e54b31002adef",
+   "sha256_png": "10f647bf29100da236577f2b1ea9b2fc5d79fd527bbf81f6eea317bd69db636a"
+  }
+ ],
+ "manifest_sha256": "75fc1eaaa1a80925140e7ef9b52a70bf772e6903151647be6a36e22720904fad"
+}

@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-tea-ceremony-icons",
+  "family": "tea-ceremony-icons",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "inventory icon visual-center on an untrimmed 256x256 canvas",
+  "layout": "icons/<name>.svg + icons/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and carry their own listing",
+  "items": [
+    {
+      "id": "icon-tea-bamboo-ladle",
+      "kind": "icon",
+      "function": "traditional long-handled bamboo hishaku water dipper with a cylindrical bamboo cup holding clear water and a slender straight handle angled diagonally",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-tea-bamboo-ladle.svg",
+      "png": "icons/icon-tea-bamboo-ladle.png",
+      "sha256_svg": "3417e1be08a3c4ff78f1900336f2d84ff5fe505995273b3e9454329904f08f0d",
+      "bytes_svg": 2502,
+      "sha256_png": "d97312f11a21ef8fa92f2143670f0da7884dbb72b082d2308d9ba8e6945d5d8f",
+      "bytes_png": 9647
+    },
+    {
+      "id": "icon-tea-bamboo-scoop",
+      "kind": "icon",
+      "function": "slender curved golden-bamboo chashaku tea scoop angled diagonally with a natural bamboo node joint and a small mound of bright green matcha powder on its curled tip",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-tea-bamboo-scoop.svg",
+      "png": "icons/icon-tea-bamboo-scoop.png",
+      "sha256_svg": "09e827fae007506ba02752f23ddd734c734aa327e1a4326c3f6d072ffefedee5",
+      "bytes_svg": 2581,
+      "sha256_png": "b9797c27fc681300dc916282f92dc0aaecd88cda7e75de3b16af4f6d936765ac",
+      "bytes_png": 14376
+    },
+    {
+      "id": "icon-tea-bamboo-whisk",
+      "kind": "icon",
+      "function": "traditional carved-bamboo chasen matcha whisk with a curved dome of fine parallel golden bamboo tines flaring from a knotted bamboo base",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-tea-bamboo-whisk.svg",
+      "png": "icons/icon-tea-bamboo-whisk.png",
+      "sha256_svg": "5cd84113907d394fada84e0074dbf4d3cd0d5bae2ce1fcd6408443d6d918c9d7",
+      "bytes_svg": 3787,
+      "sha256_png": "43ea002705b571e3ba13490b98c28eca59dabab241802adc7a262e9143f1ff00",
+      "bytes_png": 16273
+    },
+    {
+      "id": "icon-tea-brick-cake",
+      "kind": "icon",
+      "function": "stack of three pressed dry tea brick cakes with a stamped border, leaf flecks, and a cream paper wrapper band sealed in vermilion",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-tea-brick-cake.svg",
+      "png": "icons/icon-tea-brick-cake.png",
+      "sha256_svg": "e975efbb3aa003249da99f7504d2cfdbdae51f56fb5630e7e12b34a3e304597a",
+      "bytes_svg": 13758,
+      "sha256_png": "c5f328266552786af04d13fa6ec87346f64d932358f03cbb5fa487db2e89247a",
+      "bytes_png": 5977
+    },
+    {
+      "id": "icon-tea-caddy-tin",
+      "kind": "icon",
+      "function": "sleek cylindrical vermilion-lacquered natsume tea caddy jar with a fitted domed lid and subtle gold leaf rim bands",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-tea-caddy-tin.svg",
+      "png": "icons/icon-tea-caddy-tin.png",
+      "sha256_svg": "57333d1c2ee4e1e04d3a0e4800146ea6c01ff25f864592577e8761b347a51cbb",
+      "bytes_svg": 1978,
+      "sha256_png": "211634c13fe68ede3e8a3f3ecb98f1b69f65d7362f2c6db099470f3a73fe4801",
+      "bytes_png": 6576
+    },
+    {
+      "id": "icon-tea-lacquer-tray",
+      "kind": "icon",
+      "function": "angled rectangular glossy black lacquer serving tray edged with a crisp vermilion rim, holding two small handleless cream-celadon yunomi teacups",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-tea-lacquer-tray.svg",
+      "png": "icons/icon-tea-lacquer-tray.png",
+      "sha256_svg": "34a692acf57f2643b50eefe95890c7efbaa90b4435047fd50d98f20b671a2d92",
+      "bytes_svg": 2748,
+      "sha256_png": "3b0920628d845616e7d7a193f69563b285993750f83b6caaf94aad973776a62f",
+      "bytes_png": 9547
+    },
+    {
+      "id": "icon-tea-matcha-bowl",
+      "kind": "icon",
+      "function": "wide handmade dark-raku stoneware chawan tea bowl brimming with bright frothy jade-green matcha tea and tiny white foam bubbles",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-tea-matcha-bowl.svg",
+      "png": "icons/icon-tea-matcha-bowl.png",
+      "sha256_svg": "1b8e479824579a2343cbeceaaca7fe26661c3e27cb681cb2872025b68a268e39",
+      "bytes_svg": 5471,
+      "sha256_png": "fc56aef3ae9ac76b01f66223b67d36b0ea3f8780a121303bdc729ee2a5b8e7cc",
+      "bytes_png": 14758
+    },
+    {
+      "id": "icon-tea-strainer-basket",
+      "kind": "icon",
+      "function": "conical woven bamboo tea-leaf strainer basket with an arched bamboo carry handle, bamboo hoops, and a heap of green tea leaves",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-tea-strainer-basket.svg",
+      "png": "icons/icon-tea-strainer-basket.png",
+      "sha256_svg": "f982a124241a9c2646e8fe54f25028d8793ff69074b514e636d6c9f91a2dd67c",
+      "bytes_svg": 8891,
+      "sha256_png": "06ef7d8d5632c7bd22169b6060b4d05627177e904d61c984004b3cc4f9329db0",
+      "bytes_png": 19807
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "6d79d6503b44d4704dfa34951573d4bff7a3defc07fb6c6824d4aff2eee18c21",
+      "bytes": 2380
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "5a8dbd93ea60588b4e55dab4af0df3373c2bdf60897714a640ca65433951055d",
+      "bytes": 946
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "1c10b7d078eac7817da8d1f20f4eb4ac505d0d5e1082cd2caeae0cc4762aa7bd",
+      "bytes": 3770
+    },
+    {
+      "path": "icons/icon-tea-bamboo-ladle.png",
+      "sha256": "d97312f11a21ef8fa92f2143670f0da7884dbb72b082d2308d9ba8e6945d5d8f",
+      "bytes": 9647
+    },
+    {
+      "path": "icons/icon-tea-bamboo-ladle.svg",
+      "sha256": "3417e1be08a3c4ff78f1900336f2d84ff5fe505995273b3e9454329904f08f0d",
+      "bytes": 2502
+    },
+    {
+      "path": "icons/icon-tea-bamboo-scoop.png",
+      "sha256": "b9797c27fc681300dc916282f92dc0aaecd88cda7e75de3b16af4f6d936765ac",
+      "bytes": 14376
+    },
+    {
+      "path": "icons/icon-tea-bamboo-scoop.svg",
+      "sha256": "09e827fae007506ba02752f23ddd734c734aa327e1a4326c3f6d072ffefedee5",
+      "bytes": 2581
+    },
+    {
+      "path": "icons/icon-tea-bamboo-whisk.png",
+      "sha256": "43ea002705b571e3ba13490b98c28eca59dabab241802adc7a262e9143f1ff00",
+      "bytes": 16273
+    },
+    {
+      "path": "icons/icon-tea-bamboo-whisk.svg",
+      "sha256": "5cd84113907d394fada84e0074dbf4d3cd0d5bae2ce1fcd6408443d6d918c9d7",
+      "bytes": 3787
+    },
+    {
+      "path": "icons/icon-tea-brick-cake.png",
+      "sha256": "c5f328266552786af04d13fa6ec87346f64d932358f03cbb5fa487db2e89247a",
+      "bytes": 5977
+    },
+    {
+      "path": "icons/icon-tea-brick-cake.svg",
+      "sha256": "e975efbb3aa003249da99f7504d2cfdbdae51f56fb5630e7e12b34a3e304597a",
+      "bytes": 13758
+    },
+    {
+      "path": "icons/icon-tea-caddy-tin.png",
+      "sha256": "211634c13fe68ede3e8a3f3ecb98f1b69f65d7362f2c6db099470f3a73fe4801",
+      "bytes": 6576
+    },
+    {
+      "path": "icons/icon-tea-caddy-tin.svg",
+      "sha256": "57333d1c2ee4e1e04d3a0e4800146ea6c01ff25f864592577e8761b347a51cbb",
+      "bytes": 1978
+    },
+    {
+      "path": "icons/icon-tea-lacquer-tray.png",
+      "sha256": "3b0920628d845616e7d7a193f69563b285993750f83b6caaf94aad973776a62f",
+      "bytes": 9547
+    },
+    {
+      "path": "icons/icon-tea-lacquer-tray.svg",
+      "sha256": "34a692acf57f2643b50eefe95890c7efbaa90b4435047fd50d98f20b671a2d92",
+      "bytes": 2748
+    },
+    {
+      "path": "icons/icon-tea-matcha-bowl.png",
+      "sha256": "fc56aef3ae9ac76b01f66223b67d36b0ea3f8780a121303bdc729ee2a5b8e7cc",
+      "bytes": 14758
+    },
+    {
+      "path": "icons/icon-tea-matcha-bowl.svg",
+      "sha256": "1b8e479824579a2343cbeceaaca7fe26661c3e27cb681cb2872025b68a268e39",
+      "bytes": 5471
+    },
+    {
+      "path": "icons/icon-tea-strainer-basket.png",
+      "sha256": "06ef7d8d5632c7bd22169b6060b4d05627177e904d61c984004b3cc4f9329db0",
+      "bytes": 19807
+    },
+    {
+      "path": "icons/icon-tea-strainer-basket.svg",
+      "sha256": "f982a124241a9c2646e8fe54f25028d8793ff69074b514e636d6c9f91a2dd67c",
+      "bytes": 8891
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "d17fd1234d73081eebcba0f91250e92ad3070733f199fd7449b5ec84befe0f77",
+      "bytes": 157073
+    }
+  ]
+}

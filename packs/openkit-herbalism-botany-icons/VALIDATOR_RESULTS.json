@@ -1,0 +1,404 @@
+{
+ "item_counts": {
+  "PASS": 8,
+  "FAIL": 0,
+  "denominator_items": 8
+ },
+ "atomic_checks": {
+  "per_item": 13,
+  "total": 104,
+  "global": {
+   "unique_png_hashes": true,
+   "unique_svg_hashes": true,
+   "item_count_8": true,
+   "credits_exact_line": true,
+   "readme_line1_exact": true,
+   "negation_words_zero": true,
+   "no_batch_ids_or_internal_names": true,
+   "manifest_lists_every_asset_and_doc_file": true,
+   "manifest_hashes_and_sizes_match": true
+  }
+ },
+ "results": [
+  {
+   "name": "icon-herb-acorn-cluster",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    32,
+    41,
+    222,
+    230
+   ],
+   "margin_min": 25,
+   "bbox_centre": [
+    127.0,
+    135.5
+   ],
+   "coverage": {
+    "32": 0.266,
+    "48": 0.259,
+    "64": 0.255
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "9fa94b7eb2d1625d2780250a8aab845e2317cc122d74da5542b8520e0e0f49cd",
+   "sha256_png": "5a55e55cbd00a0d7bcd98c30f3193effced8463513b429ca8d6464d366bdf2c8"
+  },
+  {
+   "name": "icon-herb-chamomile-sprig",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    41,
+    24,
+    212,
+    228
+   ],
+   "margin_min": 24,
+   "bbox_centre": [
+    126.5,
+    126.0
+   ],
+   "coverage": {
+    "32": 0.28,
+    "48": 0.27,
+    "64": 0.265
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "d421d0205f95cad426814aecac3f6c126ff110e1e8875bcd61ffebea5f4b4331",
+   "sha256_png": "79f339e713b51abc55536d2fac2cda451c82f215a7e66817fec20b873ea867c4"
+  },
+  {
+   "name": "icon-herb-foraging-basket",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    24,
+    24,
+    231,
+    228
+   ],
+   "margin_min": 24,
+   "bbox_centre": [
+    127.5,
+    126.0
+   ],
+   "coverage": {
+    "32": 0.501,
+    "48": 0.494,
+    "64": 0.489
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "08dca0b43d31f4cb2375e37cc7287bfe3c51625777745d7cf97af447e9edc19e",
+   "sha256_png": "51bc30dfe5ae6343ffb5e050b93534fd622f3630924796239e674bc0c5f1c7d2"
+  },
+  {
+   "name": "icon-herb-morel-mushroom",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    72,
+    36,
+    183,
+    235
+   ],
+   "margin_min": 20,
+   "bbox_centre": [
+    127.5,
+    135.5
+   ],
+   "coverage": {
+    "32": 0.277,
+    "48": 0.262,
+    "64": 0.261
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "c96e212dff406b84347432af211282cabd3e2c9a6f0363c63a8b0334a1285f57",
+   "sha256_png": "8099f4c5b4c8418b46af015d9486f876573e189efc92dbe223e7918a644349d4"
+  },
+  {
+   "name": "icon-herb-pressed-fern",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    40,
+    20,
+    215,
+    233
+   ],
+   "margin_min": 20,
+   "bbox_centre": [
+    127.5,
+    126.5
+   ],
+   "coverage": {
+    "32": 0.476,
+    "48": 0.469,
+    "64": 0.466
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "d0497ce4c4ca0011fbed896c2dec7721ef0444e55294ba3a4fe619428b4123e2",
+   "sha256_png": "bf32a8de48e6d27c8b5f360febaffc33393c442e0656ba7426e5c9f3ef275fba"
+  },
+  {
+   "name": "icon-herb-pruning-shears",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    17,
+    47,
+    234,
+    216
+   ],
+   "margin_min": 17,
+   "bbox_centre": [
+    125.5,
+    131.5
+   ],
+   "coverage": {
+    "32": 0.249,
+    "48": 0.245,
+    "64": 0.241
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "ed6f6af881f14ae1933bb48def55b6fe7eb6f090ba569223f90c8fe3cda257bd",
+   "sha256_png": "6b66e248a8b177bdc948b2583a1994b863247ac3fe9a3252467dee2b49bf0c90"
+  },
+  {
+   "name": "icon-herb-root-trowel",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    29,
+    53,
+    223,
+    211
+   ],
+   "margin_min": 29,
+   "bbox_centre": [
+    126.0,
+    132.0
+   ],
+   "coverage": {
+    "32": 0.199,
+    "48": 0.193,
+    "64": 0.191
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "fbccdbe3bfa1cdd6b3bdb3337a0faa2bbdde88ba3b9a3b2c98f5baa99192becb",
+   "sha256_png": "016371a0cc7b98d1f5b5a60d1485f0cfcc8463231e1e371e68aba3b326ca8dd1"
+  },
+  {
+   "name": "icon-herb-seed-pouch",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    39,
+    46,
+    209,
+    234
+   ],
+   "margin_min": 21,
+   "bbox_centre": [
+    124.0,
+    140.0
+   ],
+   "coverage": {
+    "32": 0.304,
+    "48": 0.302,
+    "64": 0.297
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "d96d270cd9230bebd0d1debd8b8a3eed69cd5c4665f939f31ff77e29383c63e7",
+   "sha256_png": "587b093afad296c224b3de07c7ec06a852e47956f63bcd75dfc2eef6259cd879"
+  }
+ ],
+ "manifest_sha256": "37ca28703afaa66d7f76c6b88dc6aa3112fcb1ab3645d198ff9cc7d09b1f0331"
+}

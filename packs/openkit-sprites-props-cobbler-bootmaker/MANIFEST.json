@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-sprites-props-cobbler-bootmaker",
+  "family": "cobbler-bootmaker-props",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "world-prop footing: floor-contact centre near x=128, y=216 on the untrimmed 256x256 canvas; pivot (128, 216); the soft contact shadow sits under the footing",
+  "layout": "sprites/<name>.svg + sprites/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and are listed in the checksum file",
+  "items": [
+    {
+      "id": "prop-cobbler-hob-lastpost",
+      "kind": "sprite",
+      "function": "cast iron three horned hob last on a tall iron post with an oak floor base and a tan leather sole fitted on the top horn",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-cobbler-hob-lastpost.svg",
+      "png": "sprites/prop-cobbler-hob-lastpost.png",
+      "sha256_svg": "ec8387985b88791aea1612fa07e207e74ba393f36b44608302f63d06d642197d",
+      "bytes_svg": 4742,
+      "sha256_png": "1be932f2ab757b83dc6885e98157c6f28246046d252775269ee5dc6448dd805f",
+      "bytes_png": 12010
+    },
+    {
+      "id": "prop-cobbler-treadle-stitcher",
+      "kind": "sprite",
+      "function": "antique black cast iron leather patching sewing machine with gold pinstripes and a five spoke handwheel on an oak drawer cabinet",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-cobbler-treadle-stitcher.svg",
+      "png": "sprites/prop-cobbler-treadle-stitcher.png",
+      "sha256_svg": "4e52646752bb3b46f93b5a9490eee451830d10b52f0f4f17ee82d7f06b2e63aa",
+      "bytes_svg": 4352,
+      "sha256_png": "cab841803f3930facfcf5581748bd5af2f1dbb86173a818b7e3144b50e75715f",
+      "bytes_png": 9083
+    },
+    {
+      "id": "prop-cobbler-last-shelving",
+      "kind": "sprite",
+      "function": "narrow oak workshop shelving holding two level rows of carved beechwood shoe lasts",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-cobbler-last-shelving.svg",
+      "png": "sprites/prop-cobbler-last-shelving.png",
+      "sha256_svg": "0de6eff36ea82d55e29d8dd50a8730903639d5beb75a91bf86826275bf380e55",
+      "bytes_svg": 3085,
+      "sha256_png": "bd3590f336cc90bb1387fb710250d1d7ebc804a86ef8a2189c5bd3d12e48b0d3",
+      "bytes_png": 5069
+    },
+    {
+      "id": "prop-cobbler-clam-pony",
+      "kind": "sprite",
+      "function": "oak stitching pony bench with an upright beechwood clam holding a tan leather piece a brass wing nut and an awl and waxed twine on the seat",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-cobbler-clam-pony.svg",
+      "png": "sprites/prop-cobbler-clam-pony.png",
+      "sha256_svg": "599b9e0b19729187ce665796472c9902338fbdf993d7230feec6ddc5a9d16667",
+      "bytes_svg": 2595,
+      "sha256_png": "d30658bcca3f521b9918ac39f6dee55a7d6e22b431f166fe7e9fbf783e3ec7ff",
+      "bytes_png": 7547
+    },
+    {
+      "id": "prop-cobbler-skiving-bureau",
+      "kind": "sprite",
+      "function": "low sturdy oak skiving bureau with a rolled saddle brown leather bend draping over the edge a curved skiving knife and a brass eyelet punch",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-cobbler-skiving-bureau.svg",
+      "png": "sprites/prop-cobbler-skiving-bureau.png",
+      "sha256_svg": "3fa73d7312a434f0714fd6db296bb0027cd87c580ce7b022d518da22443f4976",
+      "bytes_svg": 2930,
+      "sha256_png": "c6e855507a5b1f4fb3c2c8d34d4a21c221d383c08d1e9b675d07a6dd0ca974f6",
+      "bytes_png": 6404
+    },
+    {
+      "id": "prop-cobbler-heel-firkin",
+      "kind": "sprite",
+      "function": "squat iron hooped oak firkin heaped with stacked leather heel lifts and wooden boot pegs with a heel lift resting beside it",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-cobbler-heel-firkin.svg",
+      "png": "sprites/prop-cobbler-heel-firkin.png",
+      "sha256_svg": "9e75945e4a2f373befa6cc2ca6efd04a09db5417567ee0f59cb45ec3207e5de4",
+      "bytes_svg": 4210,
+      "sha256_png": "be0ad5fe5218538ee5b32533f85eaf1fdafb1410878914845ea1ab1219263d37",
+      "bytes_png": 9196
+    },
+    {
+      "id": "prop-cobbler-brogue-showstep",
+      "kind": "sprite",
+      "function": "two tier oak shop window showstep displaying a tall pair of oxblood riding boots above two polished tan brogues",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-cobbler-brogue-showstep.svg",
+      "png": "sprites/prop-cobbler-brogue-showstep.png",
+      "sha256_svg": "0eff031410914f905c9d46218092e8c8c5eb3c3dc48bab4242915af6f0b36550",
+      "bytes_svg": 3840,
+      "sha256_png": "1221afdb5887c4b05b68c315970e03140470315f2e84ae00b45983190777a6db",
+      "bytes_png": 6062
+    },
+    {
+      "id": "prop-cobbler-twine-tote",
+      "kind": "sprite",
+      "function": "compact oak cobbler tote with a carry handle holding coiled golden waxed twine brass tack compartments and a cobbler hammer",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-cobbler-twine-tote.svg",
+      "png": "sprites/prop-cobbler-twine-tote.png",
+      "sha256_svg": "cad4c6f5ef307418904a9529f63a493ff7e7cd94b2e978ff3aa110083df50d0c",
+      "bytes_svg": 3293,
+      "sha256_png": "8c45f3b1e899afb6eee5a34ae0ec635178ac11703d8b544074bec1478c0f24d9",
+      "bytes_png": 6709
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "9ff4858d0fd485e894ee83685c212f3210559575970e170ad83d7106f15ef2fe",
+      "bytes": 2607
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "505aac8fc285dc45f5367398644076218e3a4aa0d424014da7245c3ac073eb56",
+      "bytes": 1012
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "279e135346530c162d4a0441739a22aa42e1ede6c426526d44135250483d2e04",
+      "bytes": 3651
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "9bb9b72976cdee3cf2c649327a247c16447b03994fc60933f721e5aaba732c3c",
+      "bytes": 58097
+    },
+    {
+      "path": "sprites/prop-cobbler-brogue-showstep.png",
+      "sha256": "1221afdb5887c4b05b68c315970e03140470315f2e84ae00b45983190777a6db",
+      "bytes": 6062
+    },
+    {
+      "path": "sprites/prop-cobbler-brogue-showstep.svg",
+      "sha256": "0eff031410914f905c9d46218092e8c8c5eb3c3dc48bab4242915af6f0b36550",
+      "bytes": 3840
+    },
+    {
+      "path": "sprites/prop-cobbler-clam-pony.png",
+      "sha256": "d30658bcca3f521b9918ac39f6dee55a7d6e22b431f166fe7e9fbf783e3ec7ff",
+      "bytes": 7547
+    },
+    {
+      "path": "sprites/prop-cobbler-clam-pony.svg",
+      "sha256": "599b9e0b19729187ce665796472c9902338fbdf993d7230feec6ddc5a9d16667",
+      "bytes": 2595
+    },
+    {
+      "path": "sprites/prop-cobbler-heel-firkin.png",
+      "sha256": "be0ad5fe5218538ee5b32533f85eaf1fdafb1410878914845ea1ab1219263d37",
+      "bytes": 9196
+    },
+    {
+      "path": "sprites/prop-cobbler-heel-firkin.svg",
+      "sha256": "9e75945e4a2f373befa6cc2ca6efd04a09db5417567ee0f59cb45ec3207e5de4",
+      "bytes": 4210
+    },
+    {
+      "path": "sprites/prop-cobbler-hob-lastpost.png",
+      "sha256": "1be932f2ab757b83dc6885e98157c6f28246046d252775269ee5dc6448dd805f",
+      "bytes": 12010
+    },
+    {
+      "path": "sprites/prop-cobbler-hob-lastpost.svg",
+      "sha256": "ec8387985b88791aea1612fa07e207e74ba393f36b44608302f63d06d642197d",
+      "bytes": 4742
+    },
+    {
+      "path": "sprites/prop-cobbler-last-shelving.png",
+      "sha256": "bd3590f336cc90bb1387fb710250d1d7ebc804a86ef8a2189c5bd3d12e48b0d3",
+      "bytes": 5069
+    },
+    {
+      "path": "sprites/prop-cobbler-last-shelving.svg",
+      "sha256": "0de6eff36ea82d55e29d8dd50a8730903639d5beb75a91bf86826275bf380e55",
+      "bytes": 3085
+    },
+    {
+      "path": "sprites/prop-cobbler-skiving-bureau.png",
+      "sha256": "c6e855507a5b1f4fb3c2c8d34d4a21c221d383c08d1e9b675d07a6dd0ca974f6",
+      "bytes": 6404
+    },
+    {
+      "path": "sprites/prop-cobbler-skiving-bureau.svg",
+      "sha256": "3fa73d7312a434f0714fd6db296bb0027cd87c580ce7b022d518da22443f4976",
+      "bytes": 2930
+    },
+    {
+      "path": "sprites/prop-cobbler-treadle-stitcher.png",
+      "sha256": "cab841803f3930facfcf5581748bd5af2f1dbb86173a818b7e3144b50e75715f",
+      "bytes": 9083
+    },
+    {
+      "path": "sprites/prop-cobbler-treadle-stitcher.svg",
+      "sha256": "4e52646752bb3b46f93b5a9490eee451830d10b52f0f4f17ee82d7f06b2e63aa",
+      "bytes": 4352
+    },
+    {
+      "path": "sprites/prop-cobbler-twine-tote.png",
+      "sha256": "8c45f3b1e899afb6eee5a34ae0ec635178ac11703d8b544074bec1478c0f24d9",
+      "bytes": 6709
+    },
+    {
+      "path": "sprites/prop-cobbler-twine-tote.svg",
+      "sha256": "cad4c6f5ef307418904a9529f63a493ff7e7cd94b2e978ff3aa110083df50d0c",
+      "bytes": 3293
+    }
+  ]
+}

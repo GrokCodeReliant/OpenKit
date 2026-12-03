@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-sprites-props-post-office",
+  "family": "post-office-props",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "world-prop footing: floor-contact centre near x=128, y=216 on the untrimmed 256x256 canvas; pivot (128, 216); the soft contact shadow sits under the footing",
+  "layout": "sprites/<name>.svg + sprites/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and are listed in the checksum file",
+  "items": [
+    {
+      "id": "prop-post-pillar-box",
+      "kind": "sprite",
+      "function": "tall royal crimson cast iron cylindrical pillar postbox with a domed cap a horizontal letter slot and a brass collection plate",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-post-pillar-box.svg",
+      "png": "sprites/prop-post-pillar-box.png",
+      "sha256_svg": "f058189cce2e1f1dff704406b61a93ae045aa92b749982884805b1bd5ea493d0",
+      "bytes_svg": 2864,
+      "sha256_png": "7c4e2ee795db12ed4eccb3eabf633c1268e2a1929756db9ff24b4d7e4d0d7fc5",
+      "bytes_png": 8641
+    },
+    {
+      "id": "prop-post-sorting-pigeonholes",
+      "kind": "sprite",
+      "function": "upright oak mail sorting cabinet with staggered cubby slots stuffed with cream envelopes and rolled scrolls and small brass label plates",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-post-sorting-pigeonholes.svg",
+      "png": "sprites/prop-post-sorting-pigeonholes.png",
+      "sha256_svg": "030412540d1bb1f5a5ca6d35bcd633b611067dec087a58af7e669ae287c992fd",
+      "bytes_svg": 8161,
+      "sha256_png": "14cca955300266309981cd6c386b6cf11fa6eeae8ba0c3537144155b07780518",
+      "bytes_png": 9287
+    },
+    {
+      "id": "prop-post-pneumatic-tube",
+      "kind": "sprite",
+      "function": "gleaming brass vertical pneumatic message tube station with a curved intake pipe a glass capsule cylinder and a pressure lever on a mahogany base",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-post-pneumatic-tube.svg",
+      "png": "sprites/prop-post-pneumatic-tube.png",
+      "sha256_svg": "947c1dac593a813fa58c240b787bdfe290ee03d518d929b227c879f4f4576285",
+      "bytes_svg": 4144,
+      "sha256_png": "038c9dee7843621c6f247dca03317bdc526ecf478f895e725c43bde56fc2cdb9",
+      "bytes_png": 10958
+    },
+    {
+      "id": "prop-post-parcel-lift",
+      "kind": "sprite",
+      "function": "oak and brass parcel lift with a roped car a kraft parcel tied with twine a five spoke pulley and an iron counterweight",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-post-parcel-lift.svg",
+      "png": "sprites/prop-post-parcel-lift.png",
+      "sha256_svg": "f306b43a5df1a8be125b4a4eba591df8d61bdf50b351b6e122c0f16cbff995a9",
+      "bytes_svg": 5456,
+      "sha256_png": "a3e80a4933040b4fc71eb8c97860ada9d1a766a50313396110fef57c4b81cb16",
+      "bytes_png": 6868
+    },
+    {
+      "id": "prop-post-mailbag-trolley",
+      "kind": "sprite",
+      "function": "compact iron and wood postal hand trolley carrying two bulging canvas mail sacks tied with twine on a five spoke wheel",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-post-mailbag-trolley.svg",
+      "png": "sprites/prop-post-mailbag-trolley.png",
+      "sha256_svg": "61ed87dded1fd8e38e07bb60b25484098f8b908866ae4e2522c36001caf871b0",
+      "bytes_svg": 4389,
+      "sha256_png": "a738a04ae43b3069a4facc6c4f729ac8f43a80bfb9c5a0b6334c3b99e5ce3051",
+      "bytes_png": 13610
+    },
+    {
+      "id": "prop-post-postage-dispenser",
+      "kind": "sprite",
+      "function": "countertop mahogany and brass postage dispenser with a glass front showing three perforated stamp coils a brass crank and a delivery slot",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-post-postage-dispenser.svg",
+      "png": "sprites/prop-post-postage-dispenser.png",
+      "sha256_svg": "1ccc72d1cd2f4dae411e2284792188b3ac0f8649eb961df77eea66d1893b2f78",
+      "bytes_svg": 5379,
+      "sha256_png": "8e5f94b8b6fb22dcd9577dae850b5a9f0e460b4801c5f0082b6cd50e92182d35",
+      "bytes_png": 8843
+    },
+    {
+      "id": "prop-post-courier-bicycle",
+      "kind": "sprite",
+      "function": "postal courier bicycle with a crimson frame a leather mail satchel over the rear wheel brass bell and two five spoke wheels",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-post-courier-bicycle.svg",
+      "png": "sprites/prop-post-courier-bicycle.png",
+      "sha256_svg": "5e53d592ca59dc620676bb90df468b999bbe121252e4c30923f73cca478194f4",
+      "bytes_svg": 7606,
+      "sha256_png": "b901fab1b3419ba42665ad8059b245bb305d0e53a34959b01c6463b00c2a6b68",
+      "bytes_png": 17882
+    },
+    {
+      "id": "prop-post-cancellation-machine",
+      "kind": "sprite",
+      "function": "heavy cast iron and brass manual postmark cancellation press on an oak stand with a brass die roller an ink roller a lever and stacked postcards",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-post-cancellation-machine.svg",
+      "png": "sprites/prop-post-cancellation-machine.png",
+      "sha256_svg": "7ad1711d1a23f52b0fabafced39f23ff2d2b4fe5e0d759b0cf471b5a9861ae59",
+      "bytes_svg": 4286,
+      "sha256_png": "b3dfbdedff35c19cd60ade5e322cd91a2521a295eff533e38d567d9804be2787",
+      "bytes_png": 7943
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "70546316064e08b51760d71bc950a1e7324379e4a53a60fb0344a87348f93273",
+      "bytes": 2806
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "871e49e4362848f030f2c03b49f61b3503cefd4661c6510e6f4671730cc4326f",
+      "bytes": 985
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "a2f31918bbe12bc914b809db7d4857b2131a79fcf3990ed0c3eece7d987208b5",
+      "bytes": 3926
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "e30a5665908d97eb35823472d3632201c39b99510cb38cb45d59bd150718f5ef",
+      "bytes": 80320
+    },
+    {
+      "path": "sprites/prop-post-cancellation-machine.png",
+      "sha256": "b3dfbdedff35c19cd60ade5e322cd91a2521a295eff533e38d567d9804be2787",
+      "bytes": 7943
+    },
+    {
+      "path": "sprites/prop-post-cancellation-machine.svg",
+      "sha256": "7ad1711d1a23f52b0fabafced39f23ff2d2b4fe5e0d759b0cf471b5a9861ae59",
+      "bytes": 4286
+    },
+    {
+      "path": "sprites/prop-post-courier-bicycle.png",
+      "sha256": "b901fab1b3419ba42665ad8059b245bb305d0e53a34959b01c6463b00c2a6b68",
+      "bytes": 17882
+    },
+    {
+      "path": "sprites/prop-post-courier-bicycle.svg",
+      "sha256": "5e53d592ca59dc620676bb90df468b999bbe121252e4c30923f73cca478194f4",
+      "bytes": 7606
+    },
+    {
+      "path": "sprites/prop-post-mailbag-trolley.png",
+      "sha256": "a738a04ae43b3069a4facc6c4f729ac8f43a80bfb9c5a0b6334c3b99e5ce3051",
+      "bytes": 13610
+    },
+    {
+      "path": "sprites/prop-post-mailbag-trolley.svg",
+      "sha256": "61ed87dded1fd8e38e07bb60b25484098f8b908866ae4e2522c36001caf871b0",
+      "bytes": 4389
+    },
+    {
+      "path": "sprites/prop-post-parcel-lift.png",
+      "sha256": "a3e80a4933040b4fc71eb8c97860ada9d1a766a50313396110fef57c4b81cb16",
+      "bytes": 6868
+    },
+    {
+      "path": "sprites/prop-post-parcel-lift.svg",
+      "sha256": "f306b43a5df1a8be125b4a4eba591df8d61bdf50b351b6e122c0f16cbff995a9",
+      "bytes": 5456
+    },
+    {
+      "path": "sprites/prop-post-pillar-box.png",
+      "sha256": "7c4e2ee795db12ed4eccb3eabf633c1268e2a1929756db9ff24b4d7e4d0d7fc5",
+      "bytes": 8641
+    },
+    {
+      "path": "sprites/prop-post-pillar-box.svg",
+      "sha256": "f058189cce2e1f1dff704406b61a93ae045aa92b749982884805b1bd5ea493d0",
+      "bytes": 2864
+    },
+    {
+      "path": "sprites/prop-post-pneumatic-tube.png",
+      "sha256": "038c9dee7843621c6f247dca03317bdc526ecf478f895e725c43bde56fc2cdb9",
+      "bytes": 10958
+    },
+    {
+      "path": "sprites/prop-post-pneumatic-tube.svg",
+      "sha256": "947c1dac593a813fa58c240b787bdfe290ee03d518d929b227c879f4f4576285",
+      "bytes": 4144
+    },
+    {
+      "path": "sprites/prop-post-postage-dispenser.png",
+      "sha256": "8e5f94b8b6fb22dcd9577dae850b5a9f0e460b4801c5f0082b6cd50e92182d35",
+      "bytes": 8843
+    },
+    {
+      "path": "sprites/prop-post-postage-dispenser.svg",
+      "sha256": "1ccc72d1cd2f4dae411e2284792188b3ac0f8649eb961df77eea66d1893b2f78",
+      "bytes": 5379
+    },
+    {
+      "path": "sprites/prop-post-sorting-pigeonholes.png",
+      "sha256": "14cca955300266309981cd6c386b6cf11fa6eeae8ba0c3537144155b07780518",
+      "bytes": 9287
+    },
+    {
+      "path": "sprites/prop-post-sorting-pigeonholes.svg",
+      "sha256": "030412540d1bb1f5a5ca6d35bcd633b611067dec087a58af7e669ae287c992fd",
+      "bytes": 8161
+    }
+  ]
+}

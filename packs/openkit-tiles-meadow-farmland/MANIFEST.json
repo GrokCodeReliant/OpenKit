@@ -1,0 +1,311 @@
+{
+  "pack": "openkit-tiles-meadow-farmland",
+  "family": "tiles-meadow-farmland",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "tiling_convention": "world-grid tiles on an untrimmed 256x256 canvas; seamless-xy tiles wrap on both axes, seamless-x tiles wrap on the horizontal axis, overlay tiles keep alpha for placement on any floor",
+  "layout": "tiles/<name>.svg + tiles/<name>.png; sheet/CONTACT_SHEET.png; sheet/SEAM_PREVIEW.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and sit outside in files[]",
+  "items": [
+    {
+      "id": "tile-farm-clover-meadow",
+      "kind": "tile",
+      "function": "seamless lush sunny pasture green filled with soft grass tufts and three-leaf clover patches",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-farm-clover-meadow.svg",
+      "png": "tiles/tile-farm-clover-meadow.png",
+      "sha256_svg": "db36a86ad5f26dfae5d6960ca114f6c209ee93d5ebb91c6a61ef2a0b563f4a7f",
+      "bytes_svg": 490660,
+      "sha256_png": "b615858fe31e790864e94bdc7af7948e13aa95d9a84026a1fe8fe70de2eaebd8",
+      "bytes_png": 80921
+    },
+    {
+      "id": "tile-farm-plowed-earth",
+      "kind": "tile",
+      "function": "seamless freshly plowed dark chocolate farmland soil in neat parallel horizontal ridges with damp furrow shading",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-farm-plowed-earth.svg",
+      "png": "tiles/tile-farm-plowed-earth.png",
+      "sha256_svg": "5081068e5ea1fcfad29b5a63e28cf35dcb2e0d276eea37e220f6b36f54d6186f",
+      "bytes_svg": 216985,
+      "sha256_png": "117dea872b32bd126f6ad86b2fe22f10835501e82d9daefdec657f37ceb415b0",
+      "bytes_png": 45319
+    },
+    {
+      "id": "tile-farm-wheat-field",
+      "kind": "tile",
+      "function": "seamless dense golden ripe wheat stalks and plump grain heads swaying gently in horizontal rows",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-farm-wheat-field.svg",
+      "png": "tiles/tile-farm-wheat-field.png",
+      "sha256_svg": "6e39062433f80469696494282b65b58b264af8309583be6613fd60ba64546e29",
+      "bytes_svg": 1041811,
+      "sha256_png": "0e9735362ed7005002ee3e2885ce7dd3e9c7f0fa478725b32f75ac40f4543ab8",
+      "bytes_png": 148504
+    },
+    {
+      "id": "tile-farm-pasture-path",
+      "kind": "tile",
+      "function": "seamless worn buff-ochre dirt farm lane with soft wheel tracks and scattered tiny grass tufts along the edges",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-farm-pasture-path.svg",
+      "png": "tiles/tile-farm-pasture-path.png",
+      "sha256_svg": "5e531b68b19890fa5f3140d36272a1e2410fb794700304962b9da9f719b4abf3",
+      "bytes_svg": 148659,
+      "sha256_png": "6aaf94940cea10ab4eaf98796395d02d372e5e39c5e2cfa861a325d0a98dbf3e",
+      "bytes_png": 50584
+    },
+    {
+      "id": "tile-farm-irrigation-brook",
+      "kind": "tile",
+      "function": "seamless clear sky-blue farm brook water with gentle horizontal ripples, pale sandy pebbles beneath, and sunlit glints",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-farm-irrigation-brook.svg",
+      "png": "tiles/tile-farm-irrigation-brook.png",
+      "sha256_svg": "0ccdaf56803e66d13597877f593d1ed3a5c5646a775e427ed83aa5542b7f501f",
+      "bytes_svg": 97574,
+      "sha256_png": "c8da1796d702a9a17d533161a8f00be5509b83357d5ba75c673276d608d9052c",
+      "bytes_png": 46137
+    },
+    {
+      "id": "tile-farm-brook-bank",
+      "kind": "tile",
+      "function": "grassy clover stream bank with tiny reeds that meets the clear sky-blue irrigation-brook colour cleanly at the bottom edge; transparent top edge; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-farm-brook-bank.svg",
+      "png": "tiles/tile-farm-brook-bank.png",
+      "sha256_svg": "26c1dd91b8f065f3f45732b119eadf92f1ba0a36ca5f31b2a5ec51634a1fdfde",
+      "bytes_svg": 132784,
+      "sha256_png": "a957820a1e54eea615a5d3af18d8a70fc789e6dffd5708334b521c3314b727b1",
+      "bytes_png": 33797
+    },
+    {
+      "id": "tile-farm-hay-loft-top",
+      "kind": "tile",
+      "function": "seamless warm golden-straw thatched barn roof texture in neat overlapping horizontal reed bundles",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-farm-hay-loft-top.svg",
+      "png": "tiles/tile-farm-hay-loft-top.png",
+      "sha256_svg": "5a12a0d5d12c35a55bb43768305f4735f6bb290af7771d51fc478b0ba2ee9395",
+      "bytes_svg": 159800,
+      "sha256_png": "24e438f358b3cae388315f6ac3e62176420e737a994965c336a741691fe286b1",
+      "bytes_png": 96444
+    },
+    {
+      "id": "tile-farm-stone-fence-face",
+      "kind": "tile",
+      "function": "seamless stacked country drystone pasture wall face in warm grey-tan fieldstone with tiny green lichen specks",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-farm-stone-fence-face.svg",
+      "png": "tiles/tile-farm-stone-fence-face.png",
+      "sha256_svg": "c28d6f6b761ab7fc2208e494ce9741e74095e8998d044fa38d6b0e8af85cae0f",
+      "bytes_svg": 119636,
+      "sha256_png": "938c3a2aca545efc1b7ec27967508b6a4aa7dee2b1df91e3d9e4e75f55fd19e3",
+      "bytes_png": 53352
+    },
+    {
+      "id": "tile-farm-hay-loft-corner",
+      "kind": "tile",
+      "function": "rounded transparent top-left outer thatched roof corner; the right and bottom edges carry the hay-loft-top thatch",
+      "tiling": "edge-piece",
+      "svg": "tiles/tile-farm-hay-loft-corner.svg",
+      "png": "tiles/tile-farm-hay-loft-corner.png",
+      "sha256_svg": "1177e264c6f3f901182c1cb02d8aa3c1cb21d640b63824aee1bebb047639ecb5",
+      "bytes_svg": 466660,
+      "sha256_png": "b8e5679980294965cd27b869fb46a1e86e28f1f338f632960b8166a1cd6ced84",
+      "bytes_png": 94012
+    },
+    {
+      "id": "tile-farm-wildflower-tuft",
+      "kind": "tile",
+      "function": "cheerful meadow wildflower cluster with five-petal crimson poppies, six-petal golden buttercups, and fresh green leaves on a transparent ground; a floor overlay",
+      "tiling": "overlay",
+      "svg": "tiles/tile-farm-wildflower-tuft.svg",
+      "png": "tiles/tile-farm-wildflower-tuft.png",
+      "sha256_svg": "72c66863080f451d9792c1535a90d12418c6d2d88fc5d91d9fe6fd73b97f2e41",
+      "bytes_svg": 63265,
+      "sha256_png": "04e53cdbfb18b8119b7170b105a5f40c732599f738b7076bd8bb867f924f086b",
+      "bytes_png": 37017
+    },
+    {
+      "id": "tile-farm-hay-bale-ring",
+      "kind": "tile",
+      "function": "round coiled golden-straw harvest hay bale bound with two parallel hemp twine bands and loose straw wisps around its base on a transparent ground; a floor overlay",
+      "tiling": "overlay",
+      "svg": "tiles/tile-farm-hay-bale-ring.svg",
+      "png": "tiles/tile-farm-hay-bale-ring.png",
+      "sha256_svg": "35493a1cfdfe5c59edfb5572f078534b115ae5ef8b7a7facbed27e521be54dc1",
+      "bytes_svg": 93722,
+      "sha256_png": "7e3d3dd2b320ca80c1e81b01b3029dbd196027028aa6f74d9e8ac64d502f4360",
+      "bytes_png": 48284
+    },
+    {
+      "id": "tile-farm-plank-footbridge",
+      "kind": "tile",
+      "function": "rustic weathered pine farm brook footbridge planks with side rail logs over a transparent gap; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-farm-plank-footbridge.svg",
+      "png": "tiles/tile-farm-plank-footbridge.png",
+      "sha256_svg": "727f0220deae8d109fe68598359e369b50447bc0b476521e70ad7edf9d1d4e22",
+      "bytes_svg": 32132,
+      "sha256_png": "4cdce596e170bc890902755a3155fd6a71fca32b0f9dd032453fa248dbea9029",
+      "bytes_png": 20787
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "2c76c62a254fef29d1bb51cfca8a0b3b5c4d6989025f4cab19ace27229511d82",
+      "bytes": 77
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "4d444fe89d8e5fdb0b03f6d9bb61344723ed255b5aa9d23985fdc7e8bf591a03",
+      "bytes": 4450
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "ccc68a712662f0996a51599b5c438bb1719c23ba5db7f1387be7b970da225576",
+      "bytes": 1215
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "2ae5e59dcc7b29f080f8d6569e560cf6fb606cebbe315ff2c2632472fc8b51e0",
+      "bytes": 5034
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "09438abed09419d3d6e8aadff8fe8d761c24e82f1eaaf65d12c9c47663d05bc9",
+      "bytes": 739505
+    },
+    {
+      "path": "sheet/SEAM_PREVIEW.png",
+      "sha256": "108a3b4dea38c1b61317567aa309419915613ddfb6af5297f08fa56f728ba525",
+      "bytes": 982993
+    },
+    {
+      "path": "tiles/tile-farm-brook-bank.png",
+      "sha256": "a957820a1e54eea615a5d3af18d8a70fc789e6dffd5708334b521c3314b727b1",
+      "bytes": 33797
+    },
+    {
+      "path": "tiles/tile-farm-brook-bank.svg",
+      "sha256": "26c1dd91b8f065f3f45732b119eadf92f1ba0a36ca5f31b2a5ec51634a1fdfde",
+      "bytes": 132784
+    },
+    {
+      "path": "tiles/tile-farm-clover-meadow.png",
+      "sha256": "b615858fe31e790864e94bdc7af7948e13aa95d9a84026a1fe8fe70de2eaebd8",
+      "bytes": 80921
+    },
+    {
+      "path": "tiles/tile-farm-clover-meadow.svg",
+      "sha256": "db36a86ad5f26dfae5d6960ca114f6c209ee93d5ebb91c6a61ef2a0b563f4a7f",
+      "bytes": 490660
+    },
+    {
+      "path": "tiles/tile-farm-hay-bale-ring.png",
+      "sha256": "7e3d3dd2b320ca80c1e81b01b3029dbd196027028aa6f74d9e8ac64d502f4360",
+      "bytes": 48284
+    },
+    {
+      "path": "tiles/tile-farm-hay-bale-ring.svg",
+      "sha256": "35493a1cfdfe5c59edfb5572f078534b115ae5ef8b7a7facbed27e521be54dc1",
+      "bytes": 93722
+    },
+    {
+      "path": "tiles/tile-farm-hay-loft-corner.png",
+      "sha256": "b8e5679980294965cd27b869fb46a1e86e28f1f338f632960b8166a1cd6ced84",
+      "bytes": 94012
+    },
+    {
+      "path": "tiles/tile-farm-hay-loft-corner.svg",
+      "sha256": "1177e264c6f3f901182c1cb02d8aa3c1cb21d640b63824aee1bebb047639ecb5",
+      "bytes": 466660
+    },
+    {
+      "path": "tiles/tile-farm-hay-loft-top.png",
+      "sha256": "24e438f358b3cae388315f6ac3e62176420e737a994965c336a741691fe286b1",
+      "bytes": 96444
+    },
+    {
+      "path": "tiles/tile-farm-hay-loft-top.svg",
+      "sha256": "5a12a0d5d12c35a55bb43768305f4735f6bb290af7771d51fc478b0ba2ee9395",
+      "bytes": 159800
+    },
+    {
+      "path": "tiles/tile-farm-irrigation-brook.png",
+      "sha256": "c8da1796d702a9a17d533161a8f00be5509b83357d5ba75c673276d608d9052c",
+      "bytes": 46137
+    },
+    {
+      "path": "tiles/tile-farm-irrigation-brook.svg",
+      "sha256": "0ccdaf56803e66d13597877f593d1ed3a5c5646a775e427ed83aa5542b7f501f",
+      "bytes": 97574
+    },
+    {
+      "path": "tiles/tile-farm-pasture-path.png",
+      "sha256": "6aaf94940cea10ab4eaf98796395d02d372e5e39c5e2cfa861a325d0a98dbf3e",
+      "bytes": 50584
+    },
+    {
+      "path": "tiles/tile-farm-pasture-path.svg",
+      "sha256": "5e531b68b19890fa5f3140d36272a1e2410fb794700304962b9da9f719b4abf3",
+      "bytes": 148659
+    },
+    {
+      "path": "tiles/tile-farm-plank-footbridge.png",
+      "sha256": "4cdce596e170bc890902755a3155fd6a71fca32b0f9dd032453fa248dbea9029",
+      "bytes": 20787
+    },
+    {
+      "path": "tiles/tile-farm-plank-footbridge.svg",
+      "sha256": "727f0220deae8d109fe68598359e369b50447bc0b476521e70ad7edf9d1d4e22",
+      "bytes": 32132
+    },
+    {
+      "path": "tiles/tile-farm-plowed-earth.png",
+      "sha256": "117dea872b32bd126f6ad86b2fe22f10835501e82d9daefdec657f37ceb415b0",
+      "bytes": 45319
+    },
+    {
+      "path": "tiles/tile-farm-plowed-earth.svg",
+      "sha256": "5081068e5ea1fcfad29b5a63e28cf35dcb2e0d276eea37e220f6b36f54d6186f",
+      "bytes": 216985
+    },
+    {
+      "path": "tiles/tile-farm-stone-fence-face.png",
+      "sha256": "938c3a2aca545efc1b7ec27967508b6a4aa7dee2b1df91e3d9e4e75f55fd19e3",
+      "bytes": 53352
+    },
+    {
+      "path": "tiles/tile-farm-stone-fence-face.svg",
+      "sha256": "c28d6f6b761ab7fc2208e494ce9741e74095e8998d044fa38d6b0e8af85cae0f",
+      "bytes": 119636
+    },
+    {
+      "path": "tiles/tile-farm-wheat-field.png",
+      "sha256": "0e9735362ed7005002ee3e2885ce7dd3e9c7f0fa478725b32f75ac40f4543ab8",
+      "bytes": 148504
+    },
+    {
+      "path": "tiles/tile-farm-wheat-field.svg",
+      "sha256": "6e39062433f80469696494282b65b58b264af8309583be6613fd60ba64546e29",
+      "bytes": 1041811
+    },
+    {
+      "path": "tiles/tile-farm-wildflower-tuft.png",
+      "sha256": "04e53cdbfb18b8119b7170b105a5f40c732599f738b7076bd8bb867f924f086b",
+      "bytes": 37017
+    },
+    {
+      "path": "tiles/tile-farm-wildflower-tuft.svg",
+      "sha256": "72c66863080f451d9792c1535a90d12418c6d2d88fc5d91d9fe6fd73b97f2e41",
+      "bytes": 63265
+    }
+  ]
+}

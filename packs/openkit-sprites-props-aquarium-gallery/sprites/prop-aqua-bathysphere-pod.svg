@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-aqua-bathysphere-pod">
+  <!-- Open Kit CC0 original geometry: riveted steel spherical deep sea observation bathysphere on a timber cradle with a thick circular brass ringed glass porthole and a top hatch with a lifting ring. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-aqua-bathysphere-pod</title>
+  <ellipse cx="126" cy="222" rx="96" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <polygon points="196,184 212,177 212,199 196,206" fill="#7a5632" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="52,184 68,177 212,177 196,184" fill="#d8a870" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="52" y="184" width="144" height="22" rx="0" fill="#b08454" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <polygon points="66,186 74,150 92,150 96,186" fill="#7a5632" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="160,186 168,150 186,150 190,186" fill="#7a5632" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <ellipse cx="128" cy="112" rx="64" ry="64" fill="#4a5466" stroke="#1c161e" stroke-width="5" />
+  <ellipse cx="125" cy="109" rx="59" ry="59" fill="#8a94a6" />
+  <path d="M80 84 A58 58 0 0 1 132 54" fill="none" stroke="#c4d0e0" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M70 144 Q128 178 186 144" fill="none" stroke="#1c161e" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M70 144 Q128 178 186 144" fill="none" stroke="#4a5466" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="74" cy="146" rx="2.4" ry="2.4" fill="#c4d0e0" stroke="#1c161e" stroke-width="1.4" />
+  <ellipse cx="87.5" cy="153.1" rx="2.4" ry="2.4" fill="#c4d0e0" stroke="#1c161e" stroke-width="1.4" />
+  <ellipse cx="101" cy="158.1" rx="2.4" ry="2.4" fill="#c4d0e0" stroke="#1c161e" stroke-width="1.4" />
+  <ellipse cx="114.5" cy="161.1" rx="2.4" ry="2.4" fill="#c4d0e0" stroke="#1c161e" stroke-width="1.4" />
+  <ellipse cx="128" cy="162.1" rx="2.4" ry="2.4" fill="#c4d0e0" stroke="#1c161e" stroke-width="1.4" />
+  <ellipse cx="141.5" cy="161.1" rx="2.4" ry="2.4" fill="#c4d0e0" stroke="#1c161e" stroke-width="1.4" />
+  <ellipse cx="155" cy="158.1" rx="2.4" ry="2.4" fill="#c4d0e0" stroke="#1c161e" stroke-width="1.4" />
+  <ellipse cx="168.5" cy="153.1" rx="2.4" ry="2.4" fill="#c4d0e0" stroke="#1c161e" stroke-width="1.4" />
+  <ellipse cx="182" cy="146" rx="2.4" ry="2.4" fill="#c4d0e0" stroke="#1c161e" stroke-width="1.4" />
+  <ellipse cx="112" cy="100" rx="30" ry="30" fill="#9a6e1a" stroke="#1c161e" stroke-width="4.8" />
+  <ellipse cx="112" cy="100" rx="24" ry="24" fill="#d8aa44" stroke="#1c161e" stroke-width="3" />
+  <ellipse cx="112" cy="100" rx="17" ry="17" fill="#bfe8e4" stroke="#1c161e" stroke-width="3.2" />
+  <path d="M103 94 Q106 88 112 88" fill="none" stroke="#ffffff" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="131.4" cy="108" rx="1.8" ry="1.8" fill="#f6dc88" stroke="#1c161e" stroke-width="1.2" />
+  <ellipse cx="120" cy="119.4" rx="1.8" ry="1.8" fill="#f6dc88" stroke="#1c161e" stroke-width="1.2" />
+  <ellipse cx="104" cy="119.4" rx="1.8" ry="1.8" fill="#f6dc88" stroke="#1c161e" stroke-width="1.2" />
+  <ellipse cx="92.6" cy="108" rx="1.8" ry="1.8" fill="#f6dc88" stroke="#1c161e" stroke-width="1.2" />
+  <ellipse cx="92.6" cy="92" rx="1.8" ry="1.8" fill="#f6dc88" stroke="#1c161e" stroke-width="1.2" />
+  <ellipse cx="104" cy="80.6" rx="1.8" ry="1.8" fill="#f6dc88" stroke="#1c161e" stroke-width="1.2" />
+  <ellipse cx="120" cy="80.6" rx="1.8" ry="1.8" fill="#f6dc88" stroke="#1c161e" stroke-width="1.2" />
+  <ellipse cx="131.4" cy="92" rx="1.8" ry="1.8" fill="#f6dc88" stroke="#1c161e" stroke-width="1.2" />
+  <ellipse cx="128" cy="52" rx="16" ry="6" fill="#9a6e1a" stroke="#1c161e" stroke-width="3.6" />
+  <rect x="116" y="42" width="24" height="12" rx="4" fill="#d8aa44" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M128 42 L128 30" fill="none" stroke="#9a6e1a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="128" cy="26" rx="9" ry="9" fill="#d8aa44" stroke="#1c161e" stroke-width="4.2" />
+  <ellipse cx="128" cy="26" rx="4" ry="4" fill="none" />
+  </g>
+</svg>

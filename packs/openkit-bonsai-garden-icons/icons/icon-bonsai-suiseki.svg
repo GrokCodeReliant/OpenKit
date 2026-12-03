@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-bonsai-suiseki">
+  <!-- Open Kit CC0 original geometry: sculpted grey mountain-shaped viewing stone with soft emerald moss cushions resting on a carved dark walnut stand. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-bonsai-suiseki</title>
+  <g transform="translate(0 -8) translate(128 128) scale(0.96) translate(-128 -128)">
+  <path d="M32 192 C40 180 216 180 224 192 L218 212 C200 220 56 220 38 212 Z" fill="#4e2e1c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M44 192 C60 186 196 186 212 192 C196 190 60 190 44 196 Z" fill="#7a4c30" opacity="0.8"/>
+  <rect x="52" y="210" width="14" height="14" rx="4" fill="#2e1a10" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <rect x="196" y="210" width="14" height="14" rx="4" fill="#2e1a10" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M44 190 C50 160 70 140 88 132 C96 104 112 70 130 58 C142 80 150 98 156 108 C166 96 176 92 186 98 C198 120 210 156 214 190 Z" fill="#7a8088" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M84 140 C96 110 114 80 128 66 C122 96 112 124 106 150 Z" fill="#a8aeb6" opacity="0.9"/>
+  <path d="M160 116 C170 104 180 102 184 108 C176 112 170 120 166 132 Z" fill="#d0d4da" opacity="0.7"/>
+  <path d="M120 120 C130 140 126 160 136 176" fill="none" stroke="#4a4e56" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" opacity="0.7"/>
+  <path d="M170 140 C176 156 174 170 184 182" fill="none" stroke="#4a4e56" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" opacity="0.7"/>
+  <ellipse cx="66" cy="184" rx="24" ry="10" fill="#2e8a44" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <ellipse cx="61.2" cy="181" rx="12" ry="4" fill="#5ec06a" />
+  <ellipse cx="150" cy="186" rx="30" ry="10" fill="#2e8a44" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <ellipse cx="144" cy="183" rx="15" ry="4" fill="#5ec06a" />
+  <ellipse cx="196" cy="182" rx="16" ry="8" fill="#2e8a44" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <ellipse cx="192.8" cy="179.6" rx="8" ry="3.2" fill="#5ec06a" />
+  <ellipse cx="100" cy="140" rx="14" ry="7" fill="#2e8a44" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <ellipse cx="97.2" cy="137.9" rx="7" ry="2.8" fill="#5ec06a" />
+  </g>
+</svg>

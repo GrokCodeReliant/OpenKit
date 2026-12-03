@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-sprites-props-festival-fair",
+  "family": "festival-fair-props",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "world-prop footing: floor-contact centre near x=128, y=216 on the untrimmed 256x256 canvas; pivot (128, 216); the soft contact shadow sits under the footing",
+  "layout": "sprites/<name>.svg + sprites/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and are listed in the checksum file",
+  "items": [
+    {
+      "id": "prop-fair-carousel-horse",
+      "kind": "sprite",
+      "function": "painted carousel horse on a striped brass-capped pole above a crimson and cream platform with a plum saddle blanket and a teal mane",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-fair-carousel-horse.svg",
+      "png": "sprites/prop-fair-carousel-horse.png",
+      "sha256_svg": "bf6f945983754d30ef02949818aace6c7c8cd6ac657ced9924022b30391a754f",
+      "bytes_svg": 5753,
+      "sha256_png": "5a442e665b13052e53c76dfbfea82fd38c958d76b9648b63c3d4d787771636b7",
+      "bytes_png": 21467
+    },
+    {
+      "id": "prop-fair-prize-wheel",
+      "kind": "sprite",
+      "function": "upright painted wooden prize wheel with six alternating coloured wedges and a brass hub with a pointer flap on an oak A stand",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-fair-prize-wheel.svg",
+      "png": "sprites/prop-fair-prize-wheel.png",
+      "sha256_svg": "68fb63f33d7455cc62f29f6a74df1d2491f6124351f31eb5e36b98f36f71145a",
+      "bytes_svg": 3798,
+      "sha256_png": "9891452f22c3909b38f4116db653a81fdd9e41aa4753aeaaaaa43f2e07ddadbe",
+      "bytes_png": 21612
+    },
+    {
+      "id": "prop-fair-puppet-theater",
+      "kind": "sprite",
+      "function": "tall painted wooden puppet booth with a plum velvet curtain drawn open a scalloped teal valance and a small puppet on the stage",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-fair-puppet-theater.svg",
+      "png": "sprites/prop-fair-puppet-theater.png",
+      "sha256_svg": "64d52720c94bee746c11f96be4cb5f5fdc0e7f90378e231f743b02747f2fb305",
+      "bytes_svg": 5241,
+      "sha256_png": "81b43711af5eb57792c0a38282cb9b57a7a16a030fc30bdce17bf8a881e0164d",
+      "bytes_png": 9760
+    },
+    {
+      "id": "prop-fair-high-striker",
+      "kind": "sprite",
+      "function": "tall narrow strength test tower with painted score bands a brass bell on top and a wooden base pad with a mallet leaning beside it",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-fair-high-striker.svg",
+      "png": "sprites/prop-fair-high-striker.png",
+      "sha256_svg": "33f97878358331f406ada9ea85bb1261ed1d4722fe68bd8fc05b3d7ab6ae1ac8",
+      "bytes_svg": 3920,
+      "sha256_png": "b8e6889cb86aff2c68e76343d2dda90070a01f0471653e754121e2b7bd4a8bcf",
+      "bytes_png": 7644
+    },
+    {
+      "id": "prop-fair-ring-toss",
+      "kind": "sprite",
+      "function": "low wooden stall table with painted stripes holding a neat pyramid of glass bottles with three rope rings resting beside them",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-fair-ring-toss.svg",
+      "png": "sprites/prop-fair-ring-toss.png",
+      "sha256_svg": "8485b01e89490068462b10efebf23ef888f8c9d519c72fee8317f2411cde4b5d",
+      "bytes_svg": 5564,
+      "sha256_png": "9da3c8a6950615debd49703523094985205dd9d8cbc71715c7fa407328ee98c0",
+      "bytes_png": 8095
+    },
+    {
+      "id": "prop-fair-balloon-bouquet",
+      "kind": "sprite",
+      "function": "bouquet of five glossy festival balloons tied by strings to a crimson and cream striped weighted drum",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-fair-balloon-bouquet.svg",
+      "png": "sprites/prop-fair-balloon-bouquet.png",
+      "sha256_svg": "ae1ad01000780788e8317b71e0c8c77268d4feab00d18d318ffd9e287ba7b651",
+      "bytes_svg": 4388,
+      "sha256_png": "fcf3458c90f7355e9c7f4816b0eca3390173d63e9f1eab17d4c0862e114de0f1",
+      "bytes_png": 18821
+    },
+    {
+      "id": "prop-fair-bunting-arch",
+      "kind": "sprite",
+      "function": "freestanding oak post archway with string lights strung over the top and a drooping line of triangular pennant bunting in alternating colours",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-fair-bunting-arch.svg",
+      "png": "sprites/prop-fair-bunting-arch.png",
+      "sha256_svg": "9b7ddf69a33bdf3eee9d929e1fcda4a89933cfe56986407b3cbfbdf9b89d92ae",
+      "bytes_svg": 3766,
+      "sha256_png": "834a93903b8b0b9b30394bca292077d9e3b3629f9aa6cd1bcc54173f42366a0a",
+      "bytes_png": 15676
+    },
+    {
+      "id": "prop-fair-jester-cutout",
+      "kind": "sprite",
+      "function": "painted plywood face in hole jester cutout board with a cheerful teal and gold motley jester a round face opening and two prop up legs behind",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-fair-jester-cutout.svg",
+      "png": "sprites/prop-fair-jester-cutout.png",
+      "sha256_svg": "5e8dc09f2451b63de74166321778bec98e7a62e20b44d131379e80c075a2d4e7",
+      "bytes_svg": 4409,
+      "sha256_png": "a080e134ebd03ad43f3cfe6d96c3cffca0a37aecdfc4f40834272a17d69abec0",
+      "bytes_png": 18412
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "64aada13823e8c5ea3b0786bedd2cb31badddb6a4a7378e6f2667927331cbaf1",
+      "bytes": 3031
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "e9004c986ec5f99bf8ee48c02d956fe25fdc5805b6935ff35277b59ad8e4e00a",
+      "bytes": 972
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "9b979c5f7cd6c1c0e8cc8174bca67a7674795bcc7166f4b2094ef5c2e6cc9093",
+      "bytes": 3823
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "f09f8c29fc48aa988bf3f62a07782a2c5db48e26f5097b94ca6f9aa5a037cfcf",
+      "bytes": 115733
+    },
+    {
+      "path": "sprites/prop-fair-balloon-bouquet.png",
+      "sha256": "fcf3458c90f7355e9c7f4816b0eca3390173d63e9f1eab17d4c0862e114de0f1",
+      "bytes": 18821
+    },
+    {
+      "path": "sprites/prop-fair-balloon-bouquet.svg",
+      "sha256": "ae1ad01000780788e8317b71e0c8c77268d4feab00d18d318ffd9e287ba7b651",
+      "bytes": 4388
+    },
+    {
+      "path": "sprites/prop-fair-bunting-arch.png",
+      "sha256": "834a93903b8b0b9b30394bca292077d9e3b3629f9aa6cd1bcc54173f42366a0a",
+      "bytes": 15676
+    },
+    {
+      "path": "sprites/prop-fair-bunting-arch.svg",
+      "sha256": "9b7ddf69a33bdf3eee9d929e1fcda4a89933cfe56986407b3cbfbdf9b89d92ae",
+      "bytes": 3766
+    },
+    {
+      "path": "sprites/prop-fair-carousel-horse.png",
+      "sha256": "5a442e665b13052e53c76dfbfea82fd38c958d76b9648b63c3d4d787771636b7",
+      "bytes": 21467
+    },
+    {
+      "path": "sprites/prop-fair-carousel-horse.svg",
+      "sha256": "bf6f945983754d30ef02949818aace6c7c8cd6ac657ced9924022b30391a754f",
+      "bytes": 5753
+    },
+    {
+      "path": "sprites/prop-fair-high-striker.png",
+      "sha256": "b8e6889cb86aff2c68e76343d2dda90070a01f0471653e754121e2b7bd4a8bcf",
+      "bytes": 7644
+    },
+    {
+      "path": "sprites/prop-fair-high-striker.svg",
+      "sha256": "33f97878358331f406ada9ea85bb1261ed1d4722fe68bd8fc05b3d7ab6ae1ac8",
+      "bytes": 3920
+    },
+    {
+      "path": "sprites/prop-fair-jester-cutout.png",
+      "sha256": "a080e134ebd03ad43f3cfe6d96c3cffca0a37aecdfc4f40834272a17d69abec0",
+      "bytes": 18412
+    },
+    {
+      "path": "sprites/prop-fair-jester-cutout.svg",
+      "sha256": "5e8dc09f2451b63de74166321778bec98e7a62e20b44d131379e80c075a2d4e7",
+      "bytes": 4409
+    },
+    {
+      "path": "sprites/prop-fair-prize-wheel.png",
+      "sha256": "9891452f22c3909b38f4116db653a81fdd9e41aa4753aeaaaaa43f2e07ddadbe",
+      "bytes": 21612
+    },
+    {
+      "path": "sprites/prop-fair-prize-wheel.svg",
+      "sha256": "68fb63f33d7455cc62f29f6a74df1d2491f6124351f31eb5e36b98f36f71145a",
+      "bytes": 3798
+    },
+    {
+      "path": "sprites/prop-fair-puppet-theater.png",
+      "sha256": "81b43711af5eb57792c0a38282cb9b57a7a16a030fc30bdce17bf8a881e0164d",
+      "bytes": 9760
+    },
+    {
+      "path": "sprites/prop-fair-puppet-theater.svg",
+      "sha256": "64d52720c94bee746c11f96be4cb5f5fdc0e7f90378e231f743b02747f2fb305",
+      "bytes": 5241
+    },
+    {
+      "path": "sprites/prop-fair-ring-toss.png",
+      "sha256": "9da3c8a6950615debd49703523094985205dd9d8cbc71715c7fa407328ee98c0",
+      "bytes": 8095
+    },
+    {
+      "path": "sprites/prop-fair-ring-toss.svg",
+      "sha256": "8485b01e89490068462b10efebf23ef888f8c9d519c72fee8317f2411cde4b5d",
+      "bytes": 5564
+    }
+  ]
+}

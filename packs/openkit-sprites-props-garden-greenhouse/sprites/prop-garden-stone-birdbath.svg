@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-garden-stone-birdbath">
+  <!-- Open Kit CC0 original geometry: carved pale-limestone pedestal garden birdbath with a scalloped shallow bowl filled with clear sky-blue water and a tiny perched songbird on the rim. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-garden-stone-birdbath</title>
+  <ellipse cx="126" cy="222" rx="86" ry="9" fill="#1c161e" fill-opacity="0.32"/>
+  <ellipse cx="124" cy="198" rx="56" ry="16" fill="#b4aa92" stroke="#1c161e" stroke-width="5" />
+  <rect x="72" y="188" width="104" height="14" rx="6" fill="#e4dcc8" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="78" y="192" width="92" height="3" fill="#ffffff" fill-opacity="0.4"/>
+  <rect x="100" y="168" width="48" height="24" rx="5" fill="#e4dcc8" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M106 168 L110 126 L138 126 L142 168 Z" fill="#e4dcc8" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="112" y="132" width="4" height="32" fill="#ffffff" fill-opacity="0.45"/><rect x="130" y="130" width="10" height="38" fill="#1c161e" fill-opacity="0.16"/>
+  <rect x="102" y="138" width="44" height="8" rx="4" fill="#f6f0e0" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <rect x="102" y="156" width="44" height="8" rx="4" fill="#f6f0e0" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <path d="M54 104 C58 128 90 130 110 130 L138 130 C158 130 190 128 194 104 Z" fill="#e4dcc8" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M64 112 C68 122 80 124 94 126" fill="none" stroke="#ffffff" stroke-opacity="0.5" stroke-width="3" stroke-linecap="round"/>
+  <ellipse cx="124" cy="104" rx="72" ry="22" fill="#e4dcc8" stroke="#1c161e" stroke-width="5" />
+  <ellipse cx="190" cy="104" rx="9" ry="6.4" fill="#f6f0e0" stroke="#1c161e" stroke-width="2.4"/>
+  <ellipse cx="185" cy="110.9" rx="9" ry="6.4" fill="#f6f0e0" stroke="#1c161e" stroke-width="2.4"/>
+  <ellipse cx="170.7" cy="116.7" rx="9" ry="6.4" fill="#f6f0e0" stroke="#1c161e" stroke-width="2.4"/>
+  <ellipse cx="149.3" cy="120.6" rx="9" ry="6.4" fill="#f6f0e0" stroke="#1c161e" stroke-width="2.4"/>
+  <ellipse cx="124" cy="122" rx="9" ry="6.4" fill="#f6f0e0" stroke="#1c161e" stroke-width="2.4"/>
+  <ellipse cx="98.7" cy="120.6" rx="9" ry="6.4" fill="#f6f0e0" stroke="#1c161e" stroke-width="2.4"/>
+  <ellipse cx="77.3" cy="116.7" rx="9" ry="6.4" fill="#f6f0e0" stroke="#1c161e" stroke-width="2.4"/>
+  <ellipse cx="63" cy="110.9" rx="9" ry="6.4" fill="#f6f0e0" stroke="#1c161e" stroke-width="2.4"/>
+  <ellipse cx="58" cy="104" rx="9" ry="6.4" fill="#f6f0e0" stroke="#1c161e" stroke-width="2.4"/>
+  <ellipse cx="63" cy="97.1" rx="9" ry="6.4" fill="#f6f0e0" stroke="#1c161e" stroke-width="2.4"/>
+  <ellipse cx="77.3" cy="91.3" rx="9" ry="6.4" fill="#f6f0e0" stroke="#1c161e" stroke-width="2.4"/>
+  <ellipse cx="98.7" cy="87.4" rx="9" ry="6.4" fill="#f6f0e0" stroke="#1c161e" stroke-width="2.4"/>
+  <ellipse cx="124" cy="86" rx="9" ry="6.4" fill="#f6f0e0" stroke="#1c161e" stroke-width="2.4"/>
+  <ellipse cx="149.3" cy="87.4" rx="9" ry="6.4" fill="#f6f0e0" stroke="#1c161e" stroke-width="2.4"/>
+  <ellipse cx="170.7" cy="91.3" rx="9" ry="6.4" fill="#f6f0e0" stroke="#1c161e" stroke-width="2.4"/>
+  <ellipse cx="185" cy="97.1" rx="9" ry="6.4" fill="#f6f0e0" stroke="#1c161e" stroke-width="2.4"/>
+  <ellipse cx="124" cy="104" rx="58" ry="15" fill="#6ab4e8" stroke="#1c161e" stroke-width="3.6" />
+  <ellipse cx="124" cy="106" rx="44" ry="9" fill="#a8dcf8" fill-opacity="0.8"/>
+  <path d="M90 100 Q108 94 128 98" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-opacity="0.8"/>
+  <ellipse cx="136" cy="108" rx="14" ry="3.4" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-opacity="0.7"/>
+  <polygon points="178,86 160,94 162,100 180,92" fill="#7a5a3c" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" />
+  <ellipse cx="184" cy="84" rx="12" ry="9" fill="#d08a3a" stroke="#1c161e" stroke-width="3.2" />
+  <ellipse cx="186" cy="88" rx="8" ry="5" fill="#f4d8a0" />
+  <ellipse cx="181" cy="83" rx="6" ry="4" fill="#8a5a2c" stroke="#1c161e" stroke-width="2.2" />
+  <ellipse cx="193" cy="75" rx="6.4" ry="6.4" fill="#d08a3a" stroke="#1c161e" stroke-width="3" />
+  <polygon points="198,74 205,76 198,78" fill="#d8a93c" stroke="#1c161e" stroke-width="2" stroke-linejoin="round" />
+  <circle cx="195" cy="74" r="1.5" fill="#14101c"/>
+  <rect x="181" y="92" width="2.4" height="8" rx="0" fill="#7a5a3c"/>
+  <rect x="187" y="92" width="2.4" height="8" rx="0" fill="#7a5a3c"/>
+</svg>

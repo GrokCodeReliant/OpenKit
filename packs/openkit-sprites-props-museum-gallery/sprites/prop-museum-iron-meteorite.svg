@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-museum-iron-meteorite">
+  <!-- Open Kit CC0 original geometry: pitted dark iron nickel meteorite cradled in a three prong brass display mount atop a fluted cream travertine column. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-museum-iron-meteorite</title>
+  <ellipse cx="126" cy="222" rx="90" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <polygon points="170,190 184,184 184,200 170,206" fill="#bcae86" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="86,190 100,184 184,184 170,190" fill="#fff7de" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="86" y="190" width="84" height="16" rx="0" fill="#eadfc4" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="100" y="98" width="56" height="94" rx="0" fill="#eadfc4" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <polygon points="156,98 170,92 170,186 156,192" fill="#bcae86" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="104" y="104" width="6" height="82" rx="3" fill="#bcae86"/>
+  <rect x="114.6" y="104" width="6" height="82" rx="3" fill="#fff7de"/>
+  <rect x="125.2" y="104" width="6" height="82" rx="3" fill="#bcae86"/>
+  <rect x="135.8" y="104" width="6" height="82" rx="3" fill="#fff7de"/>
+  <rect x="146.4" y="104" width="6" height="82" rx="3" fill="#bcae86"/>
+  <polygon points="168,86 182,80 182,94 168,100" fill="#bcae86" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="88,86 102,80 182,80 168,86" fill="#fff7de" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="88" y="86" width="80" height="14" rx="0" fill="#eadfc4" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M92 62 Q86 40 108 30 Q124 22 144 30 Q166 38 164 62 Q166 82 146 86 Q122 92 104 86 Q88 82 92 62 Z" fill="#4c4743" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="108" cy="44" rx="8" ry="6" fill="#2a2624" />
+  <path d="M100 44 A8 6 0 0 1 116 44" fill="none" stroke="#7e776e" stroke-width="2.4" stroke-linecap="round"/>
+  <ellipse cx="132" cy="40" rx="9" ry="7" fill="#2a2624" />
+  <path d="M123 40 A9 7 0 0 1 141 40" fill="none" stroke="#7e776e" stroke-width="2.4" stroke-linecap="round"/>
+  <ellipse cx="148" cy="58" rx="7" ry="8" fill="#2a2624" />
+  <path d="M141 58 A7 8 0 0 1 155 58" fill="none" stroke="#7e776e" stroke-width="2.4" stroke-linecap="round"/>
+  <ellipse cx="116" cy="66" rx="10" ry="7" fill="#2a2624" />
+  <path d="M106 66 A10 7 0 0 1 126 66" fill="none" stroke="#7e776e" stroke-width="2.4" stroke-linecap="round"/>
+  <ellipse cx="98" cy="62" rx="5" ry="6" fill="#2a2624" />
+  <path d="M93 62 A5 6 0 0 1 103 62" fill="none" stroke="#7e776e" stroke-width="2.4" stroke-linecap="round"/>
+  <ellipse cx="136" cy="72" rx="8" ry="6" fill="#2a2624" />
+  <path d="M128 72 A8 6 0 0 1 144 72" fill="none" stroke="#7e776e" stroke-width="2.4" stroke-linecap="round"/>
+  <ellipse cx="124" cy="54" rx="5" ry="4" fill="#2a2624" />
+  <path d="M119 54 A5 4 0 0 1 129 54" fill="none" stroke="#7e776e" stroke-width="2.4" stroke-linecap="round"/>
+  <ellipse cx="112" cy="36" rx="10" ry="4" fill="#ffffff" fill-opacity="0.35" transform="rotate(-20 112 36)"/>
+  <path d="M110 86 Q90 76 94 52" fill="none" stroke="#1c161e" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M110 86 Q90 76 94 52" fill="none" stroke="#e0b040" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M146 86 Q166 76 162 52" fill="none" stroke="#1c161e" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M146 86 Q166 76 162 52" fill="none" stroke="#e0b040" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 88 L128 60" fill="none" stroke="#1c161e" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 88 L128 60" fill="none" stroke="#e0b040" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="94" cy="50" rx="5" ry="5" fill="#e0b040" stroke="#1c161e" stroke-width="3" />
+  <ellipse cx="162" cy="50" rx="5" ry="5" fill="#e0b040" stroke="#1c161e" stroke-width="3" />
+  <ellipse cx="128" cy="57" rx="5" ry="5" fill="#e0b040" stroke="#1c161e" stroke-width="3" />
+  </g>
+</svg>

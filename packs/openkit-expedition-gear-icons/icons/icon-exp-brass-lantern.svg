@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-exp-brass-lantern">
+  <!-- Open Kit CC0 original geometry: hooded brass travel lantern with a bail handle and a warm amber flame behind glass panes. Inventory icon; visual center alignment on 256 canvas (not an engine ground pivot). No fonts/scripts/external refs. -->
+  <title>icon-exp-brass-lantern</title>
+  <g transform="translate(0 -2) translate(128 128) scale(0.9) translate(-128 -128)">
+  <path d="M62 96 C58 12 198 12 194 96" fill="none" stroke="#1c161e" stroke-width="17" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M62 96 C58 12 198 12 194 96" fill="none" stroke="#a88040" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M72 70 C84 28 130 18 160 26" fill="none" stroke="#f0d890" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M112 40 H144 V58 H112 Z" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <ellipse cx="128" cy="40" rx="16" ry="5" fill="#d4aa58" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M54 108 Q60 62 128 54 Q196 62 202 108 Z" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M66 100 Q72 74 112 64 Q86 82 84 104 Z" fill="#f0d890" />
+  <path d="M46 106 H210 V122 H46 Z" fill="#d4aa58" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M70 122 H186 V190 H70 Z" fill="#e8b050" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <ellipse cx="128" cy="156" rx="44" ry="30" fill="#f8d070" opacity="0.85"/>
+  <path d="M128 190 C102 188 104 158 128 132 C152 158 154 188 128 190 Z" fill="#f06820" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M128 188 C114 186 116 164 128 148 C140 164 142 186 128 188 Z" fill="#ffd860" />
+  <ellipse cx="128" cy="180" rx="5" ry="7" fill="#fff8d0" />
+  <path d="M64 120 H84 V192 H64 Z" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M172 120 H192 V192 H172 Z" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M112 122 H122 V190 H112 Z" fill="#6a4a24" />
+  <path d="M136 122 H146 V190 H136 Z" fill="#6a4a24" />
+  <path d="M92 132 V168" fill="none" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+  <path d="M156 132 V150" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity="0.7"/>
+  <path d="M56 190 H200 L184 218 H72 Z" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M64 196 H190 L184 204 H70 Z" fill="#d4aa58" />
+  <path d="M84 216 H104 V228 H84 Z" fill="#6a4a24" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M152 216 H172 V228 H152 Z" fill="#6a4a24" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  </g>
+</svg>

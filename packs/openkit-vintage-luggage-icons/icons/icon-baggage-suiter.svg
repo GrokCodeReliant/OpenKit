@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-baggage-suiter">
+  <!-- Open Kit CC0 original geometry: tall olive canvas garment suiter with chestnut leather trim, a wooden hanger top with a brass hook and two leather snap tabs. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-baggage-suiter</title>
+  <g transform="translate(0 -2)">
+  <path d="M128 66 L128 46 C128 30 148 28 150 42 C151 50 144 54 138 52" fill="none" stroke="#000" stroke-width="11" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 66 L128 46 C128 30 148 28 150 42 C151 50 144 54 138 52" fill="none" stroke="#e0b040" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M88 70 L168 70 L176 82 L80 82 Z" fill="#8a5a2e" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M76 78 L180 78 Q192 78 192 90 L192 218 Q192 230 180 230 L76 230 Q64 230 64 218 L64 90 Q64 78 76 78 Z" fill="#76844a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M76 78 L180 78 Q192 78 192 90 L192 218 Q192 230 180 230 L76 230 Q64 230 64 218 L64 90 Q64 78 76 78 Z" fill="none" stroke="#a04a1e" stroke-width="8"/>
+  <path d="M84 92 L108 92 Q116 92 116 100 L116 208 Q116 216 108 216 L84 216 Q76 216 76 208 L76 100 Q76 92 84 92 Z" fill="#a0ac70" opacity="0.45"/>
+  <path d="M84 92 L172 92 Q180 92 180 100 L180 208 Q180 216 172 216 L84 216 Q76 216 76 208 L76 100 Q76 92 84 92 Z" fill="none" stroke="#4e5a2a" stroke-width="2.2" stroke-dasharray="6 5"/>
+  <path d="M96 176 L104 176 Q110 176 110 182 L110 214 Q110 220 104 220 L96 220 Q90 220 90 214 L90 182 Q90 176 96 176 Z" fill="#a04a1e" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <circle cx="100" cy="206" r="5" fill="#e0b040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="2" />
+  <path d="M152 176 L160 176 Q166 176 166 182 L166 214 Q166 220 160 220 L152 220 Q146 220 146 214 L146 182 Q146 176 152 176 Z" fill="#a04a1e" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <circle cx="156" cy="206" r="5" fill="#e0b040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="2" />
+  </g>
+</svg>

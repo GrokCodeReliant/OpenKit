@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-paint-pigment-muller">
+  <!-- Open Kit CC0 original geometry: traditional frosted-glass flat-bottomed conical pigment muller sitting on a square grey porphyry grinding slab smeared with a bright swirl of ultramarine pigment paste. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-paint-pigment-muller</title>
+  <g transform="translate(-2 0)">
+  <path d="M36 182 L196 182 L232 150 L72 150 Z" fill="#a4a4b0" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M196 182 L232 150 L232 182 L196 214 Z" fill="#4a4a54" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M36 182 L196 182 L196 214 L36 214 Z" fill="#7c7c88" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <circle cx="54" cy="198" r="1.8" fill="#a4a4b0" opacity="0.9"/>
+  <circle cx="80" cy="204" r="1.8" fill="#a4a4b0" opacity="0.9"/>
+  <circle cx="112" cy="196" r="1.8" fill="#a4a4b0" opacity="0.9"/>
+  <circle cx="146" cy="206" r="1.8" fill="#a4a4b0" opacity="0.9"/>
+  <circle cx="176" cy="198" r="1.8" fill="#a4a4b0" opacity="0.9"/>
+  <circle cx="96" cy="190" r="1.8" fill="#a4a4b0" opacity="0.9"/>
+  <circle cx="160" cy="192" r="1.8" fill="#a4a4b0" opacity="0.9"/>
+  <path d="M42 188 L190 188 L190 192 L42 192 Z" fill="#a4a4b0" opacity="0.5"/>
+  <path d="M68 172 C92 156 122 160 150 168 S196 170 214 160" fill="none" stroke="#1c161e" stroke-width="18" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M150 168 C172 182 202 176 194 164" fill="none" stroke="#1c161e" stroke-width="18" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M68 172 C92 156 122 160 150 168 S196 170 214 160" fill="none" stroke="#2a46c8" stroke-width="11" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M150 168 C172 182 202 176 194 164" fill="none" stroke="#2a46c8" stroke-width="11" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M72 170 C94 158 120 162 146 168" fill="none" stroke="#5a7aea" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" opacity="0.95"/>
+  <path d="M156 172 C172 180 192 176 192 168" fill="none" stroke="#5a7aea" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" opacity="0.9"/>
+  <g transform="translate(-26 -6)">
+  <path d="M84 170 L112 78 Q132 62 152 78 L180 170 Q132 194 84 170 Z" fill="#d8eaea" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M96 164 L118 86 Q126 80 132 80 L110 168 Z" fill="#f4fcfc" opacity="0.95"/>
+  <path d="M162 94 L178 164 Q166 172 150 176 Z" fill="#98b8bc" opacity="0.6"/>
+  <ellipse cx="132" cy="74" rx="22" ry="8" fill="#f4fcfc" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M92 178 Q132 196 172 178" fill="none" stroke="#98b8bc" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+  </g>
+  </g>
+</svg>

@@ -1,0 +1,522 @@
+{
+ "item_counts": {
+  "PASS": 12,
+  "FAIL": 0,
+  "denominator_items": 12
+ },
+ "atomic_checks": {
+  "total": 158,
+  "global": {
+   "unique_png_hashes": true,
+   "unique_svg_hashes": true,
+   "item_count_12": true,
+   "credits_exact_line": true,
+   "inventory_source_line_exact": true,
+   "license_byte_identical_cc0": true,
+   "manifest_lists_every_asset_and_doc_file": true,
+   "manifest_hashes_and_sizes_match": true,
+   "mark_word_grep_word_boundary_zero": true,
+   "no_batch_ids_in_docs_manifest_svgs": true,
+   "readme_first_line_exact": true,
+   "docs_positive_wording_zero_negations": true,
+   "contact_sheet_present_4x3": true,
+   "seam_preview_present": true
+  }
+ },
+ "sheet_sizes_px": {
+  "CONTACT_SHEET": [
+   1158,
+   966
+  ],
+  "SEAM_PREVIEW": [
+   1652,
+   1720
+  ]
+ },
+ "max_seam_ratio_to_interior_p90": 0.89,
+ "results": [
+  {
+   "name": "tile-alpine-heather-moss",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 4.62,
+     "interior_median": 4.04,
+     "interior_p90": 5.87,
+     "ratio_to_p90": 0.79
+    },
+    "y": {
+     "joint": 4.21,
+     "interior_median": 4.35,
+     "interior_p90": 6.61,
+     "ratio_to_p90": 0.64
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "87a2c214412e757d6b87a2fbd534e7152c291b527fc2eb67992c6de9c01f2d0c",
+   "sha256_png": "6cf4e572972feb65437863753b2eefc5d39c2d0a72e84db9c279308578864fa4"
+  },
+  {
+   "name": "tile-alpine-granite-scree",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 4.69,
+     "interior_median": 5.76,
+     "interior_p90": 7.71,
+     "ratio_to_p90": 0.61
+    },
+    "y": {
+     "joint": 7.45,
+     "interior_median": 6.49,
+     "interior_p90": 8.79,
+     "ratio_to_p90": 0.85
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "30f038638fc4b6cabeed36eb145be76a8b794f2487f1b4e848262a581416aaa1",
+   "sha256_png": "029eca3d72aed0c68190b5cca953c710d246878d5f7872c7182248bb509ed429"
+  },
+  {
+   "name": "tile-alpine-meadow-grass",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 4.6,
+     "interior_median": 4.99,
+     "interior_p90": 7.22,
+     "ratio_to_p90": 0.64
+    },
+    "y": {
+     "joint": 2.98,
+     "interior_median": 3.86,
+     "interior_p90": 5.49,
+     "ratio_to_p90": 0.54
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "048de18d437af4b983d37692230a93250c7df206abad3a9757b7c727e4b13957",
+   "sha256_png": "7f1df1ea9c5afd97a573cedd2a42e931e7fafd1eda5be96f18582c4cf1a71f3c"
+  },
+  {
+   "name": "tile-alpine-lichen-boulders",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 1.49,
+     "interior_median": 3.64,
+     "interior_p90": 5.49,
+     "ratio_to_p90": 0.27
+    },
+    "y": {
+     "joint": 2.63,
+     "interior_median": 3.79,
+     "interior_p90": 6.38,
+     "ratio_to_p90": 0.41
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "8dead259daee11209570052df738d91a12bbce1d1ec242c0ac477e539690c679",
+   "sha256_png": "1c8c2982bc995990f0f904f58f20e6a703e2d7c760d6c4c8248a9d96734b8bac"
+  },
+  {
+   "name": "tile-alpine-tarn-water",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 0.83,
+     "interior_median": 0.79,
+     "interior_p90": 1.06,
+     "ratio_to_p90": 0.78
+    },
+    "y": {
+     "joint": 0.2,
+     "interior_median": 2.41,
+     "interior_p90": 12.5,
+     "ratio_to_p90": 0.02
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "3939dbf46a3a35316006ba204e7b10c6123474eadeb401d8022d1db3887a2005",
+   "sha256_png": "d8157200cdea8d45fedf81129e986224d1b6cf70db5e7462cf91d687b45aa991"
+  },
+  {
+   "name": "tile-alpine-tarn-shore",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_corners": true,
+    "png_bottom_row_opaque": true,
+    "png_bottom_edge_near_tarn_water_colour": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "bbox": [
+    0,
+    67,
+    255,
+    255
+   ],
+   "transparent_fraction": 0.295,
+   "bottom_edge_mean_rgb": [
+    51.0,
+    174.0,
+    190.0
+   ],
+   "seam": {
+    "x": {
+     "joint": 2.22,
+     "interior_median": 1.8,
+     "interior_p90": 3.03,
+     "ratio_to_p90": 0.73
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "676c12310d5c566bc0bd8626ce10a96228637b4d86ca2258bb1379693876c668",
+   "sha256_png": "8c732a680a55184f17b8b91b03f438ddf1606231ecfbc61b3002cb65ced66c90"
+  },
+  {
+   "name": "tile-alpine-cliff-top",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 0.53,
+     "interior_median": 1.08,
+     "interior_p90": 7.76,
+     "ratio_to_p90": 0.07
+    },
+    "y": {
+     "joint": 0.58,
+     "interior_median": 0.8,
+     "interior_p90": 14.87,
+     "ratio_to_p90": 0.04
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "122f3d165f6c7500a2c3e7c1725e228714621b127e15c9c6df57f0d8ef4486c3",
+   "sha256_png": "4b775f0120ba24158606ec1e03927cec1e480582c49ecf158ef76b39e33ab485"
+  },
+  {
+   "name": "tile-alpine-cliff-face",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 2.52,
+     "interior_median": 1.51,
+     "interior_p90": 2.82,
+     "ratio_to_p90": 0.89
+    },
+    "y": {
+     "joint": 5.66,
+     "interior_median": 5.68,
+     "interior_p90": 22.62,
+     "ratio_to_p90": 0.25
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "52e8f0c9a0d2ebdc02199c50d15a28f3cb358db0ebe4d48fd0b3829ac82a87ff",
+   "sha256_png": "1fdf116446ef91e9da5475f09608114977ab42a5d1cbc9e47817b6d3f8057610"
+  },
+  {
+   "name": "tile-alpine-cliff-corner",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_left_corner": true,
+    "png_right_and_bottom_edges_opaque": true,
+    "png_right_edge_matches_cliff_top": true,
+    "png_bottom_edge_matches_cliff_top": true
+   },
+   "bbox": [
+    0,
+    0,
+    255,
+    255
+   ],
+   "transparent_fraction": 0.056,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "0321b53d7d07d76d1e245d8cacda7635fc99291a6433653efdef4dc328a00c60",
+   "sha256_png": "3d2cab66927902e064fc7f1ca6d7568939485dc2af13b34be5581e9d753a201f"
+  },
+  {
+   "name": "tile-alpine-pine-sapling",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_8": true
+   },
+   "bbox": [
+    32,
+    42,
+    233,
+    241
+   ],
+   "transparent_fraction": 0.56,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "369c029635680c44b76fe20f6eb903e10d4908d908bcdd5c61cdb7f9e0e7b798",
+   "sha256_png": "db1b5556cc1e558d162a6bed338e4ffa399b04e42fa477996ae47ce774f7699f"
+  },
+  {
+   "name": "tile-alpine-cairn-stack",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_8": true
+   },
+   "bbox": [
+    34,
+    76,
+    221,
+    231
+   ],
+   "transparent_fraction": 0.715,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "b288fe60bbe72c62743e0712730940f00dd4ba8b37c4832c198aa6c9b9831208",
+   "sha256_png": "7b53e359fb25ccf7adaf78373897de7654c0d35f8d23b97f5c1ca65acccf7518"
+  },
+  {
+   "name": "tile-alpine-trail-steps",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "bbox": [
+    0,
+    32,
+    255,
+    224
+   ],
+   "transparent_fraction": 0.272,
+   "seam": {
+    "x": {
+     "joint": 1.0,
+     "interior_median": 3.02,
+     "interior_p90": 11.93,
+     "ratio_to_p90": 0.08
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "9b4c6c1d326c32732e7026f56544dd2686fd62bf4118435ce5fb894d5eb2d804",
+   "sha256_png": "f5af395173e1bfed5772d0915213dc931f62e51a0ee2ed708979f7b215a34f13"
+  }
+ ],
+ "manifest_sha256": "4a3a24257081114bcd5ddb7c64929e51a55114a047a039d32f2e4def51242f33"
+}

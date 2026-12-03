@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-town-park-bench">
+  <!-- Open Kit CC0 original geometry: slatted warm oak plaza bench with curved dark wrought iron armrests and legs. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-town-park-bench</title>
+  <ellipse cx="126" cy="222" rx="104" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <rect x="54" y="96" width="148" height="12" rx="0" fill="#8a6238" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round"/>
+  <rect x="57" y="98.6" width="142" height="2.4" fill="#ffffff" fill-opacity="0.3"/>
+  <rect x="54" y="112" width="148" height="12" rx="0" fill="#8a6238" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round"/>
+  <rect x="57" y="114.6" width="142" height="2.4" fill="#ffffff" fill-opacity="0.3"/>
+  <rect x="54" y="128" width="148" height="12" rx="0" fill="#8a6238" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round"/>
+  <rect x="57" y="130.6" width="142" height="2.4" fill="#ffffff" fill-opacity="0.3"/>
+  <polygon points="50,172 64,156 212,156 198,172" fill="#5e3e22" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round" />
+  <polygon points="52,172 196,172 200.7,166.7 56.7,166.7" fill="#8a6238" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round" />
+  <polygon points="56.7,166.7 200.7,166.7 205.3,161.3 61.3,161.3" fill="#b08454" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round" />
+  <polygon points="61.3,161.3 205.3,161.3 210,156 66,156" fill="#8a6238" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round" />
+  <rect x="50" y="172" width="148" height="10" rx="0" fill="#5e3e22" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round"/>
+  <rect x="53" y="174" width="142" height="2" fill="#ffffff" fill-opacity="0.25"/>
+  <path d="M58 90 L58 196" fill="none" stroke="#1c161e" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M58 90 L58 196" fill="none" stroke="#3a3a46" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M58 90 L58 196" fill="none" stroke="#6a6a7a" stroke-width="1.6800000000000002" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M58 140 C70 128 80 134 80 150 L80 162" fill="none" stroke="#1c161e" stroke-width="11" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M58 140 C70 128 80 134 80 150 L80 162" fill="none" stroke="#3a3a46" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M58 140 C70 128 80 134 80 150 L80 162" fill="none" stroke="#6a6a7a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M80 182 L80 198 Q80 206 90 206" fill="none" stroke="#1c161e" stroke-width="11" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M80 182 L80 198 Q80 206 90 206" fill="none" stroke="#3a3a46" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M80 182 L80 198 Q80 206 90 206" fill="none" stroke="#6a6a7a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M58 196 Q58 206 48 206" fill="none" stroke="#1c161e" stroke-width="11" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M58 196 Q58 206 48 206" fill="none" stroke="#3a3a46" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M58 196 Q58 206 48 206" fill="none" stroke="#6a6a7a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M206 90 L206 196" fill="none" stroke="#1c161e" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M206 90 L206 196" fill="none" stroke="#3a3a46" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M206 90 L206 196" fill="none" stroke="#6a6a7a" stroke-width="1.6800000000000002" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M206 140 C194 128 184 134 184 150 L184 162" fill="none" stroke="#1c161e" stroke-width="11" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M206 140 C194 128 184 134 184 150 L184 162" fill="none" stroke="#3a3a46" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M206 140 C194 128 184 134 184 150 L184 162" fill="none" stroke="#6a6a7a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M184 182 L184 198 Q184 206 174 206" fill="none" stroke="#1c161e" stroke-width="11" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M184 182 L184 198 Q184 206 174 206" fill="none" stroke="#3a3a46" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M184 182 L184 198 Q184 206 174 206" fill="none" stroke="#6a6a7a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M206 196 Q206 206 216 206" fill="none" stroke="#1c161e" stroke-width="11" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M206 196 Q206 206 216 206" fill="none" stroke="#3a3a46" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M206 196 Q206 206 216 206" fill="none" stroke="#6a6a7a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+</svg>

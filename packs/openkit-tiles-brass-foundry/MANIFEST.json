@@ -1,0 +1,311 @@
+{
+  "pack": "openkit-tiles-brass-foundry",
+  "family": "tiles-brass-foundry",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "tiling_convention": "world-grid tiles on an untrimmed 256x256 canvas; seamless-xy tiles wrap on both axes, seamless-x tiles wrap on the horizontal axis, overlay tiles keep alpha for placement on any floor",
+  "layout": "tiles/<name>.svg + tiles/<name>.png; sheet/CONTACT_SHEET.png; sheet/SEAM_PREVIEW.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and sit outside in files[]",
+  "items": [
+    {
+      "id": "tile-foundry-bronze-plating",
+      "kind": "tile",
+      "function": "seamless riveted antique-bronze floor panels in staggered running bond with T-joints, brushed grain, and small verdigris patina spots",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-foundry-bronze-plating.svg",
+      "png": "tiles/tile-foundry-bronze-plating.png",
+      "sha256_svg": "84d948971236938e55943852217d723fe4d59b99da52f0e7eb3d62147c11cb05",
+      "bytes_svg": 219729,
+      "sha256_png": "ed6da0e1a8ea28a37a6b6468040d880677f84811225006673a8cb454434a4508",
+      "bytes_png": 33457
+    },
+    {
+      "id": "tile-foundry-cast-grating",
+      "kind": "tile",
+      "function": "seamless dark cast-metal floor plate with strictly parallel horizontal ventilation slots lit by warm orange underlight",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-foundry-cast-grating.svg",
+      "png": "tiles/tile-foundry-cast-grating.png",
+      "sha256_svg": "3b984eb6e8e4b9dc32e34c62780e61a66f2772e64151a9dd5f17b1afc0632c36",
+      "bytes_svg": 172843,
+      "sha256_png": "ad3cc618239702d3723fe3fb0c00737dfefa6af03a8c64daa197b3dd531b0eee",
+      "bytes_png": 26601
+    },
+    {
+      "id": "tile-foundry-copper-strips",
+      "kind": "tile",
+      "function": "seamless burnished copper-strip floor in staggered running bond with brass rivets at each strip end",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-foundry-copper-strips.svg",
+      "png": "tiles/tile-foundry-copper-strips.png",
+      "sha256_svg": "825629fb1b2e416dfb94ad2c1e158229ed76cf7f8c9edb71bdc23f36c6a29dd7",
+      "bytes_svg": 101945,
+      "sha256_png": "503bd64df65f8254c4cbcc4f1ff8e8006184d4e38e3336ea8b10e2cc14d8b4e3",
+      "bytes_png": 17910
+    },
+    {
+      "id": "tile-foundry-casting-grit",
+      "kind": "tile",
+      "function": "seamless dark charcoal foundry casting grit speckled with tiny warm bronze filings, soft soot ridges, and small clinker lumps",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-foundry-casting-grit.svg",
+      "png": "tiles/tile-foundry-casting-grit.png",
+      "sha256_svg": "9b8bc07422342cf45fe3746d9006fbe2dd6df27b53f2d022cc6fd445c303e1dc",
+      "bytes_svg": 390579,
+      "sha256_png": "c75295e6ea3a18948e4948311c0ede0c4b9b20c1903870d34df56de8a941048c",
+      "bytes_png": 60591
+    },
+    {
+      "id": "tile-foundry-molten-trough",
+      "kind": "tile",
+      "function": "seamless radiant honey-gold liquid bronze with bright yellow heat ripples, hot glints, and dark slag flecks",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-foundry-molten-trough.svg",
+      "png": "tiles/tile-foundry-molten-trough.png",
+      "sha256_svg": "a454a111239b5766fa10131631fb6e6de40f5a148ae09d5f0b4f9a21029f7b9a",
+      "bytes_svg": 114876,
+      "sha256_png": "a44ed98fbf813c7ec9ce7832201c97ec6b13e38e64692de496231c3c1547252a",
+      "bytes_png": 48977
+    },
+    {
+      "id": "tile-foundry-trough-rim",
+      "kind": "tile",
+      "function": "riveted dark-metal crucible rim that meets the molten-trough colour cleanly at the bottom edge; transparent top edge; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-foundry-trough-rim.svg",
+      "png": "tiles/tile-foundry-trough-rim.png",
+      "sha256_svg": "596e54f277f87f256c328f0c20d94eb127497056d5e6b7d3e6aa32873715d40e",
+      "bytes_svg": 32090,
+      "sha256_png": "81cb6ceb4992b355b040c6a69169181b0729a06b67f5366a19ea5bbe502893aa",
+      "bytes_png": 8021
+    },
+    {
+      "id": "tile-foundry-boiler-wall",
+      "kind": "tile",
+      "function": "seamless tiered riveted dark-steel boiler bulkhead with copper bands and verdigris pipe runs held by clamps",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-foundry-boiler-wall.svg",
+      "png": "tiles/tile-foundry-boiler-wall.png",
+      "sha256_svg": "69014534956ec2a6a8d6911ee97dff34f28656ff2bfea3c8bdddc17715cf0c73",
+      "bytes_svg": 114551,
+      "sha256_png": "871c20ec69b4a836853d7aa48d0621bf1d2d353b64ebc3bf6ca1ea5dce14f6d4",
+      "bytes_png": 18557
+    },
+    {
+      "id": "tile-foundry-gear-pit",
+      "kind": "tile",
+      "function": "seamless dark recessed oil-pan floor with interlocking five-spoke brass and copper cogs and faint oily sheen",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-foundry-gear-pit.svg",
+      "png": "tiles/tile-foundry-gear-pit.png",
+      "sha256_svg": "f5218a390076a580755e5a443ec31574db266b96251b939f305687cb067067d7",
+      "bytes_svg": 79560,
+      "sha256_png": "6c7ff8a2dc3b113554b9180625e480ec267eabddd92bd1da0bf2fee7541d2952",
+      "bytes_png": 50144
+    },
+    {
+      "id": "tile-foundry-plate-corner",
+      "kind": "tile",
+      "function": "rounded transparent top-left outer bronze floor corner with a brass rim; the right and bottom edges carry the bronze-plating pattern",
+      "tiling": "edge-piece",
+      "svg": "tiles/tile-foundry-plate-corner.svg",
+      "png": "tiles/tile-foundry-plate-corner.png",
+      "sha256_svg": "f74f98a3b83acf0f1f1547dc32b003a6976dd0722c3f9a4940c275a768435909",
+      "bytes_svg": 233053,
+      "sha256_png": "59394a1200dd9dcc0a8ca519ac6815221753d310c6cb0064fcfbcbd17c366b65",
+      "bytes_png": 35515
+    },
+    {
+      "id": "tile-foundry-ingot-pyramid",
+      "kind": "tile",
+      "function": "top-down stepped pyramid of gleaming trapezoidal cast-bronze ingots with a soft shadow on a transparent ground; a floor overlay",
+      "tiling": "overlay",
+      "svg": "tiles/tile-foundry-ingot-pyramid.svg",
+      "png": "tiles/tile-foundry-ingot-pyramid.png",
+      "sha256_svg": "1d45192baec32c392c71b9172551d20df9c032258a86f411ac18ae309013d981",
+      "bytes_svg": 11141,
+      "sha256_png": "63babba8fe6fcf55bc125074b8f1ca59c9154c7a5aac6d09b4c43f883beff01f",
+      "bytes_png": 5286
+    },
+    {
+      "id": "tile-foundry-valve-dome",
+      "kind": "tile",
+      "function": "top-down heavy copper steam-manifold dome with a bolted flange, three verdigris pipe stubs, and a five-spoke brass handwheel on a transparent ground; a floor overlay",
+      "tiling": "overlay",
+      "svg": "tiles/tile-foundry-valve-dome.svg",
+      "png": "tiles/tile-foundry-valve-dome.png",
+      "sha256_svg": "9f7954e53b5366ae3269e11c1c9ad28ee7d2d730e09abc607928b2f9abbc9308",
+      "bytes_svg": 31566,
+      "sha256_png": "f676d235e82dac0e1519cdbf4abedbd27a676f047bc3a9e9ff8a8ec04e0627a4",
+      "bytes_png": 34013
+    },
+    {
+      "id": "tile-foundry-gantry-catwalk",
+      "kind": "tile",
+      "function": "riveted dark-metal and brass catwalk with strictly parallel tread bars between two riveted stringers and copper guardrails over a transparent gap; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-foundry-gantry-catwalk.svg",
+      "png": "tiles/tile-foundry-gantry-catwalk.png",
+      "sha256_svg": "b80378ff9e5c2865329f9dbbd8952f32d5e3725c9e95f85aaa708c8e87646a3f",
+      "bytes_svg": 57333,
+      "sha256_png": "4c8ad54a2c44c08d0fbfd55a7cb2a0211e44931cea0e1fc144fcdf043eef7f5e",
+      "bytes_png": 8168
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "2c76c62a254fef29d1bb51cfca8a0b3b5c4d6989025f4cab19ace27229511d82",
+      "bytes": 77
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "c829296ede4a2a4303208928d8869eb2ea02fe135a22b46182a9c62f083993df",
+      "bytes": 3010
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "378cfb4c2409b3ccdabb519af8a4ff60bc0e27f261764a9889a0845c217bfb1e",
+      "bytes": 1224
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "49b8523500a4c3790c188bb9d8c46539b9366fca5fed8b0696a262e56ba49b62",
+      "bytes": 5091
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "09e444aa57a10f196c4919b4f67c8906fd9d838ea0d4eee25dca2c0a2caaeab1",
+      "bytes": 359483
+    },
+    {
+      "path": "sheet/SEAM_PREVIEW.png",
+      "sha256": "02510ceda0dbd8a75c213767bc6e5300f18552f20f1910e1c14f4852cd930606",
+      "bytes": 443365
+    },
+    {
+      "path": "tiles/tile-foundry-boiler-wall.png",
+      "sha256": "871c20ec69b4a836853d7aa48d0621bf1d2d353b64ebc3bf6ca1ea5dce14f6d4",
+      "bytes": 18557
+    },
+    {
+      "path": "tiles/tile-foundry-boiler-wall.svg",
+      "sha256": "69014534956ec2a6a8d6911ee97dff34f28656ff2bfea3c8bdddc17715cf0c73",
+      "bytes": 114551
+    },
+    {
+      "path": "tiles/tile-foundry-bronze-plating.png",
+      "sha256": "ed6da0e1a8ea28a37a6b6468040d880677f84811225006673a8cb454434a4508",
+      "bytes": 33457
+    },
+    {
+      "path": "tiles/tile-foundry-bronze-plating.svg",
+      "sha256": "84d948971236938e55943852217d723fe4d59b99da52f0e7eb3d62147c11cb05",
+      "bytes": 219729
+    },
+    {
+      "path": "tiles/tile-foundry-cast-grating.png",
+      "sha256": "ad3cc618239702d3723fe3fb0c00737dfefa6af03a8c64daa197b3dd531b0eee",
+      "bytes": 26601
+    },
+    {
+      "path": "tiles/tile-foundry-cast-grating.svg",
+      "sha256": "3b984eb6e8e4b9dc32e34c62780e61a66f2772e64151a9dd5f17b1afc0632c36",
+      "bytes": 172843
+    },
+    {
+      "path": "tiles/tile-foundry-casting-grit.png",
+      "sha256": "c75295e6ea3a18948e4948311c0ede0c4b9b20c1903870d34df56de8a941048c",
+      "bytes": 60591
+    },
+    {
+      "path": "tiles/tile-foundry-casting-grit.svg",
+      "sha256": "9b8bc07422342cf45fe3746d9006fbe2dd6df27b53f2d022cc6fd445c303e1dc",
+      "bytes": 390579
+    },
+    {
+      "path": "tiles/tile-foundry-copper-strips.png",
+      "sha256": "503bd64df65f8254c4cbcc4f1ff8e8006184d4e38e3336ea8b10e2cc14d8b4e3",
+      "bytes": 17910
+    },
+    {
+      "path": "tiles/tile-foundry-copper-strips.svg",
+      "sha256": "825629fb1b2e416dfb94ad2c1e158229ed76cf7f8c9edb71bdc23f36c6a29dd7",
+      "bytes": 101945
+    },
+    {
+      "path": "tiles/tile-foundry-gantry-catwalk.png",
+      "sha256": "4c8ad54a2c44c08d0fbfd55a7cb2a0211e44931cea0e1fc144fcdf043eef7f5e",
+      "bytes": 8168
+    },
+    {
+      "path": "tiles/tile-foundry-gantry-catwalk.svg",
+      "sha256": "b80378ff9e5c2865329f9dbbd8952f32d5e3725c9e95f85aaa708c8e87646a3f",
+      "bytes": 57333
+    },
+    {
+      "path": "tiles/tile-foundry-gear-pit.png",
+      "sha256": "6c7ff8a2dc3b113554b9180625e480ec267eabddd92bd1da0bf2fee7541d2952",
+      "bytes": 50144
+    },
+    {
+      "path": "tiles/tile-foundry-gear-pit.svg",
+      "sha256": "f5218a390076a580755e5a443ec31574db266b96251b939f305687cb067067d7",
+      "bytes": 79560
+    },
+    {
+      "path": "tiles/tile-foundry-ingot-pyramid.png",
+      "sha256": "63babba8fe6fcf55bc125074b8f1ca59c9154c7a5aac6d09b4c43f883beff01f",
+      "bytes": 5286
+    },
+    {
+      "path": "tiles/tile-foundry-ingot-pyramid.svg",
+      "sha256": "1d45192baec32c392c71b9172551d20df9c032258a86f411ac18ae309013d981",
+      "bytes": 11141
+    },
+    {
+      "path": "tiles/tile-foundry-molten-trough.png",
+      "sha256": "a44ed98fbf813c7ec9ce7832201c97ec6b13e38e64692de496231c3c1547252a",
+      "bytes": 48977
+    },
+    {
+      "path": "tiles/tile-foundry-molten-trough.svg",
+      "sha256": "a454a111239b5766fa10131631fb6e6de40f5a148ae09d5f0b4f9a21029f7b9a",
+      "bytes": 114876
+    },
+    {
+      "path": "tiles/tile-foundry-plate-corner.png",
+      "sha256": "59394a1200dd9dcc0a8ca519ac6815221753d310c6cb0064fcfbcbd17c366b65",
+      "bytes": 35515
+    },
+    {
+      "path": "tiles/tile-foundry-plate-corner.svg",
+      "sha256": "f74f98a3b83acf0f1f1547dc32b003a6976dd0722c3f9a4940c275a768435909",
+      "bytes": 233053
+    },
+    {
+      "path": "tiles/tile-foundry-trough-rim.png",
+      "sha256": "81cb6ceb4992b355b040c6a69169181b0729a06b67f5366a19ea5bbe502893aa",
+      "bytes": 8021
+    },
+    {
+      "path": "tiles/tile-foundry-trough-rim.svg",
+      "sha256": "596e54f277f87f256c328f0c20d94eb127497056d5e6b7d3e6aa32873715d40e",
+      "bytes": 32090
+    },
+    {
+      "path": "tiles/tile-foundry-valve-dome.png",
+      "sha256": "f676d235e82dac0e1519cdbf4abedbd27a676f047bc3a9e9ff8a8ec04e0627a4",
+      "bytes": 34013
+    },
+    {
+      "path": "tiles/tile-foundry-valve-dome.svg",
+      "sha256": "9f7954e53b5366ae3269e11c1c9ad28ee7d2d730e09abc607928b2f9abbc9308",
+      "bytes": 31566
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-optician-phoropter-refractor">
+  <!-- Open Kit CC0 original geometry: tall brushed brass refractor pillar on a slate foot with a rounded twin eyepiece head and a small dial wheel of cobalt and amber apertures beside a walnut stool with an emerald velvet seat. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-optician-phoropter-refractor</title>
+  <ellipse cx="120" cy="222" rx="96" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <ellipse cx="96" cy="200" rx="34" ry="6" fill="#4a525e" stroke="#1c161e" stroke-width="4" />
+  <rect x="90" y="92" width="12" height="108" rx="2" fill="#d8aa44" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <path d="M94 100 L94 194" fill="none" stroke="#f6dc88" stroke-width="2" stroke-opacity="1" stroke-linecap="round"/>
+  <path d="M50 62 Q50 40 72 40 L120 40 Q142 40 142 62 L142 76 Q142 96 120 96 L72 96 Q50 96 50 76 Z" fill="#d8aa44" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="76" cy="70" rx="12" ry="12" fill="#4a525e" stroke="#1c161e" stroke-width="2.6" />
+  <ellipse cx="76" cy="70" rx="8.6" ry="8.6" fill="#cfe8e4" stroke="#1c161e" stroke-width="1.6" />
+  <path d="M71 68.8 Q71.7 65.2 75 64.5" fill="none" stroke="#f4fffc" stroke-width="1.8" stroke-opacity="1" stroke-linecap="round"/>
+  <ellipse cx="116" cy="70" rx="12" ry="12" fill="#4a525e" stroke="#1c161e" stroke-width="2.6" />
+  <ellipse cx="116" cy="70" rx="8.6" ry="8.6" fill="#cfe8e4" stroke="#1c161e" stroke-width="1.6" />
+  <path d="M111 68.8 Q111.7 65.2 115 64.5" fill="none" stroke="#f4fffc" stroke-width="1.8" stroke-opacity="1" stroke-linecap="round"/>
+  <ellipse cx="96" cy="50" rx="8" ry="8" fill="#2e343e" stroke="#1c161e" stroke-width="2.4" />
+  <ellipse cx="96" cy="45" rx="1.6" ry="1.6" fill="#d89a3a" />
+  <ellipse cx="100.8" cy="48.5" rx="1.6" ry="1.6" fill="#3a5aa8" />
+  <ellipse cx="98.9" cy="54" rx="1.6" ry="1.6" fill="#d89a3a" />
+  <ellipse cx="93.1" cy="54" rx="1.6" ry="1.6" fill="#3a5aa8" />
+  <ellipse cx="91.2" cy="48.5" rx="1.6" ry="1.6" fill="#d89a3a" />
+  <rect x="156" y="168" width="10" height="38" rx="1" fill="#442814" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <rect x="196" y="168" width="10" height="38" rx="1" fill="#442814" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <polygon points="212,156 218,153 218,165 212,168" fill="#442814" stroke="#1c161e" stroke-width="4" stroke-linejoin="round" />
+  <polygon points="148,156 154,153 218,153 212,156" fill="#94643e" stroke="#1c161e" stroke-width="4" stroke-linejoin="round" />
+  <rect x="148" y="156" width="64" height="12" rx="0" fill="#6a4228" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <ellipse cx="180" cy="156" rx="30" ry="5" fill="#2e7a52" stroke="#1c161e" stroke-width="3" />
+  </g>
+</svg>

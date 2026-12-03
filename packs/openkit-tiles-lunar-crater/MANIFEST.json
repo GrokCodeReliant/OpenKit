@@ -1,0 +1,311 @@
+{
+  "pack": "openkit-tiles-lunar-crater",
+  "family": "tiles-lunar-crater",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "tiling_convention": "world-grid tiles on an untrimmed 256x256 canvas; seamless-xy tiles wrap on both axes, seamless-x tiles wrap on the horizontal axis, overlay tiles keep alpha for placement on any floor",
+  "layout": "tiles/<name>.svg + tiles/<name>.png; sheet/CONTACT_SHEET.png; sheet/SEAM_PREVIEW.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and sit outside in files[]",
+  "items": [
+    {
+      "id": "tile-lunar-regolith-powder",
+      "kind": "tile",
+      "function": "seamless cool silver-grey lunar regolith powder with gentle micro-pocks and scattered tiny pebbles",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-lunar-regolith-powder.svg",
+      "png": "tiles/tile-lunar-regolith-powder.png",
+      "sha256_svg": "a57f6fdf50ee5ca63f60a73e47e4e1a7b7b588ad7423cbd8591945ade962ce7f",
+      "bytes_svg": 344284,
+      "sha256_png": "f0f55148a9a44fd463dd9e92376b71bbf7b846ca8eef87812fd1478c4effae10",
+      "bytes_png": 48574
+    },
+    {
+      "id": "tile-lunar-mare-flats",
+      "kind": "tile",
+      "function": "seamless dark charcoal lunar mare floor with smooth cooling fractures meeting at three-way junctions and faint pale pockets",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-lunar-mare-flats.svg",
+      "png": "tiles/tile-lunar-mare-flats.png",
+      "sha256_svg": "020b17758e54a6e55a1d0ae71818374cfe6bf2fb7d39fc45aac9edb60fbca026",
+      "bytes_svg": 93907,
+      "sha256_png": "76de490848a9f401c14584384645dd89d5cf59f3122992edaf72b0508b8dcaca",
+      "bytes_png": 38585
+    },
+    {
+      "id": "tile-lunar-crater-pocks",
+      "kind": "tile",
+      "function": "seamless silver regolith dotted with small impact craters, each with a crisp sun-bright outer crest and a sharp dark interior shadow",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-lunar-crater-pocks.svg",
+      "png": "tiles/tile-lunar-crater-pocks.png",
+      "sha256_svg": "8815e5d0f24922794b39d5983d22693992273274e8acd060e91bc988c283be95",
+      "bytes_svg": 396866,
+      "sha256_png": "a2d10d3486642662313a55207aebbe0557c0eeb8881df8fd18a379e9afa3cbd3",
+      "bytes_png": 58911
+    },
+    {
+      "id": "tile-lunar-hull-panels",
+      "kind": "tile",
+      "function": "seamless brushed titanium outpost floor panels in staggered running bond with T-joints and tiny corner bolts",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-lunar-hull-panels.svg",
+      "png": "tiles/tile-lunar-hull-panels.png",
+      "sha256_svg": "107b2136ecb0177b6eae87e5815cc6436157aca5e02e2a29649333c7762420d4",
+      "bytes_svg": 97806,
+      "sha256_png": "d42fe319c1d40d6e9f606e43d28786d05e76aa746ded17b642bfeccd8c3f0f04",
+      "bytes_png": 15507
+    },
+    {
+      "id": "tile-lunar-solar-array",
+      "kind": "tile",
+      "function": "seamless dark cobalt photovoltaic cell rows separated by slim silver busbars in strictly parallel horizontal bands",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-lunar-solar-array.svg",
+      "png": "tiles/tile-lunar-solar-array.png",
+      "sha256_svg": "0878b533380d7156fcf9421269b328896d4f6327170b9b607491e006596b7544",
+      "bytes_svg": 88585,
+      "sha256_png": "887b97e8339b45d82bd10645cf5af5fadbbd64f52ed76b5bc30c5af192a6510b",
+      "bytes_png": 12505
+    },
+    {
+      "id": "tile-lunar-crater-scarp",
+      "kind": "tile",
+      "function": "stepped sun-bright silver-grey crater escarpment that meets the mare-flats colour cleanly at the bottom edge; transparent top edge; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-lunar-crater-scarp.svg",
+      "png": "tiles/tile-lunar-crater-scarp.png",
+      "sha256_svg": "2b9ded1ab98b09f8a5fd8c7881f89010c984b80d67a2ca6ae60b8484221d4add",
+      "bytes_svg": 47223,
+      "sha256_png": "0621d94a96201fec05403bf3667bc585b3fa6c3d4802c8938829efaf7c241910",
+      "bytes_png": 14518
+    },
+    {
+      "id": "tile-lunar-crater-ridge",
+      "kind": "tile",
+      "function": "seamless tiered shadowed mare-and-regolith escarpment with sun-bright horizontal ledge crests and pale spills",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-lunar-crater-ridge.svg",
+      "png": "tiles/tile-lunar-crater-ridge.png",
+      "sha256_svg": "95047a2471594fb45d4c52d19a0d370b7c3fd34539b0ef98213bf12911895fc0",
+      "bytes_svg": 92777,
+      "sha256_png": "f797d0a3820898ecaf395304a69dcd882ee90973474468b63f3495d364faec8d",
+      "bytes_png": 24239
+    },
+    {
+      "id": "tile-lunar-rover-ruts",
+      "kind": "tile",
+      "function": "seamless silver regolith crossed by a pair of strictly parallel horizontal chevron-ribbed rover tracks",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-lunar-rover-ruts.svg",
+      "png": "tiles/tile-lunar-rover-ruts.png",
+      "sha256_svg": "6e570c3c1bf692ecf05c5ea156087d5e23943bae123b47ef946aeab04e8464f5",
+      "bytes_svg": 349744,
+      "sha256_png": "2aedc0499b716207cdf2032f1e5b14a7d6f9cd07f78a7327251e246a23d64892",
+      "bytes_png": 37812
+    },
+    {
+      "id": "tile-lunar-hull-corner",
+      "kind": "tile",
+      "function": "rounded transparent top-left outer titanium floor corner with a gold trim line; the right and bottom edges carry the hull-panels pattern",
+      "tiling": "edge-piece",
+      "svg": "tiles/tile-lunar-hull-corner.svg",
+      "png": "tiles/tile-lunar-hull-corner.png",
+      "sha256_svg": "79d43c93149238b55d734589f14f8115809d3d6468ffcfc12a5903c6620c93e3",
+      "bytes_svg": 103825,
+      "sha256_png": "db8df466e85e99bf962412baad7374dbe59271ec351937329583af8e8dbd3c7e",
+      "bytes_png": 19539
+    },
+    {
+      "id": "tile-lunar-ejecta-blocks",
+      "kind": "tile",
+      "function": "top-down group of sharp angular dark lunar ejecta blocks with silver powder aprons and crisp low-sun shadows on a transparent ground; a floor overlay",
+      "tiling": "overlay",
+      "svg": "tiles/tile-lunar-ejecta-blocks.svg",
+      "png": "tiles/tile-lunar-ejecta-blocks.png",
+      "sha256_svg": "998fb79d21d7447eae9b6a01fa38cec818e06dcad5cec50c19f4f02ca96550c3",
+      "bytes_svg": 29092,
+      "sha256_png": "a084dceabc34a7b3cf001edf52299435c60376b1af195ba1bbfc629fd1b32bbc",
+      "bytes_png": 28393
+    },
+    {
+      "id": "tile-lunar-beacon-pod",
+      "kind": "tile",
+      "function": "top-down octagonal white-and-gold lunar relay pod with a recessed cobalt sensor annulus and three stabilizer feet spaced 120 degrees apart on a transparent ground; a floor overlay",
+      "tiling": "overlay",
+      "svg": "tiles/tile-lunar-beacon-pod.svg",
+      "png": "tiles/tile-lunar-beacon-pod.png",
+      "sha256_svg": "62a18f50dcaf491162a7a20ef6813b30af0d0e08bebfdf387fc2340f9bfccccb",
+      "bytes_svg": 14063,
+      "sha256_png": "c3647cc868a857ef6516b6ac23a102694bf2eb7ac0d233d1f3b08582a98664fd",
+      "bytes_png": 17753
+    },
+    {
+      "id": "tile-lunar-airlock-gangway",
+      "kind": "tile",
+      "function": "brushed-titanium outpost gangway with strictly parallel ribbed tread slats between two bolted side beams and honey-gold edge trims over a transparent gap; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-lunar-airlock-gangway.svg",
+      "png": "tiles/tile-lunar-airlock-gangway.png",
+      "sha256_svg": "a28bc3fa7baed70d20465396c17925a9067e62d5d4753cb2a67b645a67fa632e",
+      "bytes_svg": 47569,
+      "sha256_png": "8326902b482e568cde61f76f1ea3e208f20eed2e06f3fb393936c57e1e6dce44",
+      "bytes_png": 3049
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "2c76c62a254fef29d1bb51cfca8a0b3b5c4d6989025f4cab19ace27229511d82",
+      "bytes": 77
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "2b6e65e289239f53a8f76b920b0f34aff1dca1bceac0548daf55291913adb1cc",
+      "bytes": 2948
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "cc687ee66a6fc363fb95ca2e065a7e1f7b653eddae52df8a16234df5cccf68a0",
+      "bytes": 1196
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "7c85e3b50cfc3872560c8766a9658ee50c84694ab2e4136238617dfe1e17a9f2",
+      "bytes": 5095
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "128556a8522a23dd0b0f9b229d108448dc7e5142070c3f362b5f67745f3d2062",
+      "bytes": 319732
+    },
+    {
+      "path": "sheet/SEAM_PREVIEW.png",
+      "sha256": "92029f08c3d2746e7435e163ed1b8d14c08ce9daff4210912e29f586571c330c",
+      "bytes": 448397
+    },
+    {
+      "path": "tiles/tile-lunar-airlock-gangway.png",
+      "sha256": "8326902b482e568cde61f76f1ea3e208f20eed2e06f3fb393936c57e1e6dce44",
+      "bytes": 3049
+    },
+    {
+      "path": "tiles/tile-lunar-airlock-gangway.svg",
+      "sha256": "a28bc3fa7baed70d20465396c17925a9067e62d5d4753cb2a67b645a67fa632e",
+      "bytes": 47569
+    },
+    {
+      "path": "tiles/tile-lunar-beacon-pod.png",
+      "sha256": "c3647cc868a857ef6516b6ac23a102694bf2eb7ac0d233d1f3b08582a98664fd",
+      "bytes": 17753
+    },
+    {
+      "path": "tiles/tile-lunar-beacon-pod.svg",
+      "sha256": "62a18f50dcaf491162a7a20ef6813b30af0d0e08bebfdf387fc2340f9bfccccb",
+      "bytes": 14063
+    },
+    {
+      "path": "tiles/tile-lunar-crater-pocks.png",
+      "sha256": "a2d10d3486642662313a55207aebbe0557c0eeb8881df8fd18a379e9afa3cbd3",
+      "bytes": 58911
+    },
+    {
+      "path": "tiles/tile-lunar-crater-pocks.svg",
+      "sha256": "8815e5d0f24922794b39d5983d22693992273274e8acd060e91bc988c283be95",
+      "bytes": 396866
+    },
+    {
+      "path": "tiles/tile-lunar-crater-ridge.png",
+      "sha256": "f797d0a3820898ecaf395304a69dcd882ee90973474468b63f3495d364faec8d",
+      "bytes": 24239
+    },
+    {
+      "path": "tiles/tile-lunar-crater-ridge.svg",
+      "sha256": "95047a2471594fb45d4c52d19a0d370b7c3fd34539b0ef98213bf12911895fc0",
+      "bytes": 92777
+    },
+    {
+      "path": "tiles/tile-lunar-crater-scarp.png",
+      "sha256": "0621d94a96201fec05403bf3667bc585b3fa6c3d4802c8938829efaf7c241910",
+      "bytes": 14518
+    },
+    {
+      "path": "tiles/tile-lunar-crater-scarp.svg",
+      "sha256": "2b9ded1ab98b09f8a5fd8c7881f89010c984b80d67a2ca6ae60b8484221d4add",
+      "bytes": 47223
+    },
+    {
+      "path": "tiles/tile-lunar-ejecta-blocks.png",
+      "sha256": "a084dceabc34a7b3cf001edf52299435c60376b1af195ba1bbfc629fd1b32bbc",
+      "bytes": 28393
+    },
+    {
+      "path": "tiles/tile-lunar-ejecta-blocks.svg",
+      "sha256": "998fb79d21d7447eae9b6a01fa38cec818e06dcad5cec50c19f4f02ca96550c3",
+      "bytes": 29092
+    },
+    {
+      "path": "tiles/tile-lunar-hull-corner.png",
+      "sha256": "db8df466e85e99bf962412baad7374dbe59271ec351937329583af8e8dbd3c7e",
+      "bytes": 19539
+    },
+    {
+      "path": "tiles/tile-lunar-hull-corner.svg",
+      "sha256": "79d43c93149238b55d734589f14f8115809d3d6468ffcfc12a5903c6620c93e3",
+      "bytes": 103825
+    },
+    {
+      "path": "tiles/tile-lunar-hull-panels.png",
+      "sha256": "d42fe319c1d40d6e9f606e43d28786d05e76aa746ded17b642bfeccd8c3f0f04",
+      "bytes": 15507
+    },
+    {
+      "path": "tiles/tile-lunar-hull-panels.svg",
+      "sha256": "107b2136ecb0177b6eae87e5815cc6436157aca5e02e2a29649333c7762420d4",
+      "bytes": 97806
+    },
+    {
+      "path": "tiles/tile-lunar-mare-flats.png",
+      "sha256": "76de490848a9f401c14584384645dd89d5cf59f3122992edaf72b0508b8dcaca",
+      "bytes": 38585
+    },
+    {
+      "path": "tiles/tile-lunar-mare-flats.svg",
+      "sha256": "020b17758e54a6e55a1d0ae71818374cfe6bf2fb7d39fc45aac9edb60fbca026",
+      "bytes": 93907
+    },
+    {
+      "path": "tiles/tile-lunar-regolith-powder.png",
+      "sha256": "f0f55148a9a44fd463dd9e92376b71bbf7b846ca8eef87812fd1478c4effae10",
+      "bytes": 48574
+    },
+    {
+      "path": "tiles/tile-lunar-regolith-powder.svg",
+      "sha256": "a57f6fdf50ee5ca63f60a73e47e4e1a7b7b588ad7423cbd8591945ade962ce7f",
+      "bytes": 344284
+    },
+    {
+      "path": "tiles/tile-lunar-rover-ruts.png",
+      "sha256": "2aedc0499b716207cdf2032f1e5b14a7d6f9cd07f78a7327251e246a23d64892",
+      "bytes": 37812
+    },
+    {
+      "path": "tiles/tile-lunar-rover-ruts.svg",
+      "sha256": "6e570c3c1bf692ecf05c5ea156087d5e23943bae123b47ef946aeab04e8464f5",
+      "bytes": 349744
+    },
+    {
+      "path": "tiles/tile-lunar-solar-array.png",
+      "sha256": "887b97e8339b45d82bd10645cf5af5fadbbd64f52ed76b5bc30c5af192a6510b",
+      "bytes": 12505
+    },
+    {
+      "path": "tiles/tile-lunar-solar-array.svg",
+      "sha256": "0878b533380d7156fcf9421269b328896d4f6327170b9b607491e006596b7544",
+      "bytes": 88585
+    }
+  ]
+}

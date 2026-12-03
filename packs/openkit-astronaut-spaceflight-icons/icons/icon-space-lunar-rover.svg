@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-space-lunar-rover">
+  <!-- Open Kit CC0 original geometry: compact open-frame white and gold lunar rover with two chunky mesh wheels with five spokes each, orange fenders, a front console, an orange seat and a rear dish. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-space-lunar-rover</title>
+  <g transform="translate(0 -8) translate(128 128) scale(0.92) translate(-128 -128)">
+  <path d="M190 140 L200 92" fill="none" stroke="#1c161e" stroke-width="10" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M190 140 L200 92" fill="none" stroke="#aab4c2" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M178 92 Q200 108 230 86 Q216 64 194 66 Z" fill="#e8eef4" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <circle cx="206" cy="82" r="3.5" fill="#e0a828" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" />
+  <path d="M120 140 V104 H150" fill="none" stroke="#1c161e" stroke-width="11" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M120 140 V104 H150" fill="none" stroke="#aab4c2" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M124 122 H160 V134 H124 Z" fill="#f06a1c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M64 140 L70 108" fill="none" stroke="#1c161e" stroke-width="10" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M64 140 L70 108" fill="none" stroke="#aab4c2" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M58 94 H86 V112 H58 Z" fill="#e8eef4" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M63 99 H81 V107 H63 Z" fill="#30d8f8" />
+  <path d="M30 150 L224 136 L226 154 L34 166 Z" fill="#e8eef4" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M40 164 L216 152 L210 162 L46 172 Z" fill="#e0a828" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <circle cx="70" cy="184" r="32" fill="#343a46" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <circle cx="70" cy="184" r="24" fill="#7a8494" />
+  <circle cx="70" cy="184" r="24" fill="none" stroke="#aab4c2" stroke-width="2" stroke-dasharray="3 3" opacity="0.8"/>
+  <path d="M70 184 L70.0 161.0" fill="none" stroke="#1c2028" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M70 184 L91.9 176.9" fill="none" stroke="#1c2028" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M70 184 L83.5 202.6" fill="none" stroke="#1c2028" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M70 184 L56.5 202.6" fill="none" stroke="#1c2028" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M70 184 L48.1 176.9" fill="none" stroke="#1c2028" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" />
+  <circle cx="70" cy="184" r="8" fill="#e0a828" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <circle cx="186" cy="176" r="32" fill="#343a46" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <circle cx="186" cy="176" r="24" fill="#7a8494" />
+  <circle cx="186" cy="176" r="24" fill="none" stroke="#aab4c2" stroke-width="2" stroke-dasharray="3 3" opacity="0.8"/>
+  <path d="M186 176 L186.0 153.0" fill="none" stroke="#1c2028" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M186 176 L207.9 168.9" fill="none" stroke="#1c2028" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M186 176 L199.5 194.6" fill="none" stroke="#1c2028" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M186 176 L172.5 194.6" fill="none" stroke="#1c2028" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M186 176 L164.1 168.9" fill="none" stroke="#1c2028" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" />
+  <circle cx="186" cy="176" r="8" fill="#e0a828" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <path d="M32 170 Q70 132 108 166" fill="none" stroke="#1c161e" stroke-width="12"/>
+  <path d="M32 170 Q70 132 108 166" fill="none" stroke="#f06a1c" stroke-width="5"/>
+  <path d="M148 162 Q186 124 224 158" fill="none" stroke="#1c161e" stroke-width="12"/>
+  <path d="M148 162 Q186 124 224 158" fill="none" stroke="#f06a1c" stroke-width="5"/>
+  </g>
+</svg>

@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-sprites-props-windmill-millhouse",
+  "family": "windmill-millhouse-props",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "world-prop footing: floor-contact centre near x=128, y=216 on the untrimmed 256x256 canvas; pivot (128, 216); the soft contact shadow sits under the footing",
+  "layout": "sprites/<name>.svg + sprites/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and are listed in the checksum file",
+  "items": [
+    {
+      "id": "prop-mill-winnowing-fan",
+      "kind": "sprite",
+      "function": "hand cranked wooden rotary grain winnowing blower box with a round side drum casing a curved crank handle a wheat hopper and twin lower chaff and grain exit spouts",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-mill-winnowing-fan.svg",
+      "png": "sprites/prop-mill-winnowing-fan.png",
+      "sha256_svg": "f10b81def60e8e42d400b2ed857c624a8be2c18841738b49c1581c77edc5900b",
+      "bytes_svg": 3393,
+      "sha256_png": "6771e14dfc17e802a1e8e729eee7ec6b428056f77062378c5e2e70a1a974483f",
+      "bytes_png": 14339
+    },
+    {
+      "id": "prop-mill-bolting-reel",
+      "kind": "sprite",
+      "function": "inclined hexagonal cream linen flour sifting bolting drum inside a sturdy rectangular timber frame with a side handwheel and a flour outlet spout",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-mill-bolting-reel.svg",
+      "png": "sprites/prop-mill-bolting-reel.png",
+      "sha256_svg": "58424688e50287eb79d106a5cb75de587eab7716e7e13d8522d2b77e300e3fdb",
+      "bytes_svg": 3740,
+      "sha256_png": "4dfe48339d2ea01a10399212382a7144ea41e95b5a76ee9a88b4af025024a9e8",
+      "bytes_png": 14037
+    },
+    {
+      "id": "prop-mill-flour-sifter",
+      "kind": "sprite",
+      "function": "tall wooden rocker cradle flour bolting sieve box on a curved rocking base with fine parallel sieve ribs on its tray and a side handle",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-mill-flour-sifter.svg",
+      "png": "sprites/prop-mill-flour-sifter.png",
+      "sha256_svg": "d69a6912ad48264510e84f4834e543577c01e270a1ae97f09af52f3779761e44",
+      "bytes_svg": 3146,
+      "sha256_png": "4b4527688dba85473c4b5660eac587d09fb5aa4b7f6085182a88b9b056fbcb95",
+      "bytes_png": 10253
+    },
+    {
+      "id": "prop-mill-moisture-tester",
+      "kind": "sprite",
+      "function": "grain moisture tester stand with an arched pine board a round gauge card and three glass tubes of golden wheat in brass caps",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-mill-moisture-tester.svg",
+      "png": "sprites/prop-mill-moisture-tester.png",
+      "sha256_svg": "e74e7ec8dd7746ef9a14d375b834ab019db5f973cef1ff43ca95ca989071bb2f",
+      "bytes_svg": 4057,
+      "sha256_png": "6edecde02a8bd5ab2ee2451d5349d7f4a3cb9248af831a99cbc11552eed1a671",
+      "bytes_png": 10564
+    },
+    {
+      "id": "prop-mill-sail-roller",
+      "kind": "sprite",
+      "function": "windmill sail canvas roller with a thick cream canvas roll between two timber posts a hanging canvas flap and an iron crank handle",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-mill-sail-roller.svg",
+      "png": "sprites/prop-mill-sail-roller.png",
+      "sha256_svg": "8ea02a35a1cf315067af56db2e5fa73a1f3c8b7e8ffa54a23b5cd875a5e1c931",
+      "bytes_svg": 3407,
+      "sha256_png": "d8d1ab62d4b55408dfee849075d4524f2cb0a8ac7eec2f0335d13f4698bec6a2",
+      "bytes_png": 7722
+    },
+    {
+      "id": "prop-mill-steelyard",
+      "kind": "sprite",
+      "function": "mill floor steelyard weighing beam hanging from a timber gallows arm with a sliding iron poise weight and a plump burlap flour sack on its hook",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-mill-steelyard.svg",
+      "png": "sprites/prop-mill-steelyard.png",
+      "sha256_svg": "1370e058964de596951b18f225354c2d7d8ebc288924a8a929aac192178be86a",
+      "bytes_svg": 3801,
+      "sha256_png": "6a5894dc1f6c7eb6495cdf346c9e7a78696577a1217e231bbf88ff04983c4872",
+      "bytes_png": 10793
+    },
+    {
+      "id": "prop-mill-corn-crib",
+      "kind": "sprite",
+      "function": "slatted wooden grain crib on grey staddle stones with golden wheat glimpsed between its vertical slats and a shingled gable roof",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-mill-corn-crib.svg",
+      "png": "sprites/prop-mill-corn-crib.png",
+      "sha256_svg": "221aca42d97a92f0049d491407c5d8497601630a6d68a18f7fa449159b960e4e",
+      "bytes_svg": 4201,
+      "sha256_png": "b04120335c30701a29099b926055d83ef309546b5fdfdfdfe923d36878b885f7",
+      "bytes_png": 8343
+    },
+    {
+      "id": "prop-mill-weathercock",
+      "kind": "sprite",
+      "function": "sheet iron weathercock rooster perched on a pointing arrow atop a timber post with two iron stays and a granite plinth",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-mill-weathercock.svg",
+      "png": "sprites/prop-mill-weathercock.png",
+      "sha256_svg": "a9a15fdb9ec5d07063b1269831b406b996cbde746e7852a8262d6ea8e32ef0b9",
+      "bytes_svg": 3212,
+      "sha256_png": "f0fa2df1883820aa1abba6591546d5c9b131125ff3ba8c4cddc4df3d6149f603",
+      "bytes_png": 8899
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "77ec2d61a478e8b17ad737f3c420b0f3f4a11dadb265e09892477c0f1ca2c91d",
+      "bytes": 3101
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "62f35d33de439f34a0433238ece588c2d8889d11cb2317fce28ebcc095d2cac6",
+      "bytes": 988
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "de94c54c04e65d2d9ba2f9c0a6c84dd138ede9269f1c78c8c0184886324f8f06",
+      "bytes": 3814
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "bc7a9116a9822d6694f58467384f3cfe14c15295d95019b52e7b73a5ee7cf6dc",
+      "bytes": 79431
+    },
+    {
+      "path": "sprites/prop-mill-bolting-reel.png",
+      "sha256": "4dfe48339d2ea01a10399212382a7144ea41e95b5a76ee9a88b4af025024a9e8",
+      "bytes": 14037
+    },
+    {
+      "path": "sprites/prop-mill-bolting-reel.svg",
+      "sha256": "58424688e50287eb79d106a5cb75de587eab7716e7e13d8522d2b77e300e3fdb",
+      "bytes": 3740
+    },
+    {
+      "path": "sprites/prop-mill-corn-crib.png",
+      "sha256": "b04120335c30701a29099b926055d83ef309546b5fdfdfdfe923d36878b885f7",
+      "bytes": 8343
+    },
+    {
+      "path": "sprites/prop-mill-corn-crib.svg",
+      "sha256": "221aca42d97a92f0049d491407c5d8497601630a6d68a18f7fa449159b960e4e",
+      "bytes": 4201
+    },
+    {
+      "path": "sprites/prop-mill-flour-sifter.png",
+      "sha256": "4b4527688dba85473c4b5660eac587d09fb5aa4b7f6085182a88b9b056fbcb95",
+      "bytes": 10253
+    },
+    {
+      "path": "sprites/prop-mill-flour-sifter.svg",
+      "sha256": "d69a6912ad48264510e84f4834e543577c01e270a1ae97f09af52f3779761e44",
+      "bytes": 3146
+    },
+    {
+      "path": "sprites/prop-mill-moisture-tester.png",
+      "sha256": "6edecde02a8bd5ab2ee2451d5349d7f4a3cb9248af831a99cbc11552eed1a671",
+      "bytes": 10564
+    },
+    {
+      "path": "sprites/prop-mill-moisture-tester.svg",
+      "sha256": "e74e7ec8dd7746ef9a14d375b834ab019db5f973cef1ff43ca95ca989071bb2f",
+      "bytes": 4057
+    },
+    {
+      "path": "sprites/prop-mill-sail-roller.png",
+      "sha256": "d8d1ab62d4b55408dfee849075d4524f2cb0a8ac7eec2f0335d13f4698bec6a2",
+      "bytes": 7722
+    },
+    {
+      "path": "sprites/prop-mill-sail-roller.svg",
+      "sha256": "8ea02a35a1cf315067af56db2e5fa73a1f3c8b7e8ffa54a23b5cd875a5e1c931",
+      "bytes": 3407
+    },
+    {
+      "path": "sprites/prop-mill-steelyard.png",
+      "sha256": "6a5894dc1f6c7eb6495cdf346c9e7a78696577a1217e231bbf88ff04983c4872",
+      "bytes": 10793
+    },
+    {
+      "path": "sprites/prop-mill-steelyard.svg",
+      "sha256": "1370e058964de596951b18f225354c2d7d8ebc288924a8a929aac192178be86a",
+      "bytes": 3801
+    },
+    {
+      "path": "sprites/prop-mill-weathercock.png",
+      "sha256": "f0fa2df1883820aa1abba6591546d5c9b131125ff3ba8c4cddc4df3d6149f603",
+      "bytes": 8899
+    },
+    {
+      "path": "sprites/prop-mill-weathercock.svg",
+      "sha256": "a9a15fdb9ec5d07063b1269831b406b996cbde746e7852a8262d6ea8e32ef0b9",
+      "bytes": 3212
+    },
+    {
+      "path": "sprites/prop-mill-winnowing-fan.png",
+      "sha256": "6771e14dfc17e802a1e8e729eee7ec6b428056f77062378c5e2e70a1a974483f",
+      "bytes": 14339
+    },
+    {
+      "path": "sprites/prop-mill-winnowing-fan.svg",
+      "sha256": "f10b81def60e8e42d400b2ed857c624a8be2c18841738b49c1581c77edc5900b",
+      "bytes": 3393
+    }
+  ]
+}

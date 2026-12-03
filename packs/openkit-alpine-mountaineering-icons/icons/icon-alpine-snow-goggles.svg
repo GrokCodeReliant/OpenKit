@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-alpine-snow-goggles">
+  <!-- Open Kit CC0 original geometry: leather-rimmed glacier goggles with dark round tinted lenses, side leather shields and blue head straps with brass buckles. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-alpine-snow-goggles</title>
+  <g transform="translate(0 2) translate(128 128) scale(0.86) translate(-128 -128)">
+  <path d="M6 118 H32 V146 H6 Z" fill="#2858d0" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M8 126 H30" fill="none" stroke="#7aa0f4" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" opacity="0.9"/>
+  <path d="M10 114 H22 V150 H10 Z" fill="#c8963a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M224 118 H250 V146 H224 Z" fill="#2858d0" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M226 126 H248" fill="none" stroke="#7aa0f4" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" opacity="0.9"/>
+  <path d="M234 114 H246 V150 H234 Z" fill="#c8963a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M56 92 Q28 90 28 116 V150 Q28 176 56 172 Z" fill="#8a5428" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M50 102 Q36 102 36 120 V146 Q36 162 50 162" fill="none" stroke="#b87a40" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 4" opacity="0.85"/>
+  <path d="M200 92 Q228 90 228 116 V150 Q228 176 200 172 Z" fill="#8a5428" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M206 102 Q220 102 220 120 V146 Q220 162 206 162" fill="none" stroke="#b87a40" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 4" opacity="0.85"/>
+  <path d="M112 116 H144 V140 H112 Z" fill="#8a5428" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M118 140 Q128 160 138 140 Z" fill="#4a2a14" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <circle cx="90" cy="130" r="40" fill="#8a5428" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <circle cx="90" cy="130" r="29" fill="#202833" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <ellipse cx="82" cy="120" rx="12" ry="6" fill="#ffffff" transform="rotate(-30 82 120)" opacity="0.7"/>
+  <path d="M73 142 Q90 152 107 142" fill="none" stroke="#5a6a82" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+  <path d="M56 118 Q60 100 72 96" fill="none" stroke="#b87a40" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+  <circle cx="166" cy="130" r="40" fill="#8a5428" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <circle cx="166" cy="130" r="29" fill="#202833" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <ellipse cx="158" cy="120" rx="12" ry="6" fill="#ffffff" transform="rotate(-30 158 120)" opacity="0.7"/>
+  <path d="M149 142 Q166 152 183 142" fill="none" stroke="#5a6a82" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+  <path d="M132 118 Q136 100 148 96" fill="none" stroke="#b87a40" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+  </g>
+</svg>

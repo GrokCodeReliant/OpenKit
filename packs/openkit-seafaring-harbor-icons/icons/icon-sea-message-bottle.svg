@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-sea-message-bottle">
+  <!-- Open Kit CC0 original geometry: sea-green glass bottle with a wax-sealed cork holding a rolled parchment scroll. Inventory icon; visual center alignment on 256 canvas (not an engine ground pivot). No fonts/scripts/external refs. -->
+  <title>icon-sea-message-bottle</title>
+  <g transform="translate(8 0) rotate(24 128 128) translate(128 128) scale(1.02) translate(-128 -128)">
+  <path d="M92 118 Q92 98 108 90 L112 62 H144 L148 90 Q164 98 164 118 V206 Q164 226 144 226 H112 Q92 226 92 206 Z" fill="#58b896" />
+  <g transform="rotate(-8 128 170)">
+  <path d="M104 138 H152 V210 H104 Z" fill="#dcc890" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M110 144 H122 V204 H110 Z" fill="#f0e4be" />
+  <ellipse cx="128" cy="138" rx="24" ry="7" fill="#f0e4be" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <ellipse cx="128" cy="210" rx="24" ry="7" fill="#b89c68" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <ellipse cx="128" cy="138" rx="8" ry="3" fill="#b89c68" />
+  <path d="M114 164 H142" fill="none" stroke="#6a4a2a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M114 176 H138" fill="none" stroke="#6a4a2a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M114 188 H142" fill="none" stroke="#6a4a2a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <path d="M92 118 Q92 98 108 90 L112 62 H144 L148 90 Q164 98 164 118 V206 Q164 226 144 226 H112 Q92 226 92 206 Z" fill="#a6e8cc" opacity="0.38"/>
+  <path d="M92 118 Q92 98 108 90 L112 62 H144 L148 90 Q164 98 164 118 V206 Q164 226 144 226 H112 Q92 226 92 206 Z" fill="none" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <path d="M100 126 V200" fill="none" stroke="#2c7a66" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" opacity="0.6"/>
+  <path d="M156 130 V200" fill="none" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" opacity="0.7"/>
+  <path d="M106 112 Q108 100 118 96" fill="none" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+  <path d="M106 60 H150 V70 H106 Z" fill="#a6e8cc" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M112 24 H144 L146 62 H110 Z" fill="#c49a62" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M118 34 V54" fill="none" stroke="#e6c48c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M138 32 V56" fill="none" stroke="#8a6a3a" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M104 54 Q128 40 152 54 Q156 76 146 78 Q142 70 136 74 Q130 86 124 76 Q116 72 110 78 Q100 74 104 54 Z" fill="#c93a3a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <ellipse cx="120" cy="56" rx="8" ry="3.5" fill="#ee6a5c" transform="rotate(-15 120 56)" />
+  </g>
+</svg>

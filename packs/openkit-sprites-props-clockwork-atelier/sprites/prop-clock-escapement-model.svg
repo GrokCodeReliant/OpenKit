@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-clock-escapement-model">
+  <!-- Open Kit CC0 original geometry: tabletop open frame brass clockwork escapement demonstrator on a stepped walnut plinth with a five hole brass escape wheel a blued steel anchor pallet and ruby jewel pivots. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-clock-escapement-model</title>
+  <ellipse cx="126" cy="222" rx="100" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <polygon points="204,186 220,179 220,199 204,206" fill="#38220f" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="52,186 68,179 220,179 204,186" fill="#7a5636" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="52" y="186" width="152" height="20" rx="0" fill="#5a3a24" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <polygon points="190,168 204,162 204,180 190,186" fill="#38220f" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="66,168 80,162 204,162 190,168" fill="#7a5636" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="66" y="168" width="124" height="18" rx="0" fill="#7a5636" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="70" y="56" width="12" height="116" rx="2" fill="#d8aa44" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="73" y="60" width="3" height="108" fill="#ffffff" fill-opacity="0.5"/>
+  <rect x="176" y="56" width="12" height="116" rx="2" fill="#d8aa44" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="179" y="60" width="3" height="108" fill="#ffffff" fill-opacity="0.5"/>
+  <rect x="64" y="48" width="124" height="12" rx="3" fill="#d8aa44" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="64" y="164" width="124" height="8" rx="2" fill="#9a6e1a" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round"/>
+  <polygon points="168,124 160.1,131.5 158.4,136.8 164.5,140.3 154.3,144 150.6,148.1 154.8,153.7 143.9,152.9 138.9,155.2 140.4,162 130.8,156.9 125.2,156.9 123.8,163.8 117.1,155.2 112.1,152.9 108,158.6 105.4,148.1 101.7,144 95.6,147.5 97.6,136.8 95.9,131.5 88.9,132.3 95,123.3 95.6,117.8 88.9,115.7 98.1,109.9 100.9,105.2 95.6,100.5 106.4,99 110.9,95.8 108,89.4 118.5,92.4 123.9,91.3 123.8,84.2 132.1,91.3 137.5,92.4 140.4,86 145.1,95.8 149.6,99 154.8,94.3 155.1,105.2 157.9,109.9 164.5,107.7 160.4,117.8 161,123.3" fill="#d8aa44" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round" />
+  <ellipse cx="128" cy="124" rx="30" ry="30" fill="#d8aa44" />
+  <ellipse cx="128" cy="107" rx="6.4" ry="6.4" fill="#3a2410" stroke="#1c161e" stroke-width="3.2" />
+  <ellipse cx="144.2" cy="118.7" rx="6.4" ry="6.4" fill="#3a2410" stroke="#1c161e" stroke-width="3.2" />
+  <ellipse cx="138" cy="137.8" rx="6.4" ry="6.4" fill="#3a2410" stroke="#1c161e" stroke-width="3.2" />
+  <ellipse cx="118" cy="137.8" rx="6.4" ry="6.4" fill="#3a2410" stroke="#1c161e" stroke-width="3.2" />
+  <ellipse cx="111.8" cy="118.7" rx="6.4" ry="6.4" fill="#3a2410" stroke="#1c161e" stroke-width="3.2" />
+  <ellipse cx="128" cy="124" rx="7" ry="7" fill="#c8203c" stroke="#1c161e" stroke-width="3.6" />
+  <ellipse cx="126" cy="122" rx="2.4" ry="2" fill="#ffffff" fill-opacity="0.7"/>
+  <path d="M128 66 L106 88 L112 92 M128 66 L150 88 L144 92" fill="none" stroke="#1c161e" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 66 L106 88 L112 92 M128 66 L150 88 L144 92" fill="none" stroke="#3a5a8a" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <polygon points="102,86 112,82 114,94 104,96" fill="#223a5c" stroke="#1c161e" stroke-width="3.2" stroke-linejoin="round" />
+  <polygon points="142,82 154,86 152,96 142,94" fill="#223a5c" stroke="#1c161e" stroke-width="3.2" stroke-linejoin="round" />
+  <ellipse cx="128" cy="64" rx="8" ry="8" fill="#c8203c" stroke="#1c161e" stroke-width="3.8" />
+  <ellipse cx="126" cy="61" rx="2.6" ry="2" fill="#ffffff" fill-opacity="0.7"/>
+  <path d="M128 56 L128 48" fill="none" stroke="#223a5c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+</svg>

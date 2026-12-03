@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-arch-trilobite-fossil">
+  <!-- Open Kit CC0 original geometry: fossilized segmented trilobite with a domed head shield, genal spines, stacked thorax segments and a tail shield, preserved in a warm ochre limestone slab. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-arch-trilobite-fossil</title>
+  <g transform="translate(0 -4) translate(128 128) scale(0.95) translate(-128 -128)">
+  <path d="M34 102 L52 68 L98 50 L150 56 L204 70 L224 112 L218 170 L196 216 L148 234 L92 232 L48 210 L30 160 Z" fill="#a8701c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M34 92 L52 58 L98 40 L150 46 L204 60 L224 102 L218 160 L196 206 L148 224 L92 222 L48 200 L30 150 Z" fill="#d9a24c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M52 62 L98 46 L150 52 L120 70 L70 84 Z" fill="#f0cc82" opacity="0.9"/>
+  <path d="M206 104 L196 134 L206 156" fill="none" stroke="#a8701c" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+  <path d="M50 190 L72 176" fill="none" stroke="#a8701c" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+  <circle cx="60" cy="120" r="4" fill="#f0cc82" />
+  <circle cx="190" cy="190" r="4" fill="#f0cc82" />
+  <circle cx="180" cy="70" r="3.5" fill="#f0cc82" />
+  <circle cx="74" cy="206" r="3.5" fill="#f0cc82" />
+  <g transform="translate(128 128) scale(0.86) translate(-128 -128)">
+  <path d="M82 94 L66 122 L96 106 Z" fill="#f1dcab" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M174 94 L190 122 L160 106 Z" fill="#f1dcab" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M82.0 108 Q128 103 174.0 108 L172.0 124 Q128 119 84.0 124 Z" fill="#f1dcab" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <ellipse cx="128" cy="115" rx="16.6" ry="5.5" fill="#fff2cc" opacity="0.95"/>
+  <path d="M85.6 123 Q128 118 170.4 123 L168.4 139 Q128 134 87.6 139 Z" fill="#f1dcab" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <ellipse cx="128" cy="130" rx="15.3" ry="5.5" fill="#fff2cc" opacity="0.95"/>
+  <path d="M89.2 138 Q128 133 166.8 138 L164.8 154 Q128 149 91.2 154 Z" fill="#f1dcab" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <ellipse cx="128" cy="145" rx="14" ry="5.5" fill="#fff2cc" opacity="0.95"/>
+  <path d="M92.8 153 Q128 148 163.2 153 L161.2 169 Q128 164 94.8 169 Z" fill="#f1dcab" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <ellipse cx="128" cy="160" rx="12.7" ry="5.5" fill="#fff2cc" opacity="0.95"/>
+  <path d="M96.4 168 Q128 163 159.6 168 L157.6 184 Q128 179 98.4 184 Z" fill="#f1dcab" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <ellipse cx="128" cy="175" rx="11.4" ry="5.5" fill="#fff2cc" opacity="0.95"/>
+  <path d="M100.0 183 Q128 178 156.0 183 L154.0 199 Q128 194 102.0 199 Z" fill="#f1dcab" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <ellipse cx="128" cy="190" rx="10.1" ry="5.5" fill="#fff2cc" opacity="0.95"/>
+  <path d="M103.6 198 Q128 193 152.4 198 L150.4 214 Q128 209 105.6 214 Z" fill="#f1dcab" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <ellipse cx="128" cy="205" rx="8.8" ry="5.5" fill="#fff2cc" opacity="0.95"/>
+  <path d="M104 214 Q128 200 152 214 Q146 236 128 238 Q110 236 104 214 Z" fill="#f1dcab" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M76 112 Q76 52 128 50 Q180 52 180 112 Q128 98 76 112 Z" fill="#f1dcab" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M96 98 Q100 66 128 64 Q156 66 160 98 Q128 88 96 98 Z" fill="#fff2cc" opacity="0.95"/>
+  <ellipse cx="98" cy="78" rx="8" ry="11" fill="#8a5a1a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" transform="rotate(-20 98 78)" />
+  <ellipse cx="158" cy="78" rx="8" ry="11" fill="#8a5a1a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" transform="rotate(20 158 78)" />
+  </g>
+  </g>
+</svg>

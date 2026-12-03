@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-clay-cobalt-bowl">
+  <!-- Open Kit CC0 original geometry: shallow cream ceramic bowl decorated inside with a bold cobalt-blue six-petal rosette floral medallion and a blue rim band. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-clay-cobalt-bowl</title>
+  <g transform="translate(0 4) translate(128 128) scale(0.94) translate(-128 -128)">
+  <path d="M92 206 H164 V226 Q128 238 92 226 Z" fill="#d8caa0" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M24 100 C26 172 76 218 128 218 C180 218 230 172 232 100 Z" fill="#f6eed2" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <path d="M32 124 C40 170 74 204 104 212 C70 188 52 156 46 124 Z" fill="#fffaec" opacity="0.95"/>
+  <path d="M226 120 C220 168 190 202 156 214 C190 190 208 156 214 118 Z" fill="#d8caa0" opacity="0.6"/>
+  <path d="M32 118 C36 142 44 160 56 178 H200 C212 160 222 142 226 118 Q128 138 32 118 Z" fill="#2658c8" opacity="0.0"/>
+  <path d="M44 150 Q128 188 212 150" fill="none" stroke="#2658c8" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M52 166 Q128 202 204 166" fill="none" stroke="#2658c8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity="0.9"/>
+  <ellipse cx="128" cy="100" rx="104" ry="46" fill="#2658c8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <ellipse cx="128" cy="100" rx="92" ry="38" fill="#f6eed2" />
+  <ellipse cx="128" cy="101" rx="80" ry="32" fill="#fffaec" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <ellipse cx="128" cy="104" rx="76" ry="28" fill="#f6eed2" opacity="0.7"/>
+  <g transform="translate(128 103) scale(1 0.42)">
+  <ellipse cx="41.8" cy="0" rx="31.7" ry="18.7" fill="#2658c8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <ellipse cx="20.9" cy="36.2" rx="31.7" ry="18.7" fill="#2658c8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" transform="rotate(59.99999999999999 20.9 36.2)" />
+  <ellipse cx="-20.9" cy="36.2" rx="31.7" ry="18.7" fill="#2658c8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" transform="rotate(119.99999999999999 -20.9 36.2)" />
+  <ellipse cx="-41.8" cy="0" rx="31.7" ry="18.7" fill="#2658c8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" transform="rotate(180.0 -41.8 0)" />
+  <ellipse cx="-20.9" cy="-36.2" rx="31.7" ry="18.7" fill="#2658c8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" transform="rotate(239.99999999999997 -20.9 -36.2)" />
+  <ellipse cx="20.9" cy="-36.2" rx="31.7" ry="18.7" fill="#2658c8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" transform="rotate(300.0 20.9 -36.2)" />
+  <ellipse cx="47.5" cy="0" rx="14.4" ry="5" fill="#74a0f2" opacity="0.85"/>
+  <ellipse cx="23.8" cy="41.2" rx="14.4" ry="5" fill="#74a0f2" transform="rotate(59.99999999999999 23.8 41.2)" opacity="0.85"/>
+  <ellipse cx="-23.8" cy="41.2" rx="14.4" ry="5" fill="#74a0f2" transform="rotate(119.99999999999999 -23.8 41.2)" opacity="0.85"/>
+  <ellipse cx="-47.5" cy="0" rx="14.4" ry="5" fill="#74a0f2" transform="rotate(180.0 -47.5 0)" opacity="0.85"/>
+  <ellipse cx="-23.8" cy="-41.2" rx="14.4" ry="5" fill="#74a0f2" transform="rotate(239.99999999999997 -23.8 -41.2)" opacity="0.85"/>
+  <ellipse cx="23.8" cy="-41.2" rx="14.4" ry="5" fill="#74a0f2" transform="rotate(300.0 23.8 -41.2)" opacity="0.85"/>
+  <circle cx="0" cy="0" r="18.7" fill="#0c2a6e" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <circle cx="-5" cy="-5.8" r="5.8" fill="#ffffff" opacity="0.85"/>
+  </g>
+  <ellipse cx="64" cy="78" rx="22" ry="4" fill="#ffffff" transform="rotate(-24 64 78)" opacity="0.9"/>
+  </g>
+</svg>

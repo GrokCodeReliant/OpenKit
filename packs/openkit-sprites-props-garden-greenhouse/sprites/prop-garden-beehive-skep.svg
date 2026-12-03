@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-garden-beehive-skep">
+  <!-- Open Kit CC0 original geometry: traditional domed woven golden-straw beehive skep resting on a low wooden garden stool with a small arched entrance hole and two tiny bees hovering beside it. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-garden-beehive-skep</title>
+  <defs><clipPath id="sk"><path d="M72 164 C64 110 84 66 124 62 C164 66 184 110 176 164 Q124 176 72 164 Z"/></clipPath></defs>
+  <ellipse cx="126" cy="222" rx="90" ry="9" fill="#1c161e" fill-opacity="0.32"/>
+  <rect x="72" y="170" width="14" height="44" rx="0" fill="#b88458" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="75.5" y="174" width="2.4" height="36" fill="#dcae7c" fill-opacity="0.8"/>
+  <rect x="162" y="170" width="14" height="44" rx="0" fill="#b88458" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="165.5" y="174" width="2.4" height="36" fill="#dcae7c" fill-opacity="0.8"/>
+  <rect x="114" y="172" width="14" height="40" rx="0" fill="#8a5a34" stroke="#1c161e" stroke-width="4.2" stroke-linejoin="round"/>
+  <rect x="72" y="204" width="104" height="8" rx="0" fill="#8a5a34" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <ellipse cx="124" cy="170" rx="68" ry="16" fill="#8a5a34" stroke="#1c161e" stroke-width="5" />
+  <rect x="56" y="162" width="136" height="12" rx="3" fill="#b88458" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <ellipse cx="124" cy="162" rx="68" ry="14" fill="#dcae7c" stroke="#1c161e" stroke-width="5" />
+  <path d="M72 164 C64 110 84 66 124 62 C164 66 184 110 176 164 Q124 176 72 164 Z" fill="#e6bc54" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <g clip-path="url(#sk)">
+  <path d="M52 172 Q124 186 196 172" fill="none" stroke="#b88a28" stroke-width="3"/>
+  <path d="M52 167 Q124 181 196 167" fill="none" stroke="#f6dc88" stroke-width="2" stroke-opacity="0.8"/>
+  <path d="M52 159 Q124 173 196 159" fill="none" stroke="#b88a28" stroke-width="3"/>
+  <path d="M52 154 Q124 168 196 154" fill="none" stroke="#f6dc88" stroke-width="2" stroke-opacity="0.8"/>
+  <path d="M52 146 Q124 160 196 146" fill="none" stroke="#b88a28" stroke-width="3"/>
+  <path d="M52 141 Q124 155 196 141" fill="none" stroke="#f6dc88" stroke-width="2" stroke-opacity="0.8"/>
+  <path d="M52 133 Q124 147 196 133" fill="none" stroke="#b88a28" stroke-width="3"/>
+  <path d="M52 128 Q124 142 196 128" fill="none" stroke="#f6dc88" stroke-width="2" stroke-opacity="0.8"/>
+  <path d="M52 120 Q124 134 196 120" fill="none" stroke="#b88a28" stroke-width="3"/>
+  <path d="M52 115 Q124 129 196 115" fill="none" stroke="#f6dc88" stroke-width="2" stroke-opacity="0.8"/>
+  <path d="M52 107 Q124 121 196 107" fill="none" stroke="#b88a28" stroke-width="3"/>
+  <path d="M52 102 Q124 116 196 102" fill="none" stroke="#f6dc88" stroke-width="2" stroke-opacity="0.8"/>
+  <path d="M52 94 Q124 108 196 94" fill="none" stroke="#b88a28" stroke-width="3"/>
+  <path d="M52 89 Q124 103 196 89" fill="none" stroke="#f6dc88" stroke-width="2" stroke-opacity="0.8"/>
+  <path d="M52 81 Q124 95 196 81" fill="none" stroke="#b88a28" stroke-width="3"/>
+  <path d="M52 76 Q124 90 196 76" fill="none" stroke="#f6dc88" stroke-width="2" stroke-opacity="0.8"/>
+  <path d="M52 68 Q124 82 196 68" fill="none" stroke="#b88a28" stroke-width="3"/>
+  <path d="M52 63 Q124 77 196 63" fill="none" stroke="#f6dc88" stroke-width="2" stroke-opacity="0.8"/>
+  <rect x="142" y="56" width="50" height="124" fill="#1c161e" fill-opacity="0.22"/><ellipse cx="96" cy="108" rx="7" ry="30" fill="#ffffff" fill-opacity="0.25" transform="rotate(14 96 108)"/></g>
+  <path d="M72 164 C64 110 84 66 124 62 C164 66 184 110 176 164 Q124 176 72 164 Z" fill="none" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="124" cy="60" rx="9" ry="6" fill="#b88a28" stroke="#1c161e" stroke-width="3.4" />
+  <ellipse cx="124" cy="56" rx="5" ry="4" fill="#e6bc54" stroke="#1c161e" stroke-width="2.6" />
+  <path d="M109 168 L109 150 Q109 136 124 136 Q139 136 139 150 L139 168 Z" fill="#2a1c10" stroke="#1c161e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M115 166 L115 152 Q115 143 124 143" fill="none" stroke="#6a4a20" stroke-width="2"/>
+  <g transform="translate(192 96) rotate(-14)">
+  <ellipse cx="-3" cy="-8" rx="6.4" ry="4" fill="#e8f6ff" fill-opacity="0.85" stroke="#1c161e" stroke-width="1.6"/>
+  <ellipse cx="4" cy="-9" rx="6" ry="3.6" fill="#e8f6ff" fill-opacity="0.85" stroke="#1c161e" stroke-width="1.6"/>
+  <ellipse cx="0" cy="0" rx="9" ry="6" fill="#f2c230" stroke="#1c161e" stroke-width="2.6"/>
+  <rect x="-3" y="-5" width="3.4" height="10" fill="#1c161e"/><rect x="3" y="-4.4" width="3.4" height="9" fill="#1c161e"/>
+  <circle cx="-10" cy="1" r="4" fill="#1c161e"/>
+  </g>
+  <g transform="translate(208 124) rotate(10)">
+  <ellipse cx="-3" cy="-8" rx="6.4" ry="4" fill="#e8f6ff" fill-opacity="0.85" stroke="#1c161e" stroke-width="1.6"/>
+  <ellipse cx="4" cy="-9" rx="6" ry="3.6" fill="#e8f6ff" fill-opacity="0.85" stroke="#1c161e" stroke-width="1.6"/>
+  <ellipse cx="0" cy="0" rx="9" ry="6" fill="#f2c230" stroke="#1c161e" stroke-width="2.6"/>
+  <rect x="-3" y="-5" width="3.4" height="10" fill="#1c161e"/><rect x="3" y="-4.4" width="3.4" height="9" fill="#1c161e"/>
+  <circle cx="-10" cy="1" r="4" fill="#1c161e"/>
+  </g>
+</svg>

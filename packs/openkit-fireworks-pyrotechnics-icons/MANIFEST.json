@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-fireworks-pyrotechnics-icons",
+  "family": "fireworks-pyrotechnics-icons",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "inventory icon visual-center on an untrimmed 256x256 canvas",
+  "layout": "icons/<name>.svg + icons/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and carry their own listing",
+  "items": [
+    {
+      "id": "icon-pyro-chrysanthemum-burst",
+      "kind": "icon",
+      "function": "blooming firework burst of seven uneven curved golden and magenta trailing star arcs around a bright core",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-pyro-chrysanthemum-burst.svg",
+      "png": "icons/icon-pyro-chrysanthemum-burst.png",
+      "sha256_svg": "cf73b1c299ddc6c27123c9caabd38e50013b4e515557b4a5899b6b30394d6d1f",
+      "bytes_svg": 4645,
+      "sha256_png": "2b60918d594dd6a5c5a7c243830cbedaedb01223c24cedf9cd04f20d85a6272a",
+      "bytes_png": 19884
+    },
+    {
+      "id": "icon-pyro-comet-shooter",
+      "kind": "icon",
+      "function": "tall diagonal blue and gold striped paper tube shooting three ascending glowing emerald, gold, and magenta star pellets with short tails",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-pyro-comet-shooter.svg",
+      "png": "icons/icon-pyro-comet-shooter.png",
+      "sha256_svg": "8c0c04c2942869c78126c79839ebad401019116cfdbc2d3b2ec97a119d4946eb",
+      "bytes_svg": 2812,
+      "sha256_png": "716fd0d2104141e3fd18dccdd9965b2d1e371af0479d106ef5f641404e5e2b55",
+      "bytes_png": 14475
+    },
+    {
+      "id": "icon-pyro-confetti-popper",
+      "kind": "icon",
+      "function": "magenta and gold striped party popper cone with a pull cord, bursting with curly blue, green, and red streamers and bright confetti",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-pyro-confetti-popper.svg",
+      "png": "icons/icon-pyro-confetti-popper.png",
+      "sha256_svg": "b1cfd1e5d51e8a2f86c435b62d7055bec439c2d9ca5de90fc13fd5860c8c17cd",
+      "bytes_svg": 3563,
+      "sha256_png": "c835fbddfe213a5526dde2a5b2a5d2b1b3881f59633e1d9133a254650009658a",
+      "bytes_png": 17138
+    },
+    {
+      "id": "icon-pyro-firecrackers",
+      "kind": "icon",
+      "function": "string of six red firecrackers with gold end caps hanging in alternating pairs from a braided gold cord, with a green fuse and a five-ray spark",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-pyro-firecrackers.svg",
+      "png": "icons/icon-pyro-firecrackers.png",
+      "sha256_svg": "1ddc6b80bb1650403fd7ec4a68d5882dd443b9f881aea9c9f836837c157ef313",
+      "bytes_svg": 5278,
+      "sha256_png": "705acc3d3485a65c7da08ebc865515105b04713f122366d618e75a6274ccee7c",
+      "bytes_png": 21951
+    },
+    {
+      "id": "icon-pyro-ground-gerb",
+      "kind": "icon",
+      "function": "squat kraft-paper ground fountain with a crimson band on a wooden base, spraying a fan of seven uneven curved golden spark streams",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-pyro-ground-gerb.svg",
+      "png": "icons/icon-pyro-ground-gerb.png",
+      "sha256_svg": "cb3f2043a1a03748f574e5575636c93f9d548e6e049b20e3c0a599db2cac4d29",
+      "bytes_svg": 4298,
+      "sha256_png": "fced34b654241d09b374ba22b332ec9a68b68eaaafeb34f5cb4f68dffc8a73f2",
+      "bytes_png": 21177
+    },
+    {
+      "id": "icon-pyro-launcher",
+      "kind": "icon",
+      "function": "stout banded dark-steel launch tube tilted slightly in a timber base block with an amber spark puff at the muzzle",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-pyro-launcher.svg",
+      "png": "icons/icon-pyro-launcher.png",
+      "sha256_svg": "78894c8aa5e1f05f8ef7030d6c2513fd33514cb993175f83e39e8be87b630657",
+      "bytes_svg": 2383,
+      "sha256_png": "b5eb0a8af0364d1c9471372dccc9e59cddf7de4468478dfea5c993fc069baa23",
+      "bytes_png": 12182
+    },
+    {
+      "id": "icon-pyro-skyrocket",
+      "kind": "icon",
+      "function": "red and gold striped skyrocket with a pointed crimson nose cone, a slender bamboo guide stick, and a small amber tail flame",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-pyro-skyrocket.svg",
+      "png": "icons/icon-pyro-skyrocket.png",
+      "sha256_svg": "732b4f7ffda378710762f24078e9ca0971560cab28baa376c87143f3bc50b296",
+      "bytes_svg": 1831,
+      "sha256_png": "6c90b429fb714fcb024d9c1d67ee88853e243bba766a6982094ce1c438807bf6",
+      "bytes_png": 11943
+    },
+    {
+      "id": "icon-pyro-sparkler",
+      "kind": "icon",
+      "function": "handheld wire sparkler with a grey coated tip crowned by a glowing golden-white burst of five uneven curved spark streaks",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-pyro-sparkler.svg",
+      "png": "icons/icon-pyro-sparkler.png",
+      "sha256_svg": "583828b11524db56fe4cba70d036053cf8fde3657e928a551dbc659c81a2e1fb",
+      "bytes_svg": 3655,
+      "sha256_png": "08c5f61e4fe9e0fa5f2587556899d33384f66ab5fbf7f3e3cd126baff118a50a",
+      "bytes_png": 13040
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "823715028866047a1c61894569faa4117aadb44e4b8359ea219801cac5ce39bd",
+      "bytes": 1845
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "da869d90470e5991745e2ccd61446e3d3779871f0af9e4c251f32bc7e13341ff",
+      "bytes": 996
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "3c27e46db6ab2053388ade9a1b31fb3e994faa5a3bb18b390bb5022b9a439c57",
+      "bytes": 3509
+    },
+    {
+      "path": "icons/icon-pyro-chrysanthemum-burst.png",
+      "sha256": "2b60918d594dd6a5c5a7c243830cbedaedb01223c24cedf9cd04f20d85a6272a",
+      "bytes": 19884
+    },
+    {
+      "path": "icons/icon-pyro-chrysanthemum-burst.svg",
+      "sha256": "cf73b1c299ddc6c27123c9caabd38e50013b4e515557b4a5899b6b30394d6d1f",
+      "bytes": 4645
+    },
+    {
+      "path": "icons/icon-pyro-comet-shooter.png",
+      "sha256": "716fd0d2104141e3fd18dccdd9965b2d1e371af0479d106ef5f641404e5e2b55",
+      "bytes": 14475
+    },
+    {
+      "path": "icons/icon-pyro-comet-shooter.svg",
+      "sha256": "8c0c04c2942869c78126c79839ebad401019116cfdbc2d3b2ec97a119d4946eb",
+      "bytes": 2812
+    },
+    {
+      "path": "icons/icon-pyro-confetti-popper.png",
+      "sha256": "c835fbddfe213a5526dde2a5b2a5d2b1b3881f59633e1d9133a254650009658a",
+      "bytes": 17138
+    },
+    {
+      "path": "icons/icon-pyro-confetti-popper.svg",
+      "sha256": "b1cfd1e5d51e8a2f86c435b62d7055bec439c2d9ca5de90fc13fd5860c8c17cd",
+      "bytes": 3563
+    },
+    {
+      "path": "icons/icon-pyro-firecrackers.png",
+      "sha256": "705acc3d3485a65c7da08ebc865515105b04713f122366d618e75a6274ccee7c",
+      "bytes": 21951
+    },
+    {
+      "path": "icons/icon-pyro-firecrackers.svg",
+      "sha256": "1ddc6b80bb1650403fd7ec4a68d5882dd443b9f881aea9c9f836837c157ef313",
+      "bytes": 5278
+    },
+    {
+      "path": "icons/icon-pyro-ground-gerb.png",
+      "sha256": "fced34b654241d09b374ba22b332ec9a68b68eaaafeb34f5cb4f68dffc8a73f2",
+      "bytes": 21177
+    },
+    {
+      "path": "icons/icon-pyro-ground-gerb.svg",
+      "sha256": "cb3f2043a1a03748f574e5575636c93f9d548e6e049b20e3c0a599db2cac4d29",
+      "bytes": 4298
+    },
+    {
+      "path": "icons/icon-pyro-launcher.png",
+      "sha256": "b5eb0a8af0364d1c9471372dccc9e59cddf7de4468478dfea5c993fc069baa23",
+      "bytes": 12182
+    },
+    {
+      "path": "icons/icon-pyro-launcher.svg",
+      "sha256": "78894c8aa5e1f05f8ef7030d6c2513fd33514cb993175f83e39e8be87b630657",
+      "bytes": 2383
+    },
+    {
+      "path": "icons/icon-pyro-skyrocket.png",
+      "sha256": "6c90b429fb714fcb024d9c1d67ee88853e243bba766a6982094ce1c438807bf6",
+      "bytes": 11943
+    },
+    {
+      "path": "icons/icon-pyro-skyrocket.svg",
+      "sha256": "732b4f7ffda378710762f24078e9ca0971560cab28baa376c87143f3bc50b296",
+      "bytes": 1831
+    },
+    {
+      "path": "icons/icon-pyro-sparkler.png",
+      "sha256": "08c5f61e4fe9e0fa5f2587556899d33384f66ab5fbf7f3e3cd126baff118a50a",
+      "bytes": 13040
+    },
+    {
+      "path": "icons/icon-pyro-sparkler.svg",
+      "sha256": "583828b11524db56fe4cba70d036053cf8fde3657e928a551dbc659c81a2e1fb",
+      "bytes": 3655
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "02cd37a9594c4314996b16bcdfddbadf76820177d54b27043b5e762a69bab020",
+      "bytes": 182720
+    }
+  ]
+}

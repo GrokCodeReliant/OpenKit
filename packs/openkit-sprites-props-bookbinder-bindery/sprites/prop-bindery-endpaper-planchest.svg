@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-bindery-endpaper-planchest">
+  <!-- Open Kit CC0 original geometry: wide low oak endpaper plan chest with four broad drawers brass pulls and fresh marbled endpaper sheets laid on top. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-bindery-endpaper-planchest</title>
+  <ellipse cx="128" cy="222" rx="104" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <rect x="44" y="190" width="12" height="16" rx="1" fill="#6e4a28" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round"/>
+  <rect x="200" y="190" width="12" height="16" rx="1" fill="#6e4a28" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round"/>
+  <polygon points="214,108 226,102 226,186 214,192" fill="#6e4a28" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="34,108 46,102 226,102 214,108" fill="#c8986a" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="34" y="108" width="180" height="84" rx="0" fill="#a8784a" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="42" y="116" width="164" height="70" rx="0" fill="#3a2418"/>
+  <polygon points="40,112 192,112 198,104 46,104" fill="#f4ecd6" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" />
+  <rect x="54" y="104" width="132" height="7" rx="1" fill="#4ab0b0" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M56 106 q8.2 -1.1 16.5 0 q8.2 1.1 16.5 0 q8.2 -1.1 16.5 0 q8.2 1.1 16.5 0 q8.2 -1.1 16.5 0 q8.2 1.1 16.5 0 q8.2 -1.1 16.5 0" fill="none" stroke="#e8c040" stroke-width="1.2"/>
+  <path d="M56 109 q8.2 -1.1 16.5 0 q8.2 1.1 16.5 0 q8.2 -1.1 16.5 0 q8.2 1.1 16.5 0 q8.2 -1.1 16.5 0 q8.2 1.1 16.5 0 q8.2 -1.1 16.5 0" fill="none" stroke="#f4ecd6" stroke-width="1.2"/>
+  <rect x="44" y="118" width="160" height="14" rx="1.5" fill="#c8986a" stroke="#1c161e" stroke-width="2.8" stroke-linejoin="round"/>
+  <rect x="74" y="123" width="16" height="4" rx="2" fill="#d8aa44" stroke="#1c161e" stroke-width="1.6" stroke-linejoin="round"/>
+  <rect x="158" y="123" width="16" height="4" rx="2" fill="#d8aa44" stroke="#1c161e" stroke-width="1.6" stroke-linejoin="round"/>
+  <rect x="44" y="135" width="160" height="14" rx="1.5" fill="#c8986a" stroke="#1c161e" stroke-width="2.8" stroke-linejoin="round"/>
+  <rect x="74" y="140" width="16" height="4" rx="2" fill="#d8aa44" stroke="#1c161e" stroke-width="1.6" stroke-linejoin="round"/>
+  <rect x="158" y="140" width="16" height="4" rx="2" fill="#d8aa44" stroke="#1c161e" stroke-width="1.6" stroke-linejoin="round"/>
+  <rect x="44" y="152" width="160" height="14" rx="1.5" fill="#c8986a" stroke="#1c161e" stroke-width="2.8" stroke-linejoin="round"/>
+  <rect x="74" y="157" width="16" height="4" rx="2" fill="#d8aa44" stroke="#1c161e" stroke-width="1.6" stroke-linejoin="round"/>
+  <rect x="158" y="157" width="16" height="4" rx="2" fill="#d8aa44" stroke="#1c161e" stroke-width="1.6" stroke-linejoin="round"/>
+  <rect x="44" y="169" width="160" height="14" rx="1.5" fill="#c8986a" stroke="#1c161e" stroke-width="2.8" stroke-linejoin="round"/>
+  <rect x="74" y="174" width="16" height="4" rx="2" fill="#d8aa44" stroke="#1c161e" stroke-width="1.6" stroke-linejoin="round"/>
+  <rect x="158" y="174" width="16" height="4" rx="2" fill="#d8aa44" stroke="#1c161e" stroke-width="1.6" stroke-linejoin="round"/>
+  <rect x="58" y="84" width="120" height="20" rx="1" fill="#f4ecd6" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="62" y="87" width="112" height="14" rx="1" fill="#4ab0b0" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M64 89.9 q7 -1.5 14 0 q7 1.5 14 0 q7 -1.5 14 0 q7 1.5 14 0 q7 -1.5 14 0 q7 1.5 14 0 q7 -1.5 14 0" fill="none" stroke="#e8c040" stroke-width="1.2"/>
+  <path d="M64 94 q7 -1.5 14 0 q7 1.5 14 0 q7 -1.5 14 0 q7 1.5 14 0 q7 -1.5 14 0 q7 1.5 14 0 q7 -1.5 14 0" fill="none" stroke="#f4ecd6" stroke-width="1.2"/>
+  <path d="M64 98.1 q7 -1.5 14 0 q7 1.5 14 0 q7 -1.5 14 0 q7 1.5 14 0 q7 -1.5 14 0 q7 1.5 14 0 q7 -1.5 14 0" fill="none" stroke="#b84a5e" stroke-width="1.2"/>
+  <path d="M178 84 Q190 84 188 98 L178 104 Z" fill="#2a7a80" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+</svg>

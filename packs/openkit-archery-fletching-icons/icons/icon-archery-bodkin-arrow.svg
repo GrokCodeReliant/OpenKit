@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-archery-bodkin-arrow">
+  <!-- Open Kit CC0 original geometry: bold diagonal wooden arrow with a gleaming steel leaf-shaped broadhead tip, a pale birch shaft, and bright crimson and white tail fletching. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-archery-bodkin-arrow</title>
+  <g transform="rotate(-40 128 128)">
+  <g transform="translate(0 128)">
+  <path d="M104 -4 L30 -4 L20 -34 L74 -34 Z" fill="#c42438" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M104 -4 L84 -4 L88 -34 L74 -34 Z" fill="#f4ecd0" />
+  <path d="M104 4 L30 4 L20 34 L74 34 Z" fill="#f4ecd0" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M104 4 L84 4 L88 34 L74 34 Z" fill="#c42438" />
+  <path d="M42 -6 L34 -30" fill="none" stroke="#7a1020" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="0.7"/>
+  <path d="M42 6 L34 30" fill="none" stroke="#d8caa0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="0.9"/>
+  <path d="M53 -6 L45 -30" fill="none" stroke="#7a1020" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="0.7"/>
+  <path d="M53 6 L45 30" fill="none" stroke="#d8caa0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="0.9"/>
+  <path d="M64 -6 L56 -30" fill="none" stroke="#7a1020" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="0.7"/>
+  <path d="M64 6 L56 30" fill="none" stroke="#d8caa0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="0.9"/>
+  <path d="M75 -6 L67 -30" fill="none" stroke="#7a1020" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="0.7"/>
+  <path d="M75 6 L67 30" fill="none" stroke="#d8caa0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="0.9"/>
+  <path d="M86 -6 L78 -30" fill="none" stroke="#7a1020" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="0.7"/>
+  <path d="M86 6 L78 30" fill="none" stroke="#d8caa0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="0.9"/>
+  <path d="M12 -6 H190 V6 H12 Z" fill="#ecdcae" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M18 -3 H186 V0 H18 Z" fill="#faf2d4" opacity="0.95"/>
+  <path d="M18 2 H186 V4 H18 Z" fill="#c8b078" opacity="0.6"/>
+  <path d="M6 -9 L18 -7 V7 L6 9 Z" fill="#c42438" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M102 -8 H112 V8 H102 Z" fill="#7a1020" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <path d="M20 -8 H28 V8 H20 Z" fill="#7a1020" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <path d="M184 -8 L190 -16 L226 -30 L254 0 L226 30 L190 16 L184 8 Z" fill="#8e98a4" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M192 -10 L226 -26 L248 0 L214 0 L194 -2 Z" fill="#f2f6fa" opacity="0.85"/>
+  <path d="M192 10 L226 26 L248 0 L214 0 L194 2 Z" fill="#5a626c" opacity="0.4"/>
+  <path d="M190 0 H250" fill="none" stroke="#5a626c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  </g>
+</svg>

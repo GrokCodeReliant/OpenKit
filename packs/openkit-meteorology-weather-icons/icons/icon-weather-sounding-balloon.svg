@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-weather-sounding-balloon">
+  <!-- Open Kit CC0 original geometry: white latex weather sounding balloon with a tied neck, a trailing cord and a small orange instrument box with a dark sensor window and an aerial wire. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-weather-sounding-balloon</title>
+  <g transform="translate(0 -4) translate(128 128) scale(0.9) translate(-128 -128)">
+  <path d="M128 152 C112 170 144 184 128 200" fill="none" stroke="#1c161e" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 152 C112 170 144 184 128 200" fill="none" stroke="#f6ecd2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M106 198 H150 V232 H106 Z" fill="#f06a1c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M110 202 H120 V228 H110 Z" fill="#ffa060" opacity="0.9"/>
+  <path d="M126 208 H144 V220 H126 Z" fill="#202833" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <circle cx="131" cy="213" r="2.4" fill="#ffe070" />
+  <path d="M144 232 V246" fill="none" stroke="#1c161e" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M144 232 V246" fill="none" stroke="#a0abba" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 152 C80 140 62 104 66 76 C70 42 98 22 128 22 C158 22 186 42 190 76 C194 104 176 140 128 152 Z" fill="#f4f6fa" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M168 46 C186 68 186 102 166 126 C150 140 138 144 128 146 C160 128 176 96 168 46 Z" fill="#c4d0e0" opacity="0.9"/>
+  <ellipse cx="98" cy="62" rx="16" ry="24" fill="#ffffff" transform="rotate(24 98 62)" opacity="0.95"/>
+  <path d="M118 148 H138 L134 160 H122 Z" fill="#d6dde8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  </g>
+</svg>

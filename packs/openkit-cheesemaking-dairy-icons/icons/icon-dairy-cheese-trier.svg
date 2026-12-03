@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-dairy-cheese-trier">
+  <!-- Open Kit CC0 original geometry: steel half-pipe cheese trier with a turned beech handle, a pointed channel blade and a golden cheese plug resting in the channel. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-dairy-cheese-trier</title>
+  <g transform="translate(2 -12) rotate(-24 128 128) translate(128 128) scale(0.94) translate(-128 -128)">
+  <path d="M18 120 C18 108 30 104 46 106 C58 108 62 112 74 112 H90 V148 H74 C62 148 58 152 46 154 C30 156 18 150 18 138 Z" fill="#d9944f" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M26 114 C36 110 48 110 58 116 L58 120 C48 116 36 116 28 122 Z" fill="#f2c284" opacity="0.9"/>
+  <path d="M74 112 V148" fill="none" stroke="#b06a32" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+  <path d="M88 110 H108 V150 H88 Z" fill="#a4afbd" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M92 114 H98 V146 H92 Z" fill="#f6f9fc" opacity="0.9"/>
+  <path d="M106 114 H196 Q228 126 244 130 Q228 134 196 146 H106 Z" fill="#a4afbd" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M110 118 H196 Q216 124 232 129 Q214 128 196 128 H110 Z" fill="#f6f9fc" opacity="0.95"/>
+  <path d="M110 132 H196 Q214 134 230 131 Q214 140 196 142 H110 Z" fill="#66707e" opacity="0.5"/>
+  <path d="M120 120 H190 Q198 120 198 128 V130 Q198 138 190 138 H120 Z" fill="#f0b52c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M124 123 H186 V127 H124 Z" fill="#ffe070" opacity="0.95"/>
+  <ellipse cx="136" cy="131" rx="3.4" ry="2.6" fill="#c47e0c" opacity="0.8"/>
+  <ellipse cx="160" cy="131" rx="3.4" ry="2.6" fill="#c47e0c" opacity="0.8"/>
+  <ellipse cx="182" cy="131" rx="3.4" ry="2.6" fill="#c47e0c" opacity="0.8"/>
+  </g>
+</svg>

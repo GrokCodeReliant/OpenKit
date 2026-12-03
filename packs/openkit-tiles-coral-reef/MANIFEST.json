@@ -1,0 +1,311 @@
+{
+  "pack": "openkit-tiles-coral-reef",
+  "family": "tiles-coral-reef",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "tiling_convention": "world-grid tiles on an untrimmed 256x256 canvas; seamless-xy tiles wrap on both axes, seamless-x tiles wrap on the horizontal axis, overlay tiles keep alpha for placement on any floor",
+  "layout": "tiles/<name>.svg + tiles/<name>.png; sheet/CONTACT_SHEET.png; sheet/SEAM_PREVIEW.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and sit outside in files[]",
+  "items": [
+    {
+      "id": "tile-reef-rippled-sand",
+      "kind": "tile",
+      "function": "seamless pale sunlit underwater seabed sand sculpted into smooth horizontal current ripples with bright aqua caustic light ribbons",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-reef-rippled-sand.svg",
+      "png": "tiles/tile-reef-rippled-sand.png",
+      "sha256_svg": "f354964353392f6d57e0e47407e39522f82e795d79e428bad7df87fe2308d9bd",
+      "bytes_svg": 202979,
+      "sha256_png": "010e185f9e2d18b50fab99ce71ed18bb91624f7fce50301dda78018b32338dfe",
+      "bytes_png": 60732
+    },
+    {
+      "id": "tile-reef-limestone-bed",
+      "kind": "tile",
+      "function": "seamless porous pale blue-grey underwater reef rock floor speckled with tiny coral-pink and lavender calcified crust patches",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-reef-limestone-bed.svg",
+      "png": "tiles/tile-reef-limestone-bed.png",
+      "sha256_svg": "ab7bca8cde1f96eeb2c2878347fc9738de292e5e12b5c6fb0a13ca7fd7e50b30",
+      "bytes_svg": 339451,
+      "sha256_png": "dacac0c39320177edc41e4b8cc5e1f0625acd9fcb787bc9d35faf7e76dae0ba1",
+      "bytes_png": 61099
+    },
+    {
+      "id": "tile-reef-seagrass-meadow",
+      "kind": "tile",
+      "function": "seamless sandy seabed carpeted with emerald-teal ribbon seagrass tufts drifting gently in one current direction",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-reef-seagrass-meadow.svg",
+      "png": "tiles/tile-reef-seagrass-meadow.png",
+      "sha256_svg": "706a4dcbf898978df8e6f11cf1fab9db0096eab8389f5aa9e9c1cdead8f2b6a6",
+      "bytes_svg": 669935,
+      "sha256_png": "0c5abc046bafc57b0f502362223665d637b641609d0be24c54644db981bec1f8",
+      "bytes_png": 111041
+    },
+    {
+      "id": "tile-reef-shell-gravel",
+      "kind": "tile",
+      "function": "seamless coarse coral rubble gravel strewn with tiny pale scallop fans, spiral shells, and coral-pink fragments",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-reef-shell-gravel.svg",
+      "png": "tiles/tile-reef-shell-gravel.png",
+      "sha256_svg": "4716aa0ca8df9acbf7cfe9d8d55dd0ea81b20a94b462a7a1ebd12e4d3049be10",
+      "bytes_svg": 200733,
+      "sha256_png": "c97d59555c5da4ed4d7ec9667bed351910f73c5fa6db94134c6c2d1fbc8fb5d7",
+      "bytes_png": 84291
+    },
+    {
+      "id": "tile-reef-deep-trench",
+      "kind": "tile",
+      "function": "seamless deep sapphire-navy abyssal trench water with subtle horizontal current bands and drifting pale bioluminescent plankton motes",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-reef-deep-trench.svg",
+      "png": "tiles/tile-reef-deep-trench.png",
+      "sha256_svg": "77ca5b541f1832aa7dc0bf18e6ee5abfde7a380e603ae8572445c6dd243df8fc",
+      "bytes_svg": 141113,
+      "sha256_png": "6d7eed9f65b1292b368c8be3f8ada27b3169bc6e0c27b01364f7feb22312a61c",
+      "bytes_png": 49627
+    },
+    {
+      "id": "tile-reef-trench-drop",
+      "kind": "tile",
+      "function": "scalloped limestone reef ledge crusted with pink coral and seagrass that meets the deep sapphire-navy deep-trench colour cleanly at the bottom edge; transparent top edge; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-reef-trench-drop.svg",
+      "png": "tiles/tile-reef-trench-drop.png",
+      "sha256_svg": "bf2b20a40a007bc605adb7226df3798953d15455161600f526fd68c5d149b687",
+      "bytes_svg": 168767,
+      "sha256_png": "2e007d2fe37269c50a8a8a46b6360698fb0c533c419e622a088b1b6c5ad65173",
+      "bytes_png": 27091
+    },
+    {
+      "id": "tile-reef-coral-shelf",
+      "kind": "tile",
+      "function": "seamless flat terraced pale-rose and ivory reef plateau slabs pitted with small porous hollows",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-reef-coral-shelf.svg",
+      "png": "tiles/tile-reef-coral-shelf.png",
+      "sha256_svg": "f84aa91f44459d206572b668d68b8a74e7672f8865c076716a998c665fb3301d",
+      "bytes_svg": 121115,
+      "sha256_png": "8415f6cf7485e1948303eef85164051990012d38f7ea846d476141e6f23a3cbf",
+      "bytes_png": 18407
+    },
+    {
+      "id": "tile-reef-reef-wall",
+      "kind": "tile",
+      "function": "seamless vertical underwater limestone cliff strata encrusted with horizontal shelves of warm orange and violet table coral",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-reef-reef-wall.svg",
+      "png": "tiles/tile-reef-reef-wall.png",
+      "sha256_svg": "05d391563b83c5445342a15d14e848353e3e09d946d4e4f9d388539d45c75966",
+      "bytes_svg": 219569,
+      "sha256_png": "29eb94e79c3c23eaf05a6856ef3df2b4c926b48d551ae5585a11bf92dafabe82",
+      "bytes_png": 54653
+    },
+    {
+      "id": "tile-reef-shelf-corner",
+      "kind": "tile",
+      "function": "rounded transparent top-left outer coral shelf corner; the right and bottom edges carry the coral-shelf slabs",
+      "tiling": "edge-piece",
+      "svg": "tiles/tile-reef-shelf-corner.svg",
+      "png": "tiles/tile-reef-shelf-corner.png",
+      "sha256_svg": "f94f70d3981ea5202fd9d7ab2b2a55890b65b629bd0a97dc862ef44a173e1608",
+      "bytes_svg": 368109,
+      "sha256_png": "9b788b4a87411d765251df2946be31e04aba58f0e840ab49271ce7d766982d25",
+      "bytes_png": 22185
+    },
+    {
+      "id": "tile-reef-brain-coral",
+      "kind": "tile",
+      "function": "plump domed warm-tangerine and golden brain-coral colony with sinuous meandering surface ridges and a soft shadow on a transparent ground; a floor overlay",
+      "tiling": "overlay",
+      "svg": "tiles/tile-reef-brain-coral.svg",
+      "png": "tiles/tile-reef-brain-coral.png",
+      "sha256_svg": "656a0902d9b0a67613426a395a3068c530a66c1f58eb7dcaf3990eda43ad5e22",
+      "bytes_svg": 73151,
+      "sha256_png": "544ce19eb994e90b6fcf284651260b5d8a7fd4a633652ed613025749c5fc5698",
+      "bytes_png": 41949
+    },
+    {
+      "id": "tile-reef-anemone-cluster",
+      "kind": "tile",
+      "function": "lush cluster of soft pink-and-lavender sea anemone rosettes with six and eight wavy lobes perched on a small reef rock on a transparent ground; a floor overlay",
+      "tiling": "overlay",
+      "svg": "tiles/tile-reef-anemone-cluster.svg",
+      "png": "tiles/tile-reef-anemone-cluster.png",
+      "sha256_svg": "7f7729bd82c86c5e526a22a5ffb5aade4a5a2f575980711a756a794f1f043052",
+      "bytes_svg": 42694,
+      "sha256_png": "99ad9a4035228de080c8d9afb967ac1018f254a87933b43c0daee4cdd58a229b",
+      "bytes_png": 25717
+    },
+    {
+      "id": "tile-reef-sunken-planks",
+      "kind": "tile",
+      "function": "weathered waterlogged shipwreck plank walkway laid in parallel vertical boards speckled with tiny pale barnacles, edged by parallel dark oak side rails along the top and bottom over a transparent gap; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-reef-sunken-planks.svg",
+      "png": "tiles/tile-reef-sunken-planks.png",
+      "sha256_svg": "c5abaaf42a8ee482104bd5dea4ba72303b78cc2e915beadea59757b5869fed08",
+      "bytes_svg": 114920,
+      "sha256_png": "d80ed3958a9f1c5dfebb7b72a476391a95bbacad87cb922e0510f7d7a147347d",
+      "bytes_png": 29530
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "2c76c62a254fef29d1bb51cfca8a0b3b5c4d6989025f4cab19ace27229511d82",
+      "bytes": 77
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "38263e3bb2c32467ae660016d6002e188b1b8e2514de6cc5fc71d1df18620ad4",
+      "bytes": 3123
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "c921be0365a7449bfa437a5b252506e8b29d24c482030a20c86955c098b83e52",
+      "bytes": 1179
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "36a47d11648dc9facde03aff3546fe5d4510a2752fad9ab4c286bc9dec35b537",
+      "bytes": 5280
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "039bf65d2a02d64866c7aa85551ba81db789eaa8bd981212148b9f70b5d4adb9",
+      "bytes": 576306
+    },
+    {
+      "path": "sheet/SEAM_PREVIEW.png",
+      "sha256": "1ac143f98731955c8e21f2e7073d84a8e25e6162a0ae5be66637cb4260336ea0",
+      "bytes": 875135
+    },
+    {
+      "path": "tiles/tile-reef-anemone-cluster.png",
+      "sha256": "99ad9a4035228de080c8d9afb967ac1018f254a87933b43c0daee4cdd58a229b",
+      "bytes": 25717
+    },
+    {
+      "path": "tiles/tile-reef-anemone-cluster.svg",
+      "sha256": "7f7729bd82c86c5e526a22a5ffb5aade4a5a2f575980711a756a794f1f043052",
+      "bytes": 42694
+    },
+    {
+      "path": "tiles/tile-reef-brain-coral.png",
+      "sha256": "544ce19eb994e90b6fcf284651260b5d8a7fd4a633652ed613025749c5fc5698",
+      "bytes": 41949
+    },
+    {
+      "path": "tiles/tile-reef-brain-coral.svg",
+      "sha256": "656a0902d9b0a67613426a395a3068c530a66c1f58eb7dcaf3990eda43ad5e22",
+      "bytes": 73151
+    },
+    {
+      "path": "tiles/tile-reef-coral-shelf.png",
+      "sha256": "8415f6cf7485e1948303eef85164051990012d38f7ea846d476141e6f23a3cbf",
+      "bytes": 18407
+    },
+    {
+      "path": "tiles/tile-reef-coral-shelf.svg",
+      "sha256": "f84aa91f44459d206572b668d68b8a74e7672f8865c076716a998c665fb3301d",
+      "bytes": 121115
+    },
+    {
+      "path": "tiles/tile-reef-deep-trench.png",
+      "sha256": "6d7eed9f65b1292b368c8be3f8ada27b3169bc6e0c27b01364f7feb22312a61c",
+      "bytes": 49627
+    },
+    {
+      "path": "tiles/tile-reef-deep-trench.svg",
+      "sha256": "77ca5b541f1832aa7dc0bf18e6ee5abfde7a380e603ae8572445c6dd243df8fc",
+      "bytes": 141113
+    },
+    {
+      "path": "tiles/tile-reef-limestone-bed.png",
+      "sha256": "dacac0c39320177edc41e4b8cc5e1f0625acd9fcb787bc9d35faf7e76dae0ba1",
+      "bytes": 61099
+    },
+    {
+      "path": "tiles/tile-reef-limestone-bed.svg",
+      "sha256": "ab7bca8cde1f96eeb2c2878347fc9738de292e5e12b5c6fb0a13ca7fd7e50b30",
+      "bytes": 339451
+    },
+    {
+      "path": "tiles/tile-reef-reef-wall.png",
+      "sha256": "29eb94e79c3c23eaf05a6856ef3df2b4c926b48d551ae5585a11bf92dafabe82",
+      "bytes": 54653
+    },
+    {
+      "path": "tiles/tile-reef-reef-wall.svg",
+      "sha256": "05d391563b83c5445342a15d14e848353e3e09d946d4e4f9d388539d45c75966",
+      "bytes": 219569
+    },
+    {
+      "path": "tiles/tile-reef-rippled-sand.png",
+      "sha256": "010e185f9e2d18b50fab99ce71ed18bb91624f7fce50301dda78018b32338dfe",
+      "bytes": 60732
+    },
+    {
+      "path": "tiles/tile-reef-rippled-sand.svg",
+      "sha256": "f354964353392f6d57e0e47407e39522f82e795d79e428bad7df87fe2308d9bd",
+      "bytes": 202979
+    },
+    {
+      "path": "tiles/tile-reef-seagrass-meadow.png",
+      "sha256": "0c5abc046bafc57b0f502362223665d637b641609d0be24c54644db981bec1f8",
+      "bytes": 111041
+    },
+    {
+      "path": "tiles/tile-reef-seagrass-meadow.svg",
+      "sha256": "706a4dcbf898978df8e6f11cf1fab9db0096eab8389f5aa9e9c1cdead8f2b6a6",
+      "bytes": 669935
+    },
+    {
+      "path": "tiles/tile-reef-shelf-corner.png",
+      "sha256": "9b788b4a87411d765251df2946be31e04aba58f0e840ab49271ce7d766982d25",
+      "bytes": 22185
+    },
+    {
+      "path": "tiles/tile-reef-shelf-corner.svg",
+      "sha256": "f94f70d3981ea5202fd9d7ab2b2a55890b65b629bd0a97dc862ef44a173e1608",
+      "bytes": 368109
+    },
+    {
+      "path": "tiles/tile-reef-shell-gravel.png",
+      "sha256": "c97d59555c5da4ed4d7ec9667bed351910f73c5fa6db94134c6c2d1fbc8fb5d7",
+      "bytes": 84291
+    },
+    {
+      "path": "tiles/tile-reef-shell-gravel.svg",
+      "sha256": "4716aa0ca8df9acbf7cfe9d8d55dd0ea81b20a94b462a7a1ebd12e4d3049be10",
+      "bytes": 200733
+    },
+    {
+      "path": "tiles/tile-reef-sunken-planks.png",
+      "sha256": "d80ed3958a9f1c5dfebb7b72a476391a95bbacad87cb922e0510f7d7a147347d",
+      "bytes": 29530
+    },
+    {
+      "path": "tiles/tile-reef-sunken-planks.svg",
+      "sha256": "c5abaaf42a8ee482104bd5dea4ba72303b78cc2e915beadea59757b5869fed08",
+      "bytes": 114920
+    },
+    {
+      "path": "tiles/tile-reef-trench-drop.png",
+      "sha256": "2e007d2fe37269c50a8a8a46b6360698fb0c533c419e622a088b1b6c5ad65173",
+      "bytes": 27091
+    },
+    {
+      "path": "tiles/tile-reef-trench-drop.svg",
+      "sha256": "bf2b20a40a007bc605adb7226df3798953d15455161600f526fd68c5d149b687",
+      "bytes": 168767
+    }
+  ]
+}

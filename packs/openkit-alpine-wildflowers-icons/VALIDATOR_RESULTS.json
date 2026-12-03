@@ -1,0 +1,400 @@
+{
+ "item_counts": {
+  "PASS": 8,
+  "FAIL": 0,
+  "denominator_items": 8
+ },
+ "atomic_checks": {
+  "per_item": 13,
+  "total": 104,
+  "global": {
+   "unique_png_hashes": true,
+   "unique_svg_hashes": true,
+   "item_count_8": true,
+   "credits_exact_line": true,
+   "readme_line1_exact": true,
+   "negation_words_zero": true,
+   "no_batch_ids_or_internal_names": true,
+   "manifest_lists_every_asset_and_doc_file": true,
+   "manifest_hashes_and_sizes_match": true
+  }
+ },
+ "results": [
+  {
+   "name": "icon-alpflower-arnica",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    53,
+    28,
+    202,
+    229
+   ],
+   "margin_min": 26,
+   "bbox_centre": [
+    127.5,
+    128.5
+   ],
+   "coverage": {
+    "32": 0.278,
+    "48": 0.272,
+    "64": 0.269
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "7dc196deb7846a553ce64ee46231941be2e12cf6b4125c29bd75958bd6ef06cd",
+   "sha256_png": "e59970a86ca8b6911e477b0974a4089eeb108d1196f0a11ea6d901ff42b0f43b"
+  },
+  {
+   "name": "icon-alpflower-castilleja",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    60,
+    19,
+    190,
+    232
+   ],
+   "margin_min": 19,
+   "bbox_centre": [
+    125.0,
+    125.5
+   ],
+   "coverage": {
+    "32": 0.205,
+    "48": 0.191,
+    "64": 0.184
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "9f12ebfebf3095b0ea7baf2106b6a4c9a3e2c0ec615b5dc7baa1d394fcf31b8e",
+   "sha256_png": "124498c7bc81e22e141e9c43fe0ee75dad8748cc61e699986e7213cafb53f27e"
+  },
+  {
+   "name": "icon-alpflower-columbine",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    44,
+    40,
+    211,
+    229
+   ],
+   "margin_min": 26,
+   "bbox_centre": [
+    127.5,
+    134.5
+   ],
+   "coverage": {
+    "32": 0.23,
+    "48": 0.22,
+    "64": 0.221
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "2a509b5cf71ef2eca25af531f1737699e6b5a9d08102102e7e19b1c585fdc392",
+   "sha256_png": "fed3c0a98eb616a2dfc666c669bf283388d10a8c7ac49825c7ce6e9ba4841e52"
+  },
+  {
+   "name": "icon-alpflower-erythronium",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    23,
+    42,
+    233,
+    225
+   ],
+   "margin_min": 22,
+   "bbox_centre": [
+    128.0,
+    133.5
+   ],
+   "coverage": {
+    "32": 0.222,
+    "48": 0.212,
+    "64": 0.201
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "ba6ecf694a834a22e556394709fd73102e39112ead2a80d4fc2fd4a5b00a8c37",
+   "sha256_png": "313dc0a98c6ec6b7577e93ba4e834720eb73acb0c31030ec574c0c59da13f243"
+  },
+  {
+   "name": "icon-alpflower-fireweed",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    74,
+    30,
+    176,
+    233
+   ],
+   "margin_min": 22,
+   "bbox_centre": [
+    125.0,
+    131.5
+   ],
+   "coverage": {
+    "32": 0.185,
+    "48": 0.179,
+    "64": 0.173
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "93c0de0f60823f4c4ae8f1f9271826b30bbac5256c0a9f722547f901b9cc915c",
+   "sha256_png": "4891f893e8c93e5b72bc93eb1c9e12561f3234b4727c652bdc4a92f4090e87cc"
+  },
+  {
+   "name": "icon-alpflower-gentian",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    28,
+    31,
+    227,
+    226
+   ],
+   "margin_min": 28,
+   "bbox_centre": [
+    127.5,
+    128.5
+   ],
+   "coverage": {
+    "32": 0.342,
+    "48": 0.336,
+    "64": 0.333
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "65fedd21d33046d321f380c3e631401d6dc0109c8ae5ae5beb5935fe7b4cdd3f",
+   "sha256_png": "967fcf47411e38690a57ade93d71b5cbb671bf1b5a699eb754cc9b93c6206b30"
+  },
+  {
+   "name": "icon-alpflower-lupine",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    53,
+    20,
+    202,
+    226
+   ],
+   "margin_min": 20,
+   "bbox_centre": [
+    127.5,
+    123.0
+   ],
+   "coverage": {
+    "32": 0.173,
+    "48": 0.17,
+    "64": 0.167
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "b5f67d98553e003f9f98cccba8745f506e778eaae234553054479dae0cd6d71e",
+   "sha256_png": "1b0f29314b80ee8cfeb5af45953f818c74295a9d29c77570063759a5d25a3e61"
+  },
+  {
+   "name": "icon-alpflower-pulsatilla",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    55,
+    40,
+    200,
+    234
+   ],
+   "margin_min": 21,
+   "bbox_centre": [
+    127.5,
+    137.0
+   ],
+   "coverage": {
+    "32": 0.215,
+    "48": 0.205,
+    "64": 0.206
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "287dd685e1f9836baaec4b8c97d66a5c291e598cfa06a9f657a1a664781f97d4",
+   "sha256_png": "18111e1e56910d054766ca2f26d75808fd6be50681d5cc01705e0c3e19094ae1"
+  }
+ ],
+ "manifest_sha256": "9c0299813db6824936ada637485089b28003452a0d1bfed07c5878ebce5cbeba"
+}

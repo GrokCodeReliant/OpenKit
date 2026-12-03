@@ -1,0 +1,536 @@
+{
+ "item_counts": {
+  "PASS": 12,
+  "FAIL": 0,
+  "denominator_items": 12
+ },
+ "atomic_checks": {
+  "total": 171,
+  "global": {
+   "unique_png_hashes": true,
+   "unique_svg_hashes": true,
+   "item_count_12": true,
+   "credits_exact_line": true,
+   "inventory_source_line_exact": true,
+   "license_byte_identical_cc0": true,
+   "running_bond_min_wrap_sep_ge_20px": true,
+   "manifest_lists_every_asset_and_doc_file": true,
+   "manifest_hashes_and_sizes_match": true,
+   "mark_word_grep_word_boundary_zero": true,
+   "no_batch_ids_in_docs_manifest_svgs": true,
+   "readme_first_line_exact": true,
+   "docs_positive_wording_zero_negations": true,
+   "contact_sheet_present_4x3": true,
+   "seam_preview_present": true
+  }
+ },
+ "sheet_sizes_px": {
+  "CONTACT_SHEET": [
+   1158,
+   966
+  ],
+  "SEAM_PREVIEW": [
+   1652,
+   1720
+  ]
+ },
+ "max_seam_ratio_to_interior_p90": 0.93,
+ "results": [
+  {
+   "name": "tile-basalt-hex-columns",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 9.54,
+     "interior_median": 3.74,
+     "interior_p90": 12.16,
+     "ratio_to_p90": 0.78
+    },
+    "y": {
+     "joint": 7.14,
+     "interior_median": 5.36,
+     "interior_p90": 10.81,
+     "ratio_to_p90": 0.66
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "855aeb922a7478f4480e307e83c6a557f2518df028f33438a1d55ba0ab322c4b",
+   "sha256_png": "81e3292cb917afeb1726aeb0de5d567290e939f9b07b5e4079eda262ccda5521"
+  },
+  {
+   "name": "tile-basalt-barnacle-outcrop",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 2.67,
+     "interior_median": 4.2,
+     "interior_p90": 6.83,
+     "ratio_to_p90": 0.39
+    },
+    "y": {
+     "joint": 2.96,
+     "interior_median": 4.4,
+     "interior_p90": 7.38,
+     "ratio_to_p90": 0.4
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "d76d786873efe2d4ecff568d5da6611254d4adb3e60612fe1390fea37b8e296e",
+   "sha256_png": "a6209d019e0f8668f50a0123d449af9b03ad5ab40c09d75ee616a2f3981931bf"
+  },
+  {
+   "name": "tile-basalt-wrack-drape",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 2.47,
+     "interior_median": 2.68,
+     "interior_p90": 3.82,
+     "ratio_to_p90": 0.65
+    },
+    "y": {
+     "joint": 4.59,
+     "interior_median": 4.37,
+     "interior_p90": 6.98,
+     "ratio_to_p90": 0.66
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "7baa7466d9413e7a97a1eb01ca84f58abf6955070b46dd8b3b477497101c7a43",
+   "sha256_png": "e998057e5989247aa46f02658888da479f2d43307d9855dc0c82ded8dc3cea2c"
+  },
+  {
+   "name": "tile-basalt-tidepool-shimmer",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 5.01,
+     "interior_median": 3.49,
+     "interior_p90": 6.11,
+     "ratio_to_p90": 0.82
+    },
+    "y": {
+     "joint": 5.28,
+     "interior_median": 4.74,
+     "interior_p90": 9.13,
+     "ratio_to_p90": 0.58
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "ae7c1d8776b2b9c37f75d9c6b6e8ecbee8298c55b7c75d407cde2a693d6f4498",
+   "sha256_png": "5c25512503e3ce54209b2e186fa969ad4d4cdeb28f9ad438cc58e7721436d873"
+  },
+  {
+   "name": "tile-basalt-seawall-capstones",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "bbox": [
+    0,
+    21,
+    255,
+    255
+   ],
+   "transparent_fraction": 0.085,
+   "seam": {
+    "x": {
+     "joint": 1.84,
+     "interior_median": 1.11,
+     "interior_p90": 8.29,
+     "ratio_to_p90": 0.22
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "cc38a04eaaadcfb00312ae45305293bc93af073fb00cad8f99868ef5dcecc907",
+   "sha256_png": "8d5eb72b33751a17447ef4e3fe0a8909daa7107e89b083f9866bfaa7a66ff34b"
+  },
+  {
+   "name": "tile-basalt-ledge-plunge",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_corners": true,
+    "png_bottom_row_opaque": true,
+    "png_bottom_edge_near_tidepool_shimmer_colour": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "bbox": [
+    0,
+    45,
+    255,
+    255
+   ],
+   "transparent_fraction": 0.203,
+   "bottom_edge_mean_rgb": [
+    34.0,
+    134.0,
+    123.0
+   ],
+   "seam": {
+    "x": {
+     "joint": 0.86,
+     "interior_median": 1.32,
+     "interior_p90": 2.49,
+     "ratio_to_p90": 0.34
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "b9266722bcd004f75329adf5159620b6d7abddb11fa3e9dd4499ef13a96a9915",
+   "sha256_png": "693d7b5783cfbb37d8ce6b93a4240e9076badd5d695b716cd79c5766cb16a524"
+  },
+  {
+   "name": "tile-basalt-tidal-stairs",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 0.69,
+     "interior_median": 0.74,
+     "interior_p90": 6.5,
+     "ratio_to_p90": 0.11
+    },
+    "y": {
+     "joint": 1.46,
+     "interior_median": 1.03,
+     "interior_p90": 12.95,
+     "ratio_to_p90": 0.11
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "35cb3447a2468ff7559b397468194a2cf7ec2201b3ef0d3fa8c3014d4e9ed7ad",
+   "sha256_png": "0cd8bb496616866dae55b47e737132a7637e41ed1d8aa702cd02099ee9483393"
+  },
+  {
+   "name": "tile-basalt-actinia-tidepool",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 4.09,
+     "interior_median": 2.77,
+     "interior_p90": 4.39,
+     "ratio_to_p90": 0.93
+    },
+    "y": {
+     "joint": 5.03,
+     "interior_median": 3.43,
+     "interior_p90": 6.93,
+     "ratio_to_p90": 0.73
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "4e1247d273fa55a07c3750fe819598783e62db3033ce0622340b97fcb42c6480",
+   "sha256_png": "19a8e264009738bf4c555cbf53d6161359fa67a631b088de0b33770c8959a0a4"
+  },
+  {
+   "name": "tile-basalt-hex-corner",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_left_corner": true,
+    "png_right_and_bottom_edges_opaque": true,
+    "png_right_edge_matches_hex_columns": true,
+    "png_bottom_edge_matches_hex_columns": true
+   },
+   "bbox": [
+    0,
+    0,
+    255,
+    255
+   ],
+   "transparent_fraction": 0.062,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "83f84088228bcfbc5444ca9a6ff33d03968f8a0cfe25781a00cafe391a5c3bc7",
+   "sha256_png": "732c67906ee5f130b3c7b595bc5a320cf598604d5ca777bc095c6de2460d8d48"
+  },
+  {
+   "name": "tile-basalt-actinia-crown",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_8": true
+   },
+   "bbox": [
+    23,
+    22,
+    245,
+    235
+   ],
+   "transparent_fraction": 0.445,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "c6dbeb672cc7d9dd399bed658199ef72e0f441ce2e07e5a06970bb17bfdc0abf",
+   "sha256_png": "bad95d372028dbf2c7ee5099272270dde52d48bc5f19a2acb5a8cde1834dd95f"
+  },
+  {
+   "name": "tile-basalt-rockpool-outflow",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_8": true
+   },
+   "bbox": [
+    26,
+    34,
+    235,
+    227
+   ],
+   "transparent_fraction": 0.401,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "61eade8951ebfa1cc7d58e8f53ca698dbfddcdd90c834631dde983df16799e22",
+   "sha256_png": "3ce5e696077464a473cd7f864ccb9e81d5befb743b8ad0bc0b6ddd339443dc0d"
+  },
+  {
+   "name": "tile-basalt-driftwood-boardway",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_and_bottom_rows": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "bbox": [
+    0,
+    13,
+    255,
+    242
+   ],
+   "transparent_fraction": 0.102,
+   "seam": {
+    "x": {
+     "joint": 1.02,
+     "interior_median": 2.65,
+     "interior_p90": 11.79,
+     "ratio_to_p90": 0.09
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "7c9f2acb8d912ccf8959ede8459519d3e31c2d4892c9ed711ad2bea2c7a4bc8f",
+   "sha256_png": "b11efebb0dc0e8fd17d26d617a44060ea138af629142470451ad90157605a594"
+  }
+ ],
+ "manifest_sha256": "e548e93b70f19a365909cf655b9e56c2a1d9676ea14b23af668d00bf655df9da"
+}

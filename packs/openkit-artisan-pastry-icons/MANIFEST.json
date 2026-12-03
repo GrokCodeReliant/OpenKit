@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-artisan-pastry-icons",
+  "family": "artisan-pastry-icons",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "inventory icon visual-center on an untrimmed 256x256 canvas",
+  "layout": "icons/<name>.svg + icons/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and carry their own listing",
+  "items": [
+    {
+      "id": "icon-pastry-canele",
+      "kind": "icon",
+      "function": "tall fluted Bordeaux canele with a deep caramelized amber crust, ribbed vertical sides and a dark crater top",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-pastry-canele.svg",
+      "png": "icons/icon-pastry-canele.png",
+      "sha256_svg": "1016ff3fb9a1f2ee8ebf66e4be9d0616094d6d46c3fd9687a7f9ec89fb8143d7",
+      "bytes_svg": 3979,
+      "sha256_png": "51f3d358c881dbeb46c4435420f164c936423a790ed6fb6f97c38c198fdd9d51",
+      "bytes_png": 15348
+    },
+    {
+      "id": "icon-pastry-cannoli",
+      "kind": "icon",
+      "function": "crisp golden rolled cannoli shell with blistered texture, filled with sweet cream bulging at both ends and dotted with dark chocolate chips",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-pastry-cannoli.svg",
+      "png": "icons/icon-pastry-cannoli.png",
+      "sha256_svg": "272ade62a4cc30fe6d2f4da5fd6adf8ba332e4fbd2a83d7b604582a1937e1e5c",
+      "bytes_svg": 2216,
+      "sha256_png": "ca86d9c221b3ec1e98d6a03de727e9def832e236ded4a4dec7b48fb60e5c016d",
+      "bytes_png": 12142
+    },
+    {
+      "id": "icon-pastry-croissant",
+      "kind": "icon",
+      "function": "curved golden-brown butter croissant built from five layered crescent segments with a glossy baked sheen",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-pastry-croissant.svg",
+      "png": "icons/icon-pastry-croissant.png",
+      "sha256_svg": "e8f14f31e71a1ff62d347ff39cd6f87934958816b1da67dc4ee2a8e7b9812a5f",
+      "bytes_svg": 1787,
+      "sha256_png": "87153175ef315002c52ebd16f9684557cd5cb26adf1ed16e86649e20efe3529e",
+      "bytes_png": 10407
+    },
+    {
+      "id": "icon-pastry-eclair",
+      "kind": "icon",
+      "function": "long golden choux eclair with a glossy dark chocolate ganache top and a wavy ribbon of piped vanilla cream",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-pastry-eclair.svg",
+      "png": "icons/icon-pastry-eclair.png",
+      "sha256_svg": "4276e4af9e6aa7f37459572c9449fc614c151ee2e29291750c196ef9ff2b4e85",
+      "bytes_svg": 1718,
+      "sha256_png": "fead4549be7944bcb4f5cae7a45a722f19540d4b99e0f9880dfdd05f959c753d",
+      "bytes_png": 12157
+    },
+    {
+      "id": "icon-pastry-macaron",
+      "kind": "icon",
+      "function": "two offset French macarons, a pistachio green and a raspberry pink, each with smooth domed shells, ruffled feet and a vanilla cream filling",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-pastry-macaron.svg",
+      "png": "icons/icon-pastry-macaron.png",
+      "sha256_svg": "1b7030adc9dc9d47770ee03db39aff81371378ca7f34bf4374955186e13b3993",
+      "bytes_svg": 2519,
+      "sha256_png": "e586b3e59e8baaefceec2f58d0fcb82830855f29ed76a9cec08b8139d7903e9c",
+      "bytes_png": 9407
+    },
+    {
+      "id": "icon-pastry-mille-feuille",
+      "kind": "icon",
+      "function": "slice of mille-feuille with three golden puff pastry layers and two vanilla custard layers, a sugared top, three raspberries and a mint leaf",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-pastry-mille-feuille.svg",
+      "png": "icons/icon-pastry-mille-feuille.png",
+      "sha256_svg": "f585eecacdd1f94ce42be52dfbc8e50ccc68613a40c9e6d97ef29ab0d88e1174",
+      "bytes_svg": 4665,
+      "sha256_png": "7e523af0a0de4c869eef46e6b9087e943b3a8ccbf6fbb637adfbe3a5bce092df",
+      "bytes_png": 11688
+    },
+    {
+      "id": "icon-pastry-palmier",
+      "kind": "icon",
+      "function": "heart-shaped golden palmier with two caramelized sugar spirals rolled toward its centre and sparkling sugar flecks",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-pastry-palmier.svg",
+      "png": "icons/icon-pastry-palmier.png",
+      "sha256_svg": "826ec01fc4d71bff264ac6f84320ecbc81745329c889d2084cef0426504f120b",
+      "bytes_svg": 7611,
+      "sha256_png": "7e732a9fd83279632ca638d23b83c89e536c87de29d4fcabe8212d9158c57318",
+      "bytes_png": 22623
+    },
+    {
+      "id": "icon-pastry-sticky-bun",
+      "kind": "icon",
+      "function": "round golden spiral bun with a caramel cinnamon swirl and a ribbon of cream glaze following the spiral",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-pastry-sticky-bun.svg",
+      "png": "icons/icon-pastry-sticky-bun.png",
+      "sha256_svg": "4c4c7aa558ac7e3687646783bec297f0905f0b25504895f953281b4b2416247d",
+      "bytes_svg": 5582,
+      "sha256_png": "d8fd424778c60ad16b2c74a5f07feb990f05a40c582ef3b6fc4e17d0dba54b52",
+      "bytes_png": 37326
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "0b9486ae8fad8a5e7fe0be0d22b4223434b7df08a99f87070dde671cd9b1880f",
+      "bytes": 1802
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "e8071316339050d88dbc4d00e0317e2960270ef3df3784de83d631aacf0e9b9e",
+      "bytes": 950
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "d3703e6320a4cc623c0b510e61a1c2438272fa9cec9635f2ee8a4c01468c8e88",
+      "bytes": 3350
+    },
+    {
+      "path": "icons/icon-pastry-canele.png",
+      "sha256": "51f3d358c881dbeb46c4435420f164c936423a790ed6fb6f97c38c198fdd9d51",
+      "bytes": 15348
+    },
+    {
+      "path": "icons/icon-pastry-canele.svg",
+      "sha256": "1016ff3fb9a1f2ee8ebf66e4be9d0616094d6d46c3fd9687a7f9ec89fb8143d7",
+      "bytes": 3979
+    },
+    {
+      "path": "icons/icon-pastry-cannoli.png",
+      "sha256": "ca86d9c221b3ec1e98d6a03de727e9def832e236ded4a4dec7b48fb60e5c016d",
+      "bytes": 12142
+    },
+    {
+      "path": "icons/icon-pastry-cannoli.svg",
+      "sha256": "272ade62a4cc30fe6d2f4da5fd6adf8ba332e4fbd2a83d7b604582a1937e1e5c",
+      "bytes": 2216
+    },
+    {
+      "path": "icons/icon-pastry-croissant.png",
+      "sha256": "87153175ef315002c52ebd16f9684557cd5cb26adf1ed16e86649e20efe3529e",
+      "bytes": 10407
+    },
+    {
+      "path": "icons/icon-pastry-croissant.svg",
+      "sha256": "e8f14f31e71a1ff62d347ff39cd6f87934958816b1da67dc4ee2a8e7b9812a5f",
+      "bytes": 1787
+    },
+    {
+      "path": "icons/icon-pastry-eclair.png",
+      "sha256": "fead4549be7944bcb4f5cae7a45a722f19540d4b99e0f9880dfdd05f959c753d",
+      "bytes": 12157
+    },
+    {
+      "path": "icons/icon-pastry-eclair.svg",
+      "sha256": "4276e4af9e6aa7f37459572c9449fc614c151ee2e29291750c196ef9ff2b4e85",
+      "bytes": 1718
+    },
+    {
+      "path": "icons/icon-pastry-macaron.png",
+      "sha256": "e586b3e59e8baaefceec2f58d0fcb82830855f29ed76a9cec08b8139d7903e9c",
+      "bytes": 9407
+    },
+    {
+      "path": "icons/icon-pastry-macaron.svg",
+      "sha256": "1b7030adc9dc9d47770ee03db39aff81371378ca7f34bf4374955186e13b3993",
+      "bytes": 2519
+    },
+    {
+      "path": "icons/icon-pastry-mille-feuille.png",
+      "sha256": "7e523af0a0de4c869eef46e6b9087e943b3a8ccbf6fbb637adfbe3a5bce092df",
+      "bytes": 11688
+    },
+    {
+      "path": "icons/icon-pastry-mille-feuille.svg",
+      "sha256": "f585eecacdd1f94ce42be52dfbc8e50ccc68613a40c9e6d97ef29ab0d88e1174",
+      "bytes": 4665
+    },
+    {
+      "path": "icons/icon-pastry-palmier.png",
+      "sha256": "7e732a9fd83279632ca638d23b83c89e536c87de29d4fcabe8212d9158c57318",
+      "bytes": 22623
+    },
+    {
+      "path": "icons/icon-pastry-palmier.svg",
+      "sha256": "826ec01fc4d71bff264ac6f84320ecbc81745329c889d2084cef0426504f120b",
+      "bytes": 7611
+    },
+    {
+      "path": "icons/icon-pastry-sticky-bun.png",
+      "sha256": "d8fd424778c60ad16b2c74a5f07feb990f05a40c582ef3b6fc4e17d0dba54b52",
+      "bytes": 37326
+    },
+    {
+      "path": "icons/icon-pastry-sticky-bun.svg",
+      "sha256": "4c4c7aa558ac7e3687646783bec297f0905f0b25504895f953281b4b2416247d",
+      "bytes": 5582
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "e35ce9b216f45891af13c393fa4b4d4087d39e37f0f7ade2b63a77683b762ed8",
+      "bytes": 201282
+    }
+  ]
+}

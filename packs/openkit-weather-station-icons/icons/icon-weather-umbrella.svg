@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-weather-umbrella">
+  <!-- Open Kit CC0 original geometry: open slate-blue and cream panelled umbrella with a scalloped edge, a brass ferrule and a curved wooden handle among falling raindrops. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-weather-umbrella</title>
+  <g transform="translate(0 -2) translate(128 128) scale(0.94) translate(-128 -128)">
+  <path d="M128 120 V200 C128 226 96 228 94 206" fill="none" stroke="#1c161e" stroke-width="15" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 120 V200 C128 226 96 228 94 206" fill="none" stroke="#8a5a30" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M26 132 C26 74 76 38 128 38 C180 38 230 74 230 132 Q210 118 189 132 Q169 118 149 132 Q128 118 107 132 Q87 118 67 132 Q47 118 26 132 Z" fill="#4a6482" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M67 132 C70 90 96 52 128 40 C108 62 100 96 107 132 Q87 118 67 132 Z" fill="#fff2d4" />
+  <path d="M149 132 C156 96 148 62 128 40 C160 52 186 90 189 132 Q169 118 149 132 Z" fill="#fff2d4" />
+  <path d="M128 40 C85.3 70 67 100 67 130" fill="none" stroke="#2e3e52" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.6"/>
+  <path d="M128 40 C113.3 70 107 100 107 130" fill="none" stroke="#2e3e52" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.6"/>
+  <path d="M128 40 C142.7 70 149 100 149 130" fill="none" stroke="#2e3e52" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.6"/>
+  <path d="M128 40 C170.7 70 189 100 189 130" fill="none" stroke="#2e3e52" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.6"/>
+  <path d="M38 118 C40 84 70 54 106 44 C76 62 58 88 54 116 Z" fill="#ffffff" opacity="0.35"/>
+  <path d="M26 132 C26 74 76 38 128 38 C180 38 230 74 230 132 Q210 118 189 132 Q169 118 149 132 Q128 118 107 132 Q87 118 67 132 Q47 118 26 132 Z" fill="none" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <rect x="124" y="22" width="8" height="18" rx="3" fill="#c8963a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <path d="M40 158 C48 168 48 176 40 176 C32 176 32 168 40 158 Z" fill="#78b4e4" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  <path d="M210 148 C218 158 218 166 210 166 C202 166 202 158 210 148 Z" fill="#78b4e4" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  <path d="M190 198 C198 208 198 216 190 216 C182 216 182 208 190 198 Z" fill="#78b4e4" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  </g>
+</svg>

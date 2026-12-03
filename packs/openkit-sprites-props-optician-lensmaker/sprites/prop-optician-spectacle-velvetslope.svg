@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-optician-spectacle-velvetslope">
+  <!-- Open Kit CC0 original geometry: angled oiled walnut presentation slope lined in emerald velvet holding three pairs of round spectacles in brass tortoiseshell with amber glass and slate with cobalt glass. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-optician-spectacle-velvetslope</title>
+  <ellipse cx="128" cy="222" rx="92" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <rect x="58" y="150" width="12" height="56" rx="1" fill="#442814" stroke="#1c161e" stroke-width="4.2" stroke-linejoin="round"/>
+  <rect x="186" y="150" width="12" height="56" rx="1" fill="#442814" stroke="#1c161e" stroke-width="4.2" stroke-linejoin="round"/>
+  <polygon points="210,142 218,138 218,150 210,154" fill="#442814" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round" />
+  <polygon points="46,142 54,138 218,138 210,142" fill="#94643e" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round" />
+  <rect x="46" y="142" width="164" height="12" rx="0" fill="#6a4228" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round"/>
+  <path d="M42 142 L60 72 L196 72 L214 142 Z" fill="#6a4228" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M54 134 L68 80 L188 80 L202 134 Z" fill="#2e7a52" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="46" y="136" width="164" height="8" rx="1" fill="#94643e" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M90 94 Q96 88 102 94" fill="none" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M90 94 Q96 88 102 94" fill="none" stroke="#d8aa44" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="81" cy="96" rx="10" ry="10" fill="#d8aa44" stroke="#1c161e" stroke-width="2.6" />
+  <ellipse cx="81" cy="96" rx="6.6" ry="6.6" fill="#cfe8e4" stroke="#1c161e" stroke-width="1.4" />
+  <path d="M76 94 Q77 90 81 89" fill="none" stroke="#f4fffc" stroke-width="1.6" stroke-opacity="1" stroke-linecap="round"/>
+  <ellipse cx="111" cy="96" rx="10" ry="10" fill="#d8aa44" stroke="#1c161e" stroke-width="2.6" />
+  <ellipse cx="111" cy="96" rx="6.6" ry="6.6" fill="#cfe8e4" stroke="#1c161e" stroke-width="1.4" />
+  <path d="M106 94 Q107 90 111 89" fill="none" stroke="#f4fffc" stroke-width="1.6" stroke-opacity="1" stroke-linecap="round"/>
+  <path d="M154 94 Q160 88 166 94" fill="none" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M154 94 Q160 88 166 94" fill="none" stroke="#8a5a2a" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="145" cy="96" rx="10" ry="10" fill="#8a5a2a" stroke="#1c161e" stroke-width="2.6" />
+  <ellipse cx="145" cy="96" rx="6.6" ry="6.6" fill="#d89a3a" stroke="#1c161e" stroke-width="1.4" />
+  <path d="M140 94 Q141 90 145 89" fill="none" stroke="#f4c878" stroke-width="1.6" stroke-opacity="1" stroke-linecap="round"/>
+  <ellipse cx="175" cy="96" rx="10" ry="10" fill="#8a5a2a" stroke="#1c161e" stroke-width="2.6" />
+  <ellipse cx="175" cy="96" rx="6.6" ry="6.6" fill="#d89a3a" stroke="#1c161e" stroke-width="1.4" />
+  <path d="M170 94 Q171 90 175 89" fill="none" stroke="#f4c878" stroke-width="1.6" stroke-opacity="1" stroke-linecap="round"/>
+  <path d="M122 122 Q128 116 134 122" fill="none" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M122 122 Q128 116 134 122" fill="none" stroke="#4a525e" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="113" cy="124" rx="10" ry="10" fill="#4a525e" stroke="#1c161e" stroke-width="2.6" />
+  <ellipse cx="113" cy="124" rx="6.6" ry="6.6" fill="#3a5aa8" stroke="#1c161e" stroke-width="1.4" />
+  <path d="M108 122 Q109 118 113 117" fill="none" stroke="#7a9ade" stroke-width="1.6" stroke-opacity="1" stroke-linecap="round"/>
+  <ellipse cx="143" cy="124" rx="10" ry="10" fill="#4a525e" stroke="#1c161e" stroke-width="2.6" />
+  <ellipse cx="143" cy="124" rx="6.6" ry="6.6" fill="#3a5aa8" stroke="#1c161e" stroke-width="1.4" />
+  <path d="M138 122 Q139 118 143 117" fill="none" stroke="#7a9ade" stroke-width="1.6" stroke-opacity="1" stroke-linecap="round"/>
+  </g>
+</svg>

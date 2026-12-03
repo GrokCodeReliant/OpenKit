@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-wood-mallet">
+  <!-- Open Kit CC0 original geometry: tilted joiner wooden mallet with a bevelled rectangular beechwood head and a turned hardwood handle. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-wood-mallet</title>
+  <g transform="translate(-14 6) rotate(32 128 128) translate(128 128) scale(0.92) translate(-128 -128)">
+  <path d="M113 100 L113 102.3 L113 104.6 L113 106.9 L113 109.2 L113 111.5 L113 113.8 L113 116.1 L113 118.4 L113 120.7 L113 123 L113 125.3 L113 127.6 L113 129.9 L113 132.2 L113 134.5 L109 136.8 L109 139.1 L109 141.4 L109 143.7 L109 146 L109 148.3 L109 150.6 L109 152.9 L113 155.2 L113 157.5 L113 159.8 L113 162.1 L113 164.4 L113 166.7 L113 169 L113 171.3 L113 173.6 L113 175.9 L113 178.2 L113 180.5 L113 182.8 L113 185.1 L113 187.4 L113 189.7 L113 192 L113 194.3 L113 196.6 L113 198.9 L111.7 201.2 L110 203.5 L108.5 205.8 L107.1 208.1 L106 210.4 L105 212.7 L104.4 215 L104.1 217.3 L104 219.6 L104.3 221.9 L104.9 224.2 L105.8 226.5 L106.9 228.8 L108.2 231.1 L109.7 233.4 L111.3 235.7 L113 238 L143 238 L144.7 235.7 L146.3 233.4 L147.8 231.1 L149.1 228.8 L150.2 226.5 L151.1 224.2 L151.7 221.9 L152 219.6 L151.9 217.3 L151.6 215 L151 212.7 L150 210.4 L148.9 208.1 L147.5 205.8 L146 203.5 L144.3 201.2 L143 198.9 L143 196.6 L143 194.3 L143 192 L143 189.7 L143 187.4 L143 185.1 L143 182.8 L143 180.5 L143 178.2 L143 175.9 L143 173.6 L143 171.3 L143 169 L143 166.7 L143 164.4 L143 162.1 L143 159.8 L143 157.5 L143 155.2 L147 152.9 L147 150.6 L147 148.3 L147 146 L147 143.7 L147 141.4 L147 139.1 L147 136.8 L143 134.5 L143 132.2 L143 129.9 L143 127.6 L143 125.3 L143 123 L143 120.7 L143 118.4 L143 116.1 L143 113.8 L143 111.5 L143 109.2 L143 106.9 L143 104.6 L143 102.3 L143 100 Z" fill="#5e3a24" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M116 120 L123 120 L123 200 L117 200 Z" fill="#8a5a38" opacity="0.9"/>
+  <path d="M111 163.5 L145 163.5" fill="none" stroke="#3a2418" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M111 171.8 L145 171.8" fill="none" stroke="#3a2418" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M107 204.9 L149 204.9" fill="none" stroke="#3a2418" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M44 56 L68 38 H188 L212 56 V98 L188 116 H68 L44 98 Z" fill="#d49a62" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M68 38 H188 L180 52 H76 Z" fill="#efc690" opacity="0.95"/>
+  <path d="M76 104 H180 L188 116 H68 Z" fill="#b0703a" opacity="0.8"/>
+  <path d="M44 56 L76 52 V104 L44 98 Z" fill="#b0703a" opacity="0.55"/>
+  <path d="M212 56 L180 52 V104 L212 98 Z" fill="#b0703a" opacity="0.55"/>
+  <path d="M76 52 V104" fill="none" stroke="#1c161e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M180 52 V104" fill="none" stroke="#1c161e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M76 52 H180" fill="none" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity="0.6"/>
+  <path d="M92 66 H164" fill="none" stroke="#b0703a" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" opacity="0.6"/>
+  <path d="M92 80 H164" fill="none" stroke="#b0703a" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" opacity="0.6"/>
+  <path d="M92 92 H164" fill="none" stroke="#b0703a" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" opacity="0.6"/>
+  <path d="M52 66 L68 64" fill="none" stroke="#efc690" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M204 66 L188 64" fill="none" stroke="#efc690" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+</svg>

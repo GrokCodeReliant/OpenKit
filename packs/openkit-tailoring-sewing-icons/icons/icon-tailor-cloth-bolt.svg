@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-tailor-cloth-bolt">
+  <!-- Open Kit CC0 original geometry: angled rolled bolt of rich teal-blue woven linen with a folded corner drape and subtle parallel weave bands. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-tailor-cloth-bolt</title>
+  <g transform="translate(0 -2) rotate(-16 128 128) translate(128 128) scale(0.94) translate(-128 -128)">
+  <path d="M52 138 H196 L208 206 Q132 226 46 208 Z" fill="#1a808a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <path d="M54 150 Q128 158 202 150" fill="none" stroke="#58b8bc" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity="0.75"/>
+  <path d="M54 164 Q128 172 202 164" fill="none" stroke="#0a4650" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity="0.75"/>
+  <path d="M54 178 Q128 186 202 178" fill="none" stroke="#58b8bc" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity="0.75"/>
+  <path d="M54 192 Q128 200 202 192" fill="none" stroke="#0a4650" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity="0.75"/>
+  <path d="M208 206 L176 210 L200 176 Z" fill="#58b8bc" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M200 180 L180 207 L198 204 Z" fill="#0a4650" opacity="0.3"/>
+  <path d="M48 56 H198 V150 H48 Z" fill="#1a808a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <path d="M52 60 H194 V74 H52 Z" fill="#58b8bc" opacity="0.85"/>
+  <path d="M52 86 H194 V93 H52 Z" fill="#58b8bc" opacity="0.4"/>
+  <path d="M52 100 H194 V107 H52 Z" fill="#0a4650" opacity="0.4"/>
+  <path d="M52 114 H194 V121 H52 Z" fill="#58b8bc" opacity="0.4"/>
+  <path d="M52 128 H194 V135 H52 Z" fill="#0a4650" opacity="0.4"/>
+  <path d="M52 138 H194 V146 H52 Z" fill="#0a4650" opacity="0.5"/>
+  <ellipse cx="48" cy="103" rx="18" ry="47" fill="#0a4650" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <ellipse cx="198" cy="103" rx="18" ry="47" fill="#58b8bc" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <ellipse cx="198" cy="103" rx="12" ry="33" fill="none" stroke="#0a4650" stroke-width="3"/>
+  <ellipse cx="198" cy="103" rx="7" ry="20" fill="#d8b478" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  <ellipse cx="198" cy="103" rx="3" ry="9" fill="#2a1810" />
+  </g>
+</svg>

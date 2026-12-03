@@ -1,0 +1,311 @@
+{
+  "pack": "openkit-tiles-mushroom-grotto",
+  "family": "tiles-mushroom-grotto",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "tiling_convention": "world-grid tiles on an untrimmed 256x256 canvas; seamless-xy tiles wrap on both axes, seamless-x tiles wrap on the horizontal axis, overlay tiles keep alpha for placement on any floor",
+  "layout": "tiles/<name>.svg + tiles/<name>.png; sheet/CONTACT_SHEET.png; sheet/SEAM_PREVIEW.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and sit outside in files[]",
+  "items": [
+    {
+      "id": "tile-grotto-mycelium-floor",
+      "kind": "tile",
+      "function": "seamless dark indigo-plum cavern floor laced with organic branching pale cyan-cream mycelium threads that fork in three-way Y junctions",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-grotto-mycelium-floor.svg",
+      "png": "tiles/tile-grotto-mycelium-floor.png",
+      "sha256_svg": "6bdc557f7b28eb173cfab8b72f95f8034084af8a62352b6c05aa05971959a4b1",
+      "bytes_svg": 221772,
+      "sha256_png": "426a08befe4bbeec19ff937c152f92833bbfe63788b841a875b4633954298173",
+      "bytes_png": 106537
+    },
+    {
+      "id": "tile-grotto-spore-loam",
+      "kind": "tile",
+      "function": "seamless soft velvety deep-violet fungal soil speckled with glowing mint and coral drifting spore motes",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-grotto-spore-loam.svg",
+      "png": "tiles/tile-grotto-spore-loam.png",
+      "sha256_svg": "f1ef07b2f47644dadbca2a82bdbd5d375b5f0155cdb63266dc638d310b8d6cbd",
+      "bytes_svg": 152691,
+      "sha256_png": "f3e32f081078fd1f839f5bc43089a4d701376807ad6c059315ff621cd25ba2e0",
+      "bytes_png": 43688
+    },
+    {
+      "id": "tile-grotto-damp-basalt",
+      "kind": "tile",
+      "function": "seamless smooth wet plum-slate cavern flagstones with faint turquoise mineral sheen in the hollows",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-grotto-damp-basalt.svg",
+      "png": "tiles/tile-grotto-damp-basalt.png",
+      "sha256_svg": "4b0d4ed29e0475b60cb18967b9f0bd1769cb98c06acd0f9a7405eabbbfeb45de",
+      "bytes_svg": 74619,
+      "sha256_png": "e0c7dae716d10573e468540b8d15d6f1aaa23a84e02ea9317f8fb4d1e84e674b",
+      "bytes_png": 62863
+    },
+    {
+      "id": "tile-grotto-lichen-mat",
+      "kind": "tile",
+      "function": "seamless dense cushiony carpet of glowing teal-cyan and pale-lavender cave lichen rosettes across dark cavern earth",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-grotto-lichen-mat.svg",
+      "png": "tiles/tile-grotto-lichen-mat.png",
+      "sha256_svg": "59ffff38a03bb83fe360e02ffcf4891843134e0a0f0c89a57e42b0f7490432ff",
+      "bytes_svg": 1289931,
+      "sha256_png": "6f0e0ce8f67385f58138b342af610d813a14118e6f5f081d9f5bf6dc6da02212",
+      "bytes_png": 151471
+    },
+    {
+      "id": "tile-grotto-glow-pool",
+      "kind": "tile",
+      "function": "seamless luminous bioluminescent cyan-teal subterranean spring water with gentle horizontal ripples and bright mint shimmer motes",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-grotto-glow-pool.svg",
+      "png": "tiles/tile-grotto-glow-pool.png",
+      "sha256_svg": "72210dccf8b982aa8df91fa826ef2ba4894b4a62b992d363c4b7ac50f1c81978",
+      "bytes_svg": 129961,
+      "sha256_png": "4fa0b1ba84823f8d99d9f33d7a10ffaa495f1ad9e4f0e4a612840cf48d3f8c9a",
+      "bytes_png": 49699
+    },
+    {
+      "id": "tile-grotto-pool-edge",
+      "kind": "tile",
+      "function": "mossy plum-violet fungal bank studded with tiny glowing teal shelf-caps that meets the luminous glow-pool water colour cleanly at the bottom edge; transparent top edge; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-grotto-pool-edge.svg",
+      "png": "tiles/tile-grotto-pool-edge.png",
+      "sha256_svg": "796675d125b17b84eb175511fa1a53689ceba24fc10d39d1b753140cbd68cd50",
+      "bytes_svg": 69241,
+      "sha256_png": "a234fb080e9bd0154dfba305583b1ec0fdbf47942f4c1a0ea2cd04e84741d75e",
+      "bytes_png": 26325
+    },
+    {
+      "id": "tile-grotto-fungal-shelf",
+      "kind": "tile",
+      "function": "seamless interlocking overlapping pale cream-and-lavender giant bracket-fungus terrace plates with subtle concentric growth rings",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-grotto-fungal-shelf.svg",
+      "png": "tiles/tile-grotto-fungal-shelf.png",
+      "sha256_svg": "16aa5ffcf05facc216f9f1518b1373848a0804174160824454e29fe2e9c78454",
+      "bytes_svg": 227215,
+      "sha256_png": "a10cfa5723049c74a51e3c182958a7eb15c4212bbd2302661c88f9db468d3fda",
+      "bytes_png": 108762
+    },
+    {
+      "id": "tile-grotto-spore-wall",
+      "kind": "tile",
+      "function": "seamless vertical dark-violet cavern rock strata studded with glowing coral-magenta and cyan horizontal bracket-mushroom shelves",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-grotto-spore-wall.svg",
+      "png": "tiles/tile-grotto-spore-wall.png",
+      "sha256_svg": "c041c1ff672432d88201d750c3cba83f2f0e5cdb08af327099511052d7d600ac",
+      "bytes_svg": 222862,
+      "sha256_png": "a0d2f142c3b663b452812b095cf9f46e5edb31f832757ab1e44a3bd561d6e0cd",
+      "bytes_png": 64912
+    },
+    {
+      "id": "tile-grotto-shelf-corner",
+      "kind": "tile",
+      "function": "rounded transparent top-left outer fungal shelf corner; the right and bottom edges carry the fungal-shelf plates",
+      "tiling": "edge-piece",
+      "svg": "tiles/tile-grotto-shelf-corner.svg",
+      "png": "tiles/tile-grotto-shelf-corner.png",
+      "sha256_svg": "1b464579e46b7fb4e894f0b21a8b0a8ff9ce562a3dca747b9338919c7444bc77",
+      "bytes_svg": 677739,
+      "sha256_png": "17183cf456f5e2f3ef27e6a961060998dd7212227598614c5df4dbd1b910211a",
+      "bytes_png": 106118
+    },
+    {
+      "id": "tile-grotto-giant-toadstool",
+      "kind": "tile",
+      "function": "plump domed glowing magenta-coral spotted toadstool mushroom cap with a pale cream curved stipe and soft cavern shadow on a transparent ground; a floor overlay",
+      "tiling": "overlay",
+      "svg": "tiles/tile-grotto-giant-toadstool.svg",
+      "png": "tiles/tile-grotto-giant-toadstool.png",
+      "sha256_svg": "4558fabc2e57e29b6ea890363ec2b39f56fb790966fbebb49f3bc5696f36ca59",
+      "bytes_svg": 29782,
+      "sha256_png": "13b2511b04e6d39980222f5de666ffbc6231518a814d47898a02f88ca5c9099f",
+      "bytes_png": 29340
+    },
+    {
+      "id": "tile-grotto-puffball-cluster",
+      "kind": "tile",
+      "function": "cluster of three glowing mint-cyan translucent cavern puffball fungi emitting tiny rising spore dots on a transparent ground; a floor overlay",
+      "tiling": "overlay",
+      "svg": "tiles/tile-grotto-puffball-cluster.svg",
+      "png": "tiles/tile-grotto-puffball-cluster.png",
+      "sha256_svg": "e29ae2c67be5bbef7752abfdbfd5825babe2905c468e0e5d782bed4af53a9292",
+      "bytes_svg": 58321,
+      "sha256_png": "43ff9443413b9d3fd004a8224594e7a8fc7fb85f72df87293b9d30e1f69c7769",
+      "bytes_png": 35333
+    },
+    {
+      "id": "tile-grotto-cap-bridge",
+      "kind": "tile",
+      "function": "subterranean walkway of parallel vertical pale cream mushroom-stem planks flanked by parallel glowing cyan-veined fungal side rails along the top and bottom over a transparent gap; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-grotto-cap-bridge.svg",
+      "png": "tiles/tile-grotto-cap-bridge.png",
+      "sha256_svg": "ac66f000835d4cf98fb42cf7fecac5e2b88c7d1a90e8fc486635b5d34d245198",
+      "bytes_svg": 73940,
+      "sha256_png": "dbbbda708ad5cad4806970700b393931276509bd25b152144c35d31d7de7c700",
+      "bytes_png": 27413
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "2c76c62a254fef29d1bb51cfca8a0b3b5c4d6989025f4cab19ace27229511d82",
+      "bytes": 77
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "6372708e31e108e5a3c3e3e71927533683de9ee99b1c322508a379e3d57eab44",
+      "bytes": 3311
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "7649c7a8ba731968c84ba8a3466607eb9ef61f558d332651cbaf100479d96786",
+      "bytes": 1216
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "22896a8720e910e53271f467056dc543a201055061cdecc77feaac581eee03c0",
+      "bytes": 5213
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "7bf9ee09736f9ae2cc4bcb6f78c2af40779f82bcf0bf37e939acaa4902e923f4",
+      "bytes": 794079
+    },
+    {
+      "path": "sheet/SEAM_PREVIEW.png",
+      "sha256": "bc28f21e0c75452c906c3d6d6c6df89cc8d43601fd53c94560863f02196c172e",
+      "bytes": 1123505
+    },
+    {
+      "path": "tiles/tile-grotto-cap-bridge.png",
+      "sha256": "dbbbda708ad5cad4806970700b393931276509bd25b152144c35d31d7de7c700",
+      "bytes": 27413
+    },
+    {
+      "path": "tiles/tile-grotto-cap-bridge.svg",
+      "sha256": "ac66f000835d4cf98fb42cf7fecac5e2b88c7d1a90e8fc486635b5d34d245198",
+      "bytes": 73940
+    },
+    {
+      "path": "tiles/tile-grotto-damp-basalt.png",
+      "sha256": "e0c7dae716d10573e468540b8d15d6f1aaa23a84e02ea9317f8fb4d1e84e674b",
+      "bytes": 62863
+    },
+    {
+      "path": "tiles/tile-grotto-damp-basalt.svg",
+      "sha256": "4b0d4ed29e0475b60cb18967b9f0bd1769cb98c06acd0f9a7405eabbbfeb45de",
+      "bytes": 74619
+    },
+    {
+      "path": "tiles/tile-grotto-fungal-shelf.png",
+      "sha256": "a10cfa5723049c74a51e3c182958a7eb15c4212bbd2302661c88f9db468d3fda",
+      "bytes": 108762
+    },
+    {
+      "path": "tiles/tile-grotto-fungal-shelf.svg",
+      "sha256": "16aa5ffcf05facc216f9f1518b1373848a0804174160824454e29fe2e9c78454",
+      "bytes": 227215
+    },
+    {
+      "path": "tiles/tile-grotto-giant-toadstool.png",
+      "sha256": "13b2511b04e6d39980222f5de666ffbc6231518a814d47898a02f88ca5c9099f",
+      "bytes": 29340
+    },
+    {
+      "path": "tiles/tile-grotto-giant-toadstool.svg",
+      "sha256": "4558fabc2e57e29b6ea890363ec2b39f56fb790966fbebb49f3bc5696f36ca59",
+      "bytes": 29782
+    },
+    {
+      "path": "tiles/tile-grotto-glow-pool.png",
+      "sha256": "4fa0b1ba84823f8d99d9f33d7a10ffaa495f1ad9e4f0e4a612840cf48d3f8c9a",
+      "bytes": 49699
+    },
+    {
+      "path": "tiles/tile-grotto-glow-pool.svg",
+      "sha256": "72210dccf8b982aa8df91fa826ef2ba4894b4a62b992d363c4b7ac50f1c81978",
+      "bytes": 129961
+    },
+    {
+      "path": "tiles/tile-grotto-lichen-mat.png",
+      "sha256": "6f0e0ce8f67385f58138b342af610d813a14118e6f5f081d9f5bf6dc6da02212",
+      "bytes": 151471
+    },
+    {
+      "path": "tiles/tile-grotto-lichen-mat.svg",
+      "sha256": "59ffff38a03bb83fe360e02ffcf4891843134e0a0f0c89a57e42b0f7490432ff",
+      "bytes": 1289931
+    },
+    {
+      "path": "tiles/tile-grotto-mycelium-floor.png",
+      "sha256": "426a08befe4bbeec19ff937c152f92833bbfe63788b841a875b4633954298173",
+      "bytes": 106537
+    },
+    {
+      "path": "tiles/tile-grotto-mycelium-floor.svg",
+      "sha256": "6bdc557f7b28eb173cfab8b72f95f8034084af8a62352b6c05aa05971959a4b1",
+      "bytes": 221772
+    },
+    {
+      "path": "tiles/tile-grotto-pool-edge.png",
+      "sha256": "a234fb080e9bd0154dfba305583b1ec0fdbf47942f4c1a0ea2cd04e84741d75e",
+      "bytes": 26325
+    },
+    {
+      "path": "tiles/tile-grotto-pool-edge.svg",
+      "sha256": "796675d125b17b84eb175511fa1a53689ceba24fc10d39d1b753140cbd68cd50",
+      "bytes": 69241
+    },
+    {
+      "path": "tiles/tile-grotto-puffball-cluster.png",
+      "sha256": "43ff9443413b9d3fd004a8224594e7a8fc7fb85f72df87293b9d30e1f69c7769",
+      "bytes": 35333
+    },
+    {
+      "path": "tiles/tile-grotto-puffball-cluster.svg",
+      "sha256": "e29ae2c67be5bbef7752abfdbfd5825babe2905c468e0e5d782bed4af53a9292",
+      "bytes": 58321
+    },
+    {
+      "path": "tiles/tile-grotto-shelf-corner.png",
+      "sha256": "17183cf456f5e2f3ef27e6a961060998dd7212227598614c5df4dbd1b910211a",
+      "bytes": 106118
+    },
+    {
+      "path": "tiles/tile-grotto-shelf-corner.svg",
+      "sha256": "1b464579e46b7fb4e894f0b21a8b0a8ff9ce562a3dca747b9338919c7444bc77",
+      "bytes": 677739
+    },
+    {
+      "path": "tiles/tile-grotto-spore-loam.png",
+      "sha256": "f3e32f081078fd1f839f5bc43089a4d701376807ad6c059315ff621cd25ba2e0",
+      "bytes": 43688
+    },
+    {
+      "path": "tiles/tile-grotto-spore-loam.svg",
+      "sha256": "f1ef07b2f47644dadbca2a82bdbd5d375b5f0155cdb63266dc638d310b8d6cbd",
+      "bytes": 152691
+    },
+    {
+      "path": "tiles/tile-grotto-spore-wall.png",
+      "sha256": "a0d2f142c3b663b452812b095cf9f46e5edb31f832757ab1e44a3bd561d6e0cd",
+      "bytes": 64912
+    },
+    {
+      "path": "tiles/tile-grotto-spore-wall.svg",
+      "sha256": "c041c1ff672432d88201d750c3cba83f2f0e5cdb08af327099511052d7d600ac",
+      "bytes": 222862
+    }
+  ]
+}

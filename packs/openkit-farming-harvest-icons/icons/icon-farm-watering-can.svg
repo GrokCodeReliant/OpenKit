@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-farm-watering-can">
+  <!-- Open Kit CC0 original geometry: classic zinc and copper garden watering can with a tilted long spout, a flared perforated rose head, and a curved rear handle. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-farm-watering-can</title>
+  <g transform="translate(12 4) translate(128 128) scale(0.84) translate(-128 -128)">
+  <path d="M84 190 L40 96" fill="none" stroke="#1c161e" stroke-width="24" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M84 190 L40 96" fill="none" stroke="#98a2ae" stroke-width="14" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M80 184 L36 94" fill="none" stroke="#cdd5de" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity="0.9"/>
+  <path d="M32.6 99 L-4.3 77.2 L58.8 51.7 L47.4 93 Z" fill="#c06a38" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M32.6 99 L14.2 88.1 L53.1 72.4 L47.4 93 Z" fill="#eaa268" opacity="0.0"/>
+  <ellipse cx="27.2" cy="64.5" rx="36" ry="11" fill="#eaa268" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" transform="rotate(-22.02484593396929 27.2 64.5)" />
+  <circle cx="5" cy="73.5" r="2.6" fill="#7a3c22" />
+  <circle cx="16.1" cy="69" r="2.6" fill="#7a3c22" />
+  <circle cx="27.2" cy="64.5" r="2.6" fill="#7a3c22" />
+  <circle cx="38.4" cy="60" r="2.6" fill="#7a3c22" />
+  <circle cx="49.5" cy="55.5" r="2.6" fill="#7a3c22" />
+  <path d="M168 118 C236 96 244 196 166 200" fill="none" stroke="#1c161e" stroke-width="24" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M168 118 C236 96 244 196 166 200" fill="none" stroke="#c06a38" stroke-width="14" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M172 114 C228 100 236 186 170 194" fill="none" stroke="#eaa268" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity="0.9"/>
+  <path d="M64 108 H172 L180 200 Q180 218 122 218 Q64 218 64 200 Z" fill="#98a2ae" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <path d="M72 114 H92 L96 208 Q82 206 74 200 Z" fill="#cdd5de" opacity="0.9"/>
+  <path d="M150 114 H170 L176 200 Q170 210 156 212 Z" fill="#5e6672" opacity="0.55"/>
+  <path d="M62 150 H182 V164 H62 Z" fill="#c06a38" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M66 152 H178 V157 H66 Z" fill="#eaa268" opacity="0.9"/>
+  <path d="M64 196 H180 V210 Q122 226 64 210 Z" fill="#c06a38" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <ellipse cx="118" cy="108" rx="58" ry="14" fill="#c06a38" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <ellipse cx="118" cy="109" rx="48" ry="9" fill="#2a2e36" />
+  <path d="M70 104 Q100 98 130 100" fill="none" stroke="#eaa268" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+</svg>

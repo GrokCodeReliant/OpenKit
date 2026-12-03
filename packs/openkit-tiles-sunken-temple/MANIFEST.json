@@ -1,0 +1,311 @@
+{
+  "pack": "openkit-tiles-sunken-temple",
+  "family": "tiles-sunken-temple",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "tiling_convention": "world-grid tiles on an untrimmed 256x256 canvas; seamless-xy tiles wrap on both axes, seamless-x tiles wrap on the horizontal axis, overlay tiles keep alpha for placement on any floor",
+  "layout": "tiles/<name>.svg + tiles/<name>.png; sheet/CONTACT_SHEET.png; sheet/SEAM_PREVIEW.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and sit outside in files[]",
+  "items": [
+    {
+      "id": "tile-sunken-verdigris-ashlar",
+      "kind": "tile",
+      "function": "seamless weathered turquoise-jade chiselled ashlar in strict staggered running bond with T-joints, drafted margins, and soft brine patina",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-sunken-verdigris-ashlar.svg",
+      "png": "tiles/tile-sunken-verdigris-ashlar.png",
+      "sha256_svg": "c7ede031e1fcd96961d06b1dd2bd5928e2bf4470000a20588ded04a5f5d9df50",
+      "bytes_svg": 94427,
+      "sha256_png": "d22b02ec72bfa520da77917a692cab608c452de705906e4a0b15e9294627bd53",
+      "bytes_png": 21367
+    },
+    {
+      "id": "tile-sunken-silt-shoal",
+      "kind": "tile",
+      "function": "seamless muted blue-green ochre flooded silt floor with tiny pale seashell chips, small pebbles, and faint current ripples",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-sunken-silt-shoal.svg",
+      "png": "tiles/tile-sunken-silt-shoal.png",
+      "sha256_svg": "06bfdffa4285c2a05b1e7e801d10796c527cb1723e8a180f78b0e07d378fc340",
+      "bytes_svg": 316018,
+      "sha256_png": "116354d228fe43172cedee21298de718d5b93cbc92855ddf681550b2295a81bd",
+      "bytes_png": 52438
+    },
+    {
+      "id": "tile-sunken-jade-shallows",
+      "kind": "tile",
+      "function": "seamless dark emerald-jade shallows with shimmering pale-aqua caustic ribbons and darker depth patches",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-sunken-jade-shallows.svg",
+      "png": "tiles/tile-sunken-jade-shallows.png",
+      "sha256_svg": "31032a271c0822ac8e9a16973860150566dd5ffbc54802c1f2a05db30f5ab8e1",
+      "bytes_svg": 81465,
+      "sha256_png": "88879ffb86b7d06a77fd452f421e6dfe5198f33e63e1f46b64bbaf04912586cb",
+      "bytes_png": 56146
+    },
+    {
+      "id": "tile-sunken-mosaic-court",
+      "kind": "tile",
+      "function": "seamless fish-scale court tesserae in pale turquoise with weathered patina accents, each course overlapping the one above",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-sunken-mosaic-court.svg",
+      "png": "tiles/tile-sunken-mosaic-court.png",
+      "sha256_svg": "6f0276c7ce95a3f73b3412d46f1ebec2ad62ae4fac908d48c8a0677b3156e683",
+      "bytes_svg": 261044,
+      "sha256_png": "c5fea70a1b0d74511959c52d379825ea67ffad860eb92c492e39d08ab00dbb2a",
+      "bytes_png": 30282
+    },
+    {
+      "id": "tile-sunken-patina-inlay",
+      "kind": "tile",
+      "function": "seamless verdigris relief paving in strict staggered running bond with stepped border trim and a five-lobed medallion in each unit",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-sunken-patina-inlay.svg",
+      "png": "tiles/tile-sunken-patina-inlay.png",
+      "sha256_svg": "a1431c3560c2cca573c81abd71e522fb0c7547a76985dbf5f027323e063ae6d8",
+      "bytes_svg": 58326,
+      "sha256_png": "db26bbee799c942424a3463750daff2b370e7448a62043cca9cdd5f465b25499",
+      "bytes_png": 18714
+    },
+    {
+      "id": "tile-sunken-quayside-coping",
+      "kind": "tile",
+      "function": "weed-tufted chiselled turquoise quayside coping that meets the jade-shallows colour cleanly at the bottom edge; transparent top edge; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-sunken-quayside-coping.svg",
+      "png": "tiles/tile-sunken-quayside-coping.png",
+      "sha256_svg": "35b3c2462feda6ea2898863ffe1fb8f9c441176f1492058fe79b80b7e2450aec",
+      "bytes_svg": 26845,
+      "sha256_png": "542ef5380b0032cec828fd593450be431cfc5897d5eb57f6787a39b8b76d2f65",
+      "bytes_png": 12128
+    },
+    {
+      "id": "tile-sunken-shrine-tiers",
+      "kind": "tile",
+      "function": "seamless tiered weathered stepped coursework in staggered courses with chiselled horizontal cornice bands and trailing emerald kelp",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-sunken-shrine-tiers.svg",
+      "png": "tiles/tile-sunken-shrine-tiers.png",
+      "sha256_svg": "4a249f7c749013d2358a16bbdef2b6f9ca1a2c7a63bf56bf9a1175c2a85d42a4",
+      "bytes_svg": 75864,
+      "sha256_png": "02254842103488066618f548074bc02bf715f0a9c5a82361e907df9e24eae7a4",
+      "bytes_png": 32837
+    },
+    {
+      "id": "tile-sunken-kelp-ribbons",
+      "kind": "tile",
+      "function": "seamless low submerged floor with parallel flowing ribbons of emerald kelp and tiny pale bubbles",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-sunken-kelp-ribbons.svg",
+      "png": "tiles/tile-sunken-kelp-ribbons.png",
+      "sha256_svg": "96839a91bfc3fb409b5d20674da22c2b5ecf1d52f36198c593b9f79ec4bf1072",
+      "bytes_svg": 92108,
+      "sha256_png": "c1d447e778455b7a6a3dc392c6bb2a652eed20b1a6c113b9c135b8e1cc5a2f7b",
+      "bytes_png": 47255
+    },
+    {
+      "id": "tile-sunken-ashlar-corner",
+      "kind": "tile",
+      "function": "rounded transparent top-left outer ashlar corner with a weed-green trim; the right and bottom edges carry the verdigris-ashlar pattern",
+      "tiling": "edge-piece",
+      "svg": "tiles/tile-sunken-ashlar-corner.svg",
+      "png": "tiles/tile-sunken-ashlar-corner.png",
+      "sha256_svg": "9e78bf0acede96bd1dc7289497579472589cbbfbedda238be1b8841724b7114c",
+      "bytes_svg": 104250,
+      "sha256_png": "cc6a97a258330481fcf4b29785b4dfd17309c4fc408e96330784e6a50de26101",
+      "bytes_png": 24541
+    },
+    {
+      "id": "tile-sunken-column-drum",
+      "kind": "tile",
+      "function": "top-down toppled fluted column drum half-mantled in emerald growth and pale barnacles with a soft shadow on a transparent ground; a floor overlay",
+      "tiling": "overlay",
+      "svg": "tiles/tile-sunken-column-drum.svg",
+      "png": "tiles/tile-sunken-column-drum.png",
+      "sha256_svg": "011c5ed9221e26b99183c1335549dacfb6c29ab97fdfdde070ae5d76169fe10b",
+      "bytes_svg": 47496,
+      "sha256_png": "9d07425a7569aee79582bcdb51cafc1583c12778193883bcc0fedb9ad629f1c8",
+      "bytes_png": 16639
+    },
+    {
+      "id": "tile-sunken-brazier-plinth",
+      "kind": "tile",
+      "function": "top-down octagonal verdigris offering vessel holding shimmering aqua shallows with five lobed bosses spaced evenly around the brim on a transparent ground; a floor overlay",
+      "tiling": "overlay",
+      "svg": "tiles/tile-sunken-brazier-plinth.svg",
+      "png": "tiles/tile-sunken-brazier-plinth.png",
+      "sha256_svg": "574fc76f20c77f1a91e4a2e605df001d6350a6ef8592fdef9dcf9098de13afc4",
+      "bytes_svg": 17651,
+      "sha256_png": "91f5f4355d31ebc53500115c26ffcb334f1f4e5b76f1280d91c460bb60bdae5b",
+      "bytes_png": 16992
+    },
+    {
+      "id": "tile-sunken-flooded-promenade",
+      "kind": "tile",
+      "function": "weathered turquoise processional way with strictly parallel chiselled walk units between two low weed-draped side copings with patina studs over a transparent gap; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-sunken-flooded-promenade.svg",
+      "png": "tiles/tile-sunken-flooded-promenade.png",
+      "sha256_svg": "a04a99dda9aa17e7a18b9b436feb39f4ebd758201fe95912bbf63781b2694b70",
+      "bytes_svg": 36653,
+      "sha256_png": "a3c39b18003d9aa61f7efebbc64e9cb799cae9492e714cb72ef815fb5b9defb8",
+      "bytes_png": 11035
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "2c76c62a254fef29d1bb51cfca8a0b3b5c4d6989025f4cab19ace27229511d82",
+      "bytes": 77
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "d2aa2d365e63e8b3e0ed6dd50f3819fa435bade410caf9a2eb8d0558e83fd8f0",
+      "bytes": 2927
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "0a5b7caecdca6e191cf55d81b5e88706dbd72ba56a84c9fec3f0775e2a4f7430",
+      "bytes": 1227
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "54d40035a85d01ee814d80100e8983e540e9a79d41e11437d778161d61dea3be",
+      "bytes": 5226
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "303785c9d142eb04fa3aa6b0aacbc995e68070c832fb6a77997539b447b5d7ed",
+      "bytes": 372120
+    },
+    {
+      "path": "sheet/SEAM_PREVIEW.png",
+      "sha256": "edde73f931ce6846570a5d8ab1dd55b06d9453c948aa239fcf31991dab787627",
+      "bytes": 607151
+    },
+    {
+      "path": "tiles/tile-sunken-ashlar-corner.png",
+      "sha256": "cc6a97a258330481fcf4b29785b4dfd17309c4fc408e96330784e6a50de26101",
+      "bytes": 24541
+    },
+    {
+      "path": "tiles/tile-sunken-ashlar-corner.svg",
+      "sha256": "9e78bf0acede96bd1dc7289497579472589cbbfbedda238be1b8841724b7114c",
+      "bytes": 104250
+    },
+    {
+      "path": "tiles/tile-sunken-brazier-plinth.png",
+      "sha256": "91f5f4355d31ebc53500115c26ffcb334f1f4e5b76f1280d91c460bb60bdae5b",
+      "bytes": 16992
+    },
+    {
+      "path": "tiles/tile-sunken-brazier-plinth.svg",
+      "sha256": "574fc76f20c77f1a91e4a2e605df001d6350a6ef8592fdef9dcf9098de13afc4",
+      "bytes": 17651
+    },
+    {
+      "path": "tiles/tile-sunken-column-drum.png",
+      "sha256": "9d07425a7569aee79582bcdb51cafc1583c12778193883bcc0fedb9ad629f1c8",
+      "bytes": 16639
+    },
+    {
+      "path": "tiles/tile-sunken-column-drum.svg",
+      "sha256": "011c5ed9221e26b99183c1335549dacfb6c29ab97fdfdde070ae5d76169fe10b",
+      "bytes": 47496
+    },
+    {
+      "path": "tiles/tile-sunken-flooded-promenade.png",
+      "sha256": "a3c39b18003d9aa61f7efebbc64e9cb799cae9492e714cb72ef815fb5b9defb8",
+      "bytes": 11035
+    },
+    {
+      "path": "tiles/tile-sunken-flooded-promenade.svg",
+      "sha256": "a04a99dda9aa17e7a18b9b436feb39f4ebd758201fe95912bbf63781b2694b70",
+      "bytes": 36653
+    },
+    {
+      "path": "tiles/tile-sunken-jade-shallows.png",
+      "sha256": "88879ffb86b7d06a77fd452f421e6dfe5198f33e63e1f46b64bbaf04912586cb",
+      "bytes": 56146
+    },
+    {
+      "path": "tiles/tile-sunken-jade-shallows.svg",
+      "sha256": "31032a271c0822ac8e9a16973860150566dd5ffbc54802c1f2a05db30f5ab8e1",
+      "bytes": 81465
+    },
+    {
+      "path": "tiles/tile-sunken-kelp-ribbons.png",
+      "sha256": "c1d447e778455b7a6a3dc392c6bb2a652eed20b1a6c113b9c135b8e1cc5a2f7b",
+      "bytes": 47255
+    },
+    {
+      "path": "tiles/tile-sunken-kelp-ribbons.svg",
+      "sha256": "96839a91bfc3fb409b5d20674da22c2b5ecf1d52f36198c593b9f79ec4bf1072",
+      "bytes": 92108
+    },
+    {
+      "path": "tiles/tile-sunken-mosaic-court.png",
+      "sha256": "c5fea70a1b0d74511959c52d379825ea67ffad860eb92c492e39d08ab00dbb2a",
+      "bytes": 30282
+    },
+    {
+      "path": "tiles/tile-sunken-mosaic-court.svg",
+      "sha256": "6f0276c7ce95a3f73b3412d46f1ebec2ad62ae4fac908d48c8a0677b3156e683",
+      "bytes": 261044
+    },
+    {
+      "path": "tiles/tile-sunken-patina-inlay.png",
+      "sha256": "db26bbee799c942424a3463750daff2b370e7448a62043cca9cdd5f465b25499",
+      "bytes": 18714
+    },
+    {
+      "path": "tiles/tile-sunken-patina-inlay.svg",
+      "sha256": "a1431c3560c2cca573c81abd71e522fb0c7547a76985dbf5f027323e063ae6d8",
+      "bytes": 58326
+    },
+    {
+      "path": "tiles/tile-sunken-quayside-coping.png",
+      "sha256": "542ef5380b0032cec828fd593450be431cfc5897d5eb57f6787a39b8b76d2f65",
+      "bytes": 12128
+    },
+    {
+      "path": "tiles/tile-sunken-quayside-coping.svg",
+      "sha256": "35b3c2462feda6ea2898863ffe1fb8f9c441176f1492058fe79b80b7e2450aec",
+      "bytes": 26845
+    },
+    {
+      "path": "tiles/tile-sunken-shrine-tiers.png",
+      "sha256": "02254842103488066618f548074bc02bf715f0a9c5a82361e907df9e24eae7a4",
+      "bytes": 32837
+    },
+    {
+      "path": "tiles/tile-sunken-shrine-tiers.svg",
+      "sha256": "4a249f7c749013d2358a16bbdef2b6f9ca1a2c7a63bf56bf9a1175c2a85d42a4",
+      "bytes": 75864
+    },
+    {
+      "path": "tiles/tile-sunken-silt-shoal.png",
+      "sha256": "116354d228fe43172cedee21298de718d5b93cbc92855ddf681550b2295a81bd",
+      "bytes": 52438
+    },
+    {
+      "path": "tiles/tile-sunken-silt-shoal.svg",
+      "sha256": "06bfdffa4285c2a05b1e7e801d10796c527cb1723e8a180f78b0e07d378fc340",
+      "bytes": 316018
+    },
+    {
+      "path": "tiles/tile-sunken-verdigris-ashlar.png",
+      "sha256": "d22b02ec72bfa520da77917a692cab608c452de705906e4a0b15e9294627bd53",
+      "bytes": 21367
+    },
+    {
+      "path": "tiles/tile-sunken-verdigris-ashlar.svg",
+      "sha256": "c7ede031e1fcd96961d06b1dd2bd5928e2bf4470000a20588ded04a5f5d9df50",
+      "bytes": 94427
+    }
+  ]
+}

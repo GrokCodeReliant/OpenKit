@@ -1,0 +1,523 @@
+{
+ "item_counts": {
+  "PASS": 12,
+  "FAIL": 0,
+  "denominator_items": 12
+ },
+ "atomic_checks": {
+  "total": 158,
+  "global": {
+   "unique_png_hashes": true,
+   "unique_svg_hashes": true,
+   "item_count_12": true,
+   "credits_exact_line": true,
+   "inventory_source_line_exact": true,
+   "license_byte_identical_cc0": true,
+   "manifest_lists_every_asset_and_doc_file": true,
+   "manifest_hashes_and_sizes_match": true,
+   "mark_word_grep_word_boundary_zero": true,
+   "no_batch_ids_in_docs_manifest_svgs": true,
+   "readme_first_line_exact": true,
+   "docs_positive_wording_zero_negations": true,
+   "contact_sheet_present_4x3": true,
+   "seam_preview_present": true
+  }
+ },
+ "sheet_sizes_px": {
+  "CONTACT_SHEET": [
+   1158,
+   966
+  ],
+  "SEAM_PREVIEW": [
+   1652,
+   1720
+  ]
+ },
+ "max_seam_ratio_to_interior_p90": 1.1,
+ "results": [
+  {
+   "name": "tile-cloud-cumulus-sea",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 3.4,
+     "interior_median": 2.7,
+     "interior_p90": 3.27,
+     "ratio_to_p90": 1.04
+    },
+    "y": {
+     "joint": 5.74,
+     "interior_median": 3.76,
+     "interior_p90": 5.23,
+     "ratio_to_p90": 1.1
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "94c47dc5f4416cd894c172e03bb354adcf36a5633bcebd16779d755fdd10efc4",
+   "sha256_png": "4e3b6f312a0c28c200f368907bfa9d944b39a8c231c766febe7653feb6cfb59e"
+  },
+  {
+   "name": "tile-cloud-marble-floor",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 3.58,
+     "interior_median": 2.41,
+     "interior_p90": 9.0,
+     "ratio_to_p90": 0.4
+    },
+    "y": {
+     "joint": 3.17,
+     "interior_median": 2.7,
+     "interior_p90": 7.11,
+     "ratio_to_p90": 0.45
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "ca89e4ce718ed37b614a5f17028b76e894d96628478c158d339c65414606b2df",
+   "sha256_png": "6670ef6ae61f8bce2fc55ec67988ff75e1297779f188426a23b6e90e2f1eea0a"
+  },
+  {
+   "name": "tile-cloud-alabaster-pebble",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 3.47,
+     "interior_median": 5.27,
+     "interior_p90": 7.64,
+     "ratio_to_p90": 0.45
+    },
+    "y": {
+     "joint": 4.28,
+     "interior_median": 5.46,
+     "interior_p90": 7.31,
+     "ratio_to_p90": 0.59
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "1c829475ac130be6c7a101551be55dd88024962289b7b6e979ff57182bf1d1f8",
+   "sha256_png": "909170e825a876e5ab525f091607f62d51ec7fa6d8ec089731e43954d9aee4c4"
+  },
+  {
+   "name": "tile-cloud-sky-moss",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 2.36,
+     "interior_median": 3.6,
+     "interior_p90": 5.05,
+     "ratio_to_p90": 0.47
+    },
+    "y": {
+     "joint": 3.62,
+     "interior_median": 3.35,
+     "interior_p90": 4.89,
+     "ratio_to_p90": 0.74
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "f977af8d957512912353d1067558b2d1a57bb9242b8f8bc13e80d1f16df0af87",
+   "sha256_png": "052693841c38fb74949b389ee160722b29bb27c796348a2428b32e3a24aeae49"
+  },
+  {
+   "name": "tile-cloud-azure-pool",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 0.65,
+     "interior_median": 0.84,
+     "interior_p90": 1.08,
+     "ratio_to_p90": 0.61
+    },
+    "y": {
+     "joint": 0.16,
+     "interior_median": 4.2,
+     "interior_p90": 10.03,
+     "ratio_to_p90": 0.02
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "5e70a3db2ccceb2aca8e2bcf8938796f619de9e1a04bf7c396532cc92ccc8774",
+   "sha256_png": "29625b78b666f2586f5a059258be8fd24d24e94a62124647687fd1276864e4a2"
+  },
+  {
+   "name": "tile-cloud-pool-edge",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_corners": true,
+    "png_bottom_row_opaque": true,
+    "png_bottom_edge_near_pool_water_colour": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "bbox": [
+    0,
+    47,
+    255,
+    255
+   ],
+   "transparent_fraction": 0.199,
+   "bottom_edge_mean_rgb": [
+    91.0,
+    182.0,
+    228.0
+   ],
+   "seam": {
+    "x": {
+     "joint": 1.73,
+     "interior_median": 1.2,
+     "interior_p90": 3.22,
+     "ratio_to_p90": 0.54
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "1df180b6b9ee9c66a7752c42cbaa09965220d02c2bdc1d9b6ecec4fbb2054387",
+   "sha256_png": "918e0899a88c57e7365a509b3160b72053024a074886b04da58a003c827ed5be"
+  },
+  {
+   "name": "tile-cloud-gilded-terrace",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 12.75,
+     "interior_median": 10.86,
+     "interior_p90": 16.68,
+     "ratio_to_p90": 0.76
+    },
+    "y": {
+     "joint": 24.41,
+     "interior_median": 7.71,
+     "interior_p90": 22.22,
+     "ratio_to_p90": 1.1
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "ddbdfa883ab05dfabd43ecd2d4c165d3f13e11aab88495a246d5ada882f3a91d",
+   "sha256_png": "439f0fe70479dcdccebfa4894401cbced35949f30a29f3e0445d8d1897c93b6e"
+  },
+  {
+   "name": "tile-cloud-parapet-wall",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 1.44,
+     "interior_median": 2.11,
+     "interior_p90": 10.92,
+     "ratio_to_p90": 0.13
+    },
+    "y": {
+     "joint": 4.06,
+     "interior_median": 2.68,
+     "interior_p90": 16.8,
+     "ratio_to_p90": 0.24
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "bbdbafdf89703a2c741da971affc35aa2d03e66ad959f35850c936cf53c25768",
+   "sha256_png": "5dc69e5b485e29864be6e41ebb803b1f63bf090f08ab16e2585a532e70873c32"
+  },
+  {
+   "name": "tile-cloud-terrace-corner",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_left_corner": true,
+    "png_right_and_bottom_edges_opaque": true,
+    "png_right_edge_matches_gilded_terrace": true,
+    "png_bottom_edge_matches_gilded_terrace": true
+   },
+   "bbox": [
+    0,
+    0,
+    255,
+    255
+   ],
+   "transparent_fraction": 0.056,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "c280a825f9ba0dedd8eca8b7ee7bc80808bf46265499389f0939307c6d172fec",
+   "sha256_png": "0a937727f3b305d252debec7deeba8d74966a0e8cb621b99296959a192505590"
+  },
+  {
+   "name": "tile-cloud-golden-bonsai",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_8": true
+   },
+   "bbox": [
+    18,
+    30,
+    242,
+    242
+   ],
+   "transparent_fraction": 0.563,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "1f93bd852d2c019b68d2f306f49284f7d7d1c60eec494e5f2e1bc98d1fad1deb",
+   "sha256_png": "da8bb1d1df87b621272177beb92b03e27b12fcb57f7df351083f57f59f967417"
+  },
+  {
+   "name": "tile-cloud-lotus-cluster",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_8": true
+   },
+   "bbox": [
+    35,
+    45,
+    226,
+    232
+   ],
+   "transparent_fraction": 0.69,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "c2196b6b85e968a3baa21bf26e81636effd42a2d9e973b8a597bf996811e0336",
+   "sha256_png": "2c2ac7f048819079c8efa5781078381e87ae8a37d35639a47f7a138306f5b686"
+  },
+  {
+   "name": "tile-cloud-sky-bridge",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "bbox": [
+    0,
+    43,
+    255,
+    216
+   ],
+   "transparent_fraction": 0.32,
+   "seam": {
+    "x": {
+     "joint": 0.02,
+     "interior_median": 2.23,
+     "interior_p90": 8.82,
+     "ratio_to_p90": 0.0
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "32da7bb1308d2c9409fb7535f3667b63164f01d640044c91466ba0543cfc031c",
+   "sha256_png": "a0f5d0ce4b4660821b9e1677924e5f48acd81b62f2f8a22a257f04e2f44d8a5a"
+  }
+ ],
+ "manifest_sha256": "c75a4c71bf3ac58cdbf6d3d7456d558a2f1612d0c6bf3bd446140903028e33c6"
+}

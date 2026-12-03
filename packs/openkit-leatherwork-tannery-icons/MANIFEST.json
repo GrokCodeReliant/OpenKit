@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-leatherwork-tannery-icons",
+  "family": "leatherwork-tannery-icons",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "inventory icon visual-center on an untrimmed 256x256 canvas",
+  "layout": "icons/<name>.svg + icons/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and carry their own listing",
+  "items": [
+    {
+      "id": "icon-leather-belt-coil",
+      "kind": "icon",
+      "function": "neatly coiled chestnut leather utility belt with a visible brass buckle, a row of punched eyelets, and stitched edge accents",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-leather-belt-coil.svg",
+      "png": "icons/icon-leather-belt-coil.png",
+      "sha256_svg": "15dde39fd7737c1e71cd28d22b8f5a9329d82cb049beb3385545ba0f1f1372a2",
+      "bytes_svg": 4771,
+      "sha256_png": "f3f848eb20e0966c297665d3e1698ae31665c2d32e0d8522ced3da3aa5da1cf1",
+      "bytes_png": 33842
+    },
+    {
+      "id": "icon-leather-boot-pair",
+      "kind": "icon",
+      "function": "sturdy cuffed adventurer chestnut leather riding boot in bold three-quarter profile with a rolled cuff, a thick sole, and a brass side buckle",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-leather-boot-pair.svg",
+      "png": "icons/icon-leather-boot-pair.png",
+      "sha256_svg": "6e6ac8c62b9c52d6894cac3666a12dd2265fc4eb4ab43dae8702ba1f6fc80057",
+      "bytes_svg": 3025,
+      "sha256_png": "3dabf3a1869d1fb184593aded948738e6b84f59b4a0cc8472ba5ba079ff89a0e",
+      "bytes_png": 11514
+    },
+    {
+      "id": "icon-leather-brass-buckle",
+      "kind": "icon",
+      "function": "chunky rounded-rectangle burnished brass belt buckle with a single bar and an angled prong, threaded through a short chestnut leather strap stub",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-leather-brass-buckle.svg",
+      "png": "icons/icon-leather-brass-buckle.png",
+      "sha256_svg": "7c28b90a62b3e47b289770c6cca0c8f160b507b7c95c7389653a8d91b61ac888",
+      "bytes_svg": 2446,
+      "sha256_png": "9787d4a095d717a12240b64199dc88f345ed265450bfa872fd5160b92850628f",
+      "bytes_png": 14912
+    },
+    {
+      "id": "icon-leather-rawhide-mallet",
+      "kind": "icon",
+      "function": "angled leatherworker cylindrical rolled rawhide mallet head on a turned oak handle with a brass collar",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-leather-rawhide-mallet.svg",
+      "png": "icons/icon-leather-rawhide-mallet.png",
+      "sha256_svg": "9d7191a71d5dab34084715e6c321e554d8fdb5b1724b30309ca3fe12ebc306c0",
+      "bytes_svg": 4812,
+      "sha256_png": "01582f803b29ea3814e14c4de704d1d879234a42a15380f95e9233502821a6b2",
+      "bytes_png": 20721
+    },
+    {
+      "id": "icon-leather-rivet-punch",
+      "kind": "icon",
+      "function": "angled forged steel hollow leather hole punch tool with a knurled grip sleeve and a tapered cutting tip beside two tiny brass rivets",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-leather-rivet-punch.svg",
+      "png": "icons/icon-leather-rivet-punch.png",
+      "sha256_svg": "a8bdbb3a0908cadf5b7b4a33eb381789a4035a5532a6d387fdff481fe4b730b7",
+      "bytes_svg": 4532,
+      "sha256_png": "324ec4e5317bf361899089ae9899d30003bc6d0b3860b7d69a50e79805ba7740",
+      "bytes_png": 16595
+    },
+    {
+      "id": "icon-leather-saddle-bag",
+      "kind": "icon",
+      "function": "classic curved-flap saddle-tan leather courier satchel with two parallel vertical straps, brass buckles, and a rounded gusset",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-leather-saddle-bag.svg",
+      "png": "icons/icon-leather-saddle-bag.png",
+      "sha256_svg": "afd91ea4938fe1ad43f70d0ea86a0c87fba5461edcc6f76152cb4e462b8b3cd4",
+      "bytes_svg": 4215,
+      "sha256_png": "28c213a1d90017307aafad96ef61075e3892facdde6eb1cf03b572416e2e5812",
+      "bytes_png": 11711
+    },
+    {
+      "id": "icon-leather-stitching-awl",
+      "kind": "icon",
+      "function": "angled turned walnut pear handle with a brass ferrule and a tapered diamond steel stitching awl blade",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-leather-stitching-awl.svg",
+      "png": "icons/icon-leather-stitching-awl.png",
+      "sha256_svg": "24acbd307a578bdb137779dfabdbcb39417a0cb5651edee7c28072270eb42560",
+      "bytes_svg": 3178,
+      "sha256_png": "0834597aa9a3f927451d701d96a7a5d38dc82aa0dad8776fb7921acd7050f625",
+      "bytes_png": 12680
+    },
+    {
+      "id": "icon-leather-tanned-hide",
+      "kind": "icon",
+      "function": "classic stretched tanned saddle-brown leather pelt hide silhouette with a lighter inner suede grain contour and an edge bevel sheen",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-leather-tanned-hide.svg",
+      "png": "icons/icon-leather-tanned-hide.png",
+      "sha256_svg": "16cd5b972536c179578ed461a1d356b62f1d52e49821d1701d41b73d6cb64275",
+      "bytes_svg": 6071,
+      "sha256_png": "075ba4e1bbf057f3a9b7c9a58be93b3e3f1953d343f4c8b9aa7acab990fce6f9",
+      "bytes_png": 24293
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "a16d301fbd5d02aa5d9ee5fbfe373bdd5b8bc69f6cbefe5f308ae156c2be30b4",
+      "bytes": 2442
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "872c516776c9c6b13c375d95e0764abb72609c06b3e0b633b9bff01ea7c71cc5",
+      "bytes": 1002
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "764470954e2fb0ba8dedaf5f6dfe360cbd2d2a2b50f178cfbd69b068ffef4d3b",
+      "bytes": 3656
+    },
+    {
+      "path": "icons/icon-leather-belt-coil.png",
+      "sha256": "f3f848eb20e0966c297665d3e1698ae31665c2d32e0d8522ced3da3aa5da1cf1",
+      "bytes": 33842
+    },
+    {
+      "path": "icons/icon-leather-belt-coil.svg",
+      "sha256": "15dde39fd7737c1e71cd28d22b8f5a9329d82cb049beb3385545ba0f1f1372a2",
+      "bytes": 4771
+    },
+    {
+      "path": "icons/icon-leather-boot-pair.png",
+      "sha256": "3dabf3a1869d1fb184593aded948738e6b84f59b4a0cc8472ba5ba079ff89a0e",
+      "bytes": 11514
+    },
+    {
+      "path": "icons/icon-leather-boot-pair.svg",
+      "sha256": "6e6ac8c62b9c52d6894cac3666a12dd2265fc4eb4ab43dae8702ba1f6fc80057",
+      "bytes": 3025
+    },
+    {
+      "path": "icons/icon-leather-brass-buckle.png",
+      "sha256": "9787d4a095d717a12240b64199dc88f345ed265450bfa872fd5160b92850628f",
+      "bytes": 14912
+    },
+    {
+      "path": "icons/icon-leather-brass-buckle.svg",
+      "sha256": "7c28b90a62b3e47b289770c6cca0c8f160b507b7c95c7389653a8d91b61ac888",
+      "bytes": 2446
+    },
+    {
+      "path": "icons/icon-leather-rawhide-mallet.png",
+      "sha256": "01582f803b29ea3814e14c4de704d1d879234a42a15380f95e9233502821a6b2",
+      "bytes": 20721
+    },
+    {
+      "path": "icons/icon-leather-rawhide-mallet.svg",
+      "sha256": "9d7191a71d5dab34084715e6c321e554d8fdb5b1724b30309ca3fe12ebc306c0",
+      "bytes": 4812
+    },
+    {
+      "path": "icons/icon-leather-rivet-punch.png",
+      "sha256": "324ec4e5317bf361899089ae9899d30003bc6d0b3860b7d69a50e79805ba7740",
+      "bytes": 16595
+    },
+    {
+      "path": "icons/icon-leather-rivet-punch.svg",
+      "sha256": "a8bdbb3a0908cadf5b7b4a33eb381789a4035a5532a6d387fdff481fe4b730b7",
+      "bytes": 4532
+    },
+    {
+      "path": "icons/icon-leather-saddle-bag.png",
+      "sha256": "28c213a1d90017307aafad96ef61075e3892facdde6eb1cf03b572416e2e5812",
+      "bytes": 11711
+    },
+    {
+      "path": "icons/icon-leather-saddle-bag.svg",
+      "sha256": "afd91ea4938fe1ad43f70d0ea86a0c87fba5461edcc6f76152cb4e462b8b3cd4",
+      "bytes": 4215
+    },
+    {
+      "path": "icons/icon-leather-stitching-awl.png",
+      "sha256": "0834597aa9a3f927451d701d96a7a5d38dc82aa0dad8776fb7921acd7050f625",
+      "bytes": 12680
+    },
+    {
+      "path": "icons/icon-leather-stitching-awl.svg",
+      "sha256": "24acbd307a578bdb137779dfabdbcb39417a0cb5651edee7c28072270eb42560",
+      "bytes": 3178
+    },
+    {
+      "path": "icons/icon-leather-tanned-hide.png",
+      "sha256": "075ba4e1bbf057f3a9b7c9a58be93b3e3f1953d343f4c8b9aa7acab990fce6f9",
+      "bytes": 24293
+    },
+    {
+      "path": "icons/icon-leather-tanned-hide.svg",
+      "sha256": "16cd5b972536c179578ed461a1d356b62f1d52e49821d1701d41b73d6cb64275",
+      "bytes": 6071
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "b2523701e3b706b9ca82042a0d50bc47307955d19ccc53005b5e48b49e49e2f1",
+      "bytes": 212077
+    }
+  ]
+}

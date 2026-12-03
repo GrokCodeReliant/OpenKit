@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-fossil-megalodon">
+  <!-- Open Kit CC0 original geometry: broad triangular fossil shark tooth with serrated slate-grey enamel edges, a dark band and a wide umber root. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-fossil-megalodon</title>
+  <g transform="translate(0 -6) translate(128 128) scale(0.92) translate(-128 -128)">
+  <path d="M128 42 L138.6 51.2 L141.2 60.4 L151.6 65.7 L154 74.9 L164 80.1 L166 89.3 L175.5 94.6 L177 103.8 L185.8 109 L186.7 118.2 L195 123.4 L195.3 132.7 L203.1 137.9 L202.9 147.1 L210.3 152.3 L209.6 161.6 L216.8 166.8 L216 176 C200 192 56 192 40 176 L39.2 166.8 L46.4 161.6 L45.7 152.3 L53.1 147.1 L52.9 137.9 L60.7 132.7 L61 123.4 L69.3 118.2 L70.2 109 L79 103.8 L80.5 94.6 L90 89.3 L92 80.1 L102 74.9 L104.4 65.7 L114.8 60.4 L117.4 51.2 L128 46 Z" fill="#56606e" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M128 56 C110 90 92 130 80 170 C100 176 112 176 120 176 C118 130 122 80 128 40 Z" fill="#8a94a4" opacity="0.75"/>
+  <path d="M132 62 C140 96 150 130 160 170 C166 168 174 168 180 170 C164 130 148 90 132 50 Z" fill="#363e4a" opacity="0.45"/>
+  <path d="M42 172 C80 190 176 190 214 172 L214 182 C176 200 80 200 42 182 Z" fill="#4a2e1a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M40 182 C78 200 178 200 216 182 C222 200 214 224 196 230 C176 222 160 214 128 214 C96 214 80 222 60 230 C42 224 34 200 40 182 Z" fill="#7a5232" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M60 196 C80 206 108 208 128 208 C108 210 84 214 66 222 C58 214 56 204 60 196 Z" fill="#a87e50" opacity="0.8"/>
+  </g>
+</svg>

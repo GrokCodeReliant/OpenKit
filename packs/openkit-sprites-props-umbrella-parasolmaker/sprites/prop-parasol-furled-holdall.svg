@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-parasol-furled-holdall">
+  <!-- Open Kit CC0 original geometry: turned mahogany holdall with brass bands holding three furled parasols in terracotta teal and cream splaying gently outward with crook handles. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-parasol-furled-holdall</title>
+  <ellipse cx="128" cy="222" rx="70" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <g transform="rotate(-14 128 150)">
+  <path d="M128 150 L120 72 Q128 62 136 72 Z" fill="#c8643e" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M124 136 L122 80" fill="none" stroke="#e8946e" stroke-width="2" stroke-opacity="1" stroke-linecap="round"/>
+  <rect x="122" y="90" width="12" height="5" rx="1" fill="#8a3e22" stroke="#1c161e" stroke-width="1.6" stroke-linejoin="round"/>
+  <rect x="126" y="52" width="4" height="14" rx="1" fill="#d8aa44" stroke="#1c161e" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M128 56 L128 42 A8 8 0 0 0 112 42 L112 48" fill="none" stroke="#1c161e" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 56 L128 42 A8 8 0 0 0 112 42 L112 48" fill="none" stroke="#7a3424" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <g transform="rotate(0 128 150)">
+  <path d="M128 150 L120 72 Q128 62 136 72 Z" fill="#2a8a8a" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M124 136 L122 80" fill="none" stroke="#6ac0bc" stroke-width="2" stroke-opacity="1" stroke-linecap="round"/>
+  <rect x="122" y="90" width="12" height="5" rx="1" fill="#1a5a5e" stroke="#1c161e" stroke-width="1.6" stroke-linejoin="round"/>
+  <rect x="126" y="52" width="4" height="14" rx="1" fill="#d8aa44" stroke="#1c161e" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M128 56 L128 42 A8 8 0 0 1 144 42 L144 48" fill="none" stroke="#1c161e" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 56 L128 42 A8 8 0 0 1 144 42 L144 48" fill="none" stroke="#d8b86a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <g transform="rotate(14 128 150)">
+  <path d="M128 150 L120 72 Q128 62 136 72 Z" fill="#f2e8d0" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M124 136 L122 80" fill="none" stroke="#fffaee" stroke-width="2" stroke-opacity="1" stroke-linecap="round"/>
+  <rect x="122" y="90" width="12" height="5" rx="1" fill="#c8b898" stroke="#1c161e" stroke-width="1.6" stroke-linejoin="round"/>
+  <rect x="126" y="52" width="4" height="14" rx="1" fill="#d8aa44" stroke="#1c161e" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M128 56 L128 42 A8 8 0 0 1 144 42 L144 48" fill="none" stroke="#1c161e" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 56 L128 42 A8 8 0 0 1 144 42 L144 48" fill="none" stroke="#7a3424" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <path d="M98 206 L94 128 L162 128 L158 206 Z" fill="#7a3424" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="128" cy="128" rx="34" ry="7" fill="#4e1e14" stroke="#1c161e" stroke-width="4" />
+  <rect x="95" y="146" width="66" height="7" rx="1" fill="#d8aa44" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  <rect x="95" y="188" width="66" height="7" rx="1" fill="#d8aa44" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M106 140 L108 196" fill="none" stroke="#a85a40" stroke-width="3" stroke-opacity="1" stroke-linecap="round"/>
+  </g>
+</svg>

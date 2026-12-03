@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-coffee-portafilter">
+  <!-- Open Kit CC0 original geometry: gleaming steel espresso portafilter basket packed with dark grounds, with a double spout and a turned walnut handle. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-coffee-portafilter</title>
+  <g transform="translate(-8 -2) translate(128 128) scale(0.88) translate(-128 -128)">
+  <path d="M148 112 L236 120 Q246 122 246 136 Q246 150 236 150 L148 142 Z" fill="#5e3a24" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M168 116 L228 124 L228 130 L168 124 Z" fill="#8a5a38" opacity="0.95"/>
+  <path d="M200 118 V148" fill="#3a2418" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" opacity="0.6"/>
+  <path d="M146 116 H164 V140 H146 Z" fill="#a0abba" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M62 168 H86 L82 200 H66 Z" fill="#a0abba" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M66 172 H72 L71 196 H69 Z" fill="#f6f9fc" opacity="0.9"/>
+  <path d="M96 168 H120 L116 200 H100 Z" fill="#a0abba" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M100 172 H106 L105 196 H103 Z" fill="#f6f9fc" opacity="0.9"/>
+  <path d="M30 112 L44 176 Q92 192 140 176 L154 112 Z" fill="#a0abba" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M36 118 L46 168 Q56 172 60 172 L52 120 Z" fill="#f6f9fc" opacity="0.9"/>
+  <path d="M146 118 L138 170 Q132 172 128 174 L136 120 Z" fill="#5e6876" opacity="0.5"/>
+  <ellipse cx="92" cy="112" rx="62" ry="24" fill="#d4dde8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <ellipse cx="92" cy="112" rx="52" ry="18" fill="#3a1c10" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <ellipse cx="92" cy="114" rx="46" ry="13" fill="#22100a" />
+  <ellipse cx="72" cy="112" rx="4" ry="2.4" fill="#5a3220" />
+  <ellipse cx="96" cy="108" rx="4" ry="2.4" fill="#5a3220" />
+  <ellipse cx="112" cy="116" rx="4" ry="2.4" fill="#5a3220" />
+  <ellipse cx="84" cy="118" rx="4" ry="2.4" fill="#5a3220" />
+  <ellipse cx="102" cy="120" rx="4" ry="2.4" fill="#5a3220" />
+  <ellipse cx="70" cy="104" rx="12" ry="3" fill="#ffffff" transform="rotate(-8 70 104)" opacity="0.45"/>
+  </g>
+</svg>

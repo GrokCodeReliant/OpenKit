@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-alch-alembic">
+  <!-- Open Kit CC0 original geometry: copper and glass distillation alembic with a curved swan-neck condenser and a bubbling amber flask. Inventory icon; visual center alignment on 256 canvas (not an engine ground pivot). No fonts/scripts/external refs. -->
+  <title>icon-alch-alembic</title>
+  <g transform="translate(-4 -2) translate(128 128) scale(0.9) translate(-128 -128)">
+  <path d="M84 90 C84 26 198 22 200 100 L200 132" fill="none" stroke="#1c161e" stroke-width="28" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M84 90 C84 26 198 22 200 100 L200 132" fill="none" stroke="#b0622e" stroke-width="17" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M92 84 C92 42 188 36 192 100" fill="none" stroke="#f8c890" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M188 120 H212 V150 H188 Z" fill="#9cc4d0" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" fill-opacity="0.85"/>
+  <circle cx="200" cy="194" r="44" fill="#9cc4d0" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" fill-opacity="0.8"/>
+  <path d="M158 188 A44 44 0 0 0 242 188 Q200 200 158 188 Z" fill="#e8a838" />
+  <path d="M168 214 A44 44 0 0 0 232 214 Q200 224 168 214 Z" fill="#c07a20" />
+  <ellipse cx="200" cy="190" rx="40" ry="8" fill="#f8d070" opacity="0.9"/>
+  <circle cx="184" cy="206" r="5" fill="#f8d070" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" />
+  <circle cx="206" cy="212" r="4" fill="#f8d070" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" />
+  <circle cx="194" cy="222" r="3" fill="#f8d070" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" />
+  <circle cx="214" cy="198" r="3.5" fill="#f8d070" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" />
+  <circle cx="200" cy="168" r="3.5" fill="#f8d070" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="2" />
+  <circle cx="200" cy="148" r="3" fill="#f8d070" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="2" />
+  <path d="M172 168 A32 32 0 0 1 192 158" fill="none" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+  <ellipse cx="84" cy="180" rx="60" ry="50" fill="#b0622e" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <path d="M40 190 Q56 232 84 230 Q60 214 56 190 Z" fill="#6e3418" />
+  <ellipse cx="66" cy="166" rx="18" ry="26" fill="#dc8e50" transform="rotate(-18 66 166)" />
+  <path d="M44 160 Q50 140 66 134" fill="none" stroke="#f8c890" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M54 138 H114 V152 H54 Z" fill="#dc8e50" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M56 134 Q54 90 84 86 Q114 90 112 134 Z" fill="#b0622e" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M64 130 Q64 100 78 94 Q70 112 72 130 Z" fill="#f8c890" />
+  <circle cx="84" cy="92" r="7" fill="#dc8e50" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <circle cx="64" cy="145" r="2.5" fill="#6e3418" />
+  <circle cx="84" cy="145" r="2.5" fill="#6e3418" />
+  <circle cx="104" cy="145" r="2.5" fill="#6e3418" />
+  </g>
+</svg>

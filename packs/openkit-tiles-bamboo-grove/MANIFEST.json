@@ -1,0 +1,311 @@
+{
+  "pack": "openkit-tiles-bamboo-grove",
+  "family": "tiles-bamboo-grove",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "tiling_convention": "world-grid tiles on an untrimmed 256x256 canvas; seamless-xy tiles wrap on both axes, seamless-x tiles wrap on the horizontal axis, overlay tiles keep alpha for placement on any floor",
+  "layout": "tiles/<name>.svg + tiles/<name>.png; sheet/CONTACT_SHEET.png; sheet/SEAM_PREVIEW.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and sit outside in files[]",
+  "items": [
+    {
+      "id": "tile-bamboo-moss-floor",
+      "kind": "tile",
+      "function": "seamless velvety deep-jade and bright chartreuse garden moss bed with soft mottled mounds",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-bamboo-moss-floor.svg",
+      "png": "tiles/tile-bamboo-moss-floor.png",
+      "sha256_svg": "85fc5aef8d89d47cf2c5f5006e820e077a675781d84412252fdd738ae04eff67",
+      "bytes_svg": 256670,
+      "sha256_png": "6762ab72cfe5b7b77186027fe268ed68c9e23f27b8e16dc10553212b9da919e8",
+      "bytes_png": 80027
+    },
+    {
+      "id": "tile-bamboo-raked-gravel",
+      "kind": "tile",
+      "function": "seamless pale warm-ivory zen garden gravel combed into smooth horizontal parallel ridges with fine stone speckles",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-bamboo-raked-gravel.svg",
+      "png": "tiles/tile-bamboo-raked-gravel.png",
+      "sha256_svg": "4276e9c38ccd3ab6dcc2e73e23f5f80c6b9c2f071faf9baf47c722f06a909069",
+      "bytes_svg": 260264,
+      "sha256_png": "7a370f91992adbe033891f77009127e71ff60661eed2844011858206a7ae73c4",
+      "bytes_png": 53657
+    },
+    {
+      "id": "tile-bamboo-fallen-leaves",
+      "kind": "tile",
+      "function": "seamless mossy woodland earth strewn with slender pointed pale-ochre and olive fallen bamboo leaves in a natural side-by-side drift",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-bamboo-fallen-leaves.svg",
+      "png": "tiles/tile-bamboo-fallen-leaves.png",
+      "sha256_svg": "263a23cfe0dd50426647c8871d871b48920f345fe80df8071c697d4067f29c1b",
+      "bytes_svg": 186897,
+      "sha256_png": "ee96caa2d6176f7b5a1974a7144fed3b7bfd8010fc271754f4edf32db7b490ad",
+      "bytes_png": 70455
+    },
+    {
+      "id": "tile-bamboo-stepping-stones",
+      "kind": "tile",
+      "function": "seamless velvety garden moss inlaid with smooth rounded dark-slate stepping stones and tiny moss tufts",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-bamboo-stepping-stones.svg",
+      "png": "tiles/tile-bamboo-stepping-stones.png",
+      "sha256_svg": "56699b304e9bf2845e8bdcfc02c08a62b784670ac634b7d6862f8cf005152294",
+      "bytes_svg": 206523,
+      "sha256_png": "8e44e23eb5ce6a281ea7d0dc14ad22b9add3eab1bb313738d9f45f75639b8efe",
+      "bytes_png": 70861
+    },
+    {
+      "id": "tile-bamboo-koi-pond",
+      "kind": "tile",
+      "function": "seamless deep indigo-teal garden pond water with gentle horizontal ripples, soft lily-pad reflections, and subtle curving vermilion-orange koi streaks beneath the surface",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-bamboo-koi-pond.svg",
+      "png": "tiles/tile-bamboo-koi-pond.png",
+      "sha256_svg": "ff806ab856806430065f6cc01907df1f864b47a796a37513a7a3d430a7c29ce4",
+      "bytes_svg": 91283,
+      "sha256_png": "6b487d77506e1c21e4d122b37241a5de591e8389d95d1e9e5870deb8b2651c41",
+      "bytes_png": 44096
+    },
+    {
+      "id": "tile-bamboo-pond-edge",
+      "kind": "tile",
+      "function": "mossy rounded river boulders and an emerald moss border that meet the deep indigo-teal koi-pond colour cleanly at the bottom edge; transparent top edge; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-bamboo-pond-edge.svg",
+      "png": "tiles/tile-bamboo-pond-edge.png",
+      "sha256_svg": "d8196f37e94da3a47fb8ee225e61a20d309e3f1bafd810d0f5171a3a6cf30d4b",
+      "bytes_svg": 103882,
+      "sha256_png": "abdd21a04a9375c8acc8af7637f4dfef35594efc0d410e2940908f08ad4f25c9",
+      "bytes_png": 30558
+    },
+    {
+      "id": "tile-bamboo-shingle-roof",
+      "kind": "tile",
+      "function": "seamless overlapping dark blue-slate curved scalloped pavilion roof tiles with pale ridge highlights",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-bamboo-shingle-roof.svg",
+      "png": "tiles/tile-bamboo-shingle-roof.png",
+      "sha256_svg": "68d3792812221576cb087ae0844d0bc6097de52d729f1bb8f3dcae87414a63ae",
+      "bytes_svg": 148389,
+      "sha256_png": "9b9d5698a1f6b236965756ca4ded2b3914124e2bbed05eea131f19c6d065a9ae",
+      "bytes_png": 55784
+    },
+    {
+      "id": "tile-bamboo-garden-wall",
+      "kind": "tile",
+      "function": "seamless warm cream-plaster garden wall bands framed by dark cedar timber coping and a base course of fitted grey river cobbles",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-bamboo-garden-wall.svg",
+      "png": "tiles/tile-bamboo-garden-wall.png",
+      "sha256_svg": "c24ca7ce74e3157cffef6986c36c448a3c6c071bea557afa052a9f8839de7cb6",
+      "bytes_svg": 61665,
+      "sha256_png": "45917a60ae25f211b45503ecc15aa4ea404d5bf2389cd84a38fb49bc4dce964f",
+      "bytes_png": 27432
+    },
+    {
+      "id": "tile-bamboo-roof-corner",
+      "kind": "tile",
+      "function": "rounded transparent top-left outer pavilion roof corner; the right and bottom edges carry the shingle-roof tiles",
+      "tiling": "edge-piece",
+      "svg": "tiles/tile-bamboo-roof-corner.svg",
+      "png": "tiles/tile-bamboo-roof-corner.png",
+      "sha256_svg": "e147dc0a6a3e39125c22ce316a294398e74737a49d2f538dc8a8e2bca0e32fea",
+      "bytes_svg": 423545,
+      "sha256_png": "f76daba09092cfec0eabb485fd26eb6905f05e02cfa4de0828f5e11b9d9ce09b",
+      "bytes_png": 56648
+    },
+    {
+      "id": "tile-bamboo-stalk-clump",
+      "kind": "tile",
+      "function": "top-down cluster of hollow jade-green bamboo stalk rings surrounded by radial pointed bamboo leaf sprays on a transparent ground; a floor overlay",
+      "tiling": "overlay",
+      "svg": "tiles/tile-bamboo-stalk-clump.svg",
+      "png": "tiles/tile-bamboo-stalk-clump.png",
+      "sha256_svg": "47b414404c63117b4e228b25859817d54297232eb912e96b788ea80ba6e3250b",
+      "bytes_svg": 49467,
+      "sha256_png": "9439a18f05ade2f144447aff95516066d76edde16b140206a0c33cd7b4159d69",
+      "bytes_png": 38704
+    },
+    {
+      "id": "tile-bamboo-stone-lantern",
+      "kind": "tile",
+      "function": "carved pale-granite hexagonal garden lantern roof and firebox with a warm glowing amber window slit and mossy base on a transparent ground; a floor overlay",
+      "tiling": "overlay",
+      "svg": "tiles/tile-bamboo-stone-lantern.svg",
+      "png": "tiles/tile-bamboo-stone-lantern.png",
+      "sha256_svg": "10d70504d839768ebe19781efcc2d6c67c928f6ba0329e5481e6ff44956ccfca",
+      "bytes_svg": 17862,
+      "sha256_png": "b918c855bd1122f631737d303f93fbeb60246649c5b9d5ebaf483de839614c40",
+      "bytes_png": 15705
+    },
+    {
+      "id": "tile-bamboo-footbridge",
+      "kind": "tile",
+      "function": "warm golden-green lashed bamboo pole footbridge laid in parallel vertical poles, edged by parallel horizontal bamboo side rails along the top and bottom over a transparent gap; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-bamboo-footbridge.svg",
+      "png": "tiles/tile-bamboo-footbridge.png",
+      "sha256_svg": "df5e7da4423ca0b256be7b7525a6ed6fd0f58308a4d0d03422101eac2e520952",
+      "bytes_svg": 24026,
+      "sha256_png": "580702b89927ceb92769e7de89729250f8aed8f6f7f5d78134fa9a7e3045b7bb",
+      "bytes_png": 16558
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "2c76c62a254fef29d1bb51cfca8a0b3b5c4d6989025f4cab19ace27229511d82",
+      "bytes": 77
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "b0b82926c16be4576e7c186bd44588051dbe0fa056ef00def733cce32b574563",
+      "bytes": 4512
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "5eccc4d6db39b42aa789085452febcc11dc440e3e3d6b7c969b54fc198ee78c0",
+      "bytes": 1201
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "a69022824b57d0f3604ada0f9023ab4fafd87c280c22c8263bc825e75fbc240e",
+      "bytes": 5188
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "4419c19629924fd1be58aeb488020e7457ea89a19a545ccc7dcc4c1c8cae8312",
+      "bytes": 560778
+    },
+    {
+      "path": "sheet/SEAM_PREVIEW.png",
+      "sha256": "18952f1a0aecb3d4429702f9ab85ade69bcfc07ba29fcd0a7d403f9ec3aa27d3",
+      "bytes": 772884
+    },
+    {
+      "path": "tiles/tile-bamboo-fallen-leaves.png",
+      "sha256": "ee96caa2d6176f7b5a1974a7144fed3b7bfd8010fc271754f4edf32db7b490ad",
+      "bytes": 70455
+    },
+    {
+      "path": "tiles/tile-bamboo-fallen-leaves.svg",
+      "sha256": "263a23cfe0dd50426647c8871d871b48920f345fe80df8071c697d4067f29c1b",
+      "bytes": 186897
+    },
+    {
+      "path": "tiles/tile-bamboo-footbridge.png",
+      "sha256": "580702b89927ceb92769e7de89729250f8aed8f6f7f5d78134fa9a7e3045b7bb",
+      "bytes": 16558
+    },
+    {
+      "path": "tiles/tile-bamboo-footbridge.svg",
+      "sha256": "df5e7da4423ca0b256be7b7525a6ed6fd0f58308a4d0d03422101eac2e520952",
+      "bytes": 24026
+    },
+    {
+      "path": "tiles/tile-bamboo-garden-wall.png",
+      "sha256": "45917a60ae25f211b45503ecc15aa4ea404d5bf2389cd84a38fb49bc4dce964f",
+      "bytes": 27432
+    },
+    {
+      "path": "tiles/tile-bamboo-garden-wall.svg",
+      "sha256": "c24ca7ce74e3157cffef6986c36c448a3c6c071bea557afa052a9f8839de7cb6",
+      "bytes": 61665
+    },
+    {
+      "path": "tiles/tile-bamboo-koi-pond.png",
+      "sha256": "6b487d77506e1c21e4d122b37241a5de591e8389d95d1e9e5870deb8b2651c41",
+      "bytes": 44096
+    },
+    {
+      "path": "tiles/tile-bamboo-koi-pond.svg",
+      "sha256": "ff806ab856806430065f6cc01907df1f864b47a796a37513a7a3d430a7c29ce4",
+      "bytes": 91283
+    },
+    {
+      "path": "tiles/tile-bamboo-moss-floor.png",
+      "sha256": "6762ab72cfe5b7b77186027fe268ed68c9e23f27b8e16dc10553212b9da919e8",
+      "bytes": 80027
+    },
+    {
+      "path": "tiles/tile-bamboo-moss-floor.svg",
+      "sha256": "85fc5aef8d89d47cf2c5f5006e820e077a675781d84412252fdd738ae04eff67",
+      "bytes": 256670
+    },
+    {
+      "path": "tiles/tile-bamboo-pond-edge.png",
+      "sha256": "abdd21a04a9375c8acc8af7637f4dfef35594efc0d410e2940908f08ad4f25c9",
+      "bytes": 30558
+    },
+    {
+      "path": "tiles/tile-bamboo-pond-edge.svg",
+      "sha256": "d8196f37e94da3a47fb8ee225e61a20d309e3f1bafd810d0f5171a3a6cf30d4b",
+      "bytes": 103882
+    },
+    {
+      "path": "tiles/tile-bamboo-raked-gravel.png",
+      "sha256": "7a370f91992adbe033891f77009127e71ff60661eed2844011858206a7ae73c4",
+      "bytes": 53657
+    },
+    {
+      "path": "tiles/tile-bamboo-raked-gravel.svg",
+      "sha256": "4276e9c38ccd3ab6dcc2e73e23f5f80c6b9c2f071faf9baf47c722f06a909069",
+      "bytes": 260264
+    },
+    {
+      "path": "tiles/tile-bamboo-roof-corner.png",
+      "sha256": "f76daba09092cfec0eabb485fd26eb6905f05e02cfa4de0828f5e11b9d9ce09b",
+      "bytes": 56648
+    },
+    {
+      "path": "tiles/tile-bamboo-roof-corner.svg",
+      "sha256": "e147dc0a6a3e39125c22ce316a294398e74737a49d2f538dc8a8e2bca0e32fea",
+      "bytes": 423545
+    },
+    {
+      "path": "tiles/tile-bamboo-shingle-roof.png",
+      "sha256": "9b9d5698a1f6b236965756ca4ded2b3914124e2bbed05eea131f19c6d065a9ae",
+      "bytes": 55784
+    },
+    {
+      "path": "tiles/tile-bamboo-shingle-roof.svg",
+      "sha256": "68d3792812221576cb087ae0844d0bc6097de52d729f1bb8f3dcae87414a63ae",
+      "bytes": 148389
+    },
+    {
+      "path": "tiles/tile-bamboo-stalk-clump.png",
+      "sha256": "9439a18f05ade2f144447aff95516066d76edde16b140206a0c33cd7b4159d69",
+      "bytes": 38704
+    },
+    {
+      "path": "tiles/tile-bamboo-stalk-clump.svg",
+      "sha256": "47b414404c63117b4e228b25859817d54297232eb912e96b788ea80ba6e3250b",
+      "bytes": 49467
+    },
+    {
+      "path": "tiles/tile-bamboo-stepping-stones.png",
+      "sha256": "8e44e23eb5ce6a281ea7d0dc14ad22b9add3eab1bb313738d9f45f75639b8efe",
+      "bytes": 70861
+    },
+    {
+      "path": "tiles/tile-bamboo-stepping-stones.svg",
+      "sha256": "56699b304e9bf2845e8bdcfc02c08a62b784670ac634b7d6862f8cf005152294",
+      "bytes": 206523
+    },
+    {
+      "path": "tiles/tile-bamboo-stone-lantern.png",
+      "sha256": "b918c855bd1122f631737d303f93fbeb60246649c5b9d5ebaf483de839614c40",
+      "bytes": 15705
+    },
+    {
+      "path": "tiles/tile-bamboo-stone-lantern.svg",
+      "sha256": "10d70504d839768ebe19781efcc2d6c67c928f6ba0329e5481e6ff44956ccfca",
+      "bytes": 17862
+    }
+  ]
+}

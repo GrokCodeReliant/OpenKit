@@ -1,0 +1,512 @@
+{
+ "item_counts": {
+  "PASS": 12,
+  "FAIL": 0,
+  "denominator_items": 12
+ },
+ "atomic_checks": {
+  "total": 157,
+  "global": {
+   "unique_png_hashes": true,
+   "unique_svg_hashes": true,
+   "item_count_12": true,
+   "credits_exact_line": true,
+   "inventory_source_line_exact": true,
+   "license_byte_identical_cc0": true,
+   "manifest_lists_every_asset_and_doc_file": true,
+   "manifest_hashes_and_sizes_match": true,
+   "mark_word_grep_word_boundary_zero": true,
+   "no_batch_ids_in_docs_manifest_svgs": true,
+   "readme_first_line_exact": true,
+   "docs_positive_wording_zero_negations": true,
+   "contact_sheet_present_4x3": true,
+   "seam_preview_present": true
+  }
+ },
+ "sheet_sizes_px": {
+  "CONTACT_SHEET": [
+   1158,
+   966
+  ],
+  "SEAM_PREVIEW": [
+   1652,
+   1720
+  ]
+ },
+ "max_seam_ratio_to_interior_p90": 0.97,
+ "results": [
+  {
+   "name": "tile-coast-dry-sand",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 0.59,
+     "interior_median": 0.98,
+     "interior_p90": 1.24,
+     "ratio_to_p90": 0.47
+    },
+    "y": {
+     "joint": 0.31,
+     "interior_median": 3.14,
+     "interior_p90": 6.13,
+     "ratio_to_p90": 0.05
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "dff9d606ff4a310fbf84511d01a83285b61d2c0cad088c5b23f6898c6261ba42",
+   "sha256_png": "fd5e6b578a297ffbb02625d9881826c81d03b39b019d87124e651526d6153be7"
+  },
+  {
+   "name": "tile-coast-wet-sand",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 1.38,
+     "interior_median": 1.39,
+     "interior_p90": 2.23,
+     "ratio_to_p90": 0.62
+    },
+    "y": {
+     "joint": 0.96,
+     "interior_median": 3.74,
+     "interior_p90": 9.72,
+     "ratio_to_p90": 0.1
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "501c8c1dac97e906d1626cd77e1b0d9a651fbdb6c26e204154e42d70cc0d218f",
+   "sha256_png": "81ea012b88c2e1d9f46c80955e30843047cf5211454738f5558d7b85fbd8c736"
+  },
+  {
+   "name": "tile-coast-pebble-shingle",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 7.99,
+     "interior_median": 7.33,
+     "interior_p90": 9.65,
+     "ratio_to_p90": 0.83
+    },
+    "y": {
+     "joint": 5.2,
+     "interior_median": 9.31,
+     "interior_p90": 13.09,
+     "ratio_to_p90": 0.4
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "922d881eadba358668d03b2fd203e067527b738bed2f924b63f24b5ff444c69b",
+   "sha256_png": "da614d94a07f6cedf37cd8077676b08dc63d1e74a444b8c90dbd73aed48517dc"
+  },
+  {
+   "name": "tile-coast-dune-grass",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 1.06,
+     "interior_median": 2.78,
+     "interior_p90": 4.51,
+     "ratio_to_p90": 0.24
+    },
+    "y": {
+     "joint": 0.74,
+     "interior_median": 3.45,
+     "interior_p90": 6.49,
+     "ratio_to_p90": 0.11
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "9420389cc1e4c7c1b51a9ff26cb8b08bb37f1cf59e909a6219a8b01a5ab8b38a",
+   "sha256_png": "b2be51ac87a5e33ed4968261853f58939621d4f2a5d82dcd51755c17f7b89b2d"
+  },
+  {
+   "name": "tile-coast-shallow-surf",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 2.79,
+     "interior_median": 2.3,
+     "interior_p90": 3.44,
+     "ratio_to_p90": 0.81
+    },
+    "y": {
+     "joint": 0.31,
+     "interior_median": 4.06,
+     "interior_p90": 11.4,
+     "ratio_to_p90": 0.03
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "48783320c11eba14a345556d2d782c00a11aa0d1f24ec0fce9688ca617d968c9",
+   "sha256_png": "c1cce85d704c10b7e873812e4cb5e116bb06f91cb93af061af4909f6a9a7ec90"
+  },
+  {
+   "name": "tile-coast-deep-ocean",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 2.14,
+     "interior_median": 1.56,
+     "interior_p90": 2.2,
+     "ratio_to_p90": 0.97
+    },
+    "y": {
+     "joint": 0.41,
+     "interior_median": 3.95,
+     "interior_p90": 8.9,
+     "ratio_to_p90": 0.05
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "5fb89b92f40fd8b777d5eb7c041334d2d220fea8ce651e518c647af726731d6e",
+   "sha256_png": "960e4f2edc95bf372fe33968b748c2f67805d1b03868e769675d24979f8b2a0b"
+  },
+  {
+   "name": "tile-coast-sea-cliff-top",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 1.2,
+     "interior_median": 2.39,
+     "interior_p90": 6.61,
+     "ratio_to_p90": 0.18
+    },
+    "y": {
+     "joint": 1.45,
+     "interior_median": 2.81,
+     "interior_p90": 6.73,
+     "ratio_to_p90": 0.21
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "b51573a2add8c16a6913439e8d36c4450dc07ca3f97e243cee95eb3f41ad83d0",
+   "sha256_png": "88936bfcb539f7691ae4d475d9d6fabcfa7997292185fdef4aea0b80ee2dbe3c"
+  },
+  {
+   "name": "tile-coast-sea-cliff-face",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 0.66,
+     "interior_median": 0.86,
+     "interior_p90": 2.52,
+     "ratio_to_p90": 0.26
+    },
+    "y": {
+     "joint": 1.59,
+     "interior_median": 2.63,
+     "interior_p90": 21.17,
+     "ratio_to_p90": 0.08
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "09b7ba230c6b5cc29f5d1298498cf01d13ff2012b56706fee5380fb048276b97",
+   "sha256_png": "bf19bd95e2794f4621906430da74cffdfd17669e174aef92018ab658558e38c3"
+  },
+  {
+   "name": "tile-coast-sea-cliff-corner",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_left_corner": true,
+    "png_right_and_bottom_edges_opaque": true,
+    "png_right_edge_matches_sea_cliff_top": true,
+    "png_bottom_edge_matches_sea_cliff_top": true
+   },
+   "bbox": [
+    0,
+    0,
+    255,
+    255
+   ],
+   "transparent_fraction": 0.056,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "5c6b2ea9054eb72a1d55a6b989174149b2869319600b98f72a87998b9d2dfbb9",
+   "sha256_png": "c5217f38dea5730eb058f94d222302e1b34ef9013c5f6f84fed4946aa62fc895"
+  },
+  {
+   "name": "tile-coast-shell-cluster",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_8": true
+   },
+   "bbox": [
+    16,
+    59,
+    226,
+    237
+   ],
+   "transparent_fraction": 0.705,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "627f7bb9e30d13eeba39ba3b8ec8a5120e092a0b2e902f5ebdc269e7cebb0be2",
+   "sha256_png": "eb7498d606a3813fb77afec44511b9632bf4b38058ade973a23dcdbf6267893a"
+  },
+  {
+   "name": "tile-coast-tide-pool",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_8": true
+   },
+   "bbox": [
+    25,
+    36,
+    238,
+    237
+   ],
+   "transparent_fraction": 0.48,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "286f8a2e5c1488bde72e18ceda2a887fe012ccaa7bfd5d3eb5c9f50659edb4dd",
+   "sha256_png": "6072ccb3cbc931d7b914ed4a849eda6356aaf118569bbbfae979692de1f7260a"
+  },
+  {
+   "name": "tile-coast-boardwalk-pier",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_and_bottom_rows": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "bbox": [
+    0,
+    37,
+    255,
+    221
+   ],
+   "transparent_fraction": 0.278,
+   "seam": {
+    "x": {
+     "joint": 0.05,
+     "interior_median": 2.23,
+     "interior_p90": 15.66,
+     "ratio_to_p90": 0.0
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "1fe01f5d8e6d5dc4cd8bcbd389a69c2be2d4e3c49b1fd0ba56709f564d9bde70",
+   "sha256_png": "b4ba2a929a13811ff6d29d1658ed60032d7c4f4ea7dac42ced93fa1d25efb265"
+  }
+ ],
+ "manifest_sha256": "d37b546f084e2cb1297fd75a3eb2bac0c08ec39321621b62bcf7fc72e32dad21"
+}

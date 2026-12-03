@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-woodtoy-skittle-alley">
+  <!-- Open Kit CC0 original geometry: long birch skittle alley tray with a beech backboard holding a triangle of cream ninepin skittles with red blue and green bands and a red wooden ball. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-woodtoy-skittle-alley</title>
+  <ellipse cx="126" cy="222" rx="106" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <polygon points="222,176 230,172 230,202 222,206" fill="#b08c54" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round" />
+  <polygon points="30,176 38,172 230,172 222,176" fill="#f8e4b4" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round" />
+  <rect x="30" y="176" width="192" height="30" rx="0" fill="#e8c88c" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round"/>
+  <rect x="36" y="170" width="180" height="8" rx="2" fill="#d4a070" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round"/>
+  <rect x="196" y="88" width="20" height="84" rx="2" fill="#d4a070" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M127.9 154 Q123.1 140.7 130.1 131.2 Q131.6 127.4 129.4 121.7 Q134 113 138.6 121.7 Q136.4 127.4 137.9 131.2 Q144.9 140.7 140.1 154 Z" fill="#f4ecd4" stroke="#1c161e" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M130.4 128.9 L137.6 128.9" stroke="#d63a30" stroke-width="2.3"/>
+  <path d="M131.6 148.7 Q128.2 141.8 131.1 135" fill="none" stroke="#ffffff" stroke-width="2"/>
+  <path d="M147.9 154 Q143.1 140.7 150.1 131.2 Q151.6 127.4 149.4 121.7 Q154 113 158.6 121.7 Q156.4 127.4 157.9 131.2 Q164.9 140.7 160.1 154 Z" fill="#f4ecd4" stroke="#1c161e" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M150.4 128.9 L157.6 128.9" stroke="#d63a30" stroke-width="2.3"/>
+  <path d="M151.6 148.7 Q148.2 141.8 151.1 135" fill="none" stroke="#ffffff" stroke-width="2"/>
+  <path d="M167.9 154 Q163.1 140.7 170.1 131.2 Q171.6 127.4 169.4 121.7 Q174 113 178.6 121.7 Q176.4 127.4 177.9 131.2 Q184.9 140.7 180.1 154 Z" fill="#f4ecd4" stroke="#1c161e" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M170.4 128.9 L177.6 128.9" stroke="#d63a30" stroke-width="2.3"/>
+  <path d="M171.6 148.7 Q168.2 141.8 171.1 135" fill="none" stroke="#ffffff" stroke-width="2"/>
+  <path d="M119.3 160 Q113.9 145.3 121.7 134.8 Q123.3 130.6 120.9 124.3 Q126 114.6 131.1 124.3 Q128.7 130.6 130.3 134.8 Q138.1 145.3 132.7 160 Z" fill="#f4ecd4" stroke="#1c161e" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M122 132.3 L130 132.3" stroke="#2e62c0" stroke-width="2.5"/>
+  <path d="M123.3 154.1 Q119.5 146.6 122.8 139" fill="none" stroke="#ffffff" stroke-width="2"/>
+  <path d="M139.3 160 Q133.9 145.3 141.7 134.8 Q143.3 130.6 140.9 124.3 Q146 114.6 151.1 124.3 Q148.7 130.6 150.3 134.8 Q158.1 145.3 152.7 160 Z" fill="#f4ecd4" stroke="#1c161e" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M142 132.3 L150 132.3" stroke="#2e62c0" stroke-width="2.5"/>
+  <path d="M143.3 154.1 Q139.5 146.6 142.8 139" fill="none" stroke="#ffffff" stroke-width="2"/>
+  <path d="M159.3 160 Q153.9 145.3 161.7 134.8 Q163.3 130.6 160.9 124.3 Q166 114.6 171.1 124.3 Q168.7 130.6 170.3 134.8 Q178.1 145.3 172.7 160 Z" fill="#f4ecd4" stroke="#1c161e" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M162 132.3 L170 132.3" stroke="#2e62c0" stroke-width="2.5"/>
+  <path d="M163.3 154.1 Q159.5 146.6 162.8 139" fill="none" stroke="#ffffff" stroke-width="2"/>
+  <path d="M130.6 170 Q124.8 153.9 133.3 142.4 Q135.1 137.8 132.4 130.9 Q138 120.3 143.6 130.9 Q140.9 137.8 142.7 142.4 Q151.2 153.9 145.4 170 Z" fill="#f4ecd4" stroke="#1c161e" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M133.6 139.6 L142.4 139.6" stroke="#2e9a5a" stroke-width="2.8"/>
+  <path d="M135.1 163.6 Q130.9 155.3 134.5 147" fill="none" stroke="#ffffff" stroke-width="2"/>
+  <path d="M152.6 170 Q146.8 153.9 155.3 142.4 Q157.1 137.8 154.4 130.9 Q160 120.3 165.6 130.9 Q162.9 137.8 164.7 142.4 Q173.2 153.9 167.4 170 Z" fill="#f4ecd4" stroke="#1c161e" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M155.6 139.6 L164.4 139.6" stroke="#2e9a5a" stroke-width="2.8"/>
+  <path d="M157.1 163.6 Q152.9 155.3 156.5 147" fill="none" stroke="#ffffff" stroke-width="2"/>
+  <path d="M110.6 170 Q104.8 153.9 113.3 142.4 Q115.1 137.8 112.4 130.9 Q118 120.3 123.6 130.9 Q120.9 137.8 122.7 142.4 Q131.2 153.9 125.4 170 Z" fill="#f4ecd4" stroke="#1c161e" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M113.6 139.6 L122.4 139.6" stroke="#d63a30" stroke-width="2.8"/>
+  <path d="M115.1 163.6 Q110.9 155.3 114.5 147" fill="none" stroke="#ffffff" stroke-width="2"/>
+  <path d="M174.6 170 Q168.8 153.9 177.3 142.4 Q179.1 137.8 176.4 130.9 Q182 120.3 187.6 130.9 Q184.9 137.8 186.7 142.4 Q195.2 153.9 189.4 170 Z" fill="#f4ecd4" stroke="#1c161e" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M177.6 139.6 L186.4 139.6" stroke="#2e62c0" stroke-width="2.8"/>
+  <path d="M179.1 163.6 Q174.9 155.3 178.5 147" fill="none" stroke="#ffffff" stroke-width="2"/>
+  <ellipse cx="66" cy="154" rx="16" ry="16" fill="#d63a30" stroke="#1c161e" stroke-width="3.6" />
+  <ellipse cx="60" cy="148" rx="6" ry="4" fill="#f0705e" />
+  <path d="M52 158 Q66 166 80 158" fill="none" stroke="#f4c832" stroke-width="3"/>
+  </g>
+</svg>

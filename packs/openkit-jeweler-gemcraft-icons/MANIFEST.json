@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-jeweler-gemcraft-icons",
+  "family": "jeweler-gemcraft-icons",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "inventory icon visual-center on untrimmed 256x256 canvas; not an engine ground-plane pivot",
+  "layout": "icons/<name>.svg + icons/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and are not listed in files[]",
+  "items": [
+    {
+      "id": "icon-gem-brass-loupe",
+      "kind": "icon",
+      "function": "fold-out brass jeweler's magnifying eye loupe with a swivel housing and a pale-blue glass lens",
+      "alignment": "visual-center on untrimmed 256x256; not engine ground pivot",
+      "svg": "icons/icon-gem-brass-loupe.svg",
+      "png": "icons/icon-gem-brass-loupe.png",
+      "sha256_svg": "77c4e7041f5cadf68f053483ed3841cea27b08f46b59582cb31bc224b4c01321",
+      "bytes_svg": 2372,
+      "sha256_png": "232f79dce4f01af3c52acfa2d62f24c9fba430db27d107d2fa5ee0235bd0cb9f",
+      "bytes_png": 17311
+    },
+    {
+      "id": "icon-gem-cut-ruby",
+      "kind": "icon",
+      "function": "emerald-cut faceted crimson ruby with crisp specular bevels and deep wine shadow facets",
+      "alignment": "visual-center on untrimmed 256x256; not engine ground pivot",
+      "svg": "icons/icon-gem-cut-ruby.svg",
+      "png": "icons/icon-gem-cut-ruby.png",
+      "sha256_svg": "cc4a323e6baa8f38b097872bc827c19f75795b0820f16e85ac1b00b951c26270",
+      "bytes_svg": 3701,
+      "sha256_png": "204691e174161baf9b77e360a89461f32d9b6ac33b22631e4d32940d14bc626f",
+      "bytes_png": 19091
+    },
+    {
+      "id": "icon-gem-gold-brooch",
+      "kind": "icon",
+      "function": "ornate oval gold filigree cloak clasp set with a tear-drop sapphire stone and curved scrolls",
+      "alignment": "visual-center on untrimmed 256x256; not engine ground pivot",
+      "svg": "icons/icon-gem-gold-brooch.svg",
+      "png": "icons/icon-gem-gold-brooch.png",
+      "sha256_svg": "fd9fb43410d5c76101f3c5ab5bb88b88e486df122d12de60d08aa1e01d695728",
+      "bytes_svg": 6509,
+      "sha256_png": "aef706047797717674b4f2b3beefc5f6f0b00fd93645f6423ac311206f2733b5",
+      "bytes_png": 29332
+    },
+    {
+      "id": "icon-gem-gold-signet",
+      "kind": "icon",
+      "function": "heavy forged gold band ring set with an oval polished emerald cabochon in a plain bezel",
+      "alignment": "visual-center on untrimmed 256x256; not engine ground pivot",
+      "svg": "icons/icon-gem-gold-signet.svg",
+      "png": "icons/icon-gem-gold-signet.png",
+      "sha256_svg": "f9b94fd6aeddab4d351f6e937c1dd4f8223ad4cdff12cbf70f2d91173a893111",
+      "bytes_svg": 2146,
+      "sha256_png": "f4a89c803c76d636e85fd4043c21732b04425047239a186d5198518aee44566a",
+      "bytes_png": 21642
+    },
+    {
+      "id": "icon-gem-pearl-strand",
+      "kind": "icon",
+      "function": "draped cream-white pearl necklace coil with a small gold oval clasp",
+      "alignment": "visual-center on untrimmed 256x256; not engine ground pivot",
+      "svg": "icons/icon-gem-pearl-strand.svg",
+      "png": "icons/icon-gem-pearl-strand.png",
+      "sha256_svg": "f67b82e042c5caa1cfe54346fe4a782633f3c8e9708eeaf18a1af9363f596df0",
+      "bytes_svg": 10397,
+      "sha256_png": "14362cb4dea2c20687fc07817a221508b04c4be2e4fb302f7302edef99015576",
+      "bytes_png": 24749
+    },
+    {
+      "id": "icon-gem-raw-geode",
+      "kind": "icon",
+      "function": "split grey basalt stone geode revealing a sparkling hollow lined with violet amethyst crystal points",
+      "alignment": "visual-center on untrimmed 256x256; not engine ground pivot",
+      "svg": "icons/icon-gem-raw-geode.svg",
+      "png": "icons/icon-gem-raw-geode.png",
+      "sha256_svg": "c593664fcada978745e5f8bce1fdae0df5c38f98a549bf4641d3024ac1812afb",
+      "bytes_svg": 8627,
+      "sha256_png": "c39c5ee2710e09729837ddafb2e63852f51a606954c104540c4edc6ccb94e778",
+      "bytes_png": 34004
+    },
+    {
+      "id": "icon-gem-silver-locket",
+      "kind": "icon",
+      "function": "hinged oval silver pendant locket on a short curved chain loop, slightly open to show a warm interior",
+      "alignment": "visual-center on untrimmed 256x256; not engine ground pivot",
+      "svg": "icons/icon-gem-silver-locket.svg",
+      "png": "icons/icon-gem-silver-locket.png",
+      "sha256_svg": "de07e1c7dd7cfa16499f90d39148e46b1f627e58c4e53b5fab0c6e7e4f50bd03",
+      "bytes_svg": 6579,
+      "sha256_png": "b5725218999eb329de298785745d2772c56d1c5e64f8e6991928808418a975f9",
+      "bytes_png": 23504
+    },
+    {
+      "id": "icon-gem-velvet-pouch",
+      "kind": "icon",
+      "function": "cinched plum velvet drawstring gem pouch with gold cord tassels and two small amber gems resting beside it",
+      "alignment": "visual-center on untrimmed 256x256; not engine ground pivot",
+      "svg": "icons/icon-gem-velvet-pouch.svg",
+      "png": "icons/icon-gem-velvet-pouch.png",
+      "sha256_svg": "a76fdcb0ebb6fd8ef0696c5c29780aff72b15ebc26484cca8d475620774a82ac",
+      "bytes_svg": 7087,
+      "sha256_png": "d27809fc1006b708a50e662cc5f4f48a176b231f0a405c7d4ee50dd98390bb72",
+      "bytes_png": 20284
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "cbf0a3a489cc08a98a24ad33ade98ae5103cf2e5635bb062899051365ec81198",
+      "bytes": 2336
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "c7dbe846b9350e80e845892f745b7361c0d471f88e3bad3caa494078afb18615",
+      "bytes": 972
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "6c97ffec44124a30c92cb48524984a9aefadfda06d9a154098e21513bffce4d2",
+      "bytes": 3079
+    },
+    {
+      "path": "icons/icon-gem-brass-loupe.png",
+      "sha256": "232f79dce4f01af3c52acfa2d62f24c9fba430db27d107d2fa5ee0235bd0cb9f",
+      "bytes": 17311
+    },
+    {
+      "path": "icons/icon-gem-brass-loupe.svg",
+      "sha256": "77c4e7041f5cadf68f053483ed3841cea27b08f46b59582cb31bc224b4c01321",
+      "bytes": 2372
+    },
+    {
+      "path": "icons/icon-gem-cut-ruby.png",
+      "sha256": "204691e174161baf9b77e360a89461f32d9b6ac33b22631e4d32940d14bc626f",
+      "bytes": 19091
+    },
+    {
+      "path": "icons/icon-gem-cut-ruby.svg",
+      "sha256": "cc4a323e6baa8f38b097872bc827c19f75795b0820f16e85ac1b00b951c26270",
+      "bytes": 3701
+    },
+    {
+      "path": "icons/icon-gem-gold-brooch.png",
+      "sha256": "aef706047797717674b4f2b3beefc5f6f0b00fd93645f6423ac311206f2733b5",
+      "bytes": 29332
+    },
+    {
+      "path": "icons/icon-gem-gold-brooch.svg",
+      "sha256": "fd9fb43410d5c76101f3c5ab5bb88b88e486df122d12de60d08aa1e01d695728",
+      "bytes": 6509
+    },
+    {
+      "path": "icons/icon-gem-gold-signet.png",
+      "sha256": "f4a89c803c76d636e85fd4043c21732b04425047239a186d5198518aee44566a",
+      "bytes": 21642
+    },
+    {
+      "path": "icons/icon-gem-gold-signet.svg",
+      "sha256": "f9b94fd6aeddab4d351f6e937c1dd4f8223ad4cdff12cbf70f2d91173a893111",
+      "bytes": 2146
+    },
+    {
+      "path": "icons/icon-gem-pearl-strand.png",
+      "sha256": "14362cb4dea2c20687fc07817a221508b04c4be2e4fb302f7302edef99015576",
+      "bytes": 24749
+    },
+    {
+      "path": "icons/icon-gem-pearl-strand.svg",
+      "sha256": "f67b82e042c5caa1cfe54346fe4a782633f3c8e9708eeaf18a1af9363f596df0",
+      "bytes": 10397
+    },
+    {
+      "path": "icons/icon-gem-raw-geode.png",
+      "sha256": "c39c5ee2710e09729837ddafb2e63852f51a606954c104540c4edc6ccb94e778",
+      "bytes": 34004
+    },
+    {
+      "path": "icons/icon-gem-raw-geode.svg",
+      "sha256": "c593664fcada978745e5f8bce1fdae0df5c38f98a549bf4641d3024ac1812afb",
+      "bytes": 8627
+    },
+    {
+      "path": "icons/icon-gem-silver-locket.png",
+      "sha256": "b5725218999eb329de298785745d2772c56d1c5e64f8e6991928808418a975f9",
+      "bytes": 23504
+    },
+    {
+      "path": "icons/icon-gem-silver-locket.svg",
+      "sha256": "de07e1c7dd7cfa16499f90d39148e46b1f627e58c4e53b5fab0c6e7e4f50bd03",
+      "bytes": 6579
+    },
+    {
+      "path": "icons/icon-gem-velvet-pouch.png",
+      "sha256": "d27809fc1006b708a50e662cc5f4f48a176b231f0a405c7d4ee50dd98390bb72",
+      "bytes": 20284
+    },
+    {
+      "path": "icons/icon-gem-velvet-pouch.svg",
+      "sha256": "a76fdcb0ebb6fd8ef0696c5c29780aff72b15ebc26484cca8d475620774a82ac",
+      "bytes": 7087
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "698b0455500fec17d9b35c759a519b574dcb03a09ebcf41ece0df6c909279d82",
+      "bytes": 276786
+    }
+  ]
+}

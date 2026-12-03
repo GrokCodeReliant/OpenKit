@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-town-notice-board">
+  <!-- Open Kit CC0 original geometry: shingled roof oak community notice board on twin vertical posts displaying three angled parchment flyers pinned with brass tacks and simple ink squiggle lines. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-town-notice-board</title>
+  <defs><clipPath id="rf"><polygon points="36,98 220,98 200,56 56,56"/></clipPath></defs>
+  <ellipse cx="126" cy="222" rx="100" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <rect x="62" y="70" width="16" height="136" rx="0" fill="#8a6238" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="65" y="74" width="3" height="128" fill="#ffffff" fill-opacity="0.3"/>
+  <ellipse cx="70" cy="208" rx="14" ry="5" fill="#a89870" stroke="#1c161e" stroke-width="4" />
+  <rect x="178" y="70" width="16" height="136" rx="0" fill="#8a6238" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="181" y="74" width="3" height="128" fill="#ffffff" fill-opacity="0.3"/>
+  <ellipse cx="186" cy="208" rx="14" ry="5" fill="#a89870" stroke="#1c161e" stroke-width="4" />
+  <rect x="46" y="96" width="164" height="82" rx="0" fill="#5e3e22" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="54" y="104" width="148" height="66" rx="0" fill="#b8946a" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round"/>
+  <rect x="56" y="106" width="144" height="3" fill="#ffffff" fill-opacity="0.2"/>
+  <g transform="rotate(-6 88 136)"><rect x="71.0" y="114.0" width="34" height="44" fill="#f4ead0" stroke="#1c161e" stroke-width="2.6"/>
+  <path d="M76.0 126.0 q 2.5 -3 5 0 t 5 0 t 5 0 t 5 0" fill="none" stroke="#5a4a3a" stroke-width="1.5"/>
+  <path d="M76.0 134.0 q 2.5 -3 5 0 t 5 0 t 5 0 t 5 0" fill="none" stroke="#5a4a3a" stroke-width="1.5"/>
+  <path d="M76.0 142.0 q 2.5 -3 5 0 t 5 0 t 5 0 t 5 0" fill="none" stroke="#5a4a3a" stroke-width="1.5"/>
+  <path d="M76.0 150.0 q 2.5 -3 5 0 t 5 0 t 5 0 t 5 0" fill="none" stroke="#5a4a3a" stroke-width="1.5"/>
+  <circle cx="88" cy="118.0" r="2.8" fill="#e0b040" stroke="#1c161e" stroke-width="1.4"/></g>
+  <g transform="rotate(5 128 134)"><rect x="110.0" y="109.0" width="36" height="50" fill="#f4ead0" stroke="#1c161e" stroke-width="2.6"/>
+  <path d="M115.0 121.0 q 2.5 -3 5 0 t 5 0 t 5 0 t 5 0" fill="none" stroke="#5a4a3a" stroke-width="1.5"/>
+  <path d="M115.0 129.0 q 2.5 -3 5 0 t 5 0 t 5 0 t 5 0" fill="none" stroke="#5a4a3a" stroke-width="1.5"/>
+  <path d="M115.0 137.0 q 2.5 -3 5 0 t 5 0 t 5 0 t 5 0" fill="none" stroke="#5a4a3a" stroke-width="1.5"/>
+  <path d="M115.0 145.0 q 2.5 -3 5 0 t 5 0 t 5 0 t 5 0" fill="none" stroke="#5a4a3a" stroke-width="1.5"/>
+  <circle cx="128" cy="113.0" r="2.8" fill="#e0b040" stroke="#1c161e" stroke-width="1.4"/></g>
+  <g transform="rotate(-4 170 138)"><rect x="155.0" y="117.0" width="30" height="42" fill="#f4ead0" stroke="#1c161e" stroke-width="2.6"/>
+  <path d="M160.0 129.0 q 2.5 -3 5 0 t 5 0 t 5 0 " fill="none" stroke="#5a4a3a" stroke-width="1.5"/>
+  <path d="M160.0 137.0 q 2.5 -3 5 0 t 5 0 t 5 0 " fill="none" stroke="#5a4a3a" stroke-width="1.5"/>
+  <path d="M160.0 145.0 q 2.5 -3 5 0 t 5 0 t 5 0 " fill="none" stroke="#5a4a3a" stroke-width="1.5"/>
+  <path d="M160.0 153.0 q 2.5 -3 5 0 t 5 0 t 5 0 " fill="none" stroke="#5a4a3a" stroke-width="1.5"/>
+  <circle cx="170" cy="121.0" r="2.8" fill="#e0b040" stroke="#1c161e" stroke-width="1.4"/></g>
+  <polygon points="36,98 220,98 200,56 56,56" fill="#c8643c" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <path d="M34 60 q 9 18 18 0" fill="#e88c5c" stroke="#8a3c22" stroke-width="2.4" clip-path="url(#rf)"/>
+  <path d="M52 60 q 9 18 18 0" fill="#c8643c" stroke="#8a3c22" stroke-width="2.4" clip-path="url(#rf)"/>
+  <path d="M70 60 q 9 18 18 0" fill="#e88c5c" stroke="#8a3c22" stroke-width="2.4" clip-path="url(#rf)"/>
+  <path d="M88 60 q 9 18 18 0" fill="#c8643c" stroke="#8a3c22" stroke-width="2.4" clip-path="url(#rf)"/>
+  <path d="M106 60 q 9 18 18 0" fill="#e88c5c" stroke="#8a3c22" stroke-width="2.4" clip-path="url(#rf)"/>
+  <path d="M124 60 q 9 18 18 0" fill="#c8643c" stroke="#8a3c22" stroke-width="2.4" clip-path="url(#rf)"/>
+  <path d="M142 60 q 9 18 18 0" fill="#e88c5c" stroke="#8a3c22" stroke-width="2.4" clip-path="url(#rf)"/>
+  <path d="M160 60 q 9 18 18 0" fill="#c8643c" stroke="#8a3c22" stroke-width="2.4" clip-path="url(#rf)"/>
+  <path d="M178 60 q 9 18 18 0" fill="#e88c5c" stroke="#8a3c22" stroke-width="2.4" clip-path="url(#rf)"/>
+  <path d="M196 60 q 9 18 18 0" fill="#c8643c" stroke="#8a3c22" stroke-width="2.4" clip-path="url(#rf)"/>
+  <path d="M214 60 q 9 18 18 0" fill="#e88c5c" stroke="#8a3c22" stroke-width="2.4" clip-path="url(#rf)"/>
+  <path d="M43 72 q 9 18 18 0" fill="#e88c5c" stroke="#8a3c22" stroke-width="2.4" clip-path="url(#rf)"/>
+  <path d="M61 72 q 9 18 18 0" fill="#c8643c" stroke="#8a3c22" stroke-width="2.4" clip-path="url(#rf)"/>
+  <path d="M79 72 q 9 18 18 0" fill="#e88c5c" stroke="#8a3c22" stroke-width="2.4" clip-path="url(#rf)"/>
+  <path d="M97 72 q 9 18 18 0" fill="#c8643c" stroke="#8a3c22" stroke-width="2.4" clip-path="url(#rf)"/>
+  <path d="M115 72 q 9 18 18 0" fill="#e88c5c" stroke="#8a3c22" stroke-width="2.4" clip-path="url(#rf)"/>
+  <path d="M133 72 q 9 18 18 0" fill="#c8643c" stroke="#8a3c22" stroke-width="2.4" clip-path="url(#rf)"/>
+  <path d="M151 72 q 9 18 18 0" fill="#e88c5c" stroke="#8a3c22" stroke-width="2.4" clip-path="url(#rf)"/>
+  <path d="M169 72 q 9 18 18 0" fill="#c8643c" stroke="#8a3c22" stroke-width="2.4" clip-path="url(#rf)"/>
+  <path d="M187 72 q 9 18 18 0" fill="#e88c5c" stroke="#8a3c22" stroke-width="2.4" clip-path="url(#rf)"/>
+  <path d="M205 72 q 9 18 18 0" fill="#c8643c" stroke="#8a3c22" stroke-width="2.4" clip-path="url(#rf)"/>
+  <path d="M223 72 q 9 18 18 0" fill="#e88c5c" stroke="#8a3c22" stroke-width="2.4" clip-path="url(#rf)"/>
+  <path d="M34 84 q 9 18 18 0" fill="#e88c5c" stroke="#8a3c22" stroke-width="2.4" clip-path="url(#rf)"/>
+  <path d="M52 84 q 9 18 18 0" fill="#c8643c" stroke="#8a3c22" stroke-width="2.4" clip-path="url(#rf)"/>
+  <path d="M70 84 q 9 18 18 0" fill="#e88c5c" stroke="#8a3c22" stroke-width="2.4" clip-path="url(#rf)"/>
+  <path d="M88 84 q 9 18 18 0" fill="#c8643c" stroke="#8a3c22" stroke-width="2.4" clip-path="url(#rf)"/>
+  <path d="M106 84 q 9 18 18 0" fill="#e88c5c" stroke="#8a3c22" stroke-width="2.4" clip-path="url(#rf)"/>
+  <path d="M124 84 q 9 18 18 0" fill="#c8643c" stroke="#8a3c22" stroke-width="2.4" clip-path="url(#rf)"/>
+  <path d="M142 84 q 9 18 18 0" fill="#e88c5c" stroke="#8a3c22" stroke-width="2.4" clip-path="url(#rf)"/>
+  <path d="M160 84 q 9 18 18 0" fill="#c8643c" stroke="#8a3c22" stroke-width="2.4" clip-path="url(#rf)"/>
+  <path d="M178 84 q 9 18 18 0" fill="#e88c5c" stroke="#8a3c22" stroke-width="2.4" clip-path="url(#rf)"/>
+  <path d="M196 84 q 9 18 18 0" fill="#c8643c" stroke="#8a3c22" stroke-width="2.4" clip-path="url(#rf)"/>
+  <path d="M214 84 q 9 18 18 0" fill="#e88c5c" stroke="#8a3c22" stroke-width="2.4" clip-path="url(#rf)"/>
+  <polygon points="36,98 220,98 200,56 56,56" fill="none" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="50" y="50" width="156" height="9" rx="2" fill="#8a3c22" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round"/>
+  <rect x="42" y="94" width="172" height="3" fill="#ffffff" fill-opacity="0.25"/>
+</svg>

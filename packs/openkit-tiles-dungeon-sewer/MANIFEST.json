@@ -1,0 +1,311 @@
+{
+  "pack": "openkit-tiles-dungeon-sewer",
+  "family": "tiles-dungeon-sewer",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "tiling_convention": "world-grid tiles on an untrimmed 256x256 canvas; seamless-xy tiles wrap on both axes, seamless-x tiles wrap on the horizontal axis, overlay tiles keep alpha for placement on any floor",
+  "layout": "tiles/<name>.svg + tiles/<name>.png; sheet/CONTACT_SHEET.png; sheet/SEAM_PREVIEW.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and sit outside in files[]",
+  "items": [
+    {
+      "id": "tile-sewer-wet-cobble",
+      "kind": "tile",
+      "function": "seamless rain-slicked dark slate cobblestones with glossy wet sheen highlights and dark damp mortar joints",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-sewer-wet-cobble.svg",
+      "png": "tiles/tile-sewer-wet-cobble.png",
+      "sha256_svg": "db2a91a2285148df56f5bcdefa17a5d16af420a16751d57e58770895fc9c4ef3",
+      "bytes_svg": 143061,
+      "sha256_png": "bec55963342b0f12b6ddd94cd8a452e1783da4bd4c214321479bfa5a0e036bdd",
+      "bytes_png": 65476
+    },
+    {
+      "id": "tile-sewer-mossy-brick",
+      "kind": "tile",
+      "function": "seamless aged subterranean grey-green masonry bricks streaked with damp moss along the horizontal courses",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-sewer-mossy-brick.svg",
+      "png": "tiles/tile-sewer-mossy-brick.png",
+      "sha256_svg": "25a8e6f1ec8da16c50aaf48e1a33ada23d87b25113f9f1481b889fb16dcbaa8c",
+      "bytes_svg": 147614,
+      "sha256_png": "28ab2b9a239d0ba2c2139b50ecac81029f904edf3ebd89f2f31376854205ff8a",
+      "bytes_png": 37290
+    },
+    {
+      "id": "tile-sewer-damp-puddle",
+      "kind": "tile",
+      "function": "seamless dark wet cellar flagstones scattered with irregular glossy olive-teal seepage puddles and tiny water droplets",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-sewer-damp-puddle.svg",
+      "png": "tiles/tile-sewer-damp-puddle.png",
+      "sha256_svg": "c3d76504646eafa51d2dd9aa46d92990b5baa0f5be5e0a52fd2fdf83a3c62d6d",
+      "bytes_svg": 77739,
+      "sha256_png": "d06caf414398c554d0c436c9e24be27cbc281f32fac1023b537a23997ef581cd",
+      "bytes_png": 32155
+    },
+    {
+      "id": "tile-sewer-flagstone-drain",
+      "kind": "tile",
+      "function": "seamless heavy dressed dungeon floor slabs with a recessed narrow longitudinal runoff channel groove running horizontally through the center",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-sewer-flagstone-drain.svg",
+      "png": "tiles/tile-sewer-flagstone-drain.png",
+      "sha256_svg": "2fa7ecaed7f804da3bea6babf8866e13ec4295f08f3279d056a84cf78ba69437",
+      "bytes_svg": 38957,
+      "sha256_png": "1811009d0b9fe1009cc68a08b23f1a655e807bbff9f84b7fc8bf368d9f1eb0c8",
+      "bytes_png": 10429
+    },
+    {
+      "id": "tile-sewer-canal-water",
+      "kind": "tile",
+      "function": "seamless murky olive-emerald underground canal water with slow dark current ripples, foam streaks, and glossy surface reflections",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-sewer-canal-water.svg",
+      "png": "tiles/tile-sewer-canal-water.png",
+      "sha256_svg": "3c8d89be5c663cb3c39bbdb2e9ea5b743ea472866aa41a8bbf6fea3b5ebd05ed",
+      "bytes_svg": 93449,
+      "sha256_png": "2cb0a7dd480765a152ddd8f7ac1c641830973046f4016dced95be4881ac0a44c",
+      "bytes_png": 40592
+    },
+    {
+      "id": "tile-sewer-canal-curb",
+      "kind": "tile",
+      "function": "damp bevel-edged stone canal embankment lip with dark algae staining that meets the murky olive-emerald canal-water colour cleanly at the bottom edge; transparent top edge; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-sewer-canal-curb.svg",
+      "png": "tiles/tile-sewer-canal-curb.png",
+      "sha256_svg": "5a9a249d1e8700c850b729ad1641a5ad97a11d69c5e5d79808585b3288eee785",
+      "bytes_svg": 38834,
+      "sha256_png": "3a1790b5cbabbfc47816953b67e74f557befec22efa2b025a4a0441ae76a1250",
+      "bytes_png": 15068
+    },
+    {
+      "id": "tile-sewer-vault-roof",
+      "kind": "tile",
+      "function": "seamless dark weathered cellar vault stone ceiling blocks with soot shadows and crisp chiseled bevels",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-sewer-vault-roof.svg",
+      "png": "tiles/tile-sewer-vault-roof.png",
+      "sha256_svg": "01c87194bd9b31316d2c18003df14ccee8be47feaf0c99e926cb0da43e887b56",
+      "bytes_svg": 59785,
+      "sha256_png": "9d3c10285a89a17ab890ddcafc6d4869646c5008921c55c84c20a69a243b9983",
+      "bytes_png": 16943
+    },
+    {
+      "id": "tile-sewer-arch-wall-face",
+      "kind": "tile",
+      "function": "seamless subterranean dungeon ashlar wall courses with a riveted dark-iron horizontal pipe band and damp moss drips",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-sewer-arch-wall-face.svg",
+      "png": "tiles/tile-sewer-arch-wall-face.png",
+      "sha256_svg": "bedbb5f310f7cfdab4a70009b337595a947c04d0a56c1723e69c393f9387c694",
+      "bytes_svg": 129798,
+      "sha256_png": "9e3c719e0fa9a81fac36afa9d6548bd4973c9bbd6ba57d42283e2e1d36af65b0",
+      "bytes_png": 43424
+    },
+    {
+      "id": "tile-sewer-vault-corner",
+      "kind": "tile",
+      "function": "rounded transparent top-left outer vault roof corner; the right and bottom edges carry the vault-roof stone",
+      "tiling": "edge-piece",
+      "svg": "tiles/tile-sewer-vault-corner.svg",
+      "png": "tiles/tile-sewer-vault-corner.png",
+      "sha256_svg": "262a6ea0a011c25c58488201361bb0f425dfb3becfcdbf5399e6e0e96dd89484",
+      "bytes_svg": 184119,
+      "sha256_png": "eff3f61acd05148f45feb7dbc795e8853752e0bd22852e14d7b06b99ed98f368",
+      "bytes_png": 20831
+    },
+    {
+      "id": "tile-sewer-iron-grate",
+      "kind": "tile",
+      "function": "circular riveted dark-iron floor drain frame with parallel vertical iron bars over a dark circular sump opening on a transparent ground; a floor overlay",
+      "tiling": "overlay",
+      "svg": "tiles/tile-sewer-iron-grate.svg",
+      "png": "tiles/tile-sewer-iron-grate.png",
+      "sha256_svg": "27430e4753fca6408b08d779822c2274cd8d51e7767e0c4f0c372a5f7850ee76",
+      "bytes_svg": 32357,
+      "sha256_png": "3f887cafa718a160364aeeeb204145d13b346749264e4cb46eaec7391c2772e4",
+      "bytes_png": 31288
+    },
+    {
+      "id": "tile-sewer-fungus-cluster",
+      "kind": "tile",
+      "function": "cluster of glowing teal-and-amber subterranean shelf and cap mushrooms sprouting from a damp mossy stone mound on a transparent ground; a floor overlay",
+      "tiling": "overlay",
+      "svg": "tiles/tile-sewer-fungus-cluster.svg",
+      "png": "tiles/tile-sewer-fungus-cluster.png",
+      "sha256_svg": "47da558dbf8a39e55b98e8deae67b2e57f8f148e22f94b44b43cfc0a32561598",
+      "bytes_svg": 50606,
+      "sha256_png": "d0e1918a8d58e8a8198dd034e18aab048ab7f1e45d64138657c7f73bedb2c229",
+      "bytes_png": 28402
+    },
+    {
+      "id": "tile-sewer-stone-walkway",
+      "kind": "tile",
+      "function": "narrow mossy dressed-stone canal footbridge slabs with low rusted-iron curb rails along the top and bottom edges over a transparent gap; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-sewer-stone-walkway.svg",
+      "png": "tiles/tile-sewer-stone-walkway.png",
+      "sha256_svg": "ab15b9b4e83e05fdf7cf38b61cec46d8fec689b8c2e1a3a83b2086de2ce6b056",
+      "bytes_svg": 76914,
+      "sha256_png": "66afc3e65c748ec6cc418cef5d464f2d797ab6afea258c95f6161ce3f2738fe7",
+      "bytes_png": 14203
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "2c76c62a254fef29d1bb51cfca8a0b3b5c4d6989025f4cab19ace27229511d82",
+      "bytes": 77
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "325891ee4fd877416f2819e950df8bf35b1da68744e696481faf2ebeb741c1cd",
+      "bytes": 4408
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "2f230a72f5ecc322ccd0844d35878225e265f275a24c474cead126d99f1c1ddc",
+      "bytes": 1199
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "e86e75165a662ef7ab01fe7682f5d34810e55364c53e0e77c54e32e2c6d1011a",
+      "bytes": 5199
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "3219f5d0eb7acc0830b9442a2f426d51c5723ea370e18267e408aa3d333e9a7e",
+      "bytes": 360569
+    },
+    {
+      "path": "sheet/SEAM_PREVIEW.png",
+      "sha256": "3eea42fa947c36daa337d2723cdae86889c87cc90e39a3186f15b1103ca6d6c4",
+      "bytes": 604687
+    },
+    {
+      "path": "tiles/tile-sewer-arch-wall-face.png",
+      "sha256": "9e3c719e0fa9a81fac36afa9d6548bd4973c9bbd6ba57d42283e2e1d36af65b0",
+      "bytes": 43424
+    },
+    {
+      "path": "tiles/tile-sewer-arch-wall-face.svg",
+      "sha256": "bedbb5f310f7cfdab4a70009b337595a947c04d0a56c1723e69c393f9387c694",
+      "bytes": 129798
+    },
+    {
+      "path": "tiles/tile-sewer-canal-curb.png",
+      "sha256": "3a1790b5cbabbfc47816953b67e74f557befec22efa2b025a4a0441ae76a1250",
+      "bytes": 15068
+    },
+    {
+      "path": "tiles/tile-sewer-canal-curb.svg",
+      "sha256": "5a9a249d1e8700c850b729ad1641a5ad97a11d69c5e5d79808585b3288eee785",
+      "bytes": 38834
+    },
+    {
+      "path": "tiles/tile-sewer-canal-water.png",
+      "sha256": "2cb0a7dd480765a152ddd8f7ac1c641830973046f4016dced95be4881ac0a44c",
+      "bytes": 40592
+    },
+    {
+      "path": "tiles/tile-sewer-canal-water.svg",
+      "sha256": "3c8d89be5c663cb3c39bbdb2e9ea5b743ea472866aa41a8bbf6fea3b5ebd05ed",
+      "bytes": 93449
+    },
+    {
+      "path": "tiles/tile-sewer-damp-puddle.png",
+      "sha256": "d06caf414398c554d0c436c9e24be27cbc281f32fac1023b537a23997ef581cd",
+      "bytes": 32155
+    },
+    {
+      "path": "tiles/tile-sewer-damp-puddle.svg",
+      "sha256": "c3d76504646eafa51d2dd9aa46d92990b5baa0f5be5e0a52fd2fdf83a3c62d6d",
+      "bytes": 77739
+    },
+    {
+      "path": "tiles/tile-sewer-flagstone-drain.png",
+      "sha256": "1811009d0b9fe1009cc68a08b23f1a655e807bbff9f84b7fc8bf368d9f1eb0c8",
+      "bytes": 10429
+    },
+    {
+      "path": "tiles/tile-sewer-flagstone-drain.svg",
+      "sha256": "2fa7ecaed7f804da3bea6babf8866e13ec4295f08f3279d056a84cf78ba69437",
+      "bytes": 38957
+    },
+    {
+      "path": "tiles/tile-sewer-fungus-cluster.png",
+      "sha256": "d0e1918a8d58e8a8198dd034e18aab048ab7f1e45d64138657c7f73bedb2c229",
+      "bytes": 28402
+    },
+    {
+      "path": "tiles/tile-sewer-fungus-cluster.svg",
+      "sha256": "47da558dbf8a39e55b98e8deae67b2e57f8f148e22f94b44b43cfc0a32561598",
+      "bytes": 50606
+    },
+    {
+      "path": "tiles/tile-sewer-iron-grate.png",
+      "sha256": "3f887cafa718a160364aeeeb204145d13b346749264e4cb46eaec7391c2772e4",
+      "bytes": 31288
+    },
+    {
+      "path": "tiles/tile-sewer-iron-grate.svg",
+      "sha256": "27430e4753fca6408b08d779822c2274cd8d51e7767e0c4f0c372a5f7850ee76",
+      "bytes": 32357
+    },
+    {
+      "path": "tiles/tile-sewer-mossy-brick.png",
+      "sha256": "28ab2b9a239d0ba2c2139b50ecac81029f904edf3ebd89f2f31376854205ff8a",
+      "bytes": 37290
+    },
+    {
+      "path": "tiles/tile-sewer-mossy-brick.svg",
+      "sha256": "25a8e6f1ec8da16c50aaf48e1a33ada23d87b25113f9f1481b889fb16dcbaa8c",
+      "bytes": 147614
+    },
+    {
+      "path": "tiles/tile-sewer-stone-walkway.png",
+      "sha256": "66afc3e65c748ec6cc418cef5d464f2d797ab6afea258c95f6161ce3f2738fe7",
+      "bytes": 14203
+    },
+    {
+      "path": "tiles/tile-sewer-stone-walkway.svg",
+      "sha256": "ab15b9b4e83e05fdf7cf38b61cec46d8fec689b8c2e1a3a83b2086de2ce6b056",
+      "bytes": 76914
+    },
+    {
+      "path": "tiles/tile-sewer-vault-corner.png",
+      "sha256": "eff3f61acd05148f45feb7dbc795e8853752e0bd22852e14d7b06b99ed98f368",
+      "bytes": 20831
+    },
+    {
+      "path": "tiles/tile-sewer-vault-corner.svg",
+      "sha256": "262a6ea0a011c25c58488201361bb0f425dfb3becfcdbf5399e6e0e96dd89484",
+      "bytes": 184119
+    },
+    {
+      "path": "tiles/tile-sewer-vault-roof.png",
+      "sha256": "9d3c10285a89a17ab890ddcafc6d4869646c5008921c55c84c20a69a243b9983",
+      "bytes": 16943
+    },
+    {
+      "path": "tiles/tile-sewer-vault-roof.svg",
+      "sha256": "01c87194bd9b31316d2c18003df14ccee8be47feaf0c99e926cb0da43e887b56",
+      "bytes": 59785
+    },
+    {
+      "path": "tiles/tile-sewer-wet-cobble.png",
+      "sha256": "bec55963342b0f12b6ddd94cd8a452e1783da4bd4c214321479bfa5a0e036bdd",
+      "bytes": 65476
+    },
+    {
+      "path": "tiles/tile-sewer-wet-cobble.svg",
+      "sha256": "db2a91a2285148df56f5bcdefa17a5d16af420a16751d57e58770895fc9c4ef3",
+      "bytes": 143061
+    }
+  ]
+}

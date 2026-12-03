@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-sprites-props-apiary-meadery",
+  "family": "apiary-meadery-props",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "world-prop footing: floor-contact centre near x=128, y=216 on the untrimmed 256x256 canvas; pivot (128, 216); the soft contact shadow sits under the footing",
+  "layout": "sprites/<name>.svg + sprites/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and are listed in the checksum file",
+  "items": [
+    {
+      "id": "prop-apiary-langstroth-supers",
+      "kind": "sprite",
+      "function": "stacked cream and sage painted langstroth hive supers on a low oak stand with a sloped tin rain lid and a slotted flight entrance",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-apiary-langstroth-supers.svg",
+      "png": "sprites/prop-apiary-langstroth-supers.png",
+      "sha256_svg": "4a18ae7350808f8f1674c16602c02f0110f3b69ccdba613f61235aff2871b6f8",
+      "bytes_svg": 3905,
+      "sha256_png": "01af01a065d90bf3d9eadc3acf9db8b543f3f41ef504c272fd72e57bc7e42498",
+      "bytes_png": 6297
+    },
+    {
+      "id": "prop-apiary-bole-niches",
+      "kind": "sprite",
+      "function": "dry stone bee bole wall with two arched niches each sheltering a small cream or sage hive box under a capstone",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-apiary-bole-niches.svg",
+      "png": "sprites/prop-apiary-bole-niches.png",
+      "sha256_svg": "7cfe6191e702dbcc35ad098928f82957e59f6a9784c3bf54cb63c534ceac4181",
+      "bytes_svg": 6388,
+      "sha256_png": "a6198e0e48a864948cf63718fa2812fb45184726caa634da8fcc9a6b4e2002b0",
+      "bytes_png": 6006
+    },
+    {
+      "id": "prop-apiary-centrifuge-extractor",
+      "kind": "sprite",
+      "function": "upright copper and tin hand cranked centrifuge honey extractor on three splayed iron legs with a top gear bar and a brass honey gate",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-apiary-centrifuge-extractor.svg",
+      "png": "sprites/prop-apiary-centrifuge-extractor.png",
+      "sha256_svg": "ffac80216c6aca67db149a77d31a18721327f01e7a43bfdfc59e9945857253a3",
+      "bytes_svg": 3513,
+      "sha256_png": "82af53134ae5018197471a8066b9ca31289c3e6cd242b8612dab73b1d3d4b6e6",
+      "bytes_png": 7633
+    },
+    {
+      "id": "prop-apiary-uncapping-station",
+      "kind": "sprite",
+      "function": "waist high wooden uncapping station with a golden hexagonal comb frame held over a honey drip basin and an uncapping knife on the rim",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-apiary-uncapping-station.svg",
+      "png": "sprites/prop-apiary-uncapping-station.png",
+      "sha256_svg": "25c5e14f2f3cd4c8b3e6aec900a7d64a2fe3660cab6aadeb02745d004a140921",
+      "bytes_svg": 8172,
+      "sha256_png": "4427075990d8d050feeb3a0a9ce68cdc7b7513b6b8df4da66a9bb4b6ceca6c59",
+      "bytes_png": 6251
+    },
+    {
+      "id": "prop-apiary-mead-carboy",
+      "kind": "sprite",
+      "function": "tall golden amber glass mead carboy cradled in a single direction woven wicker basket with a curved glass airlock bubbling at the neck",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-apiary-mead-carboy.svg",
+      "png": "sprites/prop-apiary-mead-carboy.png",
+      "sha256_svg": "658705e8569a3658c414efbc0483811fff7ae3ff8f51b78663beff4b3b3a3401",
+      "bytes_svg": 3570,
+      "sha256_png": "828230002b791fe9ef190791ed1485c353f8520ece5f37bfda1d100cbb5dba02",
+      "bytes_png": 9820
+    },
+    {
+      "id": "prop-apiary-beeswax-crucible",
+      "kind": "sprite",
+      "function": "squat copper beeswax crucible full of bright yellow molten wax seated on a brick banded stone warming hearth with a glowing fire mouth",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-apiary-beeswax-crucible.svg",
+      "png": "sprites/prop-apiary-beeswax-crucible.png",
+      "sha256_svg": "b89b045ad6608f31fb9f85cff61cdd1e05f59c9edcf0399e79748b3cb00ad67f",
+      "bytes_svg": 3224,
+      "sha256_png": "4bd0618a3e988bd9081cb447a635e285c01f4d92c6c283403f1dc765c750f2db",
+      "bytes_png": 10349
+    },
+    {
+      "id": "prop-apiary-farmstand-shelves",
+      "kind": "sprite",
+      "function": "rustic wooden farmstand shelves holding three level rows of golden honey jars with cream and sage cloth tie lids under a sage awning",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-apiary-farmstand-shelves.svg",
+      "png": "sprites/prop-apiary-farmstand-shelves.png",
+      "sha256_svg": "c75f0e1fd5416d1b5daf1f5ef241c8ddee8992fd147a6ff9932d8e3bf3a6aadf",
+      "bytes_svg": 6383,
+      "sha256_png": "1ab7f5a89208306cbe18c879bff0539295d85fd90373fa9b127851d640af65c9",
+      "bytes_png": 4867
+    },
+    {
+      "id": "prop-apiary-mead-puncheon",
+      "kind": "sprite",
+      "function": "horizontal charred oak mead puncheon on twin curved timber chocks with iron hoops a wooden bung and a brass pouring spigot",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-apiary-mead-puncheon.svg",
+      "png": "sprites/prop-apiary-mead-puncheon.png",
+      "sha256_svg": "677452544e3acd3bab14f3a3cba37a30db7c7ede3eda19a7825137b334707013",
+      "bytes_svg": 2714,
+      "sha256_png": "fa3b8de6b2b49621ee4ed68b4d66b3d298db8628d7e78ca19afaef9bb72219c2",
+      "bytes_png": 12161
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "46d9d70f9cddd88823769a4be130c0d99dcdca20ba1e7d4d95ffa711df2526de",
+      "bytes": 2812
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "5e3e8ba8313592d49c1dda8c6c4847293ca5cb863a657eedf6ecd4c308bccf66",
+      "bytes": 1014
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "043c3ac104b15f4f98136422a7347d9bdd9845a93059582528d7cf64267db21b",
+      "bytes": 3821
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "44ca2a219df988c3d52c10d717bc30fd6d85d241f1eb55e68fe90c78646f0601",
+      "bytes": 63179
+    },
+    {
+      "path": "sprites/prop-apiary-beeswax-crucible.png",
+      "sha256": "4bd0618a3e988bd9081cb447a635e285c01f4d92c6c283403f1dc765c750f2db",
+      "bytes": 10349
+    },
+    {
+      "path": "sprites/prop-apiary-beeswax-crucible.svg",
+      "sha256": "b89b045ad6608f31fb9f85cff61cdd1e05f59c9edcf0399e79748b3cb00ad67f",
+      "bytes": 3224
+    },
+    {
+      "path": "sprites/prop-apiary-bole-niches.png",
+      "sha256": "a6198e0e48a864948cf63718fa2812fb45184726caa634da8fcc9a6b4e2002b0",
+      "bytes": 6006
+    },
+    {
+      "path": "sprites/prop-apiary-bole-niches.svg",
+      "sha256": "7cfe6191e702dbcc35ad098928f82957e59f6a9784c3bf54cb63c534ceac4181",
+      "bytes": 6388
+    },
+    {
+      "path": "sprites/prop-apiary-centrifuge-extractor.png",
+      "sha256": "82af53134ae5018197471a8066b9ca31289c3e6cd242b8612dab73b1d3d4b6e6",
+      "bytes": 7633
+    },
+    {
+      "path": "sprites/prop-apiary-centrifuge-extractor.svg",
+      "sha256": "ffac80216c6aca67db149a77d31a18721327f01e7a43bfdfc59e9945857253a3",
+      "bytes": 3513
+    },
+    {
+      "path": "sprites/prop-apiary-farmstand-shelves.png",
+      "sha256": "1ab7f5a89208306cbe18c879bff0539295d85fd90373fa9b127851d640af65c9",
+      "bytes": 4867
+    },
+    {
+      "path": "sprites/prop-apiary-farmstand-shelves.svg",
+      "sha256": "c75f0e1fd5416d1b5daf1f5ef241c8ddee8992fd147a6ff9932d8e3bf3a6aadf",
+      "bytes": 6383
+    },
+    {
+      "path": "sprites/prop-apiary-langstroth-supers.png",
+      "sha256": "01af01a065d90bf3d9eadc3acf9db8b543f3f41ef504c272fd72e57bc7e42498",
+      "bytes": 6297
+    },
+    {
+      "path": "sprites/prop-apiary-langstroth-supers.svg",
+      "sha256": "4a18ae7350808f8f1674c16602c02f0110f3b69ccdba613f61235aff2871b6f8",
+      "bytes": 3905
+    },
+    {
+      "path": "sprites/prop-apiary-mead-carboy.png",
+      "sha256": "828230002b791fe9ef190791ed1485c353f8520ece5f37bfda1d100cbb5dba02",
+      "bytes": 9820
+    },
+    {
+      "path": "sprites/prop-apiary-mead-carboy.svg",
+      "sha256": "658705e8569a3658c414efbc0483811fff7ae3ff8f51b78663beff4b3b3a3401",
+      "bytes": 3570
+    },
+    {
+      "path": "sprites/prop-apiary-mead-puncheon.png",
+      "sha256": "fa3b8de6b2b49621ee4ed68b4d66b3d298db8628d7e78ca19afaef9bb72219c2",
+      "bytes": 12161
+    },
+    {
+      "path": "sprites/prop-apiary-mead-puncheon.svg",
+      "sha256": "677452544e3acd3bab14f3a3cba37a30db7c7ede3eda19a7825137b334707013",
+      "bytes": 2714
+    },
+    {
+      "path": "sprites/prop-apiary-uncapping-station.png",
+      "sha256": "4427075990d8d050feeb3a0a9ce68cdc7b7513b6b8df4da66a9bb4b6ceca6c59",
+      "bytes": 6251
+    },
+    {
+      "path": "sprites/prop-apiary-uncapping-station.svg",
+      "sha256": "25c5e14f2f3cd4c8b3e6aec900a7d64a2fe3660cab6aadeb02745d004a140921",
+      "bytes": 8172
+    }
+  ]
+}

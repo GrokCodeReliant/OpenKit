@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-tailor-button-card">
+  <!-- Open Kit CC0 original geometry: warm ivory notched haberdashery card displaying a neat vertical pair of round mother-of-pearl and brass buttons with two horizontal eye holes each. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-tailor-button-card</title>
+  <g transform="rotate(7 128 128) translate(128 128) scale(0.92) translate(-128 -128)">
+  <path d="M78 24 H178 L196 42 V218 Q196 232 182 232 H74 Q60 232 60 218 V42 Z" fill="#f2ead0" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <path d="M66 48 L82 30 H98 L72 56 V214 Q66 214 66 208 Z" fill="#fffbea" opacity="0.95"/>
+  <path d="M188 52 V212 Q188 224 178 226 Q184 216 184 208 V56 Z" fill="#d4c8a4" opacity="0.6"/>
+  <circle cx="128" cy="44" r="9" fill="#2a1e28" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M62 64 H194 V82 H62 Z" fill="#1a808a" />
+  <path d="M62 64 H194" fill="none" stroke="#0a4650" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M62 82 H194" fill="none" stroke="#0a4650" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M80 210 H176" fill="none" stroke="#d4c8a4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M80 218 H176" fill="none" stroke="#d4c8a4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <circle cx="128" cy="126" r="36" fill="#c8bcd4" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <circle cx="128" cy="126" r="28" fill="#f4ecf0" />
+  <circle cx="128" cy="126" r="28" fill="none" stroke="#c8e6f4" stroke-width="3" opacity="0.8" stroke-dasharray="60 400" transform="rotate(200 128 126)"/>
+  <ellipse cx="115" cy="126" rx="7" ry="7" fill="#1a1418" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <ellipse cx="141" cy="126" rx="7" ry="7" fill="#1a1418" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <ellipse cx="115" cy="126" rx="3" ry="3" fill="#3a2c38" />
+  <ellipse cx="141" cy="126" rx="3" ry="3" fill="#3a2c38" />
+  <ellipse cx="116" cy="104" rx="10" ry="3.2" fill="#ffffff" transform="rotate(-20 116 104)" opacity="0.9"/>
+  <ellipse cx="116" cy="126" rx="0.1" ry="0.1" fill="#fff" />
+  <circle cx="128" cy="184" r="36" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <circle cx="128" cy="184" r="28" fill="#d4aa58" />
+  <circle cx="128" cy="184" r="28" fill="none" stroke="#fff0b0" stroke-width="3" opacity="0.8" stroke-dasharray="60 400" transform="rotate(200 128 184)"/>
+  <ellipse cx="115" cy="184" rx="7" ry="7" fill="#1a1418" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <ellipse cx="141" cy="184" rx="7" ry="7" fill="#1a1418" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <ellipse cx="115" cy="184" rx="3" ry="3" fill="#3a2c38" />
+  <ellipse cx="141" cy="184" rx="3" ry="3" fill="#3a2c38" />
+  <ellipse cx="116" cy="162" rx="10" ry="3.2" fill="#ffffff" transform="rotate(-20 116 162)" opacity="0.9"/>
+  </g>
+</svg>

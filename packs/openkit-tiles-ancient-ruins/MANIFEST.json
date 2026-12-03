@@ -1,0 +1,311 @@
+{
+  "pack": "openkit-tiles-ancient-ruins",
+  "family": "tiles-ancient-ruins",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "tiling_convention": "world-grid tiles on an untrimmed 256x256 canvas; seamless-xy tiles wrap on both axes, seamless-x tiles wrap on the horizontal axis, overlay tiles keep alpha for placement on any floor",
+  "layout": "tiles/<name>.svg + tiles/<name>.png; sheet/CONTACT_SHEET.png; sheet/SEAM_PREVIEW.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and sit outside in files[]",
+  "items": [
+    {
+      "id": "tile-ruin-mossy-flagstone",
+      "kind": "tile",
+      "function": "seamless ancient weathered pale-grey courtyard flagstones with emerald moss growing deep along the joints",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-ruin-mossy-flagstone.svg",
+      "png": "tiles/tile-ruin-mossy-flagstone.png",
+      "sha256_svg": "57746897b063e9a86415034d8bab5e79a05ae5b2958816919570844baf88e5bf",
+      "bytes_svg": 202625,
+      "sha256_png": "94981c55f199e847ef73e1178f9ece03903e2493c72decca18c76440b543a7a0",
+      "bytes_png": 59408
+    },
+    {
+      "id": "tile-ruin-cracked-marble",
+      "kind": "tile",
+      "function": "seamless pale ivory-and-dove temple marble slabs with delicate weathered hairline fissures that stay apart and soft stone veining",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-ruin-cracked-marble.svg",
+      "png": "tiles/tile-ruin-cracked-marble.png",
+      "sha256_svg": "73dd203f3c7a97e23a422b80b40a540ed4a1303e2a976bf97759f23830b062ef",
+      "bytes_svg": 76207,
+      "sha256_png": "c7520345a6c47f17a55335705bce7d393a9a816540cc9a4a4629cf3ea9d3df56",
+      "bytes_png": 29796
+    },
+    {
+      "id": "tile-ruin-overgrown-turf",
+      "kind": "tile",
+      "function": "seamless wild deep-emerald courtyard grass tangled with trailing ivy vines and tiny pale sunken stone chips",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-ruin-overgrown-turf.svg",
+      "png": "tiles/tile-ruin-overgrown-turf.png",
+      "sha256_svg": "33dc8bb0f91f03d4118db917bb266b9cbfb91f617f592d133100d75e9a0bb933",
+      "bytes_svg": 203751,
+      "sha256_png": "cefa7c4bcb5a33bb1626729782ca8247ec05c2fe6615bfb90f8e1dcb9e3eb34d",
+      "bytes_png": 71432
+    },
+    {
+      "id": "tile-ruin-gravel-rubble",
+      "kind": "tile",
+      "function": "seamless scattered pale-grey chiseled marble rubble chunks, dust, and crushed masonry gravel",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-ruin-gravel-rubble.svg",
+      "png": "tiles/tile-ruin-gravel-rubble.png",
+      "sha256_svg": "3b6e8388166c6276b484f7158c0c15d08fec130d4d6aa2f25403230829eeb8e0",
+      "bytes_svg": 139476,
+      "sha256_png": "5db936f0531314e43a4f39b4e972b7202b4abd88f3ba92cca3d5558ca8e0d1c2",
+      "bytes_png": 77130
+    },
+    {
+      "id": "tile-ruin-reflecting-pool",
+      "kind": "tile",
+      "function": "seamless still jade-teal ancient courtyard pool water with gentle horizontal ripples, soft sunken mosaic-glint highlights, and subtle floating ivy leaves",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-ruin-reflecting-pool.svg",
+      "png": "tiles/tile-ruin-reflecting-pool.png",
+      "sha256_svg": "5a0928a9aaa37a7f623549b2b4b2cb9ccf1ed85631190722dcb339e825049bc7",
+      "bytes_svg": 90340,
+      "sha256_png": "84aae7f96bd29c4665caa13ad7298d0d265771bccc73e468633f05149c3b9893",
+      "bytes_png": 45133
+    },
+    {
+      "id": "tile-ruin-pool-curb",
+      "kind": "tile",
+      "function": "carved mossy limestone basin coping curb that meets the jade-teal reflecting-pool colour cleanly at the bottom edge; transparent top edge; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-ruin-pool-curb.svg",
+      "png": "tiles/tile-ruin-pool-curb.png",
+      "sha256_svg": "5e7c11525ab4dd12e40d1ac641547e9165a74d3c844bf7c4d54f71e2c0f12530",
+      "bytes_svg": 51785,
+      "sha256_png": "42afc072e28e381b96c2f706ec3024f49b2afcf4bfa0d2306996e0a5ddb0fb6a",
+      "bytes_png": 15722
+    },
+    {
+      "id": "tile-ruin-terrace-top",
+      "kind": "tile",
+      "function": "seamless weathered temple terrace limestone blocks with pale ochre lichen patches and crisp chiseled bevels",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-ruin-terrace-top.svg",
+      "png": "tiles/tile-ruin-terrace-top.png",
+      "sha256_svg": "7d5cacb2f4e7bad9f883fa9935bc9a85e02ff0effbf3c9463bb91cad217f4026",
+      "bytes_svg": 87184,
+      "sha256_png": "09acd20b6f65f1ddcf9590c4e24630d0c780a2f0fb2170245e0c9c8d8e9976cd",
+      "bytes_png": 17068
+    },
+    {
+      "id": "tile-ruin-carved-wall-face",
+      "kind": "tile",
+      "function": "seamless weathered ashlar temple wall courses featuring a subtle carved scalloped and fluted horizontal relief molding band and creeping emerald ivy",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-ruin-carved-wall-face.svg",
+      "png": "tiles/tile-ruin-carved-wall-face.png",
+      "sha256_svg": "de94049761f1f7f7c2aeeccb33a203a8e0f57a2b99e8b0bf7d7551fc768bf3c9",
+      "bytes_svg": 126584,
+      "sha256_png": "3fe91b560f2ac358a3ed10d59b2f4cf536ee0a32eb142ce417695e0dae6d2c2e",
+      "bytes_png": 50001
+    },
+    {
+      "id": "tile-ruin-terrace-corner",
+      "kind": "tile",
+      "function": "rounded transparent top-left outer ruin terrace corner; the right and bottom edges carry the terrace-top limestone",
+      "tiling": "edge-piece",
+      "svg": "tiles/tile-ruin-terrace-corner.svg",
+      "png": "tiles/tile-ruin-terrace-corner.png",
+      "sha256_svg": "be96e4f09e0d05ed9c708749998003005b2741258afa783a58a201e3cdd62f9f",
+      "bytes_svg": 266316,
+      "sha256_png": "fa86d55011fde5efdbed8a929ff0c1d24eb03040298a07300cc3eb2c5b928964",
+      "bytes_png": 21000
+    },
+    {
+      "id": "tile-ruin-broken-pillar",
+      "kind": "tile",
+      "function": "top-down fluted ivory-marble broken column drum surrounded by mossy rubble chips and a curving ivy vine on a transparent ground; a floor overlay",
+      "tiling": "overlay",
+      "svg": "tiles/tile-ruin-broken-pillar.svg",
+      "png": "tiles/tile-ruin-broken-pillar.png",
+      "sha256_svg": "07932d9a65b33a1243ce9a5a4d96b84ae57a2a611d43395b4252b4afc9ede72c",
+      "bytes_svg": 40489,
+      "sha256_png": "861b0476e0b343caa50e106dc202a7f1a103f4bb3bae75eb1a96855dabeff131",
+      "bytes_png": 36846
+    },
+    {
+      "id": "tile-ruin-ivy-urn",
+      "kind": "tile",
+      "function": "weathered carved-stone garden amphora urn overflowing with cascading emerald ivy leaves and a single pale six-petal blossom on a transparent ground; a floor overlay",
+      "tiling": "overlay",
+      "svg": "tiles/tile-ruin-ivy-urn.svg",
+      "png": "tiles/tile-ruin-ivy-urn.png",
+      "sha256_svg": "524b94ef7259a0dea0a494eadf07170ec5eb0faa2f909ce3d39ab7837fe00f83",
+      "bytes_svg": 28365,
+      "sha256_png": "dd633f11d3ce57adfd1a8e963f5363d62512e8f94a65f2d530134e8d952d7318",
+      "bytes_png": 28257
+    },
+    {
+      "id": "tile-ruin-stone-causeway",
+      "kind": "tile",
+      "function": "ancient dressed-marble courtyard causeway slabs with low mossy carved parapet curbs along the top and bottom edges over a transparent gap; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-ruin-stone-causeway.svg",
+      "png": "tiles/tile-ruin-stone-causeway.png",
+      "sha256_svg": "d1df0d714ddf2160da5b13a44dd1c7e0295f9e7448c44e69af63aa0b0f3d2f88",
+      "bytes_svg": 49886,
+      "sha256_png": "8497dfe210fbb7eaaa843422fbb5ea026e6d63f4a508b5c65c663c9382405099",
+      "bytes_png": 16978
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "2c76c62a254fef29d1bb51cfca8a0b3b5c4d6989025f4cab19ace27229511d82",
+      "bytes": 77
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "6192b4983c1bf8470f55c9c52488c418905cd63672413213848db17931a07e11",
+      "bytes": 4517
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "93b4ab180dc4723e3e85dadcd58775d50ef3e73592f3fb42a1a0e53d21f24d5d",
+      "bytes": 1201
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "7fbfc3a94aa6d6a05d212d7b5d261c4a8ae911f018c7972b211abd92f1bd5f06",
+      "bytes": 5146
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "49d4e92b1572a61c46433393784e69776fab9bf8878a40c8fd28c909548430f6",
+      "bytes": 456040
+    },
+    {
+      "path": "sheet/SEAM_PREVIEW.png",
+      "sha256": "bbca416e445bb55f3996832fe233654cb26c30d0aad203c91b2c463bd6e7e507",
+      "bytes": 587343
+    },
+    {
+      "path": "tiles/tile-ruin-broken-pillar.png",
+      "sha256": "861b0476e0b343caa50e106dc202a7f1a103f4bb3bae75eb1a96855dabeff131",
+      "bytes": 36846
+    },
+    {
+      "path": "tiles/tile-ruin-broken-pillar.svg",
+      "sha256": "07932d9a65b33a1243ce9a5a4d96b84ae57a2a611d43395b4252b4afc9ede72c",
+      "bytes": 40489
+    },
+    {
+      "path": "tiles/tile-ruin-carved-wall-face.png",
+      "sha256": "3fe91b560f2ac358a3ed10d59b2f4cf536ee0a32eb142ce417695e0dae6d2c2e",
+      "bytes": 50001
+    },
+    {
+      "path": "tiles/tile-ruin-carved-wall-face.svg",
+      "sha256": "de94049761f1f7f7c2aeeccb33a203a8e0f57a2b99e8b0bf7d7551fc768bf3c9",
+      "bytes": 126584
+    },
+    {
+      "path": "tiles/tile-ruin-cracked-marble.png",
+      "sha256": "c7520345a6c47f17a55335705bce7d393a9a816540cc9a4a4629cf3ea9d3df56",
+      "bytes": 29796
+    },
+    {
+      "path": "tiles/tile-ruin-cracked-marble.svg",
+      "sha256": "73dd203f3c7a97e23a422b80b40a540ed4a1303e2a976bf97759f23830b062ef",
+      "bytes": 76207
+    },
+    {
+      "path": "tiles/tile-ruin-gravel-rubble.png",
+      "sha256": "5db936f0531314e43a4f39b4e972b7202b4abd88f3ba92cca3d5558ca8e0d1c2",
+      "bytes": 77130
+    },
+    {
+      "path": "tiles/tile-ruin-gravel-rubble.svg",
+      "sha256": "3b6e8388166c6276b484f7158c0c15d08fec130d4d6aa2f25403230829eeb8e0",
+      "bytes": 139476
+    },
+    {
+      "path": "tiles/tile-ruin-ivy-urn.png",
+      "sha256": "dd633f11d3ce57adfd1a8e963f5363d62512e8f94a65f2d530134e8d952d7318",
+      "bytes": 28257
+    },
+    {
+      "path": "tiles/tile-ruin-ivy-urn.svg",
+      "sha256": "524b94ef7259a0dea0a494eadf07170ec5eb0faa2f909ce3d39ab7837fe00f83",
+      "bytes": 28365
+    },
+    {
+      "path": "tiles/tile-ruin-mossy-flagstone.png",
+      "sha256": "94981c55f199e847ef73e1178f9ece03903e2493c72decca18c76440b543a7a0",
+      "bytes": 59408
+    },
+    {
+      "path": "tiles/tile-ruin-mossy-flagstone.svg",
+      "sha256": "57746897b063e9a86415034d8bab5e79a05ae5b2958816919570844baf88e5bf",
+      "bytes": 202625
+    },
+    {
+      "path": "tiles/tile-ruin-overgrown-turf.png",
+      "sha256": "cefa7c4bcb5a33bb1626729782ca8247ec05c2fe6615bfb90f8e1dcb9e3eb34d",
+      "bytes": 71432
+    },
+    {
+      "path": "tiles/tile-ruin-overgrown-turf.svg",
+      "sha256": "33dc8bb0f91f03d4118db917bb266b9cbfb91f617f592d133100d75e9a0bb933",
+      "bytes": 203751
+    },
+    {
+      "path": "tiles/tile-ruin-pool-curb.png",
+      "sha256": "42afc072e28e381b96c2f706ec3024f49b2afcf4bfa0d2306996e0a5ddb0fb6a",
+      "bytes": 15722
+    },
+    {
+      "path": "tiles/tile-ruin-pool-curb.svg",
+      "sha256": "5e7c11525ab4dd12e40d1ac641547e9165a74d3c844bf7c4d54f71e2c0f12530",
+      "bytes": 51785
+    },
+    {
+      "path": "tiles/tile-ruin-reflecting-pool.png",
+      "sha256": "84aae7f96bd29c4665caa13ad7298d0d265771bccc73e468633f05149c3b9893",
+      "bytes": 45133
+    },
+    {
+      "path": "tiles/tile-ruin-reflecting-pool.svg",
+      "sha256": "5a0928a9aaa37a7f623549b2b4b2cb9ccf1ed85631190722dcb339e825049bc7",
+      "bytes": 90340
+    },
+    {
+      "path": "tiles/tile-ruin-stone-causeway.png",
+      "sha256": "8497dfe210fbb7eaaa843422fbb5ea026e6d63f4a508b5c65c663c9382405099",
+      "bytes": 16978
+    },
+    {
+      "path": "tiles/tile-ruin-stone-causeway.svg",
+      "sha256": "d1df0d714ddf2160da5b13a44dd1c7e0295f9e7448c44e69af63aa0b0f3d2f88",
+      "bytes": 49886
+    },
+    {
+      "path": "tiles/tile-ruin-terrace-corner.png",
+      "sha256": "fa86d55011fde5efdbed8a929ff0c1d24eb03040298a07300cc3eb2c5b928964",
+      "bytes": 21000
+    },
+    {
+      "path": "tiles/tile-ruin-terrace-corner.svg",
+      "sha256": "be96e4f09e0d05ed9c708749998003005b2741258afa783a58a201e3cdd62f9f",
+      "bytes": 266316
+    },
+    {
+      "path": "tiles/tile-ruin-terrace-top.png",
+      "sha256": "09acd20b6f65f1ddcf9590c4e24630d0c780a2f0fb2170245e0c9c8d8e9976cd",
+      "bytes": 17068
+    },
+    {
+      "path": "tiles/tile-ruin-terrace-top.svg",
+      "sha256": "7d5cacb2f4e7bad9f883fa9935bc9a85e02ff0effbf3c9463bb91cad217f4026",
+      "bytes": 87184
+    }
+  ]
+}

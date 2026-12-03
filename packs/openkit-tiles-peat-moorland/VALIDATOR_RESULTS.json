@@ -1,0 +1,532 @@
+{
+ "item_counts": {
+  "PASS": 12,
+  "FAIL": 0,
+  "denominator_items": 12
+ },
+ "atomic_checks": {
+  "total": 172,
+  "global": {
+   "unique_png_hashes": true,
+   "unique_svg_hashes": true,
+   "item_count_12": true,
+   "credits_exact_line": true,
+   "inventory_source_line_exact": true,
+   "license_byte_identical_cc0": true,
+   "running_bond_min_wrap_sep_ge_20px": true,
+   "manifest_lists_every_asset_and_doc_file": true,
+   "manifest_hashes_and_sizes_match": true,
+   "mark_word_grep_word_boundary_zero": true,
+   "no_batch_ids_in_docs_manifest_svgs": true,
+   "readme_first_line_exact": true,
+   "docs_positive_wording_zero_negations": true,
+   "contact_sheet_present_4x3": true,
+   "seam_preview_present": true
+  }
+ },
+ "sheet_sizes_px": {
+  "CONTACT_SHEET": [
+   1158,
+   966
+  ],
+  "SEAM_PREVIEW": [
+   1652,
+   1720
+  ]
+ },
+ "max_seam_ratio_to_interior_p90": 0.94,
+ "results": [
+  {
+   "name": "tile-moor-ling-sward",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 1.8,
+     "interior_median": 1.6,
+     "interior_p90": 2.51,
+     "ratio_to_p90": 0.72
+    },
+    "y": {
+     "joint": 2.39,
+     "interior_median": 1.63,
+     "interior_p90": 2.85,
+     "ratio_to_p90": 0.84
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "38791a96c2e25572b2e5d76d3e5b3b580a0a769248614e99b427a96dec5654ee",
+   "sha256_png": "86992dc07cd2cb0082f79d38b70163f7a59bdc6ab6d5eb69d83123b0719198ab"
+  },
+  {
+   "name": "tile-moor-cottongrass-sedge",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 0.53,
+     "interior_median": 1.63,
+     "interior_p90": 3.65,
+     "ratio_to_p90": 0.15
+    },
+    "y": {
+     "joint": 1.21,
+     "interior_median": 1.8,
+     "interior_p90": 4.18,
+     "ratio_to_p90": 0.29
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "7651d112e2a7298585f9a472cfcd0df81b9d77a10e876b179f0235f163bfa68e",
+   "sha256_png": "425eab849f3fef00dd294d9ed18548d48bea168f440fb7163d9a4c08a27d2a71"
+  },
+  {
+   "name": "tile-moor-turbary-sods",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 1.26,
+     "interior_median": 0.31,
+     "interior_p90": 2.12,
+     "ratio_to_p90": 0.59
+    },
+    "y": {
+     "joint": 0.15,
+     "interior_median": 0.92,
+     "interior_p90": 6.68,
+     "ratio_to_p90": 0.02
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "8b4de2ab12e34a508b5f57f66ff958d995d215f5ce83010f834831debaa71719",
+   "sha256_png": "21abc54dd063dbd65b84f4215adf8b13f2e3554a501ad7fb3c97038adb1d6a46"
+  },
+  {
+   "name": "tile-moor-grus-spread",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 2.78,
+     "interior_median": 2.44,
+     "interior_p90": 3.49,
+     "ratio_to_p90": 0.8
+    },
+    "y": {
+     "joint": 2.66,
+     "interior_median": 2.54,
+     "interior_p90": 3.98,
+     "ratio_to_p90": 0.67
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "f81d83aefd78f9b925ff7fdde906e94a544396b4d3bf3a548ba0e216b5b947ac",
+   "sha256_png": "22e8406a6b5e5f7ab747f96f8445987503bcb34b60ed566c949406834bbbe211"
+  },
+  {
+   "name": "tile-moor-drystone-dyke",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 0.65,
+     "interior_median": 1.2,
+     "interior_p90": 4.4,
+     "ratio_to_p90": 0.15
+    },
+    "y": {
+     "joint": 0.61,
+     "interior_median": 1.62,
+     "interior_p90": 22.77,
+     "ratio_to_p90": 0.03
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "902e1c93a7f79febf4f14971d1544c5d2514e7d79f98e09ca0534c22629c2998",
+   "sha256_png": "6a2cd990d044a7162789317e0e0eb4c924cf1ae57c775da0549bb612e0cca29b"
+  },
+  {
+   "name": "tile-moor-burn-brae",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_corners": true,
+    "png_bottom_row_opaque": true,
+    "png_bottom_edge_near_tea_burn_colour": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "bbox": [
+    0,
+    36,
+    255,
+    255
+   ],
+   "transparent_fraction": 0.165,
+   "bottom_edge_mean_rgb": [
+    95.0,
+    59.0,
+    28.0
+   ],
+   "seam": {
+    "x": {
+     "joint": 2.22,
+     "interior_median": 1.26,
+     "interior_p90": 2.38,
+     "ratio_to_p90": 0.94
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "acdcd8c629aa59a1cc152cd79f26ea0303066259f2f37c9fd85ff9276ce1dc01",
+   "sha256_png": "dd7711afd4a9e10211a3786d09ed7598623f45d476d4dd8d20c6d830f3c55041"
+  },
+  {
+   "name": "tile-moor-hagg-risers",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 0.99,
+     "interior_median": 1.5,
+     "interior_p90": 5.25,
+     "ratio_to_p90": 0.19
+    },
+    "y": {
+     "joint": 0.63,
+     "interior_median": 1.45,
+     "interior_p90": 15.09,
+     "ratio_to_p90": 0.04
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "8cc39b635f7047bdf9d821394b025bdb671fbbb1092ef4a17fb77c5419b4eee6",
+   "sha256_png": "6649a4348a6a40b494ea54e27f581c12d9ecf4856b65cff738dd975e446c055a"
+  },
+  {
+   "name": "tile-moor-tea-burn",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 0.58,
+     "interior_median": 0.6,
+     "interior_p90": 1.18,
+     "ratio_to_p90": 0.49
+    },
+    "y": {
+     "joint": 2.31,
+     "interior_median": 1.21,
+     "interior_p90": 7.02,
+     "ratio_to_p90": 0.33
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "c00c17f24885beef1f81ea057ef4bb6d9883d206dec51ac5aca819fff2e2bede",
+   "sha256_png": "b83dc38a42fa3e4c15b4e701f2a24e268cb0835bc74927602bc1fdbb7da0bacc"
+  },
+  {
+   "name": "tile-moor-ling-corner",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_left_corner": true,
+    "png_right_and_bottom_edges_opaque": true,
+    "png_right_edge_matches_ling_sward": true,
+    "png_bottom_edge_matches_ling_sward": true
+   },
+   "bbox": [
+    0,
+    0,
+    255,
+    255
+   ],
+   "transparent_fraction": 0.062,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "a940ab74d73c231d44db5e3076d8a3416fb8b4a3ed3ed95243ca615e6e35f4ed",
+   "sha256_png": "e133d3e434a56d2e33b0c5e514b72bb087fd834f5225675fb03b6a20d50194eb"
+  },
+  {
+   "name": "tile-moor-mire-flush",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_8": true
+   },
+   "bbox": [
+    16,
+    47,
+    237,
+    220
+   ],
+   "transparent_fraction": 0.551,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "457d3a6fad4857f40868e240ae0e844b962d37fa43f3bb118f694b1e3d920433",
+   "sha256_png": "465006f6241d84b9a4c813094d00e7d3c2dbd5f425d2c8a19df1921f9c3aec03"
+  },
+  {
+   "name": "tile-moor-tor-clitter",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_8": true
+   },
+   "bbox": [
+    17,
+    30,
+    243,
+    234
+   ],
+   "transparent_fraction": 0.462,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "02b3f6952560bdfbe0690c999c3e845c3b354d843615a3763d5d315603c8137e",
+   "sha256_png": "e2bd4aaa0ed4a32ec9903ed38bf6498add2452fe8d21870a86f40d4b649e75d0"
+  },
+  {
+   "name": "tile-moor-clapper-causey",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_and_bottom_rows": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "bbox": [
+    0,
+    15,
+    255,
+    242
+   ],
+   "transparent_fraction": 0.117,
+   "seam": {
+    "x": {
+     "joint": 1.09,
+     "interior_median": 0.89,
+     "interior_p90": 2.12,
+     "ratio_to_p90": 0.52
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "21abbde3b69079d5e9ed683767db30679e37c36d49fc3b1b8b51c02fdab0e530",
+   "sha256_png": "3a86e4cdf24048574cd7ab4bb54e092cf6ea2abbc0b3aba7d45c5abb32566ed3"
+  }
+ ],
+ "manifest_sha256": "ec2919396e72621c6b2d8c4af8362df877249c81a882907dd34c563eae81f516"
+}

@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-farming-harvest-icons",
+  "family": "farming-harvest-icons",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "inventory icon visual-center on an untrimmed 256x256 canvas",
+  "layout": "icons/<name>.svg + icons/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and carry their own listing",
+  "items": [
+    {
+      "id": "icon-farm-apple-basket",
+      "kind": "icon",
+      "function": "round woven willow harvest basket heaped with glossy crimson and golden-green orchard apples and two bright green leaves at the rim",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-farm-apple-basket.svg",
+      "png": "icons/icon-farm-apple-basket.png",
+      "sha256_svg": "bd88b74747e86f935337a552f6dabfb792b70ccf52a9795e88d21ba21dab8b1b",
+      "bytes_svg": 12965,
+      "sha256_png": "e6064d49d802c6432fcc0536626fe87520ce37efcd5afe4a0dd93e5f756f57d9",
+      "bytes_png": 25698
+    },
+    {
+      "id": "icon-farm-garden-trowel",
+      "kind": "icon",
+      "function": "angled iron hand trowel with a scooped pointed blade, a curved tang, and a ribbed beechwood handle with a brass hanging loop",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-farm-garden-trowel.svg",
+      "png": "icons/icon-farm-garden-trowel.png",
+      "sha256_svg": "f19e61b5ec820cbbf8a83f243146147fd5abe6be019ceecac4e620478810800a",
+      "bytes_svg": 2823,
+      "sha256_png": "ba2ee859bbdc9b83582f0226e27faadc456e9395d6c4f866d2a2a724752056cd",
+      "bytes_png": 16348
+    },
+    {
+      "id": "icon-farm-honeycomb",
+      "kind": "icon",
+      "function": "chunk of warm golden hexagonal beeswax honeycomb with glistening amber honey drips hanging from the lower cells",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-farm-honeycomb.svg",
+      "png": "icons/icon-farm-honeycomb.png",
+      "sha256_svg": "46f6326009a67aa10f87f548b91bde11ccc19b2d1898bf37b05a7efa7a60c3c0",
+      "bytes_svg": 10236,
+      "sha256_png": "31f960d8bba281fcb14ab9d437c499f233673b7a09f004206abe6273006c901a",
+      "bytes_png": 25281
+    },
+    {
+      "id": "icon-farm-seed-pouch",
+      "kind": "icon",
+      "function": "plump burlap seed sack tied at the neck with a twine bow, beside three scattered plump seeds and a small green sprout",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-farm-seed-pouch.svg",
+      "png": "icons/icon-farm-seed-pouch.png",
+      "sha256_svg": "f53487604c32d5e30b918252d988169790ba8ec1ef6843fb951fefc09d6b6f9a",
+      "bytes_svg": 6017,
+      "sha256_png": "92201e54605b776f8ff10376b82bfec1416d70426ed4bb075d1f8e1c32cc275a",
+      "bytes_png": 18287
+    },
+    {
+      "id": "icon-farm-sickle",
+      "kind": "icon",
+      "function": "curved steel harvest sickle with a bright honed inner blade edge, a brass ferrule collar, and a warm turned-ash grip",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-farm-sickle.svg",
+      "png": "icons/icon-farm-sickle.png",
+      "sha256_svg": "c648d5fe0ba97e161ff0fd052ff20e40248ca84f5182660635404060fc3a7c30",
+      "bytes_svg": 5503,
+      "sha256_png": "211c75c5a06483843f4b4317facc3e229bb19170bebb7956507cf607144e5f5f",
+      "bytes_png": 18150
+    },
+    {
+      "id": "icon-farm-watering-can",
+      "kind": "icon",
+      "function": "classic zinc and copper garden watering can with a tilted long spout, a flared perforated rose head, and a curved rear handle",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-farm-watering-can.svg",
+      "png": "icons/icon-farm-watering-can.png",
+      "sha256_svg": "0fcbe7d6f71e51ef1a5c59f74350bc3f0bf779d27be69408b9783319d39a312e",
+      "bytes_svg": 3091,
+      "sha256_png": "4cb4c8ec3d07cd1b77cc0080a04a2682a1ef40c5a7cb42d7bd53e60e918cf30d",
+      "bytes_png": 13752
+    },
+    {
+      "id": "icon-farm-wheat-sheaf",
+      "kind": "icon",
+      "function": "golden bundle of ripe wheat stalks gathered at the waist with a crimson ribbon band, fanning into full grain heads above cut stems",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-farm-wheat-sheaf.svg",
+      "png": "icons/icon-farm-wheat-sheaf.png",
+      "sha256_svg": "6b9276684653e81d552c9746453e9a4fd48e1c12a401975b6d0b1b5c360935fb",
+      "bytes_svg": 28840,
+      "sha256_png": "b065f10fe620881038936e4874bb1bc9c266613c16f58722f7c27cd47bb9ed69",
+      "bytes_png": 27924
+    },
+    {
+      "id": "icon-farm-wooden-bucket",
+      "kind": "icon",
+      "function": "tapered oak-stave farm bucket banded with two dark-iron hoops, an arched iron bail leaning to one side, and brimming pale-blue water",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-farm-wooden-bucket.svg",
+      "png": "icons/icon-farm-wooden-bucket.png",
+      "sha256_svg": "b494ea71209270be346bc05df41017b53924fe01cb8ae21a00edfa93a1f48641",
+      "bytes_svg": 4099,
+      "sha256_png": "0a8f3dea896b61accafb3a66a7d3c082ee6c9ed3178c285066e557c653028a13",
+      "bytes_png": 19638
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "e3cd2c348d76fc7af0d4fa5ee9616901ff0e79c2c0ff4117aec06e8c012bb9d5",
+      "bytes": 2458
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "b4f8eb427b8a3791da87e515c06e0c3e973683483baa6a4945b69de810fcc828",
+      "bytes": 953
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "375347df739b55411daa70ceb662d3f008be5af03a578218edc68f5e08d6d377",
+      "bytes": 3369
+    },
+    {
+      "path": "icons/icon-farm-apple-basket.png",
+      "sha256": "e6064d49d802c6432fcc0536626fe87520ce37efcd5afe4a0dd93e5f756f57d9",
+      "bytes": 25698
+    },
+    {
+      "path": "icons/icon-farm-apple-basket.svg",
+      "sha256": "bd88b74747e86f935337a552f6dabfb792b70ccf52a9795e88d21ba21dab8b1b",
+      "bytes": 12965
+    },
+    {
+      "path": "icons/icon-farm-garden-trowel.png",
+      "sha256": "ba2ee859bbdc9b83582f0226e27faadc456e9395d6c4f866d2a2a724752056cd",
+      "bytes": 16348
+    },
+    {
+      "path": "icons/icon-farm-garden-trowel.svg",
+      "sha256": "f19e61b5ec820cbbf8a83f243146147fd5abe6be019ceecac4e620478810800a",
+      "bytes": 2823
+    },
+    {
+      "path": "icons/icon-farm-honeycomb.png",
+      "sha256": "31f960d8bba281fcb14ab9d437c499f233673b7a09f004206abe6273006c901a",
+      "bytes": 25281
+    },
+    {
+      "path": "icons/icon-farm-honeycomb.svg",
+      "sha256": "46f6326009a67aa10f87f548b91bde11ccc19b2d1898bf37b05a7efa7a60c3c0",
+      "bytes": 10236
+    },
+    {
+      "path": "icons/icon-farm-seed-pouch.png",
+      "sha256": "92201e54605b776f8ff10376b82bfec1416d70426ed4bb075d1f8e1c32cc275a",
+      "bytes": 18287
+    },
+    {
+      "path": "icons/icon-farm-seed-pouch.svg",
+      "sha256": "f53487604c32d5e30b918252d988169790ba8ec1ef6843fb951fefc09d6b6f9a",
+      "bytes": 6017
+    },
+    {
+      "path": "icons/icon-farm-sickle.png",
+      "sha256": "211c75c5a06483843f4b4317facc3e229bb19170bebb7956507cf607144e5f5f",
+      "bytes": 18150
+    },
+    {
+      "path": "icons/icon-farm-sickle.svg",
+      "sha256": "c648d5fe0ba97e161ff0fd052ff20e40248ca84f5182660635404060fc3a7c30",
+      "bytes": 5503
+    },
+    {
+      "path": "icons/icon-farm-watering-can.png",
+      "sha256": "4cb4c8ec3d07cd1b77cc0080a04a2682a1ef40c5a7cb42d7bd53e60e918cf30d",
+      "bytes": 13752
+    },
+    {
+      "path": "icons/icon-farm-watering-can.svg",
+      "sha256": "0fcbe7d6f71e51ef1a5c59f74350bc3f0bf779d27be69408b9783319d39a312e",
+      "bytes": 3091
+    },
+    {
+      "path": "icons/icon-farm-wheat-sheaf.png",
+      "sha256": "b065f10fe620881038936e4874bb1bc9c266613c16f58722f7c27cd47bb9ed69",
+      "bytes": 27924
+    },
+    {
+      "path": "icons/icon-farm-wheat-sheaf.svg",
+      "sha256": "6b9276684653e81d552c9746453e9a4fd48e1c12a401975b6d0b1b5c360935fb",
+      "bytes": 28840
+    },
+    {
+      "path": "icons/icon-farm-wooden-bucket.png",
+      "sha256": "0a8f3dea896b61accafb3a66a7d3c082ee6c9ed3178c285066e557c653028a13",
+      "bytes": 19638
+    },
+    {
+      "path": "icons/icon-farm-wooden-bucket.svg",
+      "sha256": "b494ea71209270be346bc05df41017b53924fe01cb8ae21a00edfa93a1f48641",
+      "bytes": 4099
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "7ee6b86b95a09b4449a25a1c1c78c0899509fa2e6ad8e4bb218db78c27a8d0b6",
+      "bytes": 239221
+    }
+  ]
+}

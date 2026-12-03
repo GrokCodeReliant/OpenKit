@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-tinker-oil-can">
+  <!-- Open Kit CC0 original geometry: copper oil can with a long tapered spout, a thumb pump, and a single amber oil drop. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-tinker-oil-can</title>
+  <g transform="translate(-2 -12) translate(128 128) scale(0.9) translate(-128 -128)">
+  <path d="M60 146 C6 130 6 204 54 200" fill="none" stroke="#1c161e" stroke-width="22" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M60 146 C6 130 6 204 54 200" fill="none" stroke="#c4601e" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M60 146 C6 130 6 204 54 200" fill="none" stroke="#ec9a52" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" transform="translate(2 -3)" opacity="0.8"/>
+  <path d="M147.1 172.6 L228.9 87.4 L223.1 80.6 L128.9 151.4 Z" fill="#c4601e" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M133.4 156.7 L225 82.8" fill="none" stroke="#ffd6a4" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.85"/>
+  <ellipse cx="228" cy="82" rx="6" ry="7" fill="#7a3410" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" transform="rotate(40 228 82)" />
+  <path d="M48 212 C40 152 58 128 100 128 C142 128 160 152 152 212 Q100 230 48 212 Z" fill="#c4601e" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <path d="M58 190 C52 156 62 140 82 134 C70 150 68 172 74 196 Z" fill="#ffd6a4" opacity="0.85"/>
+  <path d="M144 190 C150 160 142 142 124 134 C136 152 138 176 134 198 Z" fill="#7a3410" opacity="0.5"/>
+  <path d="M46 196 Q100 214 154 196 V208 Q100 226 46 208 Z" fill="#7a3410" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M54 192 Q100 208 146 192 V197 Q100 213 54 197 Z" fill="#ec9a52" opacity="0.8"/>
+  <ellipse cx="100" cy="128" rx="48" ry="14" fill="#ec9a52" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <ellipse cx="100" cy="126" rx="22" ry="6" fill="#7a3410" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <path d="M92 124 L80 94" fill="none" stroke="#1c161e" stroke-width="14" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M92 124 L80 94" fill="none" stroke="#b8c0cc" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="74" cy="86" rx="24" ry="11" fill="#ec9a52" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" transform="rotate(-12 74 86)" />
+  <ellipse cx="68" cy="83" rx="10" ry="3.4" fill="#ffd6a4" transform="rotate(-12 68 83)" opacity="0.9"/>
+  </g>
+  <path d="M214 103.5 C217.0 112.5 223.0 117.0 223.0 124.5 C223.0 132.0 205.0 132.0 205.0 124.5 C205.0 117.0 211.0 112.5 214 103.5 Z" fill="#f0a010" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M209.5 120 C208.75 124.5 211.75 127.5 214 127.5 C211.0 124.5 211.0 121.5 209.5 120 Z" fill="#ffd45a" />
+</svg>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-cook-salt-cellar">
+  <!-- Open Kit CC0 original geometry: rounded glazed cobalt-blue ceramic pinch salt cellar with a snowy salt mound peeking out and a small beechwood pinch spoon resting beside it. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-cook-salt-cellar</title>
+  <g transform="translate(-8 -34)">
+  <path d="M70 208 H142 V222 Q106 230 70 222 Z" fill="#0e2a78" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M36 140 C34 214 178 214 176 140 Z" fill="#2250b8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <path d="M46 156 C46 184 64 202 90 206 C66 192 58 176 60 156 Z" fill="#6a96e8" opacity="0.9"/>
+  <path d="M164 160 C162 186 142 204 116 208 C146 194 158 176 162 160 Z" fill="#0e2a78" opacity="0.6"/>
+  <path d="M44 170 Q106 192 168 170 V176 Q106 198 44 176 Z" fill="#6a96e8" opacity="0.7"/>
+  <ellipse cx="106" cy="140" rx="71" ry="21" fill="#6a96e8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <ellipse cx="106" cy="141" rx="61" ry="15" fill="#0e2a78" />
+  <path d="M54 142 C60 98 152 98 158 142 C130 152 82 152 54 142 Z" fill="#ffffff" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M118 106 C142 110 152 126 154 140 C142 128 130 116 114 108 Z" fill="#cfd8e4" opacity="0.8"/>
+  <circle cx="84" cy="120" r="2.6" fill="#cfd8e4" />
+  <circle cx="104" cy="112" r="2.6" fill="#cfd8e4" />
+  <circle cx="124" cy="124" r="2.6" fill="#cfd8e4" />
+  <circle cx="96" cy="134" r="2.6" fill="#cfd8e4" />
+  <circle cx="136" cy="136" r="2.6" fill="#cfd8e4" />
+  <circle cx="72" cy="136" r="2.6" fill="#cfd8e4" />
+  <path d="M206 196 L238 162" fill="none" stroke="#1c161e" stroke-width="16" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M206 196 L238 162" fill="none" stroke="#e8c088" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M206 196 L238 162" fill="none" stroke="#f8e2b4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" transform="translate(-1 -1)"/>
+  <ellipse cx="192" cy="210" rx="22" ry="14" fill="#e8c088" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" transform="rotate(-44 192 210)" />
+  <ellipse cx="192" cy="210" rx="14" ry="8" fill="#ffffff" transform="rotate(-44 192 210)" />
+  </g>
+</svg>

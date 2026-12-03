@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-sprites-props-bakery-kitchen",
+  "family": "bakery-kitchen-props",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "world-prop footing: floor-contact centre near x=128, y=216 on the untrimmed 256x256 canvas; pivot (128, 216); the soft contact shadow sits under the footing",
+  "layout": "sprites/<name>.svg + sprites/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and are listed in the checksum file",
+  "items": [
+    {
+      "id": "prop-bakery-brick-oven",
+      "kind": "sprite",
+      "function": "domed clay-brick hearth oven on a stout timber-and-stone base with an arched glowing firebox, a warm ember bed, stacked firewood below, and a short chimney flue",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-bakery-brick-oven.svg",
+      "png": "sprites/prop-bakery-brick-oven.png",
+      "sha256_svg": "5f9bb22bb5f37ba8ccef1ad1139520f03c7e5d6f169e7fe377788f576d3d9c6c",
+      "bytes_svg": 17638,
+      "sha256_png": "ac49aa618b4814d5ad037e038f60283774cb02786bfa1534e7fcfb19536fc4b7",
+      "bytes_png": 14746
+    },
+    {
+      "id": "prop-bakery-flour-sack-stack",
+      "kind": "sprite",
+      "function": "clustered pile of three plump cream burlap flour sacks, two tied with twine at the necks and one leaning open to show a pale mound of milled flour and a wooden scoop",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-bakery-flour-sack-stack.svg",
+      "png": "sprites/prop-bakery-flour-sack-stack.png",
+      "sha256_svg": "a40ed4b40b4dbf5a2dfb13a4d6ea1bdadd0644bf017794795893ec7b73d536b0",
+      "bytes_svg": 6070,
+      "sha256_png": "1dc7b8084a8501e6e92e89868d4a041972908fb49f02ef9b2153bb065beb14e3",
+      "bytes_png": 17306
+    },
+    {
+      "id": "prop-bakery-kneading-table",
+      "kind": "sprite",
+      "function": "sturdy pale-oak baker's worktable dusted with a soft flour patch, a rounded dough boule, a wooden rolling pin resting parallel to the front edge, and a stoneware bowl",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-bakery-kneading-table.svg",
+      "png": "sprites/prop-bakery-kneading-table.png",
+      "sha256_svg": "0175920badff32d027ce4a26cd2477724bd018ac8230b98bb39b77eeaa187267",
+      "bytes_svg": 4530,
+      "sha256_png": "d932d69e445c86ba1158065d45de28b744cc56f83a3f95b017f22a130cada135",
+      "bytes_png": 9060
+    },
+    {
+      "id": "prop-bakery-bread-rack",
+      "kind": "sprite",
+      "function": "tall timber baker's cooling rack with three horizontal shelves holding golden crusty loaves, braided rolls, and round boules",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-bakery-bread-rack.svg",
+      "png": "sprites/prop-bakery-bread-rack.png",
+      "sha256_svg": "fef8a449d0f36de868d0c37e5ce5016a093dfa2b0a63b28af4cc2ceca5af4e73",
+      "bytes_svg": 9427,
+      "sha256_png": "5cb7e199d300ac68c8551c1491ce5a7964e3877501a1468c6f5b52916442875e",
+      "bytes_png": 15387
+    },
+    {
+      "id": "prop-bakery-butter-churn",
+      "kind": "sprite",
+      "function": "tapered oak-stave dasher churn banded with two iron hoops, a snug wooden lid, and a tall vertical plunger rising from the center, beside a small ceramic crock of butter",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-bakery-butter-churn.svg",
+      "png": "sprites/prop-bakery-butter-churn.png",
+      "sha256_svg": "0950b9e756c442df7c71e02e8bdb8343285de5a2ecacae9055b462944342c972",
+      "bytes_svg": 4029,
+      "sha256_png": "9d3bebb28b89b652d8a990211992b5d02757d2d2a4e2d2b4e0ba24a1812e42b1",
+      "bytes_png": 14830
+    },
+    {
+      "id": "prop-bakery-iron-cauldron",
+      "kind": "sprite",
+      "function": "heavy cast-iron cooking cauldron on three stubby feet over a low stone fire-ring with glowing orange coals, bubbling amber stew inside, and a wooden ladle leaning out",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-bakery-iron-cauldron.svg",
+      "png": "sprites/prop-bakery-iron-cauldron.png",
+      "sha256_svg": "bff3cf92dd065d4b54f96e3915abc6900bb9abe302d8614b5a0e95e4e9c5873a",
+      "bytes_svg": 6116,
+      "sha256_png": "09edb3b9f837c2936f9a0b607914666ebc1da56e5f9b2de5f43ff00e13653a05",
+      "bytes_png": 19080
+    },
+    {
+      "id": "prop-bakery-spice-cabinet",
+      "kind": "sprite",
+      "function": "standing wooden pantry hutch with open upper shelves holding tinted glass spice jars and stoneware crocks, over a counter and two solid paneled lower doors with brass knobs",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-bakery-spice-cabinet.svg",
+      "png": "sprites/prop-bakery-spice-cabinet.png",
+      "sha256_svg": "723d20afe2267c1c281155e15f37b996881f6cfc126f4d37df81a1152989490c",
+      "bytes_svg": 8451,
+      "sha256_png": "e44c41bfaef9ef4183206b2882db7fb1dafb531db013d8a89a1cb74cff5bc5d0",
+      "bytes_png": 10256
+    },
+    {
+      "id": "prop-bakery-pie-cooling-table",
+      "kind": "sprite",
+      "function": "low trestle table with a cream linen runner with a colored border stripe holding two golden crimped-crust pies with curved steam wisps and a brass pie server",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-bakery-pie-cooling-table.svg",
+      "png": "sprites/prop-bakery-pie-cooling-table.png",
+      "sha256_svg": "932321993e4e7653caaae381a465337a7d8e1287f4f975593148902d3c727694",
+      "bytes_svg": 10165,
+      "sha256_png": "3689f7b94accee29fcb98047c9df91bcb7e22898816285af53ae111ef88aba2e",
+      "bytes_png": 11074
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "4f8fc1b3257b1cf67b6809aafa82b7cbaa6e0e88e9acb7eb3bb348d10d8c111a",
+      "bytes": 3571
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "8d3fb0bfbfd4d0c4978f7c42db68fe767ff1565dda14831f81b40eaf92e6ab95",
+      "bytes": 997
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "f71b4e9b8f618e86690caa66a4122ca4530a0d6e8725f19b0ebf303a6e7cff98",
+      "bytes": 4010
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "9e58522c0b3db89fa5a9aebe6d9199ace23ea673c73c8132b833968f4f7050c9",
+      "bytes": 107473
+    },
+    {
+      "path": "sprites/prop-bakery-bread-rack.png",
+      "sha256": "5cb7e199d300ac68c8551c1491ce5a7964e3877501a1468c6f5b52916442875e",
+      "bytes": 15387
+    },
+    {
+      "path": "sprites/prop-bakery-bread-rack.svg",
+      "sha256": "fef8a449d0f36de868d0c37e5ce5016a093dfa2b0a63b28af4cc2ceca5af4e73",
+      "bytes": 9427
+    },
+    {
+      "path": "sprites/prop-bakery-brick-oven.png",
+      "sha256": "ac49aa618b4814d5ad037e038f60283774cb02786bfa1534e7fcfb19536fc4b7",
+      "bytes": 14746
+    },
+    {
+      "path": "sprites/prop-bakery-brick-oven.svg",
+      "sha256": "5f9bb22bb5f37ba8ccef1ad1139520f03c7e5d6f169e7fe377788f576d3d9c6c",
+      "bytes": 17638
+    },
+    {
+      "path": "sprites/prop-bakery-butter-churn.png",
+      "sha256": "9d3bebb28b89b652d8a990211992b5d02757d2d2a4e2d2b4e0ba24a1812e42b1",
+      "bytes": 14830
+    },
+    {
+      "path": "sprites/prop-bakery-butter-churn.svg",
+      "sha256": "0950b9e756c442df7c71e02e8bdb8343285de5a2ecacae9055b462944342c972",
+      "bytes": 4029
+    },
+    {
+      "path": "sprites/prop-bakery-flour-sack-stack.png",
+      "sha256": "1dc7b8084a8501e6e92e89868d4a041972908fb49f02ef9b2153bb065beb14e3",
+      "bytes": 17306
+    },
+    {
+      "path": "sprites/prop-bakery-flour-sack-stack.svg",
+      "sha256": "a40ed4b40b4dbf5a2dfb13a4d6ea1bdadd0644bf017794795893ec7b73d536b0",
+      "bytes": 6070
+    },
+    {
+      "path": "sprites/prop-bakery-iron-cauldron.png",
+      "sha256": "09edb3b9f837c2936f9a0b607914666ebc1da56e5f9b2de5f43ff00e13653a05",
+      "bytes": 19080
+    },
+    {
+      "path": "sprites/prop-bakery-iron-cauldron.svg",
+      "sha256": "bff3cf92dd065d4b54f96e3915abc6900bb9abe302d8614b5a0e95e4e9c5873a",
+      "bytes": 6116
+    },
+    {
+      "path": "sprites/prop-bakery-kneading-table.png",
+      "sha256": "d932d69e445c86ba1158065d45de28b744cc56f83a3f95b017f22a130cada135",
+      "bytes": 9060
+    },
+    {
+      "path": "sprites/prop-bakery-kneading-table.svg",
+      "sha256": "0175920badff32d027ce4a26cd2477724bd018ac8230b98bb39b77eeaa187267",
+      "bytes": 4530
+    },
+    {
+      "path": "sprites/prop-bakery-pie-cooling-table.png",
+      "sha256": "3689f7b94accee29fcb98047c9df91bcb7e22898816285af53ae111ef88aba2e",
+      "bytes": 11074
+    },
+    {
+      "path": "sprites/prop-bakery-pie-cooling-table.svg",
+      "sha256": "932321993e4e7653caaae381a465337a7d8e1287f4f975593148902d3c727694",
+      "bytes": 10165
+    },
+    {
+      "path": "sprites/prop-bakery-spice-cabinet.png",
+      "sha256": "e44c41bfaef9ef4183206b2882db7fb1dafb531db013d8a89a1cb74cff5bc5d0",
+      "bytes": 10256
+    },
+    {
+      "path": "sprites/prop-bakery-spice-cabinet.svg",
+      "sha256": "723d20afe2267c1c281155e15f37b996881f6cfc126f4d37df81a1152989490c",
+      "bytes": 8451
+    }
+  ]
+}

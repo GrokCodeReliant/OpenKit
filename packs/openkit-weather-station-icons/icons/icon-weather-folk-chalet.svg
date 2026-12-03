@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-weather-folk-chalet">
+  <!-- Open Kit CC0 original geometry: carved wooden folk weather chalet with a red pitched roof, a round attic window and two arched doorways holding a little blue umbrella and a golden sun. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-weather-folk-chalet</title>
+  <g transform="translate(0 -2) translate(128 128) scale(0.94) translate(-128 -128)">
+  <rect x="34" y="204" width="188" height="18" rx="5" fill="#5a3418" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M50 110 L206 110 L206 206 L50 206 Z" fill="#c08a4e" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <rect x="56" y="116" width="10" height="86" rx="3" fill="#e0b078" opacity="0.8"/>
+  <path d="M74 206 V160 C74 140 118 140 118 160 V206 Z" fill="#2e3e52" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M82 176 C82 160 110 160 110 176 Z" fill="#78b4e4" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  <path d="M96 176 V194 C96 200 90 200 90 196" fill="none" stroke="#1c161e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M138 206 V160 C138 140 182 140 182 160 V206 Z" fill="#2e3e52" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <circle cx="160" cy="178" r="13" fill="#f0c864" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  <path d="M22 118 L128 38 L234 118 L214 126 L128 62 L42 126 Z" fill="#d03a2e" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M34 114 L128 44 L140 52 L44 120 Z" fill="#f87a62" opacity="0.7"/>
+  <circle cx="128" cy="92" r="13" fill="#fff2d4" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <circle cx="128" cy="92" r="6" fill="#5a3418" />
+  </g>
+</svg>

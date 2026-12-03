@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-kite-delta">
+  <!-- Open Kit CC0 original geometry: swept triangular delta glider kite with a vermilion wing and a marigold wing meeting at a bamboo spine, a small keel and a curving sky-cyan tail. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-kite-delta</title>
+  <g transform="translate(-6 -4) translate(128 128) scale(0.8) translate(-128 -128)">
+  <g transform="translate(126 112) rotate(-14)">
+  <path d="M0 -100 C-30 -40 -70 10 -104 40 C-70 34 -30 36 0 48 Z" fill="#e8481e" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M0 -100 C30 -40 70 10 104 40 C70 34 30 36 0 48 Z" fill="#ffc21e" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M-6 -80 C-26 -36 -54 2 -80 28 C-50 10 -24 -30 -6 -80 Z" fill="#ff8a5a" opacity="0.8"/>
+  <path d="M6 -80 C24 -40 48 -6 74 22 C54 -4 32 -40 6 -80 Z" fill="#ffe48a" opacity="0.85"/>
+  <path d="M0 6 L-14 40 L0 48 Z" fill="#a8240e" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M0 -96 L0 46" fill="none" stroke="#9a7430" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M0 48 C10 70 -6 90 8 110 C20 126 12 140 24 152" fill="none" stroke="#1c161e" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M0 48 C10 70 -6 90 8 110 C20 126 12 140 24 152" fill="none" stroke="#3ec4e8" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  </g>
+</svg>

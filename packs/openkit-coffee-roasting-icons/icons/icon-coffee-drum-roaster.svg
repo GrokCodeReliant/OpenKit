@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-coffee-drum-roaster">
+  <!-- Open Kit CC0 original geometry: horizontal gunmetal drum coffee roaster with brass bands, a round sight door glowing with roasted beans, a crimson hopper funnel, a wooden crank knob and a stand. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-coffee-drum-roaster</title>
+  <g transform="translate(-14 -14) translate(128 128) scale(0.96) translate(-128 -128)">
+  <path d="M62 150 L52 226 H86 L96 160 Z" fill="#3a1c10" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M186 150 L196 226 H162 L152 160 Z" fill="#3a1c10" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M44 224 H208 V240 H44 Z" fill="#5a3220" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M50 228 H100 V236 H50 Z" fill="#8a5a38" opacity="0.7"/>
+  <path d="M86 74 H134 L120 100 H100 Z" fill="#c81e3c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M90 78 H100 L108 98 Z" fill="#f0586e" opacity="0.9"/>
+  <path d="M80 66 H140 V80 H80 Z" fill="#7a0c1c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M66 96 H200 V170 H66 Z" fill="#5e6a78" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M70 100 H196 V112 H70 Z" fill="#c0ccd8" opacity="0.6"/>
+  <path d="M70 156 H196 V166 H70 Z" fill="#3a4450" opacity="0.6"/>
+  <path d="M116 96 H126 V170 H116 Z" fill="#c8963a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M118 98 H120 V168 H118 Z" fill="#fff0b0" opacity="0.9"/>
+  <path d="M150 96 H160 V170 H150 Z" fill="#c8963a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M152 98 H154 V168 H152 Z" fill="#fff0b0" opacity="0.9"/>
+  <ellipse cx="66" cy="133" rx="24" ry="38" fill="#8a98a8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <circle cx="66" cy="133" r="17" fill="#202833" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <ellipse cx="66" cy="138" rx="10" ry="8" fill="#6a2c12" />
+  <ellipse cx="61" cy="134" rx="4" ry="3" fill="#e8b050" />
+  <ellipse cx="72" cy="142" rx="4" ry="3" fill="#9a4e24" />
+  <ellipse cx="60" cy="124" rx="5" ry="8" fill="#ffffff" transform="rotate(20 60 124)" opacity="0.5"/>
+  <path d="M200 126 H214 V140 H200 Z" fill="#c8963a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M214 133 L236 112" fill="none" stroke="#1c161e" stroke-width="13" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M214 133 L236 112" fill="none" stroke="#c8963a" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <circle cx="238" cy="108" r="10" fill="#5e3a24" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <circle cx="235" cy="105" r="3" fill="#8a5a38" />
+  </g>
+</svg>

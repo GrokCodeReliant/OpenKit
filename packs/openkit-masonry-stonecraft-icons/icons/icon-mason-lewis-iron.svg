@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-mason-lewis-iron">
+  <!-- Open Kit CC0 original geometry: forged dark-iron stone-lifting lewis with three dovetail plates, a through bolt with round heads and a shackle ring, seated in a dressed limestone block. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-mason-lewis-iron</title>
+  <g transform="translate(-10 8) translate(128 128) scale(0.88) translate(-128 -128)">
+  <path d="M48 190 L208 190 L232 164 L72 164 Z" fill="#f6e9cc" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M208 190 L232 164 L232 206 L208 232 Z" fill="#c4a87c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M48 190 L208 190 L208 232 L48 232 Z" fill="#e4d0a4" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M56 198 H100 V206 H56 Z" fill="#fffaec" opacity="0.7"/>
+  <path d="M104 186 L160 186 L172 170 L92 170 Z" fill="#1e222a" />
+  <path d="M100 100 H118 V186 H92 Z" fill="#6a7280" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M138 100 H156 L164 186 H138 Z" fill="#6a7280" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M117 96 H139 V186 H117 Z" fill="#3c424e" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M121 100 H125 V182 H121 Z" fill="#d6dfe9" opacity="0.8"/>
+  <path d="M92 128 H166" fill="none" stroke="#1c161e" stroke-width="14" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M92 128 H166" fill="none" stroke="#3c424e" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+  <circle cx="94" cy="128" r="10" fill="#6a7280" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <circle cx="94" cy="128" r="3.5" fill="#1e222a" />
+  <circle cx="164" cy="128" r="10" fill="#6a7280" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <circle cx="164" cy="128" r="3.5" fill="#1e222a" />
+  <path d="M118 100 H138 V86 Q128 78 118 86 Z" fill="#3c424e" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <ellipse cx="128" cy="52" rx="30" ry="36" fill="none" stroke="#1c161e" stroke-width="20"/>
+  <ellipse cx="128" cy="52" rx="30" ry="36" fill="none" stroke="#6a7280" stroke-width="10"/>
+  <ellipse cx="114" cy="40" rx="14" ry="18" fill="none" stroke="#f4f8fc" stroke-width="2.6" stroke-dasharray="16 60" opacity="0.9"/>
+  </g>
+</svg>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-parlor-dominoes">
+  <!-- Open Kit CC0 original geometry: row of three ebony dominoes with cream pips, leaning progressively as they topple, showing six and one, two and three, three and six. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-parlor-dominoes</title>
+  <g transform="translate(14 -28) translate(128 128) scale(0.9) translate(-128 -128)">
+  <g transform="translate(78 200) rotate(-26)">
+  <rect x="-26" y="-96" width="52" height="96" rx="9" fill="#2e2628" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <rect x="-20" y="-90" width="14" height="84" rx="5" fill="#5e5054" opacity="0.6"/>
+  <path d="M-18 -48 L18 -48" fill="none" stroke="#e4d6b4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <circle cx="-10" cy="-85" r="4.2" fill="#fbf3e0" />
+  <circle cx="-10" cy="-72" r="4.2" fill="#fbf3e0" />
+  <circle cx="-10" cy="-59" r="4.2" fill="#fbf3e0" />
+  <circle cx="10" cy="-85" r="4.2" fill="#fbf3e0" />
+  <circle cx="10" cy="-72" r="4.2" fill="#fbf3e0" />
+  <circle cx="10" cy="-59" r="4.2" fill="#fbf3e0" />
+  <circle cx="0" cy="-24" r="6" fill="#fbf3e0" />
+  </g>
+  <g transform="translate(134 200) rotate(-8)">
+  <rect x="-26" y="-96" width="52" height="96" rx="9" fill="#2e2628" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <rect x="-20" y="-90" width="14" height="84" rx="5" fill="#5e5054" opacity="0.6"/>
+  <path d="M-18 -48 L18 -48" fill="none" stroke="#e4d6b4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <circle cx="-10" cy="-82" r="4.2" fill="#fbf3e0" />
+  <circle cx="10" cy="-62" r="4.2" fill="#fbf3e0" />
+  <circle cx="-11" cy="-35" r="4.2" fill="#fbf3e0" />
+  <circle cx="0" cy="-24" r="4.2" fill="#fbf3e0" />
+  <circle cx="11" cy="-13" r="4.2" fill="#fbf3e0" />
+  </g>
+  <g transform="translate(186 200) rotate(0)">
+  <rect x="-26" y="-96" width="52" height="96" rx="9" fill="#2e2628" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <rect x="-20" y="-90" width="14" height="84" rx="5" fill="#5e5054" opacity="0.6"/>
+  <path d="M-18 -48 L18 -48" fill="none" stroke="#e4d6b4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <circle cx="-11" cy="-83" r="4.2" fill="#fbf3e0" />
+  <circle cx="0" cy="-72" r="4.2" fill="#fbf3e0" />
+  <circle cx="11" cy="-61" r="4.2" fill="#fbf3e0" />
+  <circle cx="-10" cy="-37" r="4.2" fill="#fbf3e0" />
+  <circle cx="-10" cy="-24" r="4.2" fill="#fbf3e0" />
+  <circle cx="-10" cy="-11" r="4.2" fill="#fbf3e0" />
+  <circle cx="10" cy="-37" r="4.2" fill="#fbf3e0" />
+  <circle cx="10" cy="-24" r="4.2" fill="#fbf3e0" />
+  <circle cx="10" cy="-11" r="4.2" fill="#fbf3e0" />
+  </g>
+  </g>
+</svg>

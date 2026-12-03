@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-bard-sheet-scroll">
+  <!-- Open Kit CC0 original geometry: unrolled cream parchment song scroll with wooden dowels at top and bottom, parallel staff lines, and bold dark musical notes. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-bard-sheet-scroll</title>
+  <g transform="translate(128 128) scale(0.94) translate(-128 -128)">
+  <path d="M62 52 Q56 80 62 104 Q68 130 62 156 Q56 182 62 206 H198 Q204 182 198 156 Q192 130 198 104 Q204 80 198 52 Z" fill="#dcc890" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M68 58 H86 Q80 100 84 150 Q86 180 80 202 H68 Q72 160 68 58 Z" fill="#f4ead0" opacity="0.9"/>
+  <path d="M184 60 H196 Q202 100 196 150 Q192 180 196 204 H186 Q190 150 184 60 Z" fill="#b89c68" opacity="0.45"/>
+  <path d="M76 84 H184" fill="none" stroke="#5a4028" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M76 93 H184" fill="none" stroke="#5a4028" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M76 102 H184" fill="none" stroke="#5a4028" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M76 111 H184" fill="none" stroke="#5a4028" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M76 120 H184" fill="none" stroke="#5a4028" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M76 150 H184" fill="none" stroke="#5a4028" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M76 159 H184" fill="none" stroke="#5a4028" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M76 168 H184" fill="none" stroke="#5a4028" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M76 177 H184" fill="none" stroke="#5a4028" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M76 186 H184" fill="none" stroke="#5a4028" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="96" cy="120" rx="11" ry="8" fill="#1c161e" transform="rotate(-20 96 120)" />
+  <ellipse cx="140" cy="102" rx="11" ry="8" fill="#1c161e" transform="rotate(-20 140 102)" />
+  <path d="M105 118 V68" fill="none" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M149 100 V62" fill="none" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M103 66 L152 58 V70 L103 78 Z" fill="#1c161e" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" />
+  <ellipse cx="112" cy="186" rx="11" ry="8" fill="#1c161e" transform="rotate(-20 112 186)" />
+  <path d="M121 184 V138" fill="none" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M121 138 Q140 146 138 166" fill="none" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="160" cy="168" rx="11" ry="8" fill="#1c161e" transform="rotate(-20 160 168)" />
+  <path d="M169 166 V124" fill="none" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M42 29 H218 V51 H42 Z" fill="#b8702c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M46 32 H214 V37 H46 Z" fill="#f8d090" opacity="0.9"/>
+  <path d="M46 45 H214 V48 H46 Z" fill="#6a3412" opacity="0.6"/>
+  <path d="M30 27 H44 V53 H30 Z" fill="#e0a050" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M216 27 H230 V53 H216 Z" fill="#e0a050" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M42 207 H218 V229 H42 Z" fill="#b8702c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M46 210 H214 V215 H46 Z" fill="#f8d090" opacity="0.9"/>
+  <path d="M46 223 H214 V226 H46 Z" fill="#6a3412" opacity="0.6"/>
+  <path d="M30 205 H44 V231 H30 Z" fill="#e0a050" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M216 205 H230 V231 H216 Z" fill="#e0a050" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  </g>
+</svg>

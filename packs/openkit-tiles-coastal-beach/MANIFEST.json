@@ -1,0 +1,311 @@
+{
+  "pack": "openkit-tiles-coastal-beach",
+  "family": "tiles-coastal-beach",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "tiling_convention": "world-grid tiles on an untrimmed 256x256 canvas; seamless-xy tiles wrap on both axes, seamless-x tiles wrap on the horizontal axis, overlay tiles keep alpha for placement on any floor",
+  "layout": "tiles/<name>.svg + tiles/<name>.png; sheet/CONTACT_SHEET.png; sheet/SEAM_PREVIEW.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and sit outside in files[]",
+  "items": [
+    {
+      "id": "tile-coast-dry-sand",
+      "kind": "tile",
+      "function": "seamless sun-warmed cream beach sand with gentle wind-blown ripple ridges and fine pale shell grit",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-coast-dry-sand.svg",
+      "png": "tiles/tile-coast-dry-sand.png",
+      "sha256_svg": "dff9d606ff4a310fbf84511d01a83285b61d2c0cad088c5b23f6898c6261ba42",
+      "bytes_svg": 124043,
+      "sha256_png": "fd5e6b578a297ffbb02625d9881826c81d03b39b019d87124e651526d6153be7",
+      "bytes_png": 48207
+    },
+    {
+      "id": "tile-coast-wet-sand",
+      "kind": "tile",
+      "function": "seamless smooth damp tawny shoreline sand with glossy water-sheen bands and scattered tiny polished stones",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-coast-wet-sand.svg",
+      "png": "tiles/tile-coast-wet-sand.png",
+      "sha256_svg": "501c8c1dac97e906d1626cd77e1b0d9a651fbdb6c26e204154e42d70cc0d218f",
+      "bytes_svg": 146069,
+      "sha256_png": "81ea012b88c2e1d9f46c80955e30843047cf5211454738f5558d7b85fbd8c736",
+      "bytes_png": 55553
+    },
+    {
+      "id": "tile-coast-pebble-shingle",
+      "kind": "tile",
+      "function": "seamless dense coastal shingle bed of smooth rounded grey, cream, and rose-tan sea pebbles",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-coast-pebble-shingle.svg",
+      "png": "tiles/tile-coast-pebble-shingle.png",
+      "sha256_svg": "922d881eadba358668d03b2fd203e067527b738bed2f924b63f24b5ff444c69b",
+      "bytes_svg": 257694,
+      "sha256_png": "da614d94a07f6cedf37cd8077676b08dc63d1e74a444b8c90dbd73aed48517dc",
+      "bytes_png": 99987
+    },
+    {
+      "id": "tile-coast-dune-grass",
+      "kind": "tile",
+      "function": "seamless pale coastal sand dotted with curved tufts of windswept sage-green marram dune grass",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-coast-dune-grass.svg",
+      "png": "tiles/tile-coast-dune-grass.png",
+      "sha256_svg": "9420389cc1e4c7c1b51a9ff26cb8b08bb37f1cf59e909a6219a8b01a5ab8b38a",
+      "bytes_svg": 138049,
+      "sha256_png": "b2be51ac87a5e33ed4968261853f58939621d4f2a5d82dcd51755c17f7b89b2d",
+      "bytes_png": 58419
+    },
+    {
+      "id": "tile-coast-shallow-surf",
+      "kind": "tile",
+      "function": "seamless bright clear turquoise coastal shallows with lacy white sea-foam ripples and soft sandy glow beneath",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-coast-shallow-surf.svg",
+      "png": "tiles/tile-coast-shallow-surf.png",
+      "sha256_svg": "48783320c11eba14a345556d2d782c00a11aa0d1f24ec0fce9688ca617d968c9",
+      "bytes_svg": 149759,
+      "sha256_png": "c1cce85d704c10b7e873812e4cb5e116bb06f91cb93af061af4909f6a9a7ec90",
+      "bytes_png": 58240
+    },
+    {
+      "id": "tile-coast-deep-ocean",
+      "kind": "tile",
+      "function": "seamless rich deep cerulean sea water with gentle rolling swell lines and crisp sunlit glints",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-coast-deep-ocean.svg",
+      "png": "tiles/tile-coast-deep-ocean.png",
+      "sha256_svg": "5fb89b92f40fd8b777d5eb7c041334d2d220fea8ce651e518c647af726731d6e",
+      "bytes_svg": 95182,
+      "sha256_png": "960e4f2edc95bf372fe33968b748c2f67805d1b03868e769675d24979f8b2a0b",
+      "bytes_png": 51858
+    },
+    {
+      "id": "tile-coast-sea-cliff-top",
+      "kind": "tile",
+      "function": "seamless pale weathered coastal limestone bluff caprock with fine wind-worn pockets and sparse coastal thyme tufts",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-coast-sea-cliff-top.svg",
+      "png": "tiles/tile-coast-sea-cliff-top.png",
+      "sha256_svg": "b51573a2add8c16a6913439e8d36c4450dc07ca3f97e243cee95eb3f41ad83d0",
+      "bytes_svg": 103862,
+      "sha256_png": "88936bfcb539f7691ae4d475d9d6fabcfa7997292185fdef4aea0b80ee2dbe3c",
+      "bytes_png": 42469
+    },
+    {
+      "id": "tile-coast-sea-cliff-face",
+      "kind": "tile",
+      "function": "seamless layered buff-and-ochre coastal cliff strata face with horizontal sedimentary ledges and eroded crevices",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-coast-sea-cliff-face.svg",
+      "png": "tiles/tile-coast-sea-cliff-face.png",
+      "sha256_svg": "09b7ba230c6b5cc29f5d1298498cf01d13ff2012b56706fee5380fb048276b97",
+      "bytes_svg": 113626,
+      "sha256_png": "bf19bd95e2794f4621906430da74cffdfd17669e174aef92018ab658558e38c3",
+      "bytes_png": 36536
+    },
+    {
+      "id": "tile-coast-sea-cliff-corner",
+      "kind": "tile",
+      "function": "outer sea-cliff bluff corner with a rounded transparent top-left; the right and bottom edges carry the sea-cliff-top limestone",
+      "tiling": "edge-piece",
+      "svg": "tiles/tile-coast-sea-cliff-corner.svg",
+      "png": "tiles/tile-coast-sea-cliff-corner.png",
+      "sha256_svg": "5c6b2ea9054eb72a1d55a6b989174149b2869319600b98f72a87998b9d2dfbb9",
+      "bytes_svg": 108663,
+      "sha256_png": "c5217f38dea5730eb058f94d222302e1b34ef9013c5f6f84fed4946aa62fc895",
+      "bytes_png": 43943
+    },
+    {
+      "id": "tile-coast-shell-cluster",
+      "kind": "tile",
+      "function": "sunny arrangement of a ribbed pink scallop shell, a spiral cream conch, and a five-armed coral starfish on a transparent ground; a floor overlay",
+      "tiling": "overlay",
+      "svg": "tiles/tile-coast-shell-cluster.svg",
+      "png": "tiles/tile-coast-shell-cluster.png",
+      "sha256_svg": "627f7bb9e30d13eeba39ba3b8ec8a5120e092a0b2e902f5ebdc269e7cebb0be2",
+      "bytes_svg": 20288,
+      "sha256_png": "eb7498d606a3813fb77afec44511b9632bf4b38058ade973a23dcdbf6267893a",
+      "bytes_png": 26937
+    },
+    {
+      "id": "tile-coast-tide-pool",
+      "kind": "tile",
+      "function": "rocky circular tidal basin ring holding clear turquoise pool water, two tiny purple six-petal sea-anemone rosettes, and smooth wet pebbles on a transparent ground; a floor overlay",
+      "tiling": "overlay",
+      "svg": "tiles/tile-coast-tide-pool.svg",
+      "png": "tiles/tile-coast-tide-pool.png",
+      "sha256_svg": "286f8a2e5c1488bde72e18ceda2a887fe012ccaa7bfd5d3eb5c9f50659edb4dd",
+      "bytes_svg": 51327,
+      "sha256_png": "6072ccb3cbc931d7b914ed4a849eda6356aaf118569bbbfae979692de1f7260a",
+      "bytes_png": 52142
+    },
+    {
+      "id": "tile-coast-boardwalk-pier",
+      "kind": "tile",
+      "function": "sun-bleached silver-tan weathered wooden pier planks with sturdy edge stringers and iron nail dots over a transparent gap; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-coast-boardwalk-pier.svg",
+      "png": "tiles/tile-coast-boardwalk-pier.png",
+      "sha256_svg": "1fe01f5d8e6d5dc4cd8bcbd389a69c2be2d4e3c49b1fd0ba56709f564d9bde70",
+      "bytes_svg": 65789,
+      "sha256_png": "b4ba2a929a13811ff6d29d1658ed60032d7c4f4ea7dac42ced93fa1d25efb265",
+      "bytes_png": 22911
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "2c76c62a254fef29d1bb51cfca8a0b3b5c4d6989025f4cab19ace27229511d82",
+      "bytes": 77
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "88a93a71596d9e07e56afc545c86fabea46d866f19660e78b086f902d32544cc",
+      "bytes": 4345
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "390bfed83067df8d87b59a00a008baeebc99deadba6231caaf8bbf0873733902",
+      "bytes": 1199
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "3475da00ec6a9dfba9967db5de642e732c53fe38039e05c0618ce84a5b4ca06e",
+      "bytes": 5002
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "37a8dbd289292a035fd2f051571d8abdcb4c6f30822e0740e257eafe345dba5c",
+      "bytes": 585709
+    },
+    {
+      "path": "sheet/SEAM_PREVIEW.png",
+      "sha256": "eef9292969d2cbcea81a6e7b47d98ec7a9505aea17d4d42d15f293e63b2b991f",
+      "bytes": 772632
+    },
+    {
+      "path": "tiles/tile-coast-boardwalk-pier.png",
+      "sha256": "b4ba2a929a13811ff6d29d1658ed60032d7c4f4ea7dac42ced93fa1d25efb265",
+      "bytes": 22911
+    },
+    {
+      "path": "tiles/tile-coast-boardwalk-pier.svg",
+      "sha256": "1fe01f5d8e6d5dc4cd8bcbd389a69c2be2d4e3c49b1fd0ba56709f564d9bde70",
+      "bytes": 65789
+    },
+    {
+      "path": "tiles/tile-coast-deep-ocean.png",
+      "sha256": "960e4f2edc95bf372fe33968b748c2f67805d1b03868e769675d24979f8b2a0b",
+      "bytes": 51858
+    },
+    {
+      "path": "tiles/tile-coast-deep-ocean.svg",
+      "sha256": "5fb89b92f40fd8b777d5eb7c041334d2d220fea8ce651e518c647af726731d6e",
+      "bytes": 95182
+    },
+    {
+      "path": "tiles/tile-coast-dry-sand.png",
+      "sha256": "fd5e6b578a297ffbb02625d9881826c81d03b39b019d87124e651526d6153be7",
+      "bytes": 48207
+    },
+    {
+      "path": "tiles/tile-coast-dry-sand.svg",
+      "sha256": "dff9d606ff4a310fbf84511d01a83285b61d2c0cad088c5b23f6898c6261ba42",
+      "bytes": 124043
+    },
+    {
+      "path": "tiles/tile-coast-dune-grass.png",
+      "sha256": "b2be51ac87a5e33ed4968261853f58939621d4f2a5d82dcd51755c17f7b89b2d",
+      "bytes": 58419
+    },
+    {
+      "path": "tiles/tile-coast-dune-grass.svg",
+      "sha256": "9420389cc1e4c7c1b51a9ff26cb8b08bb37f1cf59e909a6219a8b01a5ab8b38a",
+      "bytes": 138049
+    },
+    {
+      "path": "tiles/tile-coast-pebble-shingle.png",
+      "sha256": "da614d94a07f6cedf37cd8077676b08dc63d1e74a444b8c90dbd73aed48517dc",
+      "bytes": 99987
+    },
+    {
+      "path": "tiles/tile-coast-pebble-shingle.svg",
+      "sha256": "922d881eadba358668d03b2fd203e067527b738bed2f924b63f24b5ff444c69b",
+      "bytes": 257694
+    },
+    {
+      "path": "tiles/tile-coast-sea-cliff-corner.png",
+      "sha256": "c5217f38dea5730eb058f94d222302e1b34ef9013c5f6f84fed4946aa62fc895",
+      "bytes": 43943
+    },
+    {
+      "path": "tiles/tile-coast-sea-cliff-corner.svg",
+      "sha256": "5c6b2ea9054eb72a1d55a6b989174149b2869319600b98f72a87998b9d2dfbb9",
+      "bytes": 108663
+    },
+    {
+      "path": "tiles/tile-coast-sea-cliff-face.png",
+      "sha256": "bf19bd95e2794f4621906430da74cffdfd17669e174aef92018ab658558e38c3",
+      "bytes": 36536
+    },
+    {
+      "path": "tiles/tile-coast-sea-cliff-face.svg",
+      "sha256": "09b7ba230c6b5cc29f5d1298498cf01d13ff2012b56706fee5380fb048276b97",
+      "bytes": 113626
+    },
+    {
+      "path": "tiles/tile-coast-sea-cliff-top.png",
+      "sha256": "88936bfcb539f7691ae4d475d9d6fabcfa7997292185fdef4aea0b80ee2dbe3c",
+      "bytes": 42469
+    },
+    {
+      "path": "tiles/tile-coast-sea-cliff-top.svg",
+      "sha256": "b51573a2add8c16a6913439e8d36c4450dc07ca3f97e243cee95eb3f41ad83d0",
+      "bytes": 103862
+    },
+    {
+      "path": "tiles/tile-coast-shallow-surf.png",
+      "sha256": "c1cce85d704c10b7e873812e4cb5e116bb06f91cb93af061af4909f6a9a7ec90",
+      "bytes": 58240
+    },
+    {
+      "path": "tiles/tile-coast-shallow-surf.svg",
+      "sha256": "48783320c11eba14a345556d2d782c00a11aa0d1f24ec0fce9688ca617d968c9",
+      "bytes": 149759
+    },
+    {
+      "path": "tiles/tile-coast-shell-cluster.png",
+      "sha256": "eb7498d606a3813fb77afec44511b9632bf4b38058ade973a23dcdbf6267893a",
+      "bytes": 26937
+    },
+    {
+      "path": "tiles/tile-coast-shell-cluster.svg",
+      "sha256": "627f7bb9e30d13eeba39ba3b8ec8a5120e092a0b2e902f5ebdc269e7cebb0be2",
+      "bytes": 20288
+    },
+    {
+      "path": "tiles/tile-coast-tide-pool.png",
+      "sha256": "6072ccb3cbc931d7b914ed4a849eda6356aaf118569bbbfae979692de1f7260a",
+      "bytes": 52142
+    },
+    {
+      "path": "tiles/tile-coast-tide-pool.svg",
+      "sha256": "286f8a2e5c1488bde72e18ceda2a887fe012ccaa7bfd5d3eb5c9f50659edb4dd",
+      "bytes": 51327
+    },
+    {
+      "path": "tiles/tile-coast-wet-sand.png",
+      "sha256": "81ea012b88c2e1d9f46c80955e30843047cf5211454738f5558d7b85fbd8c736",
+      "bytes": 55553
+    },
+    {
+      "path": "tiles/tile-coast-wet-sand.svg",
+      "sha256": "501c8c1dac97e906d1626cd77e1b0d9a651fbdb6c26e204154e42d70cc0d218f",
+      "bytes": 146069
+    }
+  ]
+}

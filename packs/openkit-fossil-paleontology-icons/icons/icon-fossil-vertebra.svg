@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-fossil-vertebra">
+  <!-- Open Kit CC0 original geometry: fossilized ivory vertebra with a round centrum disc, an arched canal, two upswept side wings and a tall backswept spine. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-fossil-vertebra</title>
+  <g transform="translate(0 4) translate(128 128) scale(0.94) translate(-128 -128)">
+  <path d="M112 102 C110 72 116 44 130 24 C144 20 156 26 158 36 C148 58 144 80 146 104 Z" fill="#e0d0a8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M126 92 C126 70 130 50 138 34 C142 34 144 36 144 38 C138 56 134 76 134 94 Z" fill="#f6eed6" opacity="0.85"/>
+  <path d="M100 112 C80 104 62 92 46 70 C34 80 34 100 46 112 C62 126 82 136 100 142 Z" fill="#e0d0a8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M156 112 C176 104 194 92 210 70 C222 80 222 100 210 112 C194 126 174 136 156 142 Z" fill="#e0d0a8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M96 146 C92 118 108 98 128 98 C148 98 164 118 160 146 Z" fill="#e0d0a8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <ellipse cx="128" cy="128" rx="14" ry="12" fill="#4a2e1a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <ellipse cx="128" cy="180" rx="54" ry="40" fill="#e0d0a8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <ellipse cx="128" cy="180" rx="40" ry="28" fill="#b8a47a" opacity="0.55"/>
+  <ellipse cx="118" cy="172" rx="22" ry="12" fill="#f6eed6" opacity="0.9"/>
+  <path d="M168 168 C162 176 164 184 158 190" fill="none" stroke="#7a5232" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M60 90 C68 98 74 102 82 106" fill="none" stroke="#7a5232" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+</svg>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-nmarket-takoyaki">
+  <!-- Open Kit CC0 original geometry: warm cedar paper boat holding three glazed golden takoyaki balls with amber sauce, parallel wavy cream and soy drizzles and green flecks. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-nmarket-takoyaki</title>
+  <g transform="translate(0 -16) translate(128 128) scale(0.98) translate(-128 -128)">
+  <path d="M26 136 L230 136 L206 206 C200 214 56 214 50 206 Z" fill="#f0d8a4" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M40 146 L216 146 L210 162 L46 162 Z" fill="#d4ae72" opacity="0.7"/>
+  <circle cx="72" cy="120" r="34" fill="#de9a32" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <ellipse cx="62" cy="106" rx="14" ry="8" fill="#f8c860" opacity="0.9"/>
+  <path d="M42 112 C62 90 82 90 102 112 C92 102 52 102 42 112 Z" fill="#7a3e16" opacity="0.9"/>
+  <path d="M48 118 C58 110 66 124 76 116 C84 110 90 122 96 116" fill="none" stroke="#fffcf4" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M48 130 C58 122 66 136 76 128 C84 122 90 134 96 128" fill="none" stroke="#4a220c" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <circle cx="64" cy="98" r="2.2" fill="#36a058" />
+  <circle cx="78" cy="96" r="2.2" fill="#36a058" />
+  <circle cx="86" cy="104" r="2.2" fill="#36a058" />
+  <circle cx="128" cy="112" r="34" fill="#de9a32" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <ellipse cx="118" cy="98" rx="14" ry="8" fill="#f8c860" opacity="0.9"/>
+  <path d="M98 104 C118 82 138 82 158 104 C148 94 108 94 98 104 Z" fill="#7a3e16" opacity="0.9"/>
+  <path d="M104 110 C114 102 122 116 132 108 C140 102 146 114 152 108" fill="none" stroke="#fffcf4" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M104 122 C114 114 122 128 132 120 C140 114 146 126 152 120" fill="none" stroke="#4a220c" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <circle cx="120" cy="90" r="2.2" fill="#36a058" />
+  <circle cx="134" cy="88" r="2.2" fill="#36a058" />
+  <circle cx="142" cy="96" r="2.2" fill="#36a058" />
+  <circle cx="184" cy="120" r="34" fill="#de9a32" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <ellipse cx="174" cy="106" rx="14" ry="8" fill="#f8c860" opacity="0.9"/>
+  <path d="M154 112 C174 90 194 90 214 112 C204 102 164 102 154 112 Z" fill="#7a3e16" opacity="0.9"/>
+  <path d="M160 118 C170 110 178 124 188 116 C196 110 202 122 208 116" fill="none" stroke="#fffcf4" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M160 130 C170 122 178 136 188 128 C196 122 202 134 208 128" fill="none" stroke="#4a220c" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <circle cx="176" cy="98" r="2.2" fill="#36a058" />
+  <circle cx="190" cy="96" r="2.2" fill="#36a058" />
+  <circle cx="198" cy="104" r="2.2" fill="#36a058" />
+  </g>
+</svg>

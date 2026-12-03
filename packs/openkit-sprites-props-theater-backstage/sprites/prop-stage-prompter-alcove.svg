@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-stage-prompter-alcove">
+  <!-- Open Kit CC0 original geometry: arched timber and brass stage front prompter alcove opening toward the stage with a glowing brass reading lamp and an open script binder on a small desk. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-stage-prompter-alcove</title>
+  <ellipse cx="126" cy="222" rx="94" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <polygon points="204,188 218,182 218,200 204,206" fill="#7a5632" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="52,188 66,182 218,182 204,188" fill="#d8a870" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="52" y="188" width="152" height="18" rx="0" fill="#b08454" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M62 190 L62 112 Q62 52 128 52 Q194 52 194 112 L194 190 Z" fill="#5a3a24" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M194 112 Q194 58 150 50 L162 44 Q206 52 206 106 L206 184 L194 190 Z" fill="#38220f" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M80 190 L80 116 Q80 76 128 76 Q176 76 176 116 L176 190 Z" fill="#1a0e08" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="128" cy="130" rx="40" ry="46" fill="#ffb43a" fill-opacity="0.22"/>
+  <path d="M62 112 Q62 52 128 52 Q194 52 194 112" fill="none" stroke="#d8aa44" stroke-width="5.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M80 116 Q80 76 128 76 Q176 76 176 116" fill="none" stroke="#d8aa44" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 78 L128 92 Q128 98 136 98" fill="none" stroke="#1c161e" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 78 L128 92 Q128 98 136 98" fill="none" stroke="#d8aa44" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M130 98 L152 98 L146 112 L136 112 Z" fill="#d8aa44" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="141" cy="114" rx="7" ry="4" fill="#ffe070"/>
+  <polygon points="136,112 146,112 172,160 110,160" fill="#ffe070" stroke="#1c161e" stroke-width="0" stroke-linejoin="round" fill-opacity="0.2"/>
+  <rect x="84" y="160" width="88" height="12" rx="2" fill="#b08454" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M92 160 L128 150 L164 160 L128 168 Z" fill="#7a4a28" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M96 158 L128 150 L128 164 Z" fill="#e8dcb8" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M160 158 L128 150 L128 164 Z" fill="#fff6dc" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M102 156.0 L122 152.0" stroke="#b8a878" stroke-width="1.6"/>
+  <path d="M134 152.0 L154 156.0" stroke="#b8a878" stroke-width="1.6"/>
+  <path d="M104 153.8 L122 149.8" stroke="#b8a878" stroke-width="1.6"/>
+  <path d="M134 149.8 L152 153.8" stroke="#b8a878" stroke-width="1.6"/>
+  <path d="M106 151.6 L122 147.6" stroke="#b8a878" stroke-width="1.6"/>
+  <path d="M134 147.6 L150 151.6" stroke="#b8a878" stroke-width="1.6"/>
+  <rect x="70" y="180" width="116" height="6" rx="2" fill="#d8aa44" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  </g>
+</svg>

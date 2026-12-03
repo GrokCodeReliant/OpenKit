@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-sprites-props-observatory-dome",
+  "family": "observatory-dome-props",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "world-prop footing: floor-contact centre near x=128, y=216 on the untrimmed 256x256 canvas; pivot (128, 216); the soft contact shadow sits under the footing",
+  "layout": "sprites/<name>.svg + sprites/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and are listed in the checksum file",
+  "items": [
+    {
+      "id": "prop-obs-brass-telescope",
+      "kind": "sprite",
+      "function": "large floor standing antique brass refractor telescope on a tall splayed mahogany tripod aimed upward at an angle",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-obs-brass-telescope.svg",
+      "png": "sprites/prop-obs-brass-telescope.png",
+      "sha256_svg": "9a9604e998d51638d4406ade15ace2148c6f0183086f4ade58bcc1f8cb924d29",
+      "bytes_svg": 4035,
+      "sha256_png": "ecd156d4c5e7b78f2f6790495c5f5e9c803fd98291585e4f64f8efd549bc1779",
+      "bytes_png": 16182
+    },
+    {
+      "id": "prop-obs-transit-chair",
+      "kind": "sprite",
+      "function": "reclined mahogany observer chair with a brass medallion and studded midnight navy padded back and seat",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-obs-transit-chair.svg",
+      "png": "sprites/prop-obs-transit-chair.png",
+      "sha256_svg": "846634293a3d14e87d05c2522f77bb05e5c01aa18ba2ad6696343222b8d99bee",
+      "bytes_svg": 3218,
+      "sha256_png": "56657db86bac3418534b244502aecbb7835f846a1a3fdac0f94073c6991b661e",
+      "bytes_png": 8328
+    },
+    {
+      "id": "prop-obs-lens-grinder",
+      "kind": "sprite",
+      "function": "mahogany lens grinding bench with a brass turntable a glass lens blank an overhead polishing arm and a flywheel",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-obs-lens-grinder.svg",
+      "png": "sprites/prop-obs-lens-grinder.png",
+      "sha256_svg": "13f481bb6b6951d7dadd8edbb7aecc53297218803d57499d2eadf074ef7e7db9",
+      "bytes_svg": 3755,
+      "sha256_png": "d0813ced0d163fee37a7d9ae67de40e6698011905b46eec57e8fa9ec24ed4626",
+      "bytes_png": 11841
+    },
+    {
+      "id": "prop-obs-regulator-clock",
+      "kind": "sprite",
+      "function": "tall narrow mahogany astronomical regulator clock with a round ivory dial v shaped hands and a brass pendulum in the lower glass window",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-obs-regulator-clock.svg",
+      "png": "sprites/prop-obs-regulator-clock.png",
+      "sha256_svg": "cce75c267d9c38333f2debeae2923d74af9ca00a54c6ef8fd0849a729796b044",
+      "bytes_svg": 3794,
+      "sha256_png": "611257184846f0e9cb6df37b9e9db98f383221435ccade1f44409766976530bd",
+      "bytes_png": 9284
+    },
+    {
+      "id": "prop-obs-moon-board",
+      "kind": "sprite",
+      "function": "freestanding walnut easel displaying a dark navy lunar phase slate with five pale gold moon discs from crescent to full in a horizontal row",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-obs-moon-board.svg",
+      "png": "sprites/prop-obs-moon-board.png",
+      "sha256_svg": "f67ed48d3e557a5d20d99c6393db00355fa1effd8b3169261e45ec2df7975155",
+      "bytes_svg": 3449,
+      "sha256_png": "b28207e801538896a9ee92da1c261f50cc789808427a7a582e0b28a817493a47",
+      "bytes_png": 6957
+    },
+    {
+      "id": "prop-obs-dome-cupola",
+      "kind": "sprite",
+      "function": "miniature verdigris copper rooftop observatory dome with a curved open viewing slit and a brass telescope barrel peeking out",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-obs-dome-cupola.svg",
+      "png": "sprites/prop-obs-dome-cupola.png",
+      "sha256_svg": "46944e920e2cf9f0b76aae712e7cac5287e68be148f876baf4f3fadedccbe827",
+      "bytes_svg": 5600,
+      "sha256_png": "bb9e1ce6134e0ac6534f05c6bc7828ffd276dc5d178de7f9072daca25a7c2f14",
+      "bytes_png": 21417
+    },
+    {
+      "id": "prop-obs-barometer-stand",
+      "kind": "sprite",
+      "function": "brass barometer on an arched mahogany board with an ivory dial a thermometer tube and a splayed three footed stand",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-obs-barometer-stand.svg",
+      "png": "sprites/prop-obs-barometer-stand.png",
+      "sha256_svg": "c8285239b3ce77f93be4bcb734873251bd67bf79a72b6a16699b1aecfae16209",
+      "bytes_svg": 4054,
+      "sha256_png": "b94e9642f7e53cc84de6d395fb66170362304ab7a31c7f5d432ff93877b49624",
+      "bytes_png": 14291
+    },
+    {
+      "id": "prop-obs-weather-mast",
+      "kind": "sprite",
+      "function": "rooftop iron and brass anemometer mast on a slate ridge topped with three brass wind cups on three arms",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-obs-weather-mast.svg",
+      "png": "sprites/prop-obs-weather-mast.png",
+      "sha256_svg": "bbd3d4c59965c56063197e94933ffd1b97c646edd044c6d2a3266d550603430c",
+      "bytes_svg": 4465,
+      "sha256_png": "df37c6daf4de993f337960c6d3f20feb724a289a291ae8af4922573346d15cda",
+      "bytes_png": 12226
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "35fbcfb243786fbb7f98faa6e3a9e022a385e5a83b637c059a0acbe75db2f3e1",
+      "bytes": 3205
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "f236c4e5db0bf959c8badf0cf546f990451603341f3b453366cca53a7a8d330c",
+      "bytes": 979
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "f75658dd7f204b5ba305e3e0020769b1a3d4a9dec524cc30f05c009d6952c1d3",
+      "bytes": 3795
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "ee04f99cce3114c49b1872ff1297fa773cf8d60d55755c3015a15b38c3505219",
+      "bytes": 95681
+    },
+    {
+      "path": "sprites/prop-obs-barometer-stand.png",
+      "sha256": "b94e9642f7e53cc84de6d395fb66170362304ab7a31c7f5d432ff93877b49624",
+      "bytes": 14291
+    },
+    {
+      "path": "sprites/prop-obs-barometer-stand.svg",
+      "sha256": "c8285239b3ce77f93be4bcb734873251bd67bf79a72b6a16699b1aecfae16209",
+      "bytes": 4054
+    },
+    {
+      "path": "sprites/prop-obs-brass-telescope.png",
+      "sha256": "ecd156d4c5e7b78f2f6790495c5f5e9c803fd98291585e4f64f8efd549bc1779",
+      "bytes": 16182
+    },
+    {
+      "path": "sprites/prop-obs-brass-telescope.svg",
+      "sha256": "9a9604e998d51638d4406ade15ace2148c6f0183086f4ade58bcc1f8cb924d29",
+      "bytes": 4035
+    },
+    {
+      "path": "sprites/prop-obs-dome-cupola.png",
+      "sha256": "bb9e1ce6134e0ac6534f05c6bc7828ffd276dc5d178de7f9072daca25a7c2f14",
+      "bytes": 21417
+    },
+    {
+      "path": "sprites/prop-obs-dome-cupola.svg",
+      "sha256": "46944e920e2cf9f0b76aae712e7cac5287e68be148f876baf4f3fadedccbe827",
+      "bytes": 5600
+    },
+    {
+      "path": "sprites/prop-obs-lens-grinder.png",
+      "sha256": "d0813ced0d163fee37a7d9ae67de40e6698011905b46eec57e8fa9ec24ed4626",
+      "bytes": 11841
+    },
+    {
+      "path": "sprites/prop-obs-lens-grinder.svg",
+      "sha256": "13f481bb6b6951d7dadd8edbb7aecc53297218803d57499d2eadf074ef7e7db9",
+      "bytes": 3755
+    },
+    {
+      "path": "sprites/prop-obs-moon-board.png",
+      "sha256": "b28207e801538896a9ee92da1c261f50cc789808427a7a582e0b28a817493a47",
+      "bytes": 6957
+    },
+    {
+      "path": "sprites/prop-obs-moon-board.svg",
+      "sha256": "f67ed48d3e557a5d20d99c6393db00355fa1effd8b3169261e45ec2df7975155",
+      "bytes": 3449
+    },
+    {
+      "path": "sprites/prop-obs-regulator-clock.png",
+      "sha256": "611257184846f0e9cb6df37b9e9db98f383221435ccade1f44409766976530bd",
+      "bytes": 9284
+    },
+    {
+      "path": "sprites/prop-obs-regulator-clock.svg",
+      "sha256": "cce75c267d9c38333f2debeae2923d74af9ca00a54c6ef8fd0849a729796b044",
+      "bytes": 3794
+    },
+    {
+      "path": "sprites/prop-obs-transit-chair.png",
+      "sha256": "56657db86bac3418534b244502aecbb7835f846a1a3fdac0f94073c6991b661e",
+      "bytes": 8328
+    },
+    {
+      "path": "sprites/prop-obs-transit-chair.svg",
+      "sha256": "846634293a3d14e87d05c2522f77bb05e5c01aa18ba2ad6696343222b8d99bee",
+      "bytes": 3218
+    },
+    {
+      "path": "sprites/prop-obs-weather-mast.png",
+      "sha256": "df37c6daf4de993f337960c6d3f20feb724a289a291ae8af4922573346d15cda",
+      "bytes": 12226
+    },
+    {
+      "path": "sprites/prop-obs-weather-mast.svg",
+      "sha256": "bbd3d4c59965c56063197e94933ffd1b97c646edd044c6d2a3266d550603430c",
+      "bytes": 4465
+    }
+  ]
+}

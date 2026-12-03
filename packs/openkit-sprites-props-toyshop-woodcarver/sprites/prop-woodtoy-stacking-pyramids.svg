@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-woodtoy-stacking-pyramids">
+  <!-- Open Kit CC0 original geometry: open birch shop showcase with two level shelves holding pyramids of solid striped and dotted painted wooden blocks and a rainbow ring stacking toy. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-woodtoy-stacking-pyramids</title>
+  <ellipse cx="126" cy="222" rx="100" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <rect x="58" y="52" width="140" height="150" rx="0" fill="#4a3a28"/>
+  <rect x="46" y="46" width="12" height="160" rx="1" fill="#b08c54" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round"/>
+  <rect x="48" y="50" width="3" height="152" fill="#ffffff" fill-opacity="0.25"/>
+  <rect x="198" y="46" width="12" height="160" rx="1" fill="#b08c54" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round"/>
+  <rect x="200" y="50" width="3" height="152" fill="#ffffff" fill-opacity="0.25"/>
+  <polygon points="84,166 89,163 89,183 84,186" fill="#8e1e18" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" />
+  <polygon points="64,166 69,163 89,163 84,166" fill="#f0705e" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" />
+  <rect x="64" y="166" width="20" height="20" rx="0" fill="#d63a30" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  <ellipse cx="74" cy="176" rx="4" ry="4" fill="#f4ecd4" stroke="#1c161e" stroke-width="1.4" />
+  <polygon points="108,166 113,163 113,183 108,186" fill="#1a3a80" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" />
+  <polygon points="88,166 93,163 113,163 108,166" fill="#6a98e8" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" />
+  <rect x="88" y="166" width="20" height="20" rx="0" fill="#2e62c0" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  <rect x="89" y="174" width="18" height="4" rx="0" fill="#f4ecd4"/>
+  <polygon points="132,166 137,163 137,183 132,186" fill="#b08c10" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" />
+  <polygon points="112,166 117,163 137,163 132,166" fill="#fff08a" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" />
+  <rect x="112" y="166" width="20" height="20" rx="0" fill="#f4c832" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  <polygon points="96,146 101,143 101,163 96,166" fill="#1a6638" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" />
+  <polygon points="76,146 81,143 101,143 96,146" fill="#6ac88a" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" />
+  <rect x="76" y="146" width="20" height="20" rx="0" fill="#2e9a5a" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  <ellipse cx="86" cy="156" rx="4" ry="4" fill="#f4ecd4" stroke="#1c161e" stroke-width="1.4" />
+  <polygon points="120,146 125,143 125,163 120,166" fill="#b05a10" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" />
+  <polygon points="100,146 105,143 125,143 120,146" fill="#ffb870" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" />
+  <rect x="100" y="146" width="20" height="20" rx="0" fill="#f08a30" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  <rect x="101" y="154" width="18" height="4" rx="0" fill="#f4ecd4"/>
+  <polygon points="108,126 113,123 113,143 108,146" fill="#5a3488" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" />
+  <polygon points="88,126 93,123 113,123 108,126" fill="#b48ae0" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" />
+  <rect x="88" y="126" width="20" height="20" rx="0" fill="#8a5ac0" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  <polygon points="152,166 157,163 157,183 152,186" fill="#1a6638" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" />
+  <polygon points="132,166 137,163 157,163 152,166" fill="#6ac88a" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" />
+  <rect x="132" y="166" width="20" height="20" rx="0" fill="#2e9a5a" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  <ellipse cx="142" cy="176" rx="4" ry="4" fill="#f4ecd4" stroke="#1c161e" stroke-width="1.4" />
+  <polygon points="176,166 181,163 181,183 176,186" fill="#b05a10" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" />
+  <polygon points="156,166 161,163 181,163 176,166" fill="#ffb870" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" />
+  <rect x="156" y="166" width="20" height="20" rx="0" fill="#f08a30" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  <rect x="157" y="174" width="18" height="4" rx="0" fill="#f4ecd4"/>
+  <polygon points="200,166 205,163 205,183 200,186" fill="#5a3488" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" />
+  <polygon points="180,166 185,163 205,163 200,166" fill="#b48ae0" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" />
+  <rect x="180" y="166" width="20" height="20" rx="0" fill="#8a5ac0" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  <polygon points="164,146 169,143 169,163 164,166" fill="#8e1e18" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" />
+  <polygon points="144,146 149,143 169,143 164,146" fill="#f0705e" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" />
+  <rect x="144" y="146" width="20" height="20" rx="0" fill="#d63a30" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  <ellipse cx="154" cy="156" rx="4" ry="4" fill="#f4ecd4" stroke="#1c161e" stroke-width="1.4" />
+  <polygon points="188,146 193,143 193,163 188,166" fill="#1a3a80" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" />
+  <polygon points="168,146 173,143 193,143 188,146" fill="#6a98e8" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" />
+  <rect x="168" y="146" width="20" height="20" rx="0" fill="#2e62c0" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  <rect x="169" y="154" width="18" height="4" rx="0" fill="#f4ecd4"/>
+  <polygon points="176,126 181,123 181,143 176,146" fill="#b08c10" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" />
+  <polygon points="156,126 161,123 181,123 176,126" fill="#fff08a" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" />
+  <rect x="156" y="126" width="20" height="20" rx="0" fill="#f4c832" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  <ellipse cx="92" cy="110" rx="30" ry="6" fill="#d63a30" stroke="#1c161e" stroke-width="2.6" />
+  <ellipse cx="92" cy="101" rx="25" ry="6" fill="#f08a30" stroke="#1c161e" stroke-width="2.6" />
+  <ellipse cx="92" cy="92" rx="20" ry="6" fill="#f4c832" stroke="#1c161e" stroke-width="2.6" />
+  <ellipse cx="92" cy="83" rx="15" ry="6" fill="#2e9a5a" stroke="#1c161e" stroke-width="2.6" />
+  <ellipse cx="92" cy="74" rx="10" ry="6" fill="#2e62c0" stroke="#1c161e" stroke-width="2.6" />
+  <ellipse cx="92" cy="62" rx="6" ry="6" fill="#8a5ac0" stroke="#1c161e" stroke-width="2.4" />
+  <polygon points="154,90 159,87 159,107 154,110" fill="#1a3a80" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" />
+  <polygon points="132,90 137,87 159,87 154,90" fill="#6a98e8" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" />
+  <rect x="132" y="90" width="22" height="20" rx="0" fill="#2e62c0" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  <ellipse cx="143" cy="100" rx="4" ry="4" fill="#f4ecd4" stroke="#1c161e" stroke-width="1.4" />
+  <polygon points="182,90 187,87 187,107 182,110" fill="#b08c10" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" />
+  <polygon points="160,90 165,87 187,87 182,90" fill="#fff08a" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" />
+  <rect x="160" y="90" width="22" height="20" rx="0" fill="#f4c832" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  <polygon points="168,70 173,67 173,87 168,90" fill="#8e1e18" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" />
+  <polygon points="146,70 151,67 173,67 168,70" fill="#f0705e" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" />
+  <rect x="146" y="70" width="22" height="20" rx="0" fill="#d63a30" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  <rect x="147" y="78" width="20" height="4" rx="0" fill="#f4ecd4"/>
+  <rect x="56" y="116" width="144" height="8" rx="1" fill="#e8c88c" stroke="#1c161e" stroke-width="3.8" stroke-linejoin="round"/>
+  <rect x="56" y="192" width="144" height="10" rx="1" fill="#e8c88c" stroke="#1c161e" stroke-width="3.8" stroke-linejoin="round"/>
+  <polygon points="212,36 220,32 220,44 212,48" fill="#b08c54" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round" />
+  <polygon points="40,36 48,32 220,32 212,36" fill="#f8e4b4" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round" />
+  <rect x="40" y="36" width="172" height="12" rx="0" fill="#e8c88c" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round"/>
+  </g>
+</svg>

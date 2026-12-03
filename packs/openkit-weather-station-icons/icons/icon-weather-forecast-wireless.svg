@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-weather-forecast-wireless">
+  <!-- Open Kit CC0 original geometry: arched wooden forecast wireless set with a cream speaker cloth behind vertical fretwork, a brass tuning window with a red needle and two knobs. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-weather-forecast-wireless</title>
+  <g transform="translate(128 128) scale(0.92) translate(-128 -128)">
+  <path d="M48 220 V110 C48 54 88 30 128 30 C168 30 208 54 208 110 V220 Z" fill="#8a5a30" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M58 210 V112 C58 66 90 42 116 40 C88 54 70 80 70 114 V210 Z" fill="#c08a4e" opacity="0.7"/>
+  <path d="M76 140 V110 C76 76 100 58 128 58 C156 58 180 76 180 110 V140 Z" fill="#fff2d4" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <rect x="97" y="75.6" width="6" height="60.4" rx="3" fill="#5a3418" />
+  <rect x="113" y="66.1" width="6" height="69.9" rx="3" fill="#5a3418" />
+  <rect x="137" y="66.1" width="6" height="69.9" rx="3" fill="#5a3418" />
+  <rect x="153" y="75.6" width="6" height="60.4" rx="3" fill="#5a3418" />
+  <rect x="125" y="64" width="6" height="72" rx="3" fill="#5a3418" />
+  <path d="M90 176 C100 156 156 156 166 176 Z" fill="#f0c864" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M128 174 L144 162" fill="none" stroke="#d03a2e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <circle cx="84" cy="198" r="10" fill="#6e3220" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <circle cx="172" cy="198" r="10" fill="#6e3220" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <circle cx="81" cy="195" r="3" fill="#9c5434" />
+  <circle cx="169" cy="195" r="3" fill="#9c5434" />
+  <rect x="40" y="214" width="176" height="12" rx="4" fill="#6e3220" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  </g>
+</svg>

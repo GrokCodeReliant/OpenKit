@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-perfumer-sachet-pomanders">
+  <!-- Open Kit CC0 original geometry: tall turned brass pomander stand with staggered hook arms hanging lavender and rose lace sachets and clove studded orange pomanders. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-perfumer-sachet-pomanders</title>
+  <ellipse cx="128" cy="222" rx="70" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <ellipse cx="128" cy="200" rx="40" ry="8" fill="#9a6e1a" stroke="#1c161e" stroke-width="4" />
+  <rect x="122" y="52" width="12" height="146" rx="2" fill="#d8aa44" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <rect x="124" y="56" width="3" height="138" fill="#f6dc88"/>
+  <ellipse cx="128" cy="46" rx="9" ry="9" fill="#d8aa44" stroke="#1c161e" stroke-width="3" />
+  <path d="M122 70 Q98 56 84 68" fill="none" stroke="#1c161e" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M122 70 Q98 56 84 68" fill="none" stroke="#d8aa44" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M84 68 L84 80" fill="none" stroke="#6e58a0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M80 80 L88 80 L96 104 Q84 110 72 104 Z" fill="#a890d8" stroke="#1c161e" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="78" y="79" width="12" height="4" rx="1" fill="#d8aa44" stroke="#1c161e" stroke-width="1.4" stroke-linejoin="round"/>
+  <ellipse cx="78" cy="106" rx="1.2" ry="1.2" fill="#fffaf0" />
+  <ellipse cx="82" cy="106" rx="1.2" ry="1.2" fill="#fffaf0" />
+  <ellipse cx="86" cy="106" rx="1.2" ry="1.2" fill="#fffaf0" />
+  <ellipse cx="90" cy="106" rx="1.2" ry="1.2" fill="#fffaf0" />
+  <path d="M134 92 Q158 78 172 90" fill="none" stroke="#1c161e" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M134 92 Q158 78 172 90" fill="none" stroke="#d8aa44" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M172 90 L172 104" fill="none" stroke="#a83a5a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="172" cy="114" rx="11" ry="11" fill="#e09a30" stroke="#1c161e" stroke-width="2.8" />
+  <ellipse cx="178" cy="114" rx="1" ry="1" fill="#684424" />
+  <ellipse cx="175" cy="119.2" rx="1" ry="1" fill="#684424" />
+  <ellipse cx="169" cy="119.2" rx="1" ry="1" fill="#684424" />
+  <ellipse cx="166" cy="113.9" rx="1" ry="1" fill="#684424" />
+  <ellipse cx="169.1" cy="108.8" rx="1" ry="1" fill="#684424" />
+  <ellipse cx="175.1" cy="108.8" rx="1" ry="1" fill="#684424" />
+  <path d="M122 122 Q98 108 84 120" fill="none" stroke="#1c161e" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M122 122 Q98 108 84 120" fill="none" stroke="#d8aa44" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M84 120 L84 134" fill="none" stroke="#a83a5a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="84" cy="144" rx="11" ry="11" fill="#e09a30" stroke="#1c161e" stroke-width="2.8" />
+  <ellipse cx="90" cy="144" rx="1" ry="1" fill="#684424" />
+  <ellipse cx="87" cy="149.2" rx="1" ry="1" fill="#684424" />
+  <ellipse cx="81" cy="149.2" rx="1" ry="1" fill="#684424" />
+  <ellipse cx="78" cy="143.9" rx="1" ry="1" fill="#684424" />
+  <ellipse cx="81.1" cy="138.8" rx="1" ry="1" fill="#684424" />
+  <ellipse cx="87.1" cy="138.8" rx="1" ry="1" fill="#684424" />
+  <path d="M134 144 Q158 130 172 142" fill="none" stroke="#1c161e" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M134 144 Q158 130 172 142" fill="none" stroke="#d8aa44" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M172 142 L172 152" fill="none" stroke="#6e58a0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M168 152 L176 152 L184 176 Q172 182 160 176 Z" fill="#f08aa8" stroke="#1c161e" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="166" y="151" width="12" height="4" rx="1" fill="#d8aa44" stroke="#1c161e" stroke-width="1.4" stroke-linejoin="round"/>
+  <ellipse cx="166" cy="178" rx="1.2" ry="1.2" fill="#fffaf0" />
+  <ellipse cx="170" cy="178" rx="1.2" ry="1.2" fill="#fffaf0" />
+  <ellipse cx="174" cy="178" rx="1.2" ry="1.2" fill="#fffaf0" />
+  <ellipse cx="178" cy="178" rx="1.2" ry="1.2" fill="#fffaf0" />
+  </g>
+</svg>

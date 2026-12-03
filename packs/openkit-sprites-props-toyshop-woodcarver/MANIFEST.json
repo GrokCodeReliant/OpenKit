@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-sprites-props-toyshop-woodcarver",
+  "family": "toyshop-woodcarver-props",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "world-prop footing: floor-contact centre near x=128, y=216 on the untrimmed 256x256 canvas; pivot (128, 216); the soft contact shadow sits under the footing",
+  "layout": "sprites/<name>.svg + sprites/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and are listed in the checksum file",
+  "items": [
+    {
+      "id": "prop-woodtoy-animal-ark",
+      "kind": "sprite",
+      "function": "painted wooden animal ark with a cobalt hull a red deck rim a cream cabin under a red roof and pairs of carved giraffes and elephants on a birch stand",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-woodtoy-animal-ark.svg",
+      "png": "sprites/prop-woodtoy-animal-ark.png",
+      "sha256_svg": "a50f8db7b744cef043f5d3b54f925babff7f7fcec4e0c1ccfad8360c3b196cad",
+      "bytes_svg": 4388,
+      "sha256_png": "78a766c5c5a7cfd6de2e48782b534741f2025ba9e0006745db3badbf2a1eb2b8",
+      "bytes_png": 9751
+    },
+    {
+      "id": "prop-woodtoy-skittle-alley",
+      "kind": "sprite",
+      "function": "long birch skittle alley tray with a beech backboard holding a triangle of cream ninepin skittles with red blue and green bands and a red wooden ball",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-woodtoy-skittle-alley.svg",
+      "png": "sprites/prop-woodtoy-skittle-alley.png",
+      "sha256_svg": "98dc3aa7cfe400c61642d0717fe21c9e14b75eb8c7a41474fd1843ec1a644d02",
+      "bytes_svg": 5706,
+      "sha256_png": "54c59ebb7b5aa5e9bf36fcb13577dd9d08a70de5725272a669d19c868f627e84",
+      "bytes_png": 7962
+    },
+    {
+      "id": "prop-woodtoy-nesting-dolls",
+      "kind": "sprite",
+      "function": "stepped birch plinth holding a row of five graduated painted wooden nesting dolls in red cobalt emerald and buttercup",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-woodtoy-nesting-dolls.svg",
+      "png": "sprites/prop-woodtoy-nesting-dolls.png",
+      "sha256_svg": "a5bffaeffc772ba057d064ba7c900150807170b80e3d03ad6262691887023c8d",
+      "bytes_svg": 5136,
+      "sha256_png": "8aa63c1a232cba7d582b976290f47bd8a2a96cd92f08cec03cdc4ed5edb04120",
+      "bytes_png": 16926
+    },
+    {
+      "id": "prop-woodtoy-doll-pram",
+      "kind": "sprite",
+      "function": "painted beechwood doll pram with a cobalt basket a cream rim a red folding hood a tucked in doll and five spoke red rimmed wheels",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-woodtoy-doll-pram.svg",
+      "png": "sprites/prop-woodtoy-doll-pram.png",
+      "sha256_svg": "e170418314966a071b5d7da6c6106ec526805d183815717e2ef20e5504489bf1",
+      "bytes_svg": 5749,
+      "sha256_png": "7977a7d1e39643059919abace273b9a76e3f24b6bb5775b2640437bfb5cd68fc",
+      "bytes_png": 18250
+    },
+    {
+      "id": "prop-woodtoy-hobbyhorse-hogshead",
+      "kind": "sprite",
+      "function": "banded beech hogshead brimming with three tall hobby horses on parallel upright birch sticks with cream buttercup and cobalt painted heads",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-woodtoy-hobbyhorse-hogshead.svg",
+      "png": "sprites/prop-woodtoy-hobbyhorse-hogshead.png",
+      "sha256_svg": "9e3368a0713a4443b6eec45b5959e72bad000bb2dac8951274dc083ef2813ffb",
+      "bytes_svg": 4696,
+      "sha256_png": "d2b13866fb629f0c83a5e6fa008d7a50e75eb5eebfa919f97e7b7075d5480d8a",
+      "bytes_png": 10981
+    },
+    {
+      "id": "prop-woodtoy-rainbow-xylophone",
+      "kind": "sprite",
+      "function": "rainbow wooden xylophone with six graduated painted bars and brass rivets on a birch stand with two parallel ball mallets resting in front",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-woodtoy-rainbow-xylophone.svg",
+      "png": "sprites/prop-woodtoy-rainbow-xylophone.png",
+      "sha256_svg": "c550669d3a22b68b1182c7d4a576948b6f6620977d0f3f8777a644f328a905c6",
+      "bytes_svg": 4340,
+      "sha256_png": "609bda02b8214b7ccf4add4d154169e5768f03c04675ebd2e418773748a1e25e",
+      "bytes_png": 6003
+    },
+    {
+      "id": "prop-woodtoy-soldier-paintboard",
+      "kind": "sprite",
+      "function": "birch paint table with a beech drying board of five upright painted wooden toy soldiers in red and emerald coats two paint pots and a flat resting brush",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-woodtoy-soldier-paintboard.svg",
+      "png": "sprites/prop-woodtoy-soldier-paintboard.png",
+      "sha256_svg": "d104e526a4ee67b47ee0b1d3995ba8378c9ada57b41ce093596d949d9c6d07cf",
+      "bytes_svg": 6683,
+      "sha256_png": "153d62bbde4073a6bfb958aeebe8947737a393bf564bab327f5e6aacb0c313ad",
+      "bytes_png": 5050
+    },
+    {
+      "id": "prop-woodtoy-stacking-pyramids",
+      "kind": "sprite",
+      "function": "open birch shop showcase with two level shelves holding pyramids of solid striped and dotted painted wooden blocks and a rainbow ring stacking toy",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-woodtoy-stacking-pyramids.svg",
+      "png": "sprites/prop-woodtoy-stacking-pyramids.png",
+      "sha256_svg": "4a5d0c555c6a3b4a42bf7784ab1a6404979c145269630b4a06d5e0e1306e1afb",
+      "bytes_svg": 9018,
+      "sha256_png": "0406eda15651a7d4cf0f66ce981a12370e3e941cd882dfce3dc9360a30438b98",
+      "bytes_png": 9846
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "c613136cd0178bf09a32cc9596b60ed3d0fbbf2a5a91f29018c77786ac455922",
+      "bytes": 2374
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "6a57a4a3dfffa467f292646f1491be10fdf975b743f7b436d08f1d0d5d466cd4",
+      "bytes": 1032
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "4c76274169f2c61954f38e931cf851946d7b01901a48966a874942b672e1a53e",
+      "bytes": 3821
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "b493089a05f608a3f6dc3f719b56605d459113b1035156adab1fdebe1fb01bf8",
+      "bytes": 83989
+    },
+    {
+      "path": "sprites/prop-woodtoy-animal-ark.png",
+      "sha256": "78a766c5c5a7cfd6de2e48782b534741f2025ba9e0006745db3badbf2a1eb2b8",
+      "bytes": 9751
+    },
+    {
+      "path": "sprites/prop-woodtoy-animal-ark.svg",
+      "sha256": "a50f8db7b744cef043f5d3b54f925babff7f7fcec4e0c1ccfad8360c3b196cad",
+      "bytes": 4388
+    },
+    {
+      "path": "sprites/prop-woodtoy-doll-pram.png",
+      "sha256": "7977a7d1e39643059919abace273b9a76e3f24b6bb5775b2640437bfb5cd68fc",
+      "bytes": 18250
+    },
+    {
+      "path": "sprites/prop-woodtoy-doll-pram.svg",
+      "sha256": "e170418314966a071b5d7da6c6106ec526805d183815717e2ef20e5504489bf1",
+      "bytes": 5749
+    },
+    {
+      "path": "sprites/prop-woodtoy-hobbyhorse-hogshead.png",
+      "sha256": "d2b13866fb629f0c83a5e6fa008d7a50e75eb5eebfa919f97e7b7075d5480d8a",
+      "bytes": 10981
+    },
+    {
+      "path": "sprites/prop-woodtoy-hobbyhorse-hogshead.svg",
+      "sha256": "9e3368a0713a4443b6eec45b5959e72bad000bb2dac8951274dc083ef2813ffb",
+      "bytes": 4696
+    },
+    {
+      "path": "sprites/prop-woodtoy-nesting-dolls.png",
+      "sha256": "8aa63c1a232cba7d582b976290f47bd8a2a96cd92f08cec03cdc4ed5edb04120",
+      "bytes": 16926
+    },
+    {
+      "path": "sprites/prop-woodtoy-nesting-dolls.svg",
+      "sha256": "a5bffaeffc772ba057d064ba7c900150807170b80e3d03ad6262691887023c8d",
+      "bytes": 5136
+    },
+    {
+      "path": "sprites/prop-woodtoy-rainbow-xylophone.png",
+      "sha256": "609bda02b8214b7ccf4add4d154169e5768f03c04675ebd2e418773748a1e25e",
+      "bytes": 6003
+    },
+    {
+      "path": "sprites/prop-woodtoy-rainbow-xylophone.svg",
+      "sha256": "c550669d3a22b68b1182c7d4a576948b6f6620977d0f3f8777a644f328a905c6",
+      "bytes": 4340
+    },
+    {
+      "path": "sprites/prop-woodtoy-skittle-alley.png",
+      "sha256": "54c59ebb7b5aa5e9bf36fcb13577dd9d08a70de5725272a669d19c868f627e84",
+      "bytes": 7962
+    },
+    {
+      "path": "sprites/prop-woodtoy-skittle-alley.svg",
+      "sha256": "98dc3aa7cfe400c61642d0717fe21c9e14b75eb8c7a41474fd1843ec1a644d02",
+      "bytes": 5706
+    },
+    {
+      "path": "sprites/prop-woodtoy-soldier-paintboard.png",
+      "sha256": "153d62bbde4073a6bfb958aeebe8947737a393bf564bab327f5e6aacb0c313ad",
+      "bytes": 5050
+    },
+    {
+      "path": "sprites/prop-woodtoy-soldier-paintboard.svg",
+      "sha256": "d104e526a4ee67b47ee0b1d3995ba8378c9ada57b41ce093596d949d9c6d07cf",
+      "bytes": 6683
+    },
+    {
+      "path": "sprites/prop-woodtoy-stacking-pyramids.png",
+      "sha256": "0406eda15651a7d4cf0f66ce981a12370e3e941cd882dfce3dc9360a30438b98",
+      "bytes": 9846
+    },
+    {
+      "path": "sprites/prop-woodtoy-stacking-pyramids.svg",
+      "sha256": "4a5d0c555c6a3b4a42bf7784ab1a6404979c145269630b4a06d5e0e1306e1afb",
+      "bytes": 9018
+    }
+  ]
+}

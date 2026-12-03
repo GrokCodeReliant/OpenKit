@@ -1,0 +1,311 @@
+{
+  "pack": "openkit-tiles-cobblestone-town",
+  "family": "tiles-cobblestone-town",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "tiling_convention": "world-grid tiles on an untrimmed 256x256 canvas; seamless-xy tiles wrap on both axes, seamless-x tiles wrap on the horizontal axis, overlay tiles keep alpha for placement on any floor",
+  "layout": "tiles/<name>.svg + tiles/<name>.png; sheet/CONTACT_SHEET.png; sheet/SEAM_PREVIEW.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and sit outside in files[]",
+  "items": [
+    {
+      "id": "tile-town-cobble-street",
+      "kind": "tile",
+      "function": "seamless rounded grey-and-warm-tan river cobblestones set in dark sandy mortar with subtle wear highlights",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-town-cobble-street.svg",
+      "png": "tiles/tile-town-cobble-street.png",
+      "sha256_svg": "f199c988d5ee60f08fa670cf71ba9841682b9862515781acec4a19df4b8cca7d",
+      "bytes_svg": 130768,
+      "sha256_png": "dcefd251df1026738c4eadbd2a2ce585c091e89d7ba206d641b473bb162a1fe1",
+      "bytes_png": 73932
+    },
+    {
+      "id": "tile-town-flagstone-plaza",
+      "kind": "tile",
+      "function": "seamless formal dressed cream-limestone town-square paving slabs in staggered ashlar rows with fine mortar lines and light corner chips",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-town-flagstone-plaza.svg",
+      "png": "tiles/tile-town-flagstone-plaza.png",
+      "sha256_svg": "e5beffd10e5f19128172d9ac9115214bb64816a65b4fe38969174ae9171eacb9",
+      "bytes_svg": 56081,
+      "sha256_png": "26cc1972f36e3b61bb1cdcc2c2dfbc1f207a71bc63226fa4e298105ddc62bf37",
+      "bytes_png": 17152
+    },
+    {
+      "id": "tile-town-dirt-lane",
+      "kind": "tile",
+      "function": "seamless packed warm ochre-brown market lane dirt with soft horizontal wagon-rut ripples and scattered pale gravel pebbles",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-town-dirt-lane.svg",
+      "png": "tiles/tile-town-dirt-lane.png",
+      "sha256_svg": "8dff5f69a3d2c4657e61597acb7f5f673f430fd5fafd5120ff94180bfb6469ed",
+      "bytes_svg": 160834,
+      "sha256_png": "ab59356a1dae7e0d3bc0e58bede63c72165b7515894820d477de53ed7d7514a1",
+      "bytes_png": 49736
+    },
+    {
+      "id": "tile-town-trimmed-lawn",
+      "kind": "tile",
+      "function": "seamless tidy bright-emerald town park grass with subtle mowing stripes, tiny clover leaves, and occasional pale daisies",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-town-trimmed-lawn.svg",
+      "png": "tiles/tile-town-trimmed-lawn.png",
+      "sha256_svg": "6596fe4fef92e068c5c8d56c82d32d98e5f473bf21bbe291ac172a59aac37d48",
+      "bytes_svg": 118081,
+      "sha256_png": "accbd4f730d698ece9f1c857501d4fa70a772d67a4279be427e83548528ded1c",
+      "bytes_png": 31996
+    },
+    {
+      "id": "tile-town-canal-water",
+      "kind": "tile",
+      "function": "seamless clear blue-teal town canal water with gentle horizontal current ripples and soft sunlit glints",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-town-canal-water.svg",
+      "png": "tiles/tile-town-canal-water.png",
+      "sha256_svg": "9e54f108220054bdcf5a7555f8d494516548e95e65654e77bfa77949792c215d",
+      "bytes_svg": 88643,
+      "sha256_png": "f421bba839d771b3713571aeec87320962439ff24ebc5415801cc959091ad53a",
+      "bytes_png": 41101
+    },
+    {
+      "id": "tile-town-quay-edge",
+      "kind": "tile",
+      "function": "dressed stone canal embankment coping with iron mooring rings on a transparent ground, meeting the canal-water base colour at the bottom edge; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-town-quay-edge.svg",
+      "png": "tiles/tile-town-quay-edge.png",
+      "sha256_svg": "bb307b4d8a865f9774d48b99e15edba47a55cc5f6aad26ae171d7e1d57a3cf5f",
+      "bytes_svg": 35875,
+      "sha256_png": "fc5ff362d658f1750d7015a5f8a1cb5463bcaf4405c9352e6c290b703c578785",
+      "bytes_png": 12942
+    },
+    {
+      "id": "tile-town-slate-roof-top",
+      "kind": "tile",
+      "function": "seamless overlapping slate-blue roof shingles in neat staggered horizontal courses with subtle weathering variation",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-town-slate-roof-top.svg",
+      "png": "tiles/tile-town-slate-roof-top.png",
+      "sha256_svg": "6f034e440c9694dec969db3c7a3babf06531fa013294e4e918d4df698a6155b7",
+      "bytes_svg": 108601,
+      "sha256_png": "ce5e4359baf29dc57d9376924e667723dba22240faea9af4e7afda4c4a569e12",
+      "bytes_png": 41676
+    },
+    {
+      "id": "tile-town-stone-wall-face",
+      "kind": "tile",
+      "function": "seamless warm medieval limestone block wall face in staggered courses with recessed mortar joints and subtle moss specks near the base",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-town-stone-wall-face.svg",
+      "png": "tiles/tile-town-stone-wall-face.png",
+      "sha256_svg": "6c89f0459734db5bef34748cf60f7b95fc9fc9425431fc43c26d23cc7f677235",
+      "bytes_svg": 96341,
+      "sha256_png": "26080bf9e09aeedbac8aeb75cac54f73432a6de5e253e16ab6ab39ad85f55f2b",
+      "bytes_png": 32882
+    },
+    {
+      "id": "tile-town-slate-roof-corner",
+      "kind": "tile",
+      "function": "outer slate roof corner with a rounded transparent top-left; the right and bottom edges carry the slate-roof-top shingles",
+      "tiling": "edge-piece",
+      "svg": "tiles/tile-town-slate-roof-corner.svg",
+      "png": "tiles/tile-town-slate-roof-corner.png",
+      "sha256_svg": "c9bea37f8671b85deee55cdcc045af9ab20270f6e2151f65442c0a100b3a5e3e",
+      "bytes_svg": 113392,
+      "sha256_png": "c0c32689cbd5e7ae6c1c337aee03f5f7d18ed132c4d7fe19820a00b5b021b5d1",
+      "bytes_png": 43945
+    },
+    {
+      "id": "tile-town-flower-bed",
+      "kind": "tile",
+      "function": "tidy circular low stone garden planter rim filled with dark soil and bright crimson, gold, and violet blossom clusters on a transparent ground; a floor overlay",
+      "tiling": "overlay",
+      "svg": "tiles/tile-town-flower-bed.svg",
+      "png": "tiles/tile-town-flower-bed.png",
+      "sha256_svg": "a5e55d7ed201f7fc7ce855f6b35e4df3d6a71446c060cc01f14441f2039bb456",
+      "bytes_svg": 132433,
+      "sha256_png": "e526a813f40bff0d936a6b2a59f1b57641f55637e5ccfdc1d0c482cc8105ac12",
+      "bytes_png": 53564
+    },
+    {
+      "id": "tile-town-fountain-basin",
+      "kind": "tile",
+      "function": "top-down octagonal carved-limestone plaza fountain basin filled with clear blue rippling water and a central tiered stone spout with water arcs on a transparent ground; a floor overlay",
+      "tiling": "overlay",
+      "svg": "tiles/tile-town-fountain-basin.svg",
+      "png": "tiles/tile-town-fountain-basin.png",
+      "sha256_svg": "9677ce0e33dff04c456673b4d7b6b8c63c700c9c411d82eac63a3cd35ec5c71b",
+      "bytes_svg": 31940,
+      "sha256_png": "dbaab8693f00f0aa465485dfe048f704e1355906dd5fb97724f04ee2fe7959e2",
+      "bytes_png": 36888
+    },
+    {
+      "id": "tile-town-arch-bridge",
+      "kind": "tile",
+      "function": "cobbled stone footbridge deck with low dressed-stone parapet curbs along the top and bottom edges over a transparent gap; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-town-arch-bridge.svg",
+      "png": "tiles/tile-town-arch-bridge.png",
+      "sha256_svg": "1d785235f3a663ae33cdccf53d7a050900dc0210e6b45d0a31010e7f71f1864e",
+      "bytes_svg": 64327,
+      "sha256_png": "21216a9b1508b2420eefc6753546970478abc19926fd068b40590caebd552403",
+      "bytes_png": 32052
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "2c76c62a254fef29d1bb51cfca8a0b3b5c4d6989025f4cab19ace27229511d82",
+      "bytes": 77
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "369b10cd476a69332d2abf8ade21ecdbc9033a6663ee405bef1220eb3c61137b",
+      "bytes": 4601
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "56a4814125b07a8e9548cbbe0911026eadbc976bf64acd00dd8a12ef373c7b42",
+      "bytes": 1208
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "db4c89e17a92bc10335c84248270c55540a80843aa8340d120ca4ddd3c776175",
+      "bytes": 5062
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "ac08742018af3081be7cb7c6ac3e5d708975624aa134d3ac0e6b1655a684e1d0",
+      "bytes": 459731
+    },
+    {
+      "path": "sheet/SEAM_PREVIEW.png",
+      "sha256": "c0a21205a952fa26fe87d0eae164ba607fbaaca551979ea95969bc5afdfec575",
+      "bytes": 542440
+    },
+    {
+      "path": "tiles/tile-town-arch-bridge.png",
+      "sha256": "21216a9b1508b2420eefc6753546970478abc19926fd068b40590caebd552403",
+      "bytes": 32052
+    },
+    {
+      "path": "tiles/tile-town-arch-bridge.svg",
+      "sha256": "1d785235f3a663ae33cdccf53d7a050900dc0210e6b45d0a31010e7f71f1864e",
+      "bytes": 64327
+    },
+    {
+      "path": "tiles/tile-town-canal-water.png",
+      "sha256": "f421bba839d771b3713571aeec87320962439ff24ebc5415801cc959091ad53a",
+      "bytes": 41101
+    },
+    {
+      "path": "tiles/tile-town-canal-water.svg",
+      "sha256": "9e54f108220054bdcf5a7555f8d494516548e95e65654e77bfa77949792c215d",
+      "bytes": 88643
+    },
+    {
+      "path": "tiles/tile-town-cobble-street.png",
+      "sha256": "dcefd251df1026738c4eadbd2a2ce585c091e89d7ba206d641b473bb162a1fe1",
+      "bytes": 73932
+    },
+    {
+      "path": "tiles/tile-town-cobble-street.svg",
+      "sha256": "f199c988d5ee60f08fa670cf71ba9841682b9862515781acec4a19df4b8cca7d",
+      "bytes": 130768
+    },
+    {
+      "path": "tiles/tile-town-dirt-lane.png",
+      "sha256": "ab59356a1dae7e0d3bc0e58bede63c72165b7515894820d477de53ed7d7514a1",
+      "bytes": 49736
+    },
+    {
+      "path": "tiles/tile-town-dirt-lane.svg",
+      "sha256": "8dff5f69a3d2c4657e61597acb7f5f673f430fd5fafd5120ff94180bfb6469ed",
+      "bytes": 160834
+    },
+    {
+      "path": "tiles/tile-town-flagstone-plaza.png",
+      "sha256": "26cc1972f36e3b61bb1cdcc2c2dfbc1f207a71bc63226fa4e298105ddc62bf37",
+      "bytes": 17152
+    },
+    {
+      "path": "tiles/tile-town-flagstone-plaza.svg",
+      "sha256": "e5beffd10e5f19128172d9ac9115214bb64816a65b4fe38969174ae9171eacb9",
+      "bytes": 56081
+    },
+    {
+      "path": "tiles/tile-town-flower-bed.png",
+      "sha256": "e526a813f40bff0d936a6b2a59f1b57641f55637e5ccfdc1d0c482cc8105ac12",
+      "bytes": 53564
+    },
+    {
+      "path": "tiles/tile-town-flower-bed.svg",
+      "sha256": "a5e55d7ed201f7fc7ce855f6b35e4df3d6a71446c060cc01f14441f2039bb456",
+      "bytes": 132433
+    },
+    {
+      "path": "tiles/tile-town-fountain-basin.png",
+      "sha256": "dbaab8693f00f0aa465485dfe048f704e1355906dd5fb97724f04ee2fe7959e2",
+      "bytes": 36888
+    },
+    {
+      "path": "tiles/tile-town-fountain-basin.svg",
+      "sha256": "9677ce0e33dff04c456673b4d7b6b8c63c700c9c411d82eac63a3cd35ec5c71b",
+      "bytes": 31940
+    },
+    {
+      "path": "tiles/tile-town-quay-edge.png",
+      "sha256": "fc5ff362d658f1750d7015a5f8a1cb5463bcaf4405c9352e6c290b703c578785",
+      "bytes": 12942
+    },
+    {
+      "path": "tiles/tile-town-quay-edge.svg",
+      "sha256": "bb307b4d8a865f9774d48b99e15edba47a55cc5f6aad26ae171d7e1d57a3cf5f",
+      "bytes": 35875
+    },
+    {
+      "path": "tiles/tile-town-slate-roof-corner.png",
+      "sha256": "c0c32689cbd5e7ae6c1c337aee03f5f7d18ed132c4d7fe19820a00b5b021b5d1",
+      "bytes": 43945
+    },
+    {
+      "path": "tiles/tile-town-slate-roof-corner.svg",
+      "sha256": "c9bea37f8671b85deee55cdcc045af9ab20270f6e2151f65442c0a100b3a5e3e",
+      "bytes": 113392
+    },
+    {
+      "path": "tiles/tile-town-slate-roof-top.png",
+      "sha256": "ce5e4359baf29dc57d9376924e667723dba22240faea9af4e7afda4c4a569e12",
+      "bytes": 41676
+    },
+    {
+      "path": "tiles/tile-town-slate-roof-top.svg",
+      "sha256": "6f034e440c9694dec969db3c7a3babf06531fa013294e4e918d4df698a6155b7",
+      "bytes": 108601
+    },
+    {
+      "path": "tiles/tile-town-stone-wall-face.png",
+      "sha256": "26080bf9e09aeedbac8aeb75cac54f73432a6de5e253e16ab6ab39ad85f55f2b",
+      "bytes": 32882
+    },
+    {
+      "path": "tiles/tile-town-stone-wall-face.svg",
+      "sha256": "6c89f0459734db5bef34748cf60f7b95fc9fc9425431fc43c26d23cc7f677235",
+      "bytes": 96341
+    },
+    {
+      "path": "tiles/tile-town-trimmed-lawn.png",
+      "sha256": "accbd4f730d698ece9f1c857501d4fa70a772d67a4279be427e83548528ded1c",
+      "bytes": 31996
+    },
+    {
+      "path": "tiles/tile-town-trimmed-lawn.svg",
+      "sha256": "6596fe4fef92e068c5c8d56c82d32d98e5f473bf21bbe291ac172a59aac37d48",
+      "bytes": 118081
+    }
+  ]
+}

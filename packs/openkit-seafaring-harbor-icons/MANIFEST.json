@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-seafaring-harbor-icons",
+  "family": "seafaring-harbor-icons",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "inventory icon visual-center on untrimmed 256x256 canvas; not an engine ground-plane pivot",
+  "layout": "icons/<name>.svg + icons/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and are not listed in files[]",
+  "items": [
+    {
+      "id": "icon-sea-brass-bell",
+      "kind": "icon",
+      "function": "flared polished brass ship bell hanging from a curved bracket with a short knotted clapper lanyard",
+      "alignment": "visual-center on untrimmed 256x256; not engine ground pivot",
+      "svg": "icons/icon-sea-brass-bell.svg",
+      "png": "icons/icon-sea-brass-bell.png",
+      "sha256_svg": "18be5e3890a575a3dc27ad5b5c311dde45c87263c4af212bd7f6b21fa0e9d0d8",
+      "bytes_svg": 3108,
+      "sha256_png": "aef8740e3599943d287ecbd04da3ca7c77c333871f22c79b9fbcb01b11c27585",
+      "bytes_png": 15435
+    },
+    {
+      "id": "icon-sea-cork-buoy",
+      "kind": "icon",
+      "function": "red and cream striped wooden harbor float buoy with hemp cord loops and a top brass ring",
+      "alignment": "visual-center on untrimmed 256x256; not engine ground pivot",
+      "svg": "icons/icon-sea-cork-buoy.svg",
+      "png": "icons/icon-sea-cork-buoy.png",
+      "sha256_svg": "386279ea69a1e29e7f6764fcf6cf06774ec9b82b7b6cb48531c7231b6fec3a77",
+      "bytes_svg": 8350,
+      "sha256_png": "c8296ca8072b3280e01d2a19ff4f9b7d38b69e0ee153802eb7755e701100fd94",
+      "bytes_png": 20630
+    },
+    {
+      "id": "icon-sea-crab-pot",
+      "kind": "icon",
+      "function": "domed woven willow wicker crab trap with a funnel entry, curved parallel ribs, and a rope handle",
+      "alignment": "visual-center on untrimmed 256x256; not engine ground pivot",
+      "svg": "icons/icon-sea-crab-pot.svg",
+      "png": "icons/icon-sea-crab-pot.png",
+      "sha256_svg": "876453cd3b2134bc3ef672eb22dc6636e53f2ad7a1385b12e570b732f376e3c2",
+      "bytes_svg": 3698,
+      "sha256_png": "6f244db9d19f8577ca0987afd8d9300031d75b6eb9b188f801a2c4b4768faeca",
+      "bytes_png": 19771
+    },
+    {
+      "id": "icon-sea-message-bottle",
+      "kind": "icon",
+      "function": "sea-green glass bottle with a wax-sealed cork holding a rolled parchment scroll",
+      "alignment": "visual-center on untrimmed 256x256; not engine ground pivot",
+      "svg": "icons/icon-sea-message-bottle.svg",
+      "png": "icons/icon-sea-message-bottle.png",
+      "sha256_svg": "de75cc1e57e8726f09c267346e23ba2726533cff8380459ecf1aba5d958f9752",
+      "bytes_svg": 3252,
+      "sha256_png": "2a38ac47450f7dbdbad933904b9a188d4f7aa4ee90b122d98d13d24501873913",
+      "bytes_png": 16674
+    },
+    {
+      "id": "icon-sea-nautilus-shell",
+      "kind": "icon",
+      "function": "chambered cream and ochre spiral nautilus seashell with pearl luster",
+      "alignment": "visual-center on untrimmed 256x256; not engine ground pivot",
+      "svg": "icons/icon-sea-nautilus-shell.svg",
+      "png": "icons/icon-sea-nautilus-shell.png",
+      "sha256_svg": "021666f9665443e543138f21680ff42db5f400f27645c304a61d4e697d467e6b",
+      "bytes_svg": 9464,
+      "sha256_png": "5718e95592e6f3a5e77e7076d0ebf01f8f067361a65699dbdc3622d66086e03d",
+      "bytes_png": 27077
+    },
+    {
+      "id": "icon-sea-rope-coil",
+      "kind": "icon",
+      "function": "flat coil of thick braided hemp hawser rope with a tucked tail loop",
+      "alignment": "visual-center on untrimmed 256x256; not engine ground pivot",
+      "svg": "icons/icon-sea-rope-coil.svg",
+      "png": "icons/icon-sea-rope-coil.png",
+      "sha256_svg": "067183fbc28320ff30037975d4782631865dd22ad55b62a92b308694d553bdf3",
+      "bytes_svg": 8448,
+      "sha256_png": "84312c2c7eca4720a9f9125d175d4ef5b3b902bb5c594023f816657aa4226e6c",
+      "bytes_png": 36512
+    },
+    {
+      "id": "icon-sea-ship-wheel",
+      "kind": "icon",
+      "function": "carved oak helm wheel with a brass hub and six turned spokes at 30\u00b0, 90\u00b0, 150\u00b0, 210\u00b0, 270\u00b0, and 330\u00b0",
+      "alignment": "visual-center on untrimmed 256x256; not engine ground pivot",
+      "svg": "icons/icon-sea-ship-wheel.svg",
+      "png": "icons/icon-sea-ship-wheel.png",
+      "sha256_svg": "3330997d89702f7e3f9e81f915c91bb51b913b91f8ef5ce69cb806599052ff29",
+      "bytes_svg": 6598,
+      "sha256_png": "d017b0ab96cad141f152ba267af1b3a0031c815dd39bcd6e502ac98bdd1cc3ed",
+      "bytes_png": 26725
+    },
+    {
+      "id": "icon-sea-wooden-oar",
+      "kind": "icon",
+      "function": "angled varnished ash rowing oar with a copper-bound blade tip and a leather collar",
+      "alignment": "visual-center on untrimmed 256x256; not engine ground pivot",
+      "svg": "icons/icon-sea-wooden-oar.svg",
+      "png": "icons/icon-sea-wooden-oar.png",
+      "sha256_svg": "226ec5537f1511f936c1eeed923c44c75e656515c48e164456f68d8e1625374b",
+      "bytes_svg": 2485,
+      "sha256_png": "59c0ae14b32caddb5d66cdbcce399e7ebd51e2d4ea10ef4d4b961128ac930f92",
+      "bytes_png": 15780
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "066e1e9a4b6fb682450d2b985a360ae554e47f5a6b4482fe9b935a9dd139b5f8",
+      "bytes": 2292
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "45ca2ae685037fcd015127c0900d684d900a472e7d1efccf19189327ec09ac3f",
+      "bytes": 969
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "739317102bed9917b9fdae915f60dff8f6f1efa3fa56d73fb476109843427e5e",
+      "bytes": 2988
+    },
+    {
+      "path": "icons/icon-sea-brass-bell.png",
+      "sha256": "aef8740e3599943d287ecbd04da3ca7c77c333871f22c79b9fbcb01b11c27585",
+      "bytes": 15435
+    },
+    {
+      "path": "icons/icon-sea-brass-bell.svg",
+      "sha256": "18be5e3890a575a3dc27ad5b5c311dde45c87263c4af212bd7f6b21fa0e9d0d8",
+      "bytes": 3108
+    },
+    {
+      "path": "icons/icon-sea-cork-buoy.png",
+      "sha256": "c8296ca8072b3280e01d2a19ff4f9b7d38b69e0ee153802eb7755e701100fd94",
+      "bytes": 20630
+    },
+    {
+      "path": "icons/icon-sea-cork-buoy.svg",
+      "sha256": "386279ea69a1e29e7f6764fcf6cf06774ec9b82b7b6cb48531c7231b6fec3a77",
+      "bytes": 8350
+    },
+    {
+      "path": "icons/icon-sea-crab-pot.png",
+      "sha256": "6f244db9d19f8577ca0987afd8d9300031d75b6eb9b188f801a2c4b4768faeca",
+      "bytes": 19771
+    },
+    {
+      "path": "icons/icon-sea-crab-pot.svg",
+      "sha256": "876453cd3b2134bc3ef672eb22dc6636e53f2ad7a1385b12e570b732f376e3c2",
+      "bytes": 3698
+    },
+    {
+      "path": "icons/icon-sea-message-bottle.png",
+      "sha256": "2a38ac47450f7dbdbad933904b9a188d4f7aa4ee90b122d98d13d24501873913",
+      "bytes": 16674
+    },
+    {
+      "path": "icons/icon-sea-message-bottle.svg",
+      "sha256": "de75cc1e57e8726f09c267346e23ba2726533cff8380459ecf1aba5d958f9752",
+      "bytes": 3252
+    },
+    {
+      "path": "icons/icon-sea-nautilus-shell.png",
+      "sha256": "5718e95592e6f3a5e77e7076d0ebf01f8f067361a65699dbdc3622d66086e03d",
+      "bytes": 27077
+    },
+    {
+      "path": "icons/icon-sea-nautilus-shell.svg",
+      "sha256": "021666f9665443e543138f21680ff42db5f400f27645c304a61d4e697d467e6b",
+      "bytes": 9464
+    },
+    {
+      "path": "icons/icon-sea-rope-coil.png",
+      "sha256": "84312c2c7eca4720a9f9125d175d4ef5b3b902bb5c594023f816657aa4226e6c",
+      "bytes": 36512
+    },
+    {
+      "path": "icons/icon-sea-rope-coil.svg",
+      "sha256": "067183fbc28320ff30037975d4782631865dd22ad55b62a92b308694d553bdf3",
+      "bytes": 8448
+    },
+    {
+      "path": "icons/icon-sea-ship-wheel.png",
+      "sha256": "d017b0ab96cad141f152ba267af1b3a0031c815dd39bcd6e502ac98bdd1cc3ed",
+      "bytes": 26725
+    },
+    {
+      "path": "icons/icon-sea-ship-wheel.svg",
+      "sha256": "3330997d89702f7e3f9e81f915c91bb51b913b91f8ef5ce69cb806599052ff29",
+      "bytes": 6598
+    },
+    {
+      "path": "icons/icon-sea-wooden-oar.png",
+      "sha256": "59c0ae14b32caddb5d66cdbcce399e7ebd51e2d4ea10ef4d4b961128ac930f92",
+      "bytes": 15780
+    },
+    {
+      "path": "icons/icon-sea-wooden-oar.svg",
+      "sha256": "226ec5537f1511f936c1eeed923c44c75e656515c48e164456f68d8e1625374b",
+      "bytes": 2485
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "227c59889fe52bff211dab74ccdd92ee80192b95be7fa96e4dd6033f7440f325",
+      "bytes": 253525
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-optician-shapechart-lightbox">
+  <!-- Open Kit CC0 original geometry: freestanding oiled walnut lightbox on two straight legs with a glowing ivory panel of solid circle square and triangle sight symbols in rows of decreasing size. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-optician-shapechart-lightbox</title>
+  <ellipse cx="128" cy="222" rx="84" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <rect x="70" y="150" width="12" height="56" rx="1" fill="#442814" stroke="#1c161e" stroke-width="4.2" stroke-linejoin="round"/>
+  <rect x="174" y="150" width="12" height="56" rx="1" fill="#442814" stroke="#1c161e" stroke-width="4.2" stroke-linejoin="round"/>
+  <polygon points="200,34 210,29 210,149 200,154" fill="#442814" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="56,34 66,29 210,29 200,34" fill="#94643e" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="56" y="34" width="144" height="120" rx="0" fill="#6a4228" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="68" y="46" width="120" height="96" rx="3" fill="#fffaee" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="86" cy="72" rx="14" ry="14" fill="#1c161e" />
+  <rect x="115.4" y="59.4" width="25.2" height="25.2" rx="0" fill="#22386e"/>
+  <polygon points="170,58 184,83.2 156,83.2" fill="#1a4e34" stroke="#1c161e" stroke-width="0" stroke-linejoin="round" />
+  <rect x="79.4" y="93.9" width="16.2" height="16.2" rx="0" fill="#22386e"/>
+  <polygon points="114.5,93 123.5,109.2 105.5,109.2" fill="#1a4e34" stroke="#1c161e" stroke-width="0" stroke-linejoin="round" />
+  <ellipse cx="141.5" cy="102" rx="9" ry="9" fill="#1c161e" />
+  <rect x="160.4" y="93.9" width="16.2" height="16.2" rx="0" fill="#22386e"/>
+  <polygon points="83,118 89,128.8 77,128.8" fill="#1a4e34" stroke="#1c161e" stroke-width="0" stroke-linejoin="round" />
+  <ellipse cx="101" cy="124" rx="6" ry="6" fill="#1c161e" />
+  <rect x="113.6" y="118.6" width="10.8" height="10.8" rx="0" fill="#22386e"/>
+  <polygon points="137,118 143,128.8 131,128.8" fill="#1a4e34" stroke="#1c161e" stroke-width="0" stroke-linejoin="round" />
+  <ellipse cx="155" cy="124" rx="6" ry="6" fill="#1c161e" />
+  <rect x="167.6" y="118.6" width="10.8" height="10.8" rx="0" fill="#22386e"/>
+  <rect x="64" y="154" width="128" height="8" rx="1" fill="#94643e" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  </g>
+</svg>

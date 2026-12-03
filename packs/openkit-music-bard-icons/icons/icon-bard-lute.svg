@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-bard-lute">
+  <!-- Open Kit CC0 original geometry: warm pear-bodied wooden lute angled diagonally with a six-petal rosette, a fretted neck, a tilted pegbox, and parallel strings. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-bard-lute</title>
+  <g transform="translate(0 10) rotate(34 128 128) translate(128 128) scale(0.86) translate(-128 -128)">
+  <path d="M116 44 H140 L136 8 Q124 -10 98 -8 L94 10 Q110 12 116 28 Z" fill="#4a2812" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M116 40 H140 V150 H116 Z" fill="#4a2812" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M120 40 H125 V146 H120 Z" fill="#74421e" opacity="0.8"/>
+  <path d="M128 96 C92 100 76 130 74 168 C72 206 96 234 128 234 C160 234 184 206 182 168 C180 130 164 100 128 96 Z" fill="#b8702c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <g transform="translate(128 168) scale(0.86) translate(-128 -168)">
+  <path d="M128 96 C92 100 76 130 74 168 C72 206 96 234 128 234 C160 234 184 206 182 168 C180 130 164 100 128 96 Z" fill="#e0a050" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  </g>
+  <path d="M84 150 C86 128 100 112 118 106 C100 124 94 150 96 180 C88 172 84 162 84 150 Z" fill="#f8d090" opacity="0.85"/>
+  <path d="M156 128 C170 140 178 170 168 204 C164 216 154 226 142 230 C168 210 174 170 156 128 Z" fill="#6a3412" opacity="0.6"/>
+  <path d="M116 100 H140 V152 H116 Z" fill="#4a2812" />
+  <path d="M116 56 H121" fill="none" stroke="#f4dc98" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M135 56 H140" fill="none" stroke="#f4dc98" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M116 71 H121" fill="none" stroke="#f4dc98" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M135 71 H140" fill="none" stroke="#f4dc98" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M116 86 H121" fill="none" stroke="#f4dc98" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M135 86 H140" fill="none" stroke="#f4dc98" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M116 101 H121" fill="none" stroke="#f4dc98" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M135 101 H140" fill="none" stroke="#f4dc98" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M116 116 H121" fill="none" stroke="#f4dc98" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M135 116 H140" fill="none" stroke="#f4dc98" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M116 131 H121" fill="none" stroke="#f4dc98" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M135 131 H140" fill="none" stroke="#f4dc98" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M116 40 V152" fill="none" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M140 40 V152" fill="none" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M106 214 H150 V222 H106 Z" fill="#4a2812" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M122 44 V214" fill="none" stroke="#1c161e" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 44 V214" fill="none" stroke="#1c161e" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M134 44 V214" fill="none" stroke="#1c161e" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M122 44 V214" fill="none" stroke="#f6ecc8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 44 V214" fill="none" stroke="#f6ecc8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M134 44 V214" fill="none" stroke="#f6ecc8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <circle cx="128" cy="176" r="30" fill="#2a160c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <ellipse cx="141.9" cy="184" rx="10" ry="5.5" fill="#e0a050" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" transform="rotate(30 141.9 184)" />
+  <ellipse cx="139.9" cy="182.5" rx="4" ry="1.8" fill="#f8d090" transform="rotate(30 139.9 182.5)" />
+  <ellipse cx="128" cy="192" rx="10" ry="5.5" fill="#e0a050" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" transform="rotate(90 128 192)" />
+  <ellipse cx="126" cy="190.5" rx="4" ry="1.8" fill="#f8d090" transform="rotate(90 126 190.5)" />
+  <ellipse cx="114.1" cy="184" rx="10" ry="5.5" fill="#e0a050" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" transform="rotate(150 114.1 184)" />
+  <ellipse cx="112.1" cy="182.5" rx="4" ry="1.8" fill="#f8d090" transform="rotate(150 112.1 182.5)" />
+  <ellipse cx="114.1" cy="168" rx="10" ry="5.5" fill="#e0a050" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" transform="rotate(210 114.1 168)" />
+  <ellipse cx="112.1" cy="166.5" rx="4" ry="1.8" fill="#f8d090" transform="rotate(210 112.1 166.5)" />
+  <ellipse cx="128" cy="160" rx="10" ry="5.5" fill="#e0a050" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" transform="rotate(270 128 160)" />
+  <ellipse cx="126" cy="158.5" rx="4" ry="1.8" fill="#f8d090" transform="rotate(270 126 158.5)" />
+  <ellipse cx="141.9" cy="168" rx="10" ry="5.5" fill="#e0a050" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" transform="rotate(330 141.9 168)" />
+  <ellipse cx="139.9" cy="166.5" rx="4" ry="1.8" fill="#f8d090" transform="rotate(330 139.9 166.5)" />
+  <circle cx="128" cy="176" r="30" fill="none" stroke="#f8d090" stroke-width="2" stroke-dasharray="3 5" opacity="0.8"/>
+  <circle cx="128" cy="176" r="6" fill="#2a160c" />
+  <circle cx="104" cy="4" r="6" fill="#d8b460" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <circle cx="100" cy="18" r="6" fill="#d8b460" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <path d="M114 38 H142 V46 H114 Z" fill="#d8b460" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  </g>
+</svg>

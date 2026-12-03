@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-fair-high-striker">
+  <!-- Open Kit CC0 original geometry: tall narrow strength test tower with painted score bands a brass bell on top and a wooden base pad with a mallet leaning beside it. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-fair-high-striker</title>
+  <defs><clipPath id="ht"><rect x="110" y="84" width="34" height="110"/></clipPath></defs>
+  <ellipse cx="126" cy="222" rx="100" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <polygon points="178,192 196,184 196,200 178,208" fill="#8a5a28" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="78,192 96,184 196,184 178,192" fill="#e8b274" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="78" y="192" width="100" height="16" rx="0" fill="#c88a4a" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <polygon points="144,84 160,76 160,186 144,194" fill="#8a5a28" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="110" y="84" width="34" height="110" rx="0" fill="#f8eed4" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="110" y="84.0" width="34" height="13.8" fill="#c8283c" stroke="#1c161e" stroke-width="2.4" clip-path="url(#ht)"/>
+  <rect x="110" y="97.8" width="34" height="13.8" fill="#f8eed4" stroke="#1c161e" stroke-width="2.4" clip-path="url(#ht)"/>
+  <rect x="110" y="111.5" width="34" height="13.8" fill="#1f9a9a" stroke="#1c161e" stroke-width="2.4" clip-path="url(#ht)"/>
+  <rect x="110" y="125.2" width="34" height="13.8" fill="#f0b82a" stroke="#1c161e" stroke-width="2.4" clip-path="url(#ht)"/>
+  <rect x="110" y="139.0" width="34" height="13.8" fill="#c8283c" stroke="#1c161e" stroke-width="2.4" clip-path="url(#ht)"/>
+  <rect x="110" y="152.8" width="34" height="13.8" fill="#f8eed4" stroke="#1c161e" stroke-width="2.4" clip-path="url(#ht)"/>
+  <rect x="110" y="166.5" width="34" height="13.8" fill="#1f9a9a" stroke="#1c161e" stroke-width="2.4" clip-path="url(#ht)"/>
+  <rect x="110" y="180.2" width="34" height="13.8" fill="#f0b82a" stroke="#1c161e" stroke-width="2.4" clip-path="url(#ht)"/>
+  <rect x="110" y="84" width="34" height="110" rx="0" fill="none" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <polygon points="149,83 155,80 155,186 149,189" fill="#2a1a30" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" />
+  <ellipse cx="152" cy="140" rx="4.6" ry="4.6" fill="#f0b82a" stroke="#1c161e" stroke-width="2.6" />
+  <rect x="106" y="76" width="42" height="10" rx="2" fill="#f0b82a" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round"/>
+  <path d="M110.0 72 C110.0 44 118.0 34 127.0 34 C136.0 34 144.0 44 144.0 72 Z" fill="#d8aa44" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M115.0 66 C115.0 48 119.0 42 122.0 40" fill="none" stroke="#f6dc88" stroke-width="3" stroke-linecap="round"/>
+  <ellipse cx="127" cy="73" rx="8" ry="4" fill="#9a6e1a" stroke="#1c161e" stroke-width="3.4" />
+  <ellipse cx="127" cy="32" rx="4" ry="4" fill="#d8aa44" stroke="#1c161e" stroke-width="3" />
+  <path d="M76 192 L106 146" fill="none" stroke="#1c161e" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M76 192 L106 146" fill="none" stroke="#e8b274" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="52" y="182" width="42" height="24" rx="6" fill="#c88a4a" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="52" y="182" width="6" height="24" rx="0" fill="#f0b82a" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <rect x="88" y="182" width="6" height="24" rx="0" fill="#f0b82a" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-cook-honey-dipper">
+  <!-- Open Kit CC0 original geometry: angled turned beechwood grooved honey dipper coated in glossy golden honey with a falling amber honey drop. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-cook-honey-dipper</title>
+  <g transform="translate(18 -16) rotate(30 128 128) translate(128 128) scale(0.9) translate(-128 -128)">
+  <path d="M114 38 C114 16 142 16 142 38 V60 H114 Z" fill="#e8c088" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M114 56 H142 V70 H114 Z" fill="#c8985c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M117 72 H139 V150 H117 Z" fill="#e8c088" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M121 74 H126 V148 H121 Z" fill="#f8e2b4" opacity="0.9"/>
+  <ellipse cx="128" cy="186" rx="44" ry="54" fill="#e8c088" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M92.4 160 Q128 167 163.6 160" fill="none" stroke="#c8985c" stroke-width="4.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M88.5 172 Q128 179 167.5 172" fill="none" stroke="#c8985c" stroke-width="4.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M87 184 Q128 191 169 184" fill="none" stroke="#c8985c" stroke-width="4.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M87.8 196 Q128 203 168.2 196" fill="none" stroke="#c8985c" stroke-width="4.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M90.8 208 Q128 215 165.2 208" fill="none" stroke="#c8985c" stroke-width="4.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M84 190 C84 184 96 192 104 188 C114 196 124 184 132 192 C142 184 152 194 160 188 C168 188 172 196 172 200 C172 222 152 240 128 240 C104 240 84 222 84 188 Z" fill="#f2a818" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M100 184 C100 202 108 218 120 226 C108 216 108 198 112 180 Z" fill="#ffd964" opacity="0.95"/>
+  <path d="M150 176 C158 190 156 216 140 230 C152 216 156 196 150 176 Z" fill="#c27208" opacity="0.45"/>
+  <path d="M92.5 204 Q128 211 163.5 204" fill="none" stroke="#c27208" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.6"/>
+  <path d="M97.4 216 Q128 223 158.6 216" fill="none" stroke="#c27208" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.6"/>
+  <path d="M106.3 228 Q128 235 149.7 228" fill="none" stroke="#c27208" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.6"/>
+  <ellipse cx="110" cy="200" rx="5" ry="9" fill="#fff3b0" transform="rotate(10 110 200)" opacity="0.9"/>
+  </g>
+  <path d="M92 206.4 C95.2 216.0 101.6 220.8 101.6 228.8 C101.6 236.8 82.4 236.8 82.4 228.8 C82.4 220.8 88.8 216.0 92 206.4 Z" fill="#f2a818" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M87.2 224 C86.4 228.8 89.6 232.0 92 232.0 C88.8 228.8 88.8 225.6 87.2 224 Z" fill="#ffd964" />
+</svg>

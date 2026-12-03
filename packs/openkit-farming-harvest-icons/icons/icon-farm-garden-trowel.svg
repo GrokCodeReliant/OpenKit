@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-farm-garden-trowel">
+  <!-- Open Kit CC0 original geometry: angled iron hand trowel with a scooped pointed blade, a curved tang, and a ribbed beechwood handle with a brass hanging loop. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-farm-garden-trowel</title>
+  <g transform="translate(-2 12) rotate(34 128 128) translate(128 128) scale(0.86) translate(-128 -128)">
+  <path d="M128 126 C128 100 112 92 112 70" fill="none" stroke="#1c161e" stroke-width="20" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 126 C128 100 112 92 112 70" fill="none" stroke="#767e88" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M98 120 C80 152 90 206 128 244 C166 206 176 152 158 120 Q128 108 98 120 Z" fill="#767e88" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <path d="M98 122 C84 156 92 200 118 232 C104 200 104 156 112 118 Z" fill="#a8b0ba" opacity="0.95"/>
+  <path d="M146 118 C168 150 160 204 132 236 C156 200 156 156 144 116 Z" fill="#454c54" opacity="0.6"/>
+  <path d="M128 128 V232" fill="none" stroke="#454c54" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M104 126 Q94 160 108 200" fill="none" stroke="#e4e8ee" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity="0.9"/>
+  <ellipse cx="128" cy="124" rx="26" ry="8" fill="#a8b0ba" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M96 58 H128 V76 H96 Z" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M102 61 H122 V65 H102 Z" fill="#f0d890" opacity="0.9"/>
+  <path d="M92 22 Q92 6 112 6 Q132 6 132 22 L130 58 H94 Z" fill="#d8a468" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M100 20 H108 L106 54 H101 Z" fill="#f0cc92" opacity="0.9"/>
+  <path d="M120 20 H126 L124 54 H119 Z" fill="#a06c34" opacity="0.55"/>
+  <path d="M94 22 H130" fill="none" stroke="#a06c34" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M94 30 H130" fill="none" stroke="#a06c34" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M94 38 H130" fill="none" stroke="#a06c34" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M94 46 H130" fill="none" stroke="#a06c34" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="112" cy="-6" rx="10" ry="11" fill="none" stroke="#1c161e" stroke-width="14"/>
+  <ellipse cx="112" cy="-6" rx="10" ry="11" fill="none" stroke="#d4aa58" stroke-width="6"/>
+  </g>
+</svg>

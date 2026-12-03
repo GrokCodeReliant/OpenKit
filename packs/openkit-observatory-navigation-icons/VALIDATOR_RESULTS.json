@@ -1,0 +1,396 @@
+{
+ "item_counts": {
+  "PASS": 8,
+  "FAIL": 0,
+  "denominator_items": 8
+ },
+ "atomic_checks": {
+  "per_item": 13,
+  "total": 104,
+  "global": {
+   "unique_png_hashes": true,
+   "unique_svg_hashes": true,
+   "item_count_8": true,
+   "credits_exact_line": true,
+   "manifest_lists_every_asset_and_doc_file": true,
+   "manifest_hashes_and_sizes_match": true
+  }
+ },
+ "results": [
+  {
+   "name": "icon-nav-astrolabe",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    47,
+    20,
+    208,
+    224
+   ],
+   "margin_min": 20,
+   "bbox_centre": [
+    127.5,
+    122.0
+   ],
+   "coverage": {
+    "32": 0.352,
+    "48": 0.342,
+    "64": 0.34
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "504dd07a0dd837602f591d6eacc91f6d9c8e37fc9f2b16a9fbd3b0800c2bcc74",
+   "sha256_png": "36bd08d82a5dc8cf2d49d588e1b713e82757143bb2c15d2c5e6a5473797dce7f"
+  },
+  {
+   "name": "icon-nav-celestial-globe",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    40,
+    19,
+    215,
+    229
+   ],
+   "margin_min": 19,
+   "bbox_centre": [
+    127.5,
+    124.0
+   ],
+   "coverage": {
+    "32": 0.389,
+    "48": 0.377,
+    "64": 0.369
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "c60a00428426119f705edcecc82572be4f7aad96893738348361772b9a77481d",
+   "sha256_png": "850f11b6ffdddd3a44b57aa4fc9f0cfff6ab89650e48f2a766d50a2e7788c3a2"
+  },
+  {
+   "name": "icon-nav-hourglass",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    44,
+    32,
+    211,
+    223
+   ],
+   "margin_min": 32,
+   "bbox_centre": [
+    127.5,
+    127.5
+   ],
+   "coverage": {
+    "32": 0.426,
+    "48": 0.416,
+    "64": 0.395
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "f463b9104c941284e62d759379e17e85512b530c5d92d79a27e24da1e8abf88a",
+   "sha256_png": "d2b84192c0df2b0a52bef9d3f6674826e163b6209ca492c21c0c28546e275f17"
+  },
+  {
+   "name": "icon-nav-orrery",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    40,
+    35,
+    214,
+    231
+   ],
+   "margin_min": 24,
+   "bbox_centre": [
+    127.0,
+    133.0
+   ],
+   "coverage": {
+    "32": 0.327,
+    "48": 0.313,
+    "64": 0.304
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "bfdd6c31c2a544faf840db1064ca381cad854e3bdf82a50a0b7985989ad3c05e",
+   "sha256_png": "5815c0900f305dfd809656926139db1ed85c928b608982411786242be2355c1b"
+  },
+  {
+   "name": "icon-nav-sextant",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    18,
+    41,
+    222,
+    218
+   ],
+   "margin_min": 18,
+   "bbox_centre": [
+    120.0,
+    129.5
+   ],
+   "coverage": {
+    "32": 0.304,
+    "48": 0.295,
+    "64": 0.289
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "7c96d6c4f35f8fbeda7d7a0f793f778d9a0486b0ad7e6eb5e27a007511014b5d",
+   "sha256_png": "6a702b6088812a796488457b6ba4b527cfe03865b98aaf3a5b92ef7883b12c65"
+  },
+  {
+   "name": "icon-nav-spyglass",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    19,
+    37,
+    234,
+    211
+   ],
+   "margin_min": 19,
+   "bbox_centre": [
+    126.5,
+    124.0
+   ],
+   "coverage": {
+    "32": 0.202,
+    "48": 0.196,
+    "64": 0.194
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "8be10db220248768742f66458acdabf6e76917d59992361ff71c0871a7c41983",
+   "sha256_png": "1499bc433ae3320779185d670d7cd1e682e85613f23e506d1a67ad4f97ebb8c8"
+  },
+  {
+   "name": "icon-nav-star-chart",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    38,
+    40,
+    217,
+    224
+   ],
+   "margin_min": 31,
+   "bbox_centre": [
+    127.5,
+    132.0
+   ],
+   "coverage": {
+    "32": 0.418,
+    "48": 0.412,
+    "64": 0.408
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "9dd9cc2046e6135b1b5e34f24703ffec1a241cf0b03c768e0d112ba12242a63c",
+   "sha256_png": "5a87f33736628dc533a87a90713032cc501fe142c93bccdf166a5f44ba29d622"
+  },
+  {
+   "name": "icon-nav-sundial",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    29,
+    45,
+    226,
+    209
+   ],
+   "margin_min": 29,
+   "bbox_centre": [
+    127.5,
+    127.0
+   ],
+   "coverage": {
+    "32": 0.352,
+    "48": 0.351,
+    "64": 0.343
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "6a83abaa88c439b1846162a1cb4ec5bd334ffacf65bfdfe91cbb68569b94f61c",
+   "sha256_png": "7a53a74da8175477533d6834490b2a4ce7568be9f93f1684fbca5070ba41618f"
+  }
+ ],
+ "manifest_sha256": "95576598769a8eacf9877714d2d846ed9559f6955b9741841c3c8ab3776028e8"
+}

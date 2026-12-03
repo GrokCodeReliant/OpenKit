@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-fishing-angling-icons",
+  "family": "fishing-angling-icons",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "inventory icon visual-center on an untrimmed 256x256 canvas",
+  "layout": "icons/<name>.svg + icons/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and carry their own listing",
+  "items": [
+    {
+      "id": "icon-fish-bait-jar",
+      "kind": "icon",
+      "function": "round glass angler's bait jar with a perforated brass lid, dark rich soil inside, and two plump pink-brown earthworms curled against the glass",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-fish-bait-jar.svg",
+      "png": "icons/icon-fish-bait-jar.png",
+      "sha256_svg": "9b7997be3f2551bdffc3a36567e6baf344109d773c66145ce9c335d36a512a8f",
+      "bytes_svg": 4362,
+      "sha256_png": "3985a066d7dd2be9a9f98b35a30d76c70eb50e5f41d34e123e679e7ede75fefc",
+      "bytes_png": 20260
+    },
+    {
+      "id": "icon-fish-bobber-float",
+      "kind": "icon",
+      "function": "bold two-tone crimson and cream spherical fishing bobber float with a tapered wooden peg tip and a brass bottom eye ring",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-fish-bobber-float.svg",
+      "png": "icons/icon-fish-bobber-float.png",
+      "sha256_svg": "86b8057bef624009f466cc5cc855933b9b86af2a31b346934f725cb26b150cb7",
+      "bytes_svg": 2059,
+      "sha256_png": "7f2ea4a7cd9d86f847959abc424828f399e10041426e3b206e5703bc057f25e3",
+      "bytes_png": 11151
+    },
+    {
+      "id": "icon-fish-landing-net",
+      "kind": "icon",
+      "function": "wooden-handled river landing net with a warm timber hoop and a pocket of scalloped curved horizontal folds",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-fish-landing-net.svg",
+      "png": "icons/icon-fish-landing-net.png",
+      "sha256_svg": "2a968d79eabac7135f8519d26c69fcf0708ea0bb6f6d7e149e1d7b18497edb53",
+      "bytes_svg": 8116,
+      "sha256_png": "54029e19ac5d1e4417d71c1a0e1cd5cd31c4f0e1c02c4f2a25ef62195e2635e2",
+      "bytes_png": 24014
+    },
+    {
+      "id": "icon-fish-shell-lure",
+      "kind": "icon",
+      "function": "pearlescent teal and mother-of-pearl spoon fishing lure with a bright red glass bead, a curved metal shimmer plate, and a single trailing silver hook",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-fish-shell-lure.svg",
+      "png": "icons/icon-fish-shell-lure.png",
+      "sha256_svg": "30069a27e504c3fdf212e2fbc497e71cb1bdc25d11cf062e48782fef3d1d9073",
+      "bytes_svg": 2874,
+      "sha256_png": "d29370ae251214ad7fac889001ca24f0a4716a975feca5b51ba59dd9385b21d6",
+      "bytes_png": 17454
+    },
+    {
+      "id": "icon-fish-tackle-hook",
+      "kind": "icon",
+      "function": "gleaming curved forged-steel barbed fishing hook with a coiled brass eye loop and a bright feather-tuft dry fly tied to the shank",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-fish-tackle-hook.svg",
+      "png": "icons/icon-fish-tackle-hook.png",
+      "sha256_svg": "ec9b86711299f7f4c501ae28de636662c8a2ef898ecb5e27aad68e9515329488",
+      "bytes_svg": 4270,
+      "sha256_png": "5a0dddeb2b4615eb4f2d068cf84bd6dc96fccb216285a78bd7183a2f6ecef2ac",
+      "bytes_png": 15346
+    },
+    {
+      "id": "icon-fish-trout-catch",
+      "kind": "icon",
+      "function": "curved freshly caught river trout with an olive-silver back, a rosy side stripe, dark speckles, a fanned dorsal fin, and a forked tail",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-fish-trout-catch.svg",
+      "png": "icons/icon-fish-trout-catch.png",
+      "sha256_svg": "9c03b6672d6a1c6357941d2fb10e45f76360cc3805447a6c83548628065725e2",
+      "bytes_svg": 9689,
+      "sha256_png": "9a4698b0fbb1181416d74d1a75bc705a2aa0f4957b4681399c7bf3a4a71f2ce0",
+      "bytes_png": 14499
+    },
+    {
+      "id": "icon-fish-wicker-creel",
+      "kind": "icon",
+      "function": "classic oval woven-willow angler's creel basket with a hinged lid, a leather buckle strap, and a small silvery fish tail peeking from the slot",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-fish-wicker-creel.svg",
+      "png": "icons/icon-fish-wicker-creel.png",
+      "sha256_svg": "35c8d2017040e499a66687d89aca5f5347d5c9075f5d5d325d235fa98666e72f",
+      "bytes_svg": 23815,
+      "sha256_png": "bd05d13aa0f20b8502d6bad6488eec923ebc370810a942552ff3cc4cf03fc9d7",
+      "bytes_png": 27044
+    },
+    {
+      "id": "icon-fish-wooden-rod",
+      "kind": "icon",
+      "function": "curved bamboo fishing pole angled diagonally with a brass line reel near the cork grip and a thin line drooping to a tiny silver hook",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-fish-wooden-rod.svg",
+      "png": "icons/icon-fish-wooden-rod.png",
+      "sha256_svg": "14b1a1d26c4c79b87b3d974351f04efaf449d5c5ace4217940865a5321d64367",
+      "bytes_svg": 9370,
+      "sha256_png": "e52f14c524c94c22b8eb462c6b4dd73103f24fd28beac8377e150e80aa5c0cd0",
+      "bytes_png": 21990
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "6ed1309fcf6dafd4eb09722f90081d2b682cbccd8181cbfc7279a584732a3ec4",
+      "bytes": 2470
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "fed1832791e0714067db503080693a9c60011e30c85ef79cd7220d46cf02a861",
+      "bytes": 952
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "8213eba073d5a3ff5c807c1dc54fd8762f4b1fd3dd08e81b07a13b4db84c315b",
+      "bytes": 3435
+    },
+    {
+      "path": "icons/icon-fish-bait-jar.png",
+      "sha256": "3985a066d7dd2be9a9f98b35a30d76c70eb50e5f41d34e123e679e7ede75fefc",
+      "bytes": 20260
+    },
+    {
+      "path": "icons/icon-fish-bait-jar.svg",
+      "sha256": "9b7997be3f2551bdffc3a36567e6baf344109d773c66145ce9c335d36a512a8f",
+      "bytes": 4362
+    },
+    {
+      "path": "icons/icon-fish-bobber-float.png",
+      "sha256": "7f2ea4a7cd9d86f847959abc424828f399e10041426e3b206e5703bc057f25e3",
+      "bytes": 11151
+    },
+    {
+      "path": "icons/icon-fish-bobber-float.svg",
+      "sha256": "86b8057bef624009f466cc5cc855933b9b86af2a31b346934f725cb26b150cb7",
+      "bytes": 2059
+    },
+    {
+      "path": "icons/icon-fish-landing-net.png",
+      "sha256": "54029e19ac5d1e4417d71c1a0e1cd5cd31c4f0e1c02c4f2a25ef62195e2635e2",
+      "bytes": 24014
+    },
+    {
+      "path": "icons/icon-fish-landing-net.svg",
+      "sha256": "2a968d79eabac7135f8519d26c69fcf0708ea0bb6f6d7e149e1d7b18497edb53",
+      "bytes": 8116
+    },
+    {
+      "path": "icons/icon-fish-shell-lure.png",
+      "sha256": "d29370ae251214ad7fac889001ca24f0a4716a975feca5b51ba59dd9385b21d6",
+      "bytes": 17454
+    },
+    {
+      "path": "icons/icon-fish-shell-lure.svg",
+      "sha256": "30069a27e504c3fdf212e2fbc497e71cb1bdc25d11cf062e48782fef3d1d9073",
+      "bytes": 2874
+    },
+    {
+      "path": "icons/icon-fish-tackle-hook.png",
+      "sha256": "5a0dddeb2b4615eb4f2d068cf84bd6dc96fccb216285a78bd7183a2f6ecef2ac",
+      "bytes": 15346
+    },
+    {
+      "path": "icons/icon-fish-tackle-hook.svg",
+      "sha256": "ec9b86711299f7f4c501ae28de636662c8a2ef898ecb5e27aad68e9515329488",
+      "bytes": 4270
+    },
+    {
+      "path": "icons/icon-fish-trout-catch.png",
+      "sha256": "9a4698b0fbb1181416d74d1a75bc705a2aa0f4957b4681399c7bf3a4a71f2ce0",
+      "bytes": 14499
+    },
+    {
+      "path": "icons/icon-fish-trout-catch.svg",
+      "sha256": "9c03b6672d6a1c6357941d2fb10e45f76360cc3805447a6c83548628065725e2",
+      "bytes": 9689
+    },
+    {
+      "path": "icons/icon-fish-wicker-creel.png",
+      "sha256": "bd05d13aa0f20b8502d6bad6488eec923ebc370810a942552ff3cc4cf03fc9d7",
+      "bytes": 27044
+    },
+    {
+      "path": "icons/icon-fish-wicker-creel.svg",
+      "sha256": "35c8d2017040e499a66687d89aca5f5347d5c9075f5d5d325d235fa98666e72f",
+      "bytes": 23815
+    },
+    {
+      "path": "icons/icon-fish-wooden-rod.png",
+      "sha256": "e52f14c524c94c22b8eb462c6b4dd73103f24fd28beac8377e150e80aa5c0cd0",
+      "bytes": 21990
+    },
+    {
+      "path": "icons/icon-fish-wooden-rod.svg",
+      "sha256": "14b1a1d26c4c79b87b3d974351f04efaf449d5c5ace4217940865a5321d64367",
+      "bytes": 9370
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "3111d211336cd59e6051e0704fdd908d0d6054ca007d932a8fa2cd7ca8e16428",
+      "bytes": 221651
+    }
+  ]
+}

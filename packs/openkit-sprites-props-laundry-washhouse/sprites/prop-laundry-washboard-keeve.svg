@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-laundry-washboard-keeve">
+  <!-- Open Kit CC0 original geometry: round stave built ash wash keeve with iron hoops brimming with frothy pale aqua suds and a brass washboard leaning inside. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-laundry-washboard-keeve</title>
+  <ellipse cx="126" cy="222" rx="104" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <g transform="rotate(14 150 90)">
+  <rect x="130" y="44" width="44" height="84" rx="3" fill="#c8b89a" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round"/>
+  <rect x="138" y="54" width="28" height="56" rx="1" fill="#d8aa44" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="140" y="58" width="24" height="2" rx="0" fill="#9a6e1a"/>
+  <rect x="140" y="64" width="24" height="2" rx="0" fill="#9a6e1a"/>
+  <rect x="140" y="70" width="24" height="2" rx="0" fill="#9a6e1a"/>
+  <rect x="140" y="76" width="24" height="2" rx="0" fill="#9a6e1a"/>
+  <rect x="140" y="82" width="24" height="2" rx="0" fill="#9a6e1a"/>
+  <rect x="140" y="88" width="24" height="2" rx="0" fill="#9a6e1a"/>
+  <rect x="140" y="94" width="24" height="2" rx="0" fill="#9a6e1a"/>
+  <rect x="140" y="100" width="24" height="2" rx="0" fill="#9a6e1a"/>
+  <rect x="140" y="106" width="24" height="2" rx="0" fill="#9a6e1a"/>
+  </g>
+  <path d="M60 112 L196 112 L186 206 L70 206 Z" fill="#c8b89a" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <polygon points="77,114 94,114 99,204 84.5,204" fill="#e4d8bc" stroke="#1c161e" stroke-width="0" stroke-linejoin="round" />
+  <polygon points="111,114 128,114 128,204 113.5,204" fill="#e4d8bc" stroke="#1c161e" stroke-width="0" stroke-linejoin="round" />
+  <polygon points="145,114 162,114 157,204 142.5,204" fill="#e4d8bc" stroke="#1c161e" stroke-width="0" stroke-linejoin="round" />
+  <polygon points="179,114 196,114 186,204 171.5,204" fill="#e4d8bc" stroke="#1c161e" stroke-width="0" stroke-linejoin="round" />
+  <polygon points="61.7,128 194.3,128 193.5,136 62.5,136" fill="#5a5e66" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" />
+  <polygon points="67.5,182 188.5,182 187.7,190 68.3,190" fill="#5a5e66" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" />
+  <path d="M60 112 L196 112 L186 206 L70 206 Z" fill="none" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="128" cy="112" rx="70" ry="12" fill="#8a7a5c" stroke="#1c161e" stroke-width="4.6" />
+  <circle cx="72" cy="108" r="12" fill="#bfe8e8" stroke="#1c161e" stroke-width="3"/>
+  <circle cx="92" cy="100" r="14" fill="#bfe8e8" stroke="#1c161e" stroke-width="3"/>
+  <circle cx="114" cy="104" r="13" fill="#bfe8e8" stroke="#1c161e" stroke-width="3"/>
+  <circle cx="182" cy="106" r="12" fill="#bfe8e8" stroke="#1c161e" stroke-width="3"/>
+  <circle cx="96" cy="112" r="10" fill="#bfe8e8" stroke="#1c161e" stroke-width="3"/>
+  <circle cx="164" cy="112" r="10" fill="#bfe8e8" stroke="#1c161e" stroke-width="3"/>
+  <circle cx="130" cy="112" r="9" fill="#bfe8e8" stroke="#1c161e" stroke-width="3"/>
+  <circle cx="90" cy="96" r="4" fill="#eefcfc"/>
+  <circle cx="112" cy="98" r="3.4" fill="#eefcfc"/>
+  <circle cx="180" cy="102" r="3" fill="#eefcfc"/>
+  <circle cx="62" cy="84" r="4" fill="#eefcfc" stroke="#1c161e" stroke-width="2"/><circle cx="74" cy="76" r="2.6" fill="#eefcfc" stroke="#1c161e" stroke-width="1.6"/>
+  </g>
+</svg>

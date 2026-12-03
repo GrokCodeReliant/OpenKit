@@ -1,0 +1,393 @@
+{
+ "item_counts": {
+  "PASS": 8,
+  "FAIL": 0,
+  "denominator_items": 8
+ },
+ "atomic_checks": {
+  "per_item": 16,
+  "total": 128,
+  "global": {
+   "unique_png_hashes": true,
+   "unique_svg_hashes": true,
+   "item_count_8": true,
+   "credits_exact_line": true,
+   "license_byte_identical_cc0": true,
+   "inventory_source_line": true,
+   "mark_word_grep_word_boundary_zero": true,
+   "no_wave_ids_in_docs_or_manifest": true,
+   "manifest_lists_every_asset_and_doc_file": true,
+   "manifest_hashes_and_sizes_match": true,
+   "sheet_png_present": true
+  }
+ },
+ "results": [
+  {
+   "name": "prop-tavern-bar-counter",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    23,
+    76,
+    223,
+    227
+   ],
+   "margin_min": 23,
+   "footing_row": 218,
+   "coverage": {
+    "32": 0.393,
+    "48": 0.382,
+    "64": 0.387
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "20e4f0971317fa324ed00dba83d1c560d82c3b690ed0be601026ec24e88a3a80",
+   "sha256_png": "eefa562313f9a54feae71d98ed386b3770c33ea0a59660ac90fb29519df5643b"
+  },
+  {
+   "name": "prop-tavern-bench-oak",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    24,
+    107,
+    219,
+    227
+   ],
+   "margin_min": 24,
+   "footing_row": 218,
+   "coverage": {
+    "32": 0.279,
+    "48": 0.27,
+    "64": 0.266
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "9f5cfef1a5dccdf4830e24136df81d19c187b932f4da34bae72bff6b58f54959",
+   "sha256_png": "589e488b271bc35d41f438581278b8058ab00d0526d754d637457eb79c3a293c"
+  },
+  {
+   "name": "prop-tavern-hanging-sign",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    38,
+    19,
+    221,
+    225
+   ],
+   "margin_min": 19,
+   "footing_row": 218,
+   "coverage": {
+    "32": 0.34,
+    "48": 0.339,
+    "64": 0.333
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "9c6472e22e2ae5548d174aae464375b8bf4b541f9555097c3281d1df1a3dc2c2",
+   "sha256_png": "eaabbbabd798f4e706f475e25703ac26aede16655298fadd945dc2bfa197d8a0"
+  },
+  {
+   "name": "prop-tavern-hearth-stone",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    24,
+    23,
+    234,
+    227
+   ],
+   "margin_min": 21,
+   "footing_row": 218,
+   "coverage": {
+    "32": 0.5,
+    "48": 0.484,
+    "64": 0.48
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "717eb200fbceb8682f9cbc1a14157d976cbdb9be65ccba2f6103e83efb5082fb",
+   "sha256_png": "bf75b24a9566e897f3dd5057d5952cc99c48c4cdad4e07dab5392dbaf9b65598"
+  },
+  {
+   "name": "prop-tavern-keg-stand",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    30,
+    93,
+    225,
+    227
+   ],
+   "margin_min": 28,
+   "footing_row": 218,
+   "coverage": {
+    "32": 0.304,
+    "48": 0.298,
+    "64": 0.299
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "c17ef88307b00181df186fb0bdda6541415d80208b3fad940df7036bdfa714b1",
+   "sha256_png": "ee3ba43f4988a5b92575933133743bb2ddf56ad749e7b9eb19ae0b48edb73ac8"
+  },
+  {
+   "name": "prop-tavern-shelf-bottles",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    31,
+    27,
+    224,
+    226
+   ],
+   "margin_min": 27,
+   "footing_row": 218,
+   "coverage": {
+    "32": 0.586,
+    "48": 0.577,
+    "64": 0.556
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "4fd63fa0a2414db100ac6fbeaa6e13de5d49a6551c13a15740c1170281b233ee",
+   "sha256_png": "fec483b4a17efa5f55a61af592f684cc23891f73318716dbef5c6477a7b6ac3f"
+  },
+  {
+   "name": "prop-tavern-stool-wood",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    64,
+    77,
+    191,
+    226
+   ],
+   "margin_min": 29,
+   "footing_row": 217,
+   "coverage": {
+    "32": 0.215,
+    "48": 0.204,
+    "64": 0.2
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "b2374ca85adf70ab54af39867d588bcb8d561029ca70b6d5adb4e4ff2f0f12a4",
+   "sha256_png": "3a9b02b48501a25a600c5aa16d2b151282cf0ab90ce62419b24eb04d460dc91d"
+  },
+  {
+   "name": "prop-tavern-table-round",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    40,
+    78,
+    215,
+    227
+   ],
+   "margin_min": 28,
+   "footing_row": 220,
+   "coverage": {
+    "32": 0.267,
+    "48": 0.27,
+    "64": 0.273
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "2c3dad8b7864a35bb7a44a3cecadd67e502d48a15f0135fca70c226f6fa57203",
+   "sha256_png": "f19ff2b82220f17369804dd8622d3ed3ceff02b1be1a3a376469eb3db93c1296"
+  }
+ ],
+ "manifest_sha256": "12b8ffb28d3127ff2ebd2f07e742ed170e117b03671c996ea14d3892e5654fac"
+}

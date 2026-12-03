@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-woodtoy-rainbow-xylophone">
+  <!-- Open Kit CC0 original geometry: rainbow wooden xylophone with six graduated painted bars and brass rivets on a birch stand with two parallel ball mallets resting in front. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-woodtoy-rainbow-xylophone</title>
+  <ellipse cx="126" cy="222" rx="104" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <rect x="52" y="150" width="14" height="56" rx="1" fill="#b08c54" stroke="#1c161e" stroke-width="4.2" stroke-linejoin="round"/>
+  <rect x="188" y="150" width="14" height="56" rx="1" fill="#b08c54" stroke="#1c161e" stroke-width="4.2" stroke-linejoin="round"/>
+  <polygon points="208,136 218,131 218,147 208,152" fill="#b08c54" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round" />
+  <polygon points="40,136 50,131 218,131 208,136" fill="#f8e4b4" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round" />
+  <rect x="40" y="136" width="168" height="16" rx="0" fill="#e8c88c" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round"/>
+  <polygon points="58,132 196,132 190,110 66,98" fill="#9a6a40" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round" />
+  <rect x="66" y="72" width="17" height="56" rx="2" fill="#d63a30" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="69" y="75" width="3" height="47" fill="#f0705e"/>
+  <circle cx="74.5" cy="78" r="1.6" fill="#d8aa44" stroke="#1c161e" stroke-width="1.2"/>
+  <circle cx="74.5" cy="122" r="1.6" fill="#d8aa44" stroke="#1c161e" stroke-width="1.2"/>
+  <rect x="87" y="78" width="17" height="50" rx="2" fill="#f08a30" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="90" y="81" width="3" height="41" fill="#ffb870"/>
+  <circle cx="95.5" cy="84" r="1.6" fill="#d8aa44" stroke="#1c161e" stroke-width="1.2"/>
+  <circle cx="95.5" cy="122" r="1.6" fill="#d8aa44" stroke="#1c161e" stroke-width="1.2"/>
+  <rect x="108" y="84" width="17" height="44" rx="2" fill="#f4c832" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="111" y="87" width="3" height="35" fill="#fff08a"/>
+  <circle cx="116.5" cy="90" r="1.6" fill="#d8aa44" stroke="#1c161e" stroke-width="1.2"/>
+  <circle cx="116.5" cy="122" r="1.6" fill="#d8aa44" stroke="#1c161e" stroke-width="1.2"/>
+  <rect x="129" y="90" width="17" height="38" rx="2" fill="#2e9a5a" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="132" y="93" width="3" height="29" fill="#6ac88a"/>
+  <circle cx="137.5" cy="96" r="1.6" fill="#d8aa44" stroke="#1c161e" stroke-width="1.2"/>
+  <circle cx="137.5" cy="122" r="1.6" fill="#d8aa44" stroke="#1c161e" stroke-width="1.2"/>
+  <rect x="150" y="96" width="17" height="32" rx="2" fill="#2e62c0" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="153" y="99" width="3" height="23" fill="#6a98e8"/>
+  <circle cx="158.5" cy="102" r="1.6" fill="#d8aa44" stroke="#1c161e" stroke-width="1.2"/>
+  <circle cx="158.5" cy="122" r="1.6" fill="#d8aa44" stroke="#1c161e" stroke-width="1.2"/>
+  <rect x="171" y="102" width="17" height="26" rx="2" fill="#8a5ac0" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="174" y="105" width="3" height="17" fill="#b48ae0"/>
+  <circle cx="179.5" cy="108" r="1.6" fill="#d8aa44" stroke="#1c161e" stroke-width="1.2"/>
+  <circle cx="179.5" cy="122" r="1.6" fill="#d8aa44" stroke="#1c161e" stroke-width="1.2"/>
+  <path d="M88 126 L158 126" fill="none" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M88 126 L158 126" fill="none" stroke="#f8e4b4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="162" cy="126" rx="5" ry="4" fill="#d63a30" stroke="#1c161e" stroke-width="2.2" />
+  <path d="M94 133 L164 133" fill="none" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M94 133 L164 133" fill="none" stroke="#f8e4b4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="168" cy="133" rx="5" ry="4" fill="#2e62c0" stroke="#1c161e" stroke-width="2.2" />
+  </g>
+</svg>

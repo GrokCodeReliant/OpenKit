@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-bind-ink-brayer">
+  <!-- Open Kit CC0 original geometry: angled wooden-handled rubber printmaker ink roller brayer with a glossy charcoal-black ink sheen across the cylindrical roller and a brass yoke frame. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-bind-ink-brayer</title>
+  <g transform="translate(-10 0) rotate(-18 128 128) translate(128 128) scale(0.92) translate(-128 -128)">
+  <path d="M128 106 V34" fill="none" stroke="#1c161e" stroke-width="30" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 106 V34" fill="none" stroke="#5e3a24" stroke-width="20" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M122 40 V100" fill="none" stroke="#8a5a38" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" opacity="0.85"/>
+  <ellipse cx="128" cy="32" rx="12" ry="8" fill="#8a5a38" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M112 100 H144 V118 H112 Z" fill="#c8963a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M116 103 H140 V108 H116 Z" fill="#fff0b0" opacity="0.9"/>
+  <path d="M46 170 C46 134 105.2 120 120 116" fill="none" stroke="#1c161e" stroke-width="15" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M46 170 C46 134 105.2 120 120 116" fill="none" stroke="#c8963a" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M46 170 C46 134 105.2 120 120 116" fill="none" stroke="#fff0b0" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" transform="translate(-1.5 -1.5)" opacity="0.9"/>
+  <path d="M210 170 C210 134 150.8 120 136 116" fill="none" stroke="#1c161e" stroke-width="15" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M210 170 C210 134 150.8 120 136 116" fill="none" stroke="#c8963a" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M210 170 C210 134 150.8 120 136 116" fill="none" stroke="#fff0b0" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" transform="translate(-1.5 -1.5)" opacity="0.9"/>
+  <path d="M44 144 H208 V208 H44 Z" fill="#34323e" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <path d="M50 150 H202 V164 H50 Z" fill="#6a6676" opacity="0.9"/>
+  <path d="M54 153 H198 V158 H54 Z" fill="#ffffff" opacity="0.75"/>
+  <path d="M50 190 H202 V204 H50 Z" fill="#16141c" opacity="0.7"/>
+  <ellipse cx="44" cy="176" rx="14" ry="32" fill="#16141c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <ellipse cx="208" cy="176" rx="14" ry="32" fill="#6a6676" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <ellipse cx="208" cy="176" rx="6" ry="14" fill="#34323e" />
+  <circle cx="44" cy="176" r="8" fill="#c8963a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <circle cx="208" cy="176" r="8" fill="#c8963a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <circle cx="206" cy="174" r="2.4" fill="#fff0b0" />
+  </g>
+</svg>

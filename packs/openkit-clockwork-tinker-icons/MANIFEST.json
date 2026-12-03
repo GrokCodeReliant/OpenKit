@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-clockwork-tinker-icons",
+  "family": "clockwork-tinker-icons",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "inventory icon visual-center on an untrimmed 256x256 canvas",
+  "layout": "icons/<name>.svg + icons/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and carry their own listing",
+  "items": [
+    {
+      "id": "icon-tinker-brass-gear",
+      "kind": "icon",
+      "function": "chunky toothed brass gear wheel with five rounded cut-out spokes around a hub",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-tinker-brass-gear.svg",
+      "png": "icons/icon-tinker-brass-gear.png",
+      "sha256_svg": "3d10a86804c5e4efae09b46ea96137006f2eeca70cf2ec0c7042f30368cfbea5",
+      "bytes_svg": 5555,
+      "sha256_png": "c736fecc13b872752084a18d6c3c19821706892f0c56e02961352aab8b65946f",
+      "bytes_png": 32110
+    },
+    {
+      "id": "icon-tinker-mainspring",
+      "kind": "icon",
+      "function": "tight blued-steel spiral mainspring coil with a hooked outer tail",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-tinker-mainspring.svg",
+      "png": "icons/icon-tinker-mainspring.png",
+      "sha256_svg": "c677579914087a8f5fabe196387ab37794bb43526b012c42e41c15d2244f7795",
+      "bytes_svg": 27136,
+      "sha256_png": "c78119a710cbe17d86345f9ab62ed2e3b46544c447f1cd9686b1250d5998d8b5",
+      "bytes_png": 35742
+    },
+    {
+      "id": "icon-tinker-oil-can",
+      "kind": "icon",
+      "function": "copper oil can with a long tapered spout, a thumb pump, and a single amber oil drop",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-tinker-oil-can.svg",
+      "png": "icons/icon-tinker-oil-can.png",
+      "sha256_svg": "5724c8ab2afe9442675e6a8d0fc56439c5513211efd6eac43b5d92fb3c282cfd",
+      "bytes_svg": 3223,
+      "sha256_png": "cf2d6b3b9bf713cdd4e2d21c7f46707d40ed5816de0261dd1366792c27a64491",
+      "bytes_png": 16079
+    },
+    {
+      "id": "icon-tinker-pendulum-bob",
+      "kind": "icon",
+      "function": "slender brass pendulum rod ending in a round polished brass bob, hanging from a small walnut bracket",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-tinker-pendulum-bob.svg",
+      "png": "icons/icon-tinker-pendulum-bob.png",
+      "sha256_svg": "37eafb6d68f6519f27e7de17d4180836f643b2a18c37a67986038475ecd8a690",
+      "bytes_svg": 2706,
+      "sha256_png": "84c25106d57391d05a4f69312a3e89935977217692da5a2e195e266771378fee",
+      "bytes_png": 13202
+    },
+    {
+      "id": "icon-tinker-pocket-watch",
+      "kind": "icon",
+      "function": "open-face silver pocket watch with an ivory dial, twelve tick dots, a crown, a short curving chain stub, and two hands starting at the center pivot",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-tinker-pocket-watch.svg",
+      "png": "icons/icon-tinker-pocket-watch.png",
+      "sha256_svg": "e0f60b90cfd24ebf5518c50d9e625d4b98cbcf8677182bf91e4e30c66ce28336",
+      "bytes_svg": 4064,
+      "sha256_png": "9576c8791ca084aac5f77a45b3e78052c69f721d6285c0adec7d1e8e9755097e",
+      "bytes_png": 29110
+    },
+    {
+      "id": "icon-tinker-pressure-gauge",
+      "kind": "icon",
+      "function": "round brass-rimmed pressure gauge with an ivory face, an arc of tick dots, a single ruby-tipped needle from the center pivot, and a short threaded stem",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-tinker-pressure-gauge.svg",
+      "png": "icons/icon-tinker-pressure-gauge.png",
+      "sha256_svg": "6c574440a888a3a0c191cf4b056b10cd93ceba5e2d4ddc5496d24c5ec7b647f5",
+      "bytes_svg": 3065,
+      "sha256_png": "ee83283493b12c256b7cad61ca484465d38f6392cb1bed6ded0a12b9207ab484",
+      "bytes_png": 24721
+    },
+    {
+      "id": "icon-tinker-ratchet-pawl",
+      "kind": "icon",
+      "function": "blued-steel ratchet wheel with sawtooth teeth and a silver pawl lever on a brass pivot with a ruby jewel resting against a tooth",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-tinker-ratchet-pawl.svg",
+      "png": "icons/icon-tinker-ratchet-pawl.png",
+      "sha256_svg": "970553c35c9711468deb79b93583c07b959909ed2be2c55af76e09b3f542ad09",
+      "bytes_svg": 4092,
+      "sha256_png": "b3556d869f48bb29cd5f7d31da9e0a17d7c065ede3bc2fad536d926bd472e24e",
+      "bytes_png": 23717
+    },
+    {
+      "id": "icon-tinker-winding-key",
+      "kind": "icon",
+      "function": "angled brass clockwork winding key with a rounded oval bow holding one hole and a square-socket shaft",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-tinker-winding-key.svg",
+      "png": "icons/icon-tinker-winding-key.png",
+      "sha256_svg": "ab75098e6cbb8a79b852efef64107ae67694b1a1da41ece085cbadf2e915ee3b",
+      "bytes_svg": 1860,
+      "sha256_png": "e5f52a3bea4b0d423be5884e121aeb5d407f2841adb963720426c15294dc3be3",
+      "bytes_png": 16568
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "c05df7a467342cae2e52c76e23423b2ab0673a481ffdda1cf544102724f42ec3",
+      "bytes": 2564
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "1df3280e12afe7644f30adca7b5a424902d81d75f4df2d0e7a3d38e944e01eb2",
+      "bytes": 981
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "82b7e977143e5bad3ad4838c1783abe739b5b6ddd792b5cfc04fcaaaeaaeac15",
+      "bytes": 3616
+    },
+    {
+      "path": "icons/icon-tinker-brass-gear.png",
+      "sha256": "c736fecc13b872752084a18d6c3c19821706892f0c56e02961352aab8b65946f",
+      "bytes": 32110
+    },
+    {
+      "path": "icons/icon-tinker-brass-gear.svg",
+      "sha256": "3d10a86804c5e4efae09b46ea96137006f2eeca70cf2ec0c7042f30368cfbea5",
+      "bytes": 5555
+    },
+    {
+      "path": "icons/icon-tinker-mainspring.png",
+      "sha256": "c78119a710cbe17d86345f9ab62ed2e3b46544c447f1cd9686b1250d5998d8b5",
+      "bytes": 35742
+    },
+    {
+      "path": "icons/icon-tinker-mainspring.svg",
+      "sha256": "c677579914087a8f5fabe196387ab37794bb43526b012c42e41c15d2244f7795",
+      "bytes": 27136
+    },
+    {
+      "path": "icons/icon-tinker-oil-can.png",
+      "sha256": "cf2d6b3b9bf713cdd4e2d21c7f46707d40ed5816de0261dd1366792c27a64491",
+      "bytes": 16079
+    },
+    {
+      "path": "icons/icon-tinker-oil-can.svg",
+      "sha256": "5724c8ab2afe9442675e6a8d0fc56439c5513211efd6eac43b5d92fb3c282cfd",
+      "bytes": 3223
+    },
+    {
+      "path": "icons/icon-tinker-pendulum-bob.png",
+      "sha256": "84c25106d57391d05a4f69312a3e89935977217692da5a2e195e266771378fee",
+      "bytes": 13202
+    },
+    {
+      "path": "icons/icon-tinker-pendulum-bob.svg",
+      "sha256": "37eafb6d68f6519f27e7de17d4180836f643b2a18c37a67986038475ecd8a690",
+      "bytes": 2706
+    },
+    {
+      "path": "icons/icon-tinker-pocket-watch.png",
+      "sha256": "9576c8791ca084aac5f77a45b3e78052c69f721d6285c0adec7d1e8e9755097e",
+      "bytes": 29110
+    },
+    {
+      "path": "icons/icon-tinker-pocket-watch.svg",
+      "sha256": "e0f60b90cfd24ebf5518c50d9e625d4b98cbcf8677182bf91e4e30c66ce28336",
+      "bytes": 4064
+    },
+    {
+      "path": "icons/icon-tinker-pressure-gauge.png",
+      "sha256": "ee83283493b12c256b7cad61ca484465d38f6392cb1bed6ded0a12b9207ab484",
+      "bytes": 24721
+    },
+    {
+      "path": "icons/icon-tinker-pressure-gauge.svg",
+      "sha256": "6c574440a888a3a0c191cf4b056b10cd93ceba5e2d4ddc5496d24c5ec7b647f5",
+      "bytes": 3065
+    },
+    {
+      "path": "icons/icon-tinker-ratchet-pawl.png",
+      "sha256": "b3556d869f48bb29cd5f7d31da9e0a17d7c065ede3bc2fad536d926bd472e24e",
+      "bytes": 23717
+    },
+    {
+      "path": "icons/icon-tinker-ratchet-pawl.svg",
+      "sha256": "970553c35c9711468deb79b93583c07b959909ed2be2c55af76e09b3f542ad09",
+      "bytes": 4092
+    },
+    {
+      "path": "icons/icon-tinker-winding-key.png",
+      "sha256": "e5f52a3bea4b0d423be5884e121aeb5d407f2841adb963720426c15294dc3be3",
+      "bytes": 16568
+    },
+    {
+      "path": "icons/icon-tinker-winding-key.svg",
+      "sha256": "ab75098e6cbb8a79b852efef64107ae67694b1a1da41ece085cbadf2e915ee3b",
+      "bytes": 1860
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "b8b08e1bb43db50a1b45f46843e1cb1c4b547402042753ab324e856a49d1f9dc",
+      "bytes": 274560
+    }
+  ]
+}

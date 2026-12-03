@@ -1,0 +1,520 @@
+{
+ "item_counts": {
+  "PASS": 12,
+  "FAIL": 0,
+  "denominator_items": 12
+ },
+ "atomic_checks": {
+  "total": 158,
+  "global": {
+   "unique_png_hashes": true,
+   "unique_svg_hashes": true,
+   "item_count_12": true,
+   "credits_exact_line": true,
+   "inventory_source_line_exact": true,
+   "license_byte_identical_cc0": true,
+   "manifest_lists_every_asset_and_doc_file": true,
+   "manifest_hashes_and_sizes_match": true,
+   "mark_word_grep_word_boundary_zero": true,
+   "no_batch_ids_in_docs_manifest_svgs": true,
+   "readme_first_line_exact": true,
+   "docs_positive_wording_zero_negations": true,
+   "contact_sheet_present_4x3": true,
+   "seam_preview_present": true
+  }
+ },
+ "sheet_sizes_px": {
+  "CONTACT_SHEET": [
+   1158,
+   966
+  ],
+  "SEAM_PREVIEW": [
+   1652,
+   1720
+  ]
+ },
+ "max_seam_ratio_to_interior_p90": 1.1,
+ "results": [
+  {
+   "name": "tile-hills-lavender-rows",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 6.27,
+     "interior_median": 5.28,
+     "interior_p90": 6.41,
+     "ratio_to_p90": 0.98
+    },
+    "y": {
+     "joint": 0.28,
+     "interior_median": 9.43,
+     "interior_p90": 17.7,
+     "ratio_to_p90": 0.02
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "22a13d66280fe6afd0173b2c28f93bd3346068fc904c0f7721d5d00872d23635",
+   "sha256_png": "951ba95006f341b61b5b0c53f5e59cd1332efe68cffdb4e6ec1cf32cb3c56bde"
+  },
+  {
+   "name": "tile-hills-limestone-path",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 4.04,
+     "interior_median": 2.62,
+     "interior_p90": 5.41,
+     "ratio_to_p90": 0.75
+    },
+    "y": {
+     "joint": 3.94,
+     "interior_median": 2.96,
+     "interior_p90": 4.63,
+     "ratio_to_p90": 0.85
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "463c10a0362ffc1a11ba70f6a2f51f841c9e1b69a277f11831d5cfce37cf0442",
+   "sha256_png": "874d37eb499f891aa53a6e56801689112b25b7b454abcda55ec57d193dbc5c8c"
+  },
+  {
+   "name": "tile-hills-thyme-meadow",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 1.22,
+     "interior_median": 2.5,
+     "interior_p90": 3.95,
+     "ratio_to_p90": 0.31
+    },
+    "y": {
+     "joint": 1.02,
+     "interior_median": 2.06,
+     "interior_p90": 3.88,
+     "ratio_to_p90": 0.26
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "63f5a88daf0bf7a1c6526bdf7f3799219a603f99be096a3dfc00b2d3d3cf56d7",
+   "sha256_png": "2ca91a984aa35f581fd5c2a45834d75045c9ea7373c3de86f1ada904a361c806"
+  },
+  {
+   "name": "tile-hills-sunlit-terracotta",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 9.19,
+     "interior_median": 6.16,
+     "interior_p90": 15.04,
+     "ratio_to_p90": 0.61
+    },
+    "y": {
+     "joint": 24.73,
+     "interior_median": 4.36,
+     "interior_p90": 22.58,
+     "ratio_to_p90": 1.1
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "5492f821e55e020badcf418164e0426ae9087b76685d248bc3e440e4c573de48",
+   "sha256_png": "5c16591cd30505de44791b8504711810b82d778ecac68b3907ebfc048912d354"
+  },
+  {
+   "name": "tile-hills-mill-stream",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 0.87,
+     "interior_median": 1.16,
+     "interior_p90": 1.63,
+     "ratio_to_p90": 0.53
+    },
+    "y": {
+     "joint": 0.67,
+     "interior_median": 4.07,
+     "interior_p90": 12.54,
+     "ratio_to_p90": 0.05
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "28f77b20e78320162d359c38b552d100b8935f6f3069577bccbe6e7e84e24b8d",
+   "sha256_png": "66fcb04c7735815b14a568c733658c88106ebd0f8559823897e878c495de5cf3"
+  },
+  {
+   "name": "tile-hills-stream-bank",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_corners": true,
+    "png_bottom_row_opaque": true,
+    "png_bottom_edge_near_stream_water_colour": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "bbox": [
+    0,
+    59,
+    255,
+    255
+   ],
+   "transparent_fraction": 0.245,
+   "bottom_edge_mean_rgb": [
+    101.0,
+    182.0,
+    226.0
+   ],
+   "seam": {
+    "x": {
+     "joint": 0.69,
+     "interior_median": 1.55,
+     "interior_p90": 2.48,
+     "ratio_to_p90": 0.28
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "6c333466447bb59fb0a47316ef2cb5f231ddb856c5378565dbc1ca5a87cdafd7",
+   "sha256_png": "ead60ec95d3221c5d2f5e3410e99b84b77f866a371ea7a7c2d0731b8b059abc0"
+  },
+  {
+   "name": "tile-hills-courtyard-slab",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 0.45,
+     "interior_median": 0.64,
+     "interior_p90": 6.96,
+     "ratio_to_p90": 0.06
+    },
+    "y": {
+     "joint": 0.58,
+     "interior_median": 0.56,
+     "interior_p90": 13.74,
+     "ratio_to_p90": 0.04
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "90561f8eb151c5ce07a8d7986eb869ce99782046c06a293e043b9033f7955b41",
+   "sha256_png": "dbb6d01474f587e612ca6a89b8d804324c4b688f1e17775e52fa1314762a12df"
+  },
+  {
+   "name": "tile-hills-dry-stone-wall",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 2.93,
+     "interior_median": 2.9,
+     "interior_p90": 9.9,
+     "ratio_to_p90": 0.3
+    },
+    "y": {
+     "joint": 1.49,
+     "interior_median": 1.09,
+     "interior_p90": 14.17,
+     "ratio_to_p90": 0.11
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "b78637c034a1a517106b0c21b5aec1d7f55506ad14a8fb1d53aeb3cafc8bc3f8",
+   "sha256_png": "4736985d25f69de6d922dbaee10bb50121764a5b563d1b618c010e61f2939bf3"
+  },
+  {
+   "name": "tile-hills-slab-corner",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_left_corner": true,
+    "png_right_and_bottom_edges_opaque": true,
+    "png_right_edge_matches_courtyard_slab": true,
+    "png_bottom_edge_matches_courtyard_slab": true
+   },
+   "bbox": [
+    0,
+    0,
+    255,
+    255
+   ],
+   "transparent_fraction": 0.056,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "b57aceb1d933e381a05bbe6070372f0edd6a53fc57433744c8065968f55f49cf",
+   "sha256_png": "77ee5de9885d8c5cd60c1ef7c2cc45803dfb5930288f8bd95f1dea3aeec709a6"
+  },
+  {
+   "name": "tile-hills-olive-tree",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_8": true
+   },
+   "bbox": [
+    41,
+    33,
+    231,
+    233
+   ],
+   "transparent_fraction": 0.551,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "d6084fa42485b224d01a389660d50058713613d54a690db6ca65678589cc481c",
+   "sha256_png": "3dade60b270f44e33ec1dd550906f525c15a051ff8a987c59c2e436c59060fc4"
+  },
+  {
+   "name": "tile-hills-lavender-bush",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_8": true
+   },
+   "bbox": [
+    27,
+    50,
+    239,
+    233
+   ],
+   "transparent_fraction": 0.556,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "8836d31cc7efd4fdcd44380cd831d44fe8b3d58701014b6ea50d804d71d373c1",
+   "sha256_png": "67a96d4b4763733540776cba625c4b14907dd8ee6c54054d813dbf9f050284e1"
+  },
+  {
+   "name": "tile-hills-stone-footbridge",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "bbox": [
+    0,
+    47,
+    255,
+    212
+   ],
+   "transparent_fraction": 0.359,
+   "seam": {
+    "x": {
+     "joint": 0.0,
+     "interior_median": 1.03,
+     "interior_p90": 9.9,
+     "ratio_to_p90": 0.0
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "a4b99e4910c7674d9a425fd2b19a291917ae0ff5f1bad8c70854bd7058091233",
+   "sha256_png": "2fc20155af300beb1154c4b7efa2b95153d64edc6feebbf65f148db702c5a4fe"
+  }
+ ],
+ "manifest_sha256": "dfc421b18cefc2e0be5c61ed941d22311747ba8dd128208dd9a1a19936ecc30b"
+}

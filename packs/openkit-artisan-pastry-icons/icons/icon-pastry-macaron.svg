@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-pastry-macaron">
+  <!-- Open Kit CC0 original geometry: two offset French macarons, a pistachio green and a raspberry pink, each with smooth domed shells, ruffled feet and a vanilla cream filling. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-pastry-macaron</title>
+  <g transform="translate(0 -6) translate(128 128) scale(1.08) translate(-128 -128)">
+  <path d="M42 120 C42 142 154 142 154 120 L154 112 L42 112 Z" fill="#a6c86e" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M44 111 L50 115 L56 111 L62 115 L68 111 L74 115 L80 111 L86 115 L92 111 L98 115 L104 111 L110 115 L116 111 L122 115 L128 111 L134 115 L140 111 L146 115 L152 111 L152 120 L44 120 Z" fill="#dcedb0" opacity="0.75"/>
+  <path d="M44 102 L152 102 L152 112 L44 112 Z" fill="#fff6dc" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M42 102 C42 64 154 64 154 102 Z" fill="#a6c86e" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M44 103 L50 99 L56 103 L62 99 L68 103 L74 99 L80 103 L86 99 L92 103 L98 99 L104 103 L110 99 L116 103 L122 99 L128 103 L134 99 L140 103 L146 99 L152 103 L152 96 L44 96 Z" fill="#62843a" opacity="0.45"/>
+  <ellipse cx="80" cy="84" rx="18" ry="6" fill="#dcedb0" opacity="0.85"/>
+  <path d="M100 182 C100 204 212 204 212 182 L212 174 L100 174 Z" fill="#e03a5a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M102 173 L108 177 L114 173 L120 177 L126 173 L132 177 L138 173 L144 177 L150 173 L156 177 L162 173 L168 177 L174 173 L180 177 L186 173 L192 177 L198 173 L204 177 L210 173 L210 182 L102 182 Z" fill="#ff8aa0" opacity="0.75"/>
+  <path d="M102 164 L210 164 L210 174 L102 174 Z" fill="#fff6dc" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M100 164 C100 126 212 126 212 164 Z" fill="#e03a5a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M102 165 L108 161 L114 165 L120 161 L126 165 L132 161 L138 165 L144 161 L150 165 L156 161 L162 165 L168 161 L174 165 L180 161 L186 165 L192 161 L198 165 L204 161 L210 165 L210 158 L102 158 Z" fill="#a01838" opacity="0.45"/>
+  <ellipse cx="138" cy="146" rx="18" ry="6" fill="#ff8aa0" opacity="0.85"/>
+  </g>
+</svg>

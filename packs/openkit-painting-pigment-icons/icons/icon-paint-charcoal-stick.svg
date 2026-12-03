@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-paint-charcoal-stick">
+  <!-- Open Kit CC0 original geometry: thick faceted black willow artist charcoal drawing stick wrapped midway in a cream paper sleeve, angled diagonally with a soft charcoal smudge arc beside the tip. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-paint-charcoal-stick</title>
+  <g transform="translate(0 -18) rotate(-34 128 128) translate(128 128) scale(0.92) translate(-128 -128)">
+  <path d="M32 122 C12 150 24 190 66 202" fill="none" stroke="#58565f" stroke-width="18" stroke-linejoin="round" stroke-linecap="round" opacity="0.28"/>
+  <path d="M34 128 C20 154 30 184 62 196" fill="none" stroke="#58565f" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" opacity="0.35"/>
+  <path d="M20 126 L40 106 H220 L236 128 L220 150 H40 L24 140 Z" fill="#2e2c36" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M40 108 H220 L228 118 H34 Z" fill="#58565f" opacity="0.85"/>
+  <path d="M32 134 H226 L220 146 H40 Z" fill="#14121a" opacity="0.9"/>
+  <path d="M60 112 V146" fill="none" stroke="#14121a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="0.6"/>
+  <path d="M84 112 V146" fill="none" stroke="#14121a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="0.6"/>
+  <path d="M190 112 V146" fill="none" stroke="#14121a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="0.6"/>
+  <path d="M208 112 V146" fill="none" stroke="#14121a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="0.6"/>
+  <path d="M44 118 H80 V121 H44 Z" fill="#8a8896" opacity="0.7"/>
+  <path d="M92 100 H170 V156 H92 Z" fill="#fff4d8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M96 104 H112 V152 H96 Z" fill="#ffffff" opacity="0.6"/>
+  <path d="M156 104 H166 V152 H156 Z" fill="#c4aa78" opacity="0.5"/>
+  <path d="M92 100 H170 V108 H92 Z" fill="#e8d8b0" opacity="0.8"/>
+  <path d="M110 100 L144 156" fill="none" stroke="#c4aa78" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity="0.7"/>
+  <path d="M104 100 L138 156" fill="none" stroke="#c4aa78" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="0.0"/>
+  <path d="M92 100 H170" fill="none" stroke="none"/>
+  </g>
+</svg>

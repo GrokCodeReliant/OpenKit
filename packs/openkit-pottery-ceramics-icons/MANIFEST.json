@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-pottery-ceramics-icons",
+  "family": "pottery-ceramics-icons",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "inventory icon visual-center on an untrimmed 256x256 canvas",
+  "layout": "icons/<name>.svg + icons/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and carry their own listing",
+  "items": [
+    {
+      "id": "icon-clay-carving-loop",
+      "kind": "icon",
+      "function": "diagonal wooden-handled ceramic trimming carving tool with a brass ferrule and a rounded teardrop steel ribbon loop at the tip",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-clay-carving-loop.svg",
+      "png": "icons/icon-clay-carving-loop.png",
+      "sha256_svg": "47cf2021863b7686eabe6f754bc97815efd6fcbe768fb88965d90a26614fe566",
+      "bytes_svg": 3641,
+      "sha256_png": "92e16a1bcc270463d582e6b2a6b78d405248ac9d028cd6c1f085c7b9d39963e7",
+      "bytes_png": 15415
+    },
+    {
+      "id": "icon-clay-cobalt-bowl",
+      "kind": "icon",
+      "function": "shallow cream ceramic bowl decorated inside with a bold cobalt-blue six-petal rosette floral medallion and a blue rim band",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-clay-cobalt-bowl.svg",
+      "png": "icons/icon-clay-cobalt-bowl.png",
+      "sha256_svg": "8aefb295d8e4f465b2be8e97d2302c751b89ddc7fcd7d289a30f2087a41bb9fa",
+      "bytes_svg": 4063,
+      "sha256_png": "72807a9f474297bebad2f03bde4097fbf40540bed8181e277669923905b95b74",
+      "bytes_png": 28283
+    },
+    {
+      "id": "icon-clay-glaze-brush",
+      "kind": "icon",
+      "function": "diagonal bamboo-handled wide ceramic glazing mop brush with a tied cord collar and soft bristles dipped in glossy cobalt-blue glaze",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-clay-glaze-brush.svg",
+      "png": "icons/icon-clay-glaze-brush.png",
+      "sha256_svg": "1e83f8efbffa469a4e8c60a53602623490044c3c2212ae70a0a06d41e57e2f48",
+      "bytes_svg": 3776,
+      "sha256_png": "91cb1e4b1b95d2866a4c4c0d3cf6d969249decb0208df0aca911cd7788b3f654",
+      "bytes_png": 16668
+    },
+    {
+      "id": "icon-clay-glazed-pitcher",
+      "kind": "icon",
+      "function": "glossy cream and cobalt ceramic water pitcher with a curved spout, an arched side handle, and a bright specular glaze highlight",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-clay-glazed-pitcher.svg",
+      "png": "icons/icon-clay-glazed-pitcher.png",
+      "sha256_svg": "d4847887fc6c1d229cad2d5ff2c4b71ff040c7039be969fe857875491f11228c",
+      "bytes_svg": 3556,
+      "sha256_png": "b01a0ed225d2ef1f74768df88752bd05c250907b08bcdd5b6f8a40395a90bfbc",
+      "bytes_png": 15918
+    },
+    {
+      "id": "icon-clay-lump-wedge",
+      "kind": "icon",
+      "function": "plump wedged block of moist grey-brown potter clay with a curved wooden potter rib scraper resting beside it",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-clay-lump-wedge.svg",
+      "png": "icons/icon-clay-lump-wedge.png",
+      "sha256_svg": "74207e71bc980cb32b249a5efc8e17fc2262da6d16442bc704bed6354e91ecde",
+      "bytes_svg": 2844,
+      "sha256_png": "02eee7153bb9826cb68b0242bdfe2a484b70fc40a61bb2e00509bd8c3eabb1b4",
+      "bytes_png": 14124
+    },
+    {
+      "id": "icon-clay-pottery-wheel",
+      "kind": "icon",
+      "function": "top-angled potter spinning wooden wheel head with concentric turning rings and a wet clay pot being shaped in the center",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-clay-pottery-wheel.svg",
+      "png": "icons/icon-clay-pottery-wheel.png",
+      "sha256_svg": "f85573bc5808fc4fbdcce4113c00ba68837febe21ac671019c7299f96a7aef67",
+      "bytes_svg": 2940,
+      "sha256_png": "0fe8fcb83a9726b3f25d34f2e19763d938a7352a2b214c49e3202d313d871fcf",
+      "bytes_png": 19418
+    },
+    {
+      "id": "icon-clay-terracotta-amphora",
+      "kind": "icon",
+      "function": "classic two-handled terracotta clay amphora vase with a tapered base, a rolled lip, and a painted dark-ochre band of triangles around the shoulder",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-clay-terracotta-amphora.svg",
+      "png": "icons/icon-clay-terracotta-amphora.png",
+      "sha256_svg": "98d280476bcde76813609a80564c289bc40e1f2e024b941702ba8876b27d2e24",
+      "bytes_svg": 3862,
+      "sha256_png": "1d673a75e241778f52be6a73a5eb0bb6730f5942efaf78144c6ae4e11b9d2bca",
+      "bytes_png": 17599
+    },
+    {
+      "id": "icon-clay-tile-mosaic",
+      "kind": "icon",
+      "function": "angled glossy square glazed ceramic tile in turquoise and cream bearing a raised golden six-petal rosette medallion",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-clay-tile-mosaic.svg",
+      "png": "icons/icon-clay-tile-mosaic.png",
+      "sha256_svg": "296d1bba8ce3f1be6c2ccda03e6c530dd30076bad007da80c3001a7e6b5d6372",
+      "bytes_svg": 3659,
+      "sha256_png": "61e030b61a2f54388255ae46c76bdb99a5ec3b88b9715aab5343659cda1b907c",
+      "bytes_png": 20866
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "9a5209e989c9c659d739bbeabe648dd147d8c49ec431576997bf926cda2a8f04",
+      "bytes": 2368
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "4b86bc569d95cc84cd91646d4bd42801119e675b023cef8a7695634694886639",
+      "bytes": 977
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "19e6eadfdd6c0ce6662cf5db7850f0992b144d59e9a9b350e538f9f48699cb74",
+      "bytes": 3663
+    },
+    {
+      "path": "icons/icon-clay-carving-loop.png",
+      "sha256": "92e16a1bcc270463d582e6b2a6b78d405248ac9d028cd6c1f085c7b9d39963e7",
+      "bytes": 15415
+    },
+    {
+      "path": "icons/icon-clay-carving-loop.svg",
+      "sha256": "47cf2021863b7686eabe6f754bc97815efd6fcbe768fb88965d90a26614fe566",
+      "bytes": 3641
+    },
+    {
+      "path": "icons/icon-clay-cobalt-bowl.png",
+      "sha256": "72807a9f474297bebad2f03bde4097fbf40540bed8181e277669923905b95b74",
+      "bytes": 28283
+    },
+    {
+      "path": "icons/icon-clay-cobalt-bowl.svg",
+      "sha256": "8aefb295d8e4f465b2be8e97d2302c751b89ddc7fcd7d289a30f2087a41bb9fa",
+      "bytes": 4063
+    },
+    {
+      "path": "icons/icon-clay-glaze-brush.png",
+      "sha256": "91cb1e4b1b95d2866a4c4c0d3cf6d969249decb0208df0aca911cd7788b3f654",
+      "bytes": 16668
+    },
+    {
+      "path": "icons/icon-clay-glaze-brush.svg",
+      "sha256": "1e83f8efbffa469a4e8c60a53602623490044c3c2212ae70a0a06d41e57e2f48",
+      "bytes": 3776
+    },
+    {
+      "path": "icons/icon-clay-glazed-pitcher.png",
+      "sha256": "b01a0ed225d2ef1f74768df88752bd05c250907b08bcdd5b6f8a40395a90bfbc",
+      "bytes": 15918
+    },
+    {
+      "path": "icons/icon-clay-glazed-pitcher.svg",
+      "sha256": "d4847887fc6c1d229cad2d5ff2c4b71ff040c7039be969fe857875491f11228c",
+      "bytes": 3556
+    },
+    {
+      "path": "icons/icon-clay-lump-wedge.png",
+      "sha256": "02eee7153bb9826cb68b0242bdfe2a484b70fc40a61bb2e00509bd8c3eabb1b4",
+      "bytes": 14124
+    },
+    {
+      "path": "icons/icon-clay-lump-wedge.svg",
+      "sha256": "74207e71bc980cb32b249a5efc8e17fc2262da6d16442bc704bed6354e91ecde",
+      "bytes": 2844
+    },
+    {
+      "path": "icons/icon-clay-pottery-wheel.png",
+      "sha256": "0fe8fcb83a9726b3f25d34f2e19763d938a7352a2b214c49e3202d313d871fcf",
+      "bytes": 19418
+    },
+    {
+      "path": "icons/icon-clay-pottery-wheel.svg",
+      "sha256": "f85573bc5808fc4fbdcce4113c00ba68837febe21ac671019c7299f96a7aef67",
+      "bytes": 2940
+    },
+    {
+      "path": "icons/icon-clay-terracotta-amphora.png",
+      "sha256": "1d673a75e241778f52be6a73a5eb0bb6730f5942efaf78144c6ae4e11b9d2bca",
+      "bytes": 17599
+    },
+    {
+      "path": "icons/icon-clay-terracotta-amphora.svg",
+      "sha256": "98d280476bcde76813609a80564c289bc40e1f2e024b941702ba8876b27d2e24",
+      "bytes": 3862
+    },
+    {
+      "path": "icons/icon-clay-tile-mosaic.png",
+      "sha256": "61e030b61a2f54388255ae46c76bdb99a5ec3b88b9715aab5343659cda1b907c",
+      "bytes": 20866
+    },
+    {
+      "path": "icons/icon-clay-tile-mosaic.svg",
+      "sha256": "296d1bba8ce3f1be6c2ccda03e6c530dd30076bad007da80c3001a7e6b5d6372",
+      "bytes": 3659
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "4be95209e2da66534f7db364575d038bd17d4cb62c66f71f4fce2672f653ee67",
+      "bytes": 234441
+    }
+  ]
+}

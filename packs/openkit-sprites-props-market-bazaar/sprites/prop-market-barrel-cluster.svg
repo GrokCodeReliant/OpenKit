@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-market-barrel-cluster">
+  <!-- Open Kit CC0 original geometry: trio of banded oak cargo barrels, two upright with sealed lids and one open and heaped with dried grain. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. No fonts/scripts/external refs. -->
+  <title>prop-market-barrel-cluster</title>
+  <defs><clipPath id="bc72192"><path d="M47 102 L97 102 C109 129 109 165 97 192 A25 8 0 0 1 47 192 C35 165 35 129 47 102 Z"/></clipPath><clipPath id="bc180192"><path d="M155 102 L205 102 C217 129 217 165 205 192 A25 8 0 0 1 155 192 C143 165 143 129 155 102 Z"/></clipPath><clipPath id="bc126212"><path d="M95 134 L157 134 C169 157.4 169 188.6 157 212 A31 8 0 0 1 95 212 C83 188.6 83 157.4 95 134 Z"/></clipPath></defs>
+  <ellipse cx="75" cy="196" rx="36" ry="7" fill="#1c161e" fill-opacity="0.3"/>
+  <path d="M47 102 L97 102 C109 129 109 165 97 192 A25 8 0 0 1 47 192 C35 165 35 129 47 102 Z" fill="#b8854e"/>
+  <g clip-path="url(#bc72192)">
+  <line x1="53" y1="102" x2="50.1" y2="200" stroke="#8a5e34" stroke-width="2"/>
+  <line x1="62.5" y1="102" x2="61.1" y2="200" stroke="#8a5e34" stroke-width="2"/>
+  <line x1="72" y1="102" x2="72" y2="200" stroke="#8a5e34" stroke-width="2"/>
+  <line x1="81.5" y1="102" x2="82.9" y2="200" stroke="#8a5e34" stroke-width="2"/>
+  <line x1="91" y1="102" x2="93.9" y2="200" stroke="#8a5e34" stroke-width="2"/>
+  <ellipse cx="59.7" cy="147" rx="5" ry="36" fill="#ffffff" fill-opacity="0.15"/>
+  <rect x="83.2" y="102" width="56" height="100" fill="#1c161e" fill-opacity="0.16"/>
+  </g>
+  <path d="M40.2 118.2 A31.8 8 0 0 0 103.8 118.2" fill="none" stroke="#1c161e" stroke-width="9.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M40.2 118.2 A31.8 8 0 0 0 103.8 118.2" fill="none" stroke="#3c3c48" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M40.2 118.2 A31.8 8 0 0 0 103.8 118.2" fill="none" stroke="#6a6a78" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" transform="translate(0,-1.4)"/>
+  <path d="M39.5 172.2 A32.5 8 0 0 0 104.5 172.2" fill="none" stroke="#1c161e" stroke-width="9.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M39.5 172.2 A32.5 8 0 0 0 104.5 172.2" fill="none" stroke="#3c3c48" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M39.5 172.2 A32.5 8 0 0 0 104.5 172.2" fill="none" stroke="#6a6a78" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" transform="translate(0,-1.4)"/>
+  <path d="M47 102 L97 102 C109 129 109 165 97 192 A25 8 0 0 1 47 192 C35 165 35 129 47 102 Z" fill="none" stroke="#1c161e" stroke-width="4.5" stroke-linejoin="round"/>
+  <ellipse cx="72" cy="102" rx="25" ry="9" fill="#dcae70" stroke="#1c161e" stroke-width="4.5" />
+  <ellipse cx="72" cy="102" rx="18" ry="5" fill="none" stroke="#8a5e34" stroke-width="2"/>
+  <ellipse cx="72" cy="102" rx="3" ry="1.6" fill="#5a3a1e" stroke="#1c161e" stroke-width="1.5" />
+  <ellipse cx="183" cy="196" rx="36" ry="7" fill="#1c161e" fill-opacity="0.3"/>
+  <path d="M155 102 L205 102 C217 129 217 165 205 192 A25 8 0 0 1 155 192 C143 165 143 129 155 102 Z" fill="#b8854e"/>
+  <g clip-path="url(#bc180192)">
+  <line x1="161" y1="102" x2="158.1" y2="200" stroke="#8a5e34" stroke-width="2"/>
+  <line x1="170.5" y1="102" x2="169.1" y2="200" stroke="#8a5e34" stroke-width="2"/>
+  <line x1="180" y1="102" x2="180" y2="200" stroke="#8a5e34" stroke-width="2"/>
+  <line x1="189.5" y1="102" x2="190.9" y2="200" stroke="#8a5e34" stroke-width="2"/>
+  <line x1="199" y1="102" x2="201.9" y2="200" stroke="#8a5e34" stroke-width="2"/>
+  <ellipse cx="167.7" cy="147" rx="5" ry="36" fill="#ffffff" fill-opacity="0.15"/>
+  <rect x="191.2" y="102" width="56" height="100" fill="#1c161e" fill-opacity="0.16"/>
+  </g>
+  <path d="M148.2 118.2 A31.8 8 0 0 0 211.8 118.2" fill="none" stroke="#1c161e" stroke-width="9.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M148.2 118.2 A31.8 8 0 0 0 211.8 118.2" fill="none" stroke="#3c3c48" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M148.2 118.2 A31.8 8 0 0 0 211.8 118.2" fill="none" stroke="#6a6a78" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" transform="translate(0,-1.4)"/>
+  <path d="M147.5 172.2 A32.5 8 0 0 0 212.5 172.2" fill="none" stroke="#1c161e" stroke-width="9.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M147.5 172.2 A32.5 8 0 0 0 212.5 172.2" fill="none" stroke="#3c3c48" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M147.5 172.2 A32.5 8 0 0 0 212.5 172.2" fill="none" stroke="#6a6a78" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" transform="translate(0,-1.4)"/>
+  <path d="M155 102 L205 102 C217 129 217 165 205 192 A25 8 0 0 1 155 192 C143 165 143 129 155 102 Z" fill="none" stroke="#1c161e" stroke-width="4.5" stroke-linejoin="round"/>
+  <ellipse cx="180" cy="102" rx="25" ry="9" fill="#dcae70" stroke="#1c161e" stroke-width="4.5" />
+  <ellipse cx="180" cy="102" rx="18" ry="5" fill="none" stroke="#8a5e34" stroke-width="2"/>
+  <ellipse cx="180" cy="102" rx="3" ry="1.6" fill="#5a3a1e" stroke="#1c161e" stroke-width="1.5" />
+  <ellipse cx="129" cy="216" rx="42" ry="7" fill="#1c161e" fill-opacity="0.3"/>
+  <path d="M95 134 L157 134 C169 157.4 169 188.6 157 212 A31 8 0 0 1 95 212 C83 188.6 83 157.4 95 134 Z" fill="#b8854e"/>
+  <g clip-path="url(#bc126212)">
+  <line x1="102.9" y1="134" x2="99.4" y2="220" stroke="#8a5e34" stroke-width="2"/>
+  <line x1="114.4" y1="134" x2="112.7" y2="220" stroke="#8a5e34" stroke-width="2"/>
+  <line x1="126" y1="134" x2="126" y2="220" stroke="#8a5e34" stroke-width="2"/>
+  <line x1="137.6" y1="134" x2="139.3" y2="220" stroke="#8a5e34" stroke-width="2"/>
+  <line x1="149.1" y1="134" x2="152.6" y2="220" stroke="#8a5e34" stroke-width="2"/>
+  <ellipse cx="111" cy="173" rx="6.1" ry="31.2" fill="#ffffff" fill-opacity="0.15"/>
+  <rect x="139.6" y="134" width="68" height="88" fill="#1c161e" fill-opacity="0.16"/>
+  </g>
+  <path d="M88.2 148 A37.8 8 0 0 0 163.8 148" fill="none" stroke="#1c161e" stroke-width="9.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M88.2 148 A37.8 8 0 0 0 163.8 148" fill="none" stroke="#3c3c48" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M88.2 148 A37.8 8 0 0 0 163.8 148" fill="none" stroke="#6a6a78" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" transform="translate(0,-1.4)"/>
+  <path d="M87.5 194.8 A38.5 8 0 0 0 164.5 194.8" fill="none" stroke="#1c161e" stroke-width="9.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M87.5 194.8 A38.5 8 0 0 0 164.5 194.8" fill="none" stroke="#3c3c48" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M87.5 194.8 A38.5 8 0 0 0 164.5 194.8" fill="none" stroke="#6a6a78" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" transform="translate(0,-1.4)"/>
+  <path d="M95 134 L157 134 C169 157.4 169 188.6 157 212 A31 8 0 0 1 95 212 C83 188.6 83 157.4 95 134 Z" fill="none" stroke="#1c161e" stroke-width="4.5" stroke-linejoin="round"/>
+  <ellipse cx="126" cy="134" rx="31" ry="9" fill="#3a2416" stroke="#1c161e" stroke-width="4.5" />
+  <ellipse cx="126" cy="133" rx="27" ry="6.5" fill="#e0b040" />
+  <ellipse cx="112" cy="132" rx="3.2" ry="1.8" fill="#f6d070" stroke="#1c161e" stroke-width="1.2" />
+  <ellipse cx="120" cy="129" rx="3.2" ry="1.8" fill="#f6d070" stroke="#1c161e" stroke-width="1.2" />
+  <ellipse cx="130" cy="131" rx="3.2" ry="1.8" fill="#f6d070" stroke="#1c161e" stroke-width="1.2" />
+  <ellipse cx="139" cy="133" rx="3.2" ry="1.8" fill="#f6d070" stroke="#1c161e" stroke-width="1.2" />
+  <ellipse cx="125" cy="134" rx="3.2" ry="1.8" fill="#f6d070" stroke="#1c161e" stroke-width="1.2" />
+  <ellipse cx="106" cy="131" rx="3.2" ry="1.8" fill="#f6d070" stroke="#1c161e" stroke-width="1.2" />
+  <ellipse cx="145" cy="130" rx="3.2" ry="1.8" fill="#f6d070" stroke="#1c161e" stroke-width="1.2" />
+  <ellipse cx="126" cy="129" rx="19" ry="2.4" fill="#fff0b0" fill-opacity="0.6"/>
+  <path d="M95 134 A31 9 0 0 0 157 134" fill="none" stroke="#1c161e" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" />
+</svg>

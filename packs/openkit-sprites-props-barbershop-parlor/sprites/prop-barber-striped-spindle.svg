@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-barber-striped-spindle">
+  <!-- Open Kit CC0 original geometry: classic freestanding red white and cobalt spiralled glass barber sign spindle with parallel diagonal stripes on a brass capped marble base. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-barber-striped-spindle</title>
+  <ellipse cx="126" cy="222" rx="86" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <polygon points="176,188 190,182 190,200 176,206" fill="#b4a888" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="80,188 94,182 190,182 176,188" fill="#fff8e8" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="80" y="188" width="96" height="18" rx="0" fill="#e4dccc" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <polygon points="164,174 176,169 176,183 164,188" fill="#b4a888" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="92,174 104,169 176,169 164,174" fill="#fff8e8" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="92" y="174" width="72" height="14" rx="0" fill="#fff8e8" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="100" y="56" width="56" height="118" rx="0" fill="#fffaf0"/>
+  <polygon points="100,105.9 111,56 100,56" fill="#c42a2a" stroke="#1c161e" stroke-width="0" stroke-linejoin="round" />
+  <polygon points="100,105.9 100,174 100,174 126,56 111,56" fill="#fffaf0" stroke="#1c161e" stroke-width="0" stroke-linejoin="round" />
+  <polygon points="100,174 115,174 141,56 126,56" fill="#2a4ac8" stroke="#1c161e" stroke-width="0" stroke-linejoin="round" />
+  <polygon points="115,174 130,174 156,56 141,56" fill="#c42a2a" stroke="#1c161e" stroke-width="0" stroke-linejoin="round" />
+  <polygon points="130,174 145,174 156,124.1 156,56 156,56" fill="#fffaf0" stroke="#1c161e" stroke-width="0" stroke-linejoin="round" />
+  <polygon points="156,124.1 145,174 156,174" fill="#2a4ac8" stroke="#1c161e" stroke-width="0" stroke-linejoin="round" />
+  <rect x="100" y="56" width="56" height="118" rx="0" fill="none" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="104" y="62" width="6" height="106" fill="#ffffff" fill-opacity="0.38"/>
+  <ellipse cx="128" cy="174" rx="28" ry="8" fill="#d8aa44" stroke="#1c161e" stroke-width="4.4" />
+  <rect x="100" y="166" width="56" height="8" rx="0" fill="#d8aa44"/>
+  <ellipse cx="128" cy="56" rx="28" ry="8" fill="#9a6e1a" stroke="#1c161e" stroke-width="4.4" />
+  <path d="M102 56 Q102 32 128 32 Q154 32 154 56 Z" fill="#d8aa44" stroke="#1c161e" stroke-width="4.8" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="128" cy="26" rx="8" ry="8" fill="#d8aa44" stroke="#1c161e" stroke-width="3.6" />
+  <ellipse cx="125" cy="23" rx="2.6" ry="2.2" fill="#ffffff" fill-opacity="0.7"/>
+  <rect x="98" y="166" width="60" height="10" rx="3" fill="#d8aa44" stroke="#1c161e" stroke-width="4.2" stroke-linejoin="round"/>
+  </g>
+</svg>

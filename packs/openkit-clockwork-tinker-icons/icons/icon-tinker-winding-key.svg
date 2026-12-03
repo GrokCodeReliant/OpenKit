@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-tinker-winding-key">
+  <!-- Open Kit CC0 original geometry: angled brass clockwork winding key with a rounded oval bow holding one hole and a square-socket shaft. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-tinker-winding-key</title>
+  <g transform="translate(2 0) rotate(-30 128 128) translate(128 128) scale(0.98) translate(-128 -128)">
+  <path d="M90 112 H214 V146 H90 Z" fill="#c8963a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M96 118 H210 V126 H96 Z" fill="#fff0b0" opacity="0.9"/>
+  <path d="M96 138 H210 V143 H96 Z" fill="#7a5218" opacity="0.5"/>
+  <path d="M104 104 H113 V154 H104 Z" fill="#f0c864" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M118 104 H127 V154 H118 Z" fill="#f0c864" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M208 106 L236 112 V146 L208 152 Z" fill="#f0c864" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M214 118 L230 121 V138 L214 141 Z" fill="#1c161e" />
+  <path d="M218 123 L227 125 V132 L218 133 Z" fill="#7a5218" opacity="0.7"/>
+  <path d="M10 129 a46 40 0 1 0 92 0 a46 40 0 1 0 -92 0 ZM38 129 a18 13 0 1 0 36 0 a18 13 0 1 0 -36 0 Z" fill="#c8963a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" fill-rule="evenodd"/>
+  <ellipse cx="56" cy="129" rx="37" ry="31" fill="none" stroke="#fff0b0" stroke-width="3" stroke-dasharray="50 400" transform="rotate(-160 56 129)" opacity="0.9"/>
+  <ellipse cx="56" cy="129" rx="31" ry="25" fill="none" stroke="#7a5218" stroke-width="3" opacity="0.5"/>
+  </g>
+</svg>

@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-vintage-luggage-icons",
+  "family": "vintage-luggage-icons",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "inventory icon visual-center on an untrimmed 256x256 canvas",
+  "layout": "icons/<name>.svg + icons/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and carry their own listing",
+  "items": [
+    {
+      "id": "icon-baggage-attache",
+      "kind": "icon",
+      "function": "slim caramel leather attache case with a stitched border, twin brass latches and a short top handle",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-baggage-attache.svg",
+      "png": "icons/icon-baggage-attache.png",
+      "sha256_svg": "d75b93aae29ece4d5323b991e978e615624943029af7d8cc906977f25a559366",
+      "bytes_svg": 2827,
+      "sha256_png": "d6abedfd79b30b44cf88c5a03cd9875d4e6815e64eb8a44f57a8bb016142c8f2",
+      "bytes_png": 6553
+    },
+    {
+      "id": "icon-baggage-carryall",
+      "kind": "icon",
+      "function": "soft sage and ochre striped wool carryall with a wooden top frame, a brass clasp, a leather base and two nested loop handles",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-baggage-carryall.svg",
+      "png": "icons/icon-baggage-carryall.png",
+      "sha256_svg": "1a932e8464aebc8de1fdb36a988f9d0bd82a641e89f8ca8283897728464b1766",
+      "bytes_svg": 2610,
+      "sha256_png": "7e36d0d6683cb985d463919eaf4ecd6651870c49ed5c0d0bd9935fd4ee494971",
+      "bytes_png": 11326
+    },
+    {
+      "id": "icon-baggage-cosmetic",
+      "kind": "icon",
+      "function": "compact upright cream and caramel leather cosmetic train case with rounded corners, a brass key clasp and a top handle",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-baggage-cosmetic.svg",
+      "png": "icons/icon-baggage-cosmetic.png",
+      "sha256_svg": "0870801672b2b9499e86b46803688eb06853b6c8fceec3c0f6255ec90acb6ed6",
+      "bytes_svg": 2492,
+      "sha256_png": "a65f2878b462d836455f09f962f6d1c70c712d9e836bb2ca6a24a666a78af823",
+      "bytes_png": 8009
+    },
+    {
+      "id": "icon-baggage-gladstone",
+      "kind": "icon",
+      "function": "structured cognac-brown leather gladstone travel bag with a hinged brass top frame, an arched handle and darker side gussets",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-baggage-gladstone.svg",
+      "png": "icons/icon-baggage-gladstone.png",
+      "sha256_svg": "1f947efeb20942fc3cfad612f0dfe7f51688d81704061e292ef057b9b9d06e9b",
+      "bytes_svg": 3141,
+      "sha256_png": "8cc142769e3df710e808dbaaaa4fbe01ee906db202885675df3c76556f4644f5",
+      "bytes_png": 10406
+    },
+    {
+      "id": "icon-baggage-portmanteau",
+      "kind": "icon",
+      "function": "barrel-shaped saddle-tan leather portmanteau with twin curved top handles and end caps ringed with brass rivets",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-baggage-portmanteau.svg",
+      "png": "icons/icon-baggage-portmanteau.png",
+      "sha256_svg": "cf778ebd9a9c04d5e38fc7bff694455050d9d737f46f24426f6916abf301eb39",
+      "bytes_svg": 4811,
+      "sha256_png": "f48e9dc8de32c3144e4d72e4de4f45cce866fd7512d81d73c6a72c74a1d4e403",
+      "bytes_png": 13437
+    },
+    {
+      "id": "icon-baggage-suiter",
+      "kind": "icon",
+      "function": "tall olive canvas garment suiter with chestnut leather trim, a wooden hanger top with a brass hook and two leather snap tabs",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-baggage-suiter.svg",
+      "png": "icons/icon-baggage-suiter.png",
+      "sha256_svg": "18a62a764910b23db2954ac191c231d65f8797305b85d76fdc6b9a60f4454bf7",
+      "bytes_svg": 2378,
+      "sha256_png": "a231523959b8409784ef7ed706663bfb25a7ca861d220e339435c25810e0f75b",
+      "bytes_png": 6321
+    },
+    {
+      "id": "icon-baggage-trunk",
+      "kind": "icon",
+      "function": "flat-lid tan leather steamer trunk with horizontal wood slats, brass corner caps and twin brass clasps along the lid line",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-baggage-trunk.svg",
+      "png": "icons/icon-baggage-trunk.png",
+      "sha256_svg": "7594f493a470128f4707a7ce851430230a0cca01dcd597ddff15342bfc273ad1",
+      "bytes_svg": 3738,
+      "sha256_png": "7797931779b699ffee575872195e29e5d9958e7096fc81d450b8ccfdcf00ea31",
+      "bytes_png": 5786
+    },
+    {
+      "id": "icon-baggage-valise",
+      "kind": "icon",
+      "function": "hard-sided navy and tan leather valise with brass corner protectors, two parallel vertical belted straps and a top leather grip",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-baggage-valise.svg",
+      "png": "icons/icon-baggage-valise.png",
+      "sha256_svg": "726456520845b4ebe0b6a2b698c2b994bc59d13bdcc5e1f146e73cd84e7cb293",
+      "bytes_svg": 3991,
+      "sha256_png": "6cad5ed03135c1bf9f5213429e588f8997b668c3124890aae11ab90205502bf5",
+      "bytes_png": 7185
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "8afcf8a587235fd2015763c03ff397be353dacb492c8ecda51e6805aaa6cc4cf",
+      "bytes": 1640
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "b1ebdef8782684404f2e7f95bee6ee01e5066fe61237cc4fddd630a0af8e7f0d",
+      "bytes": 957
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "d3e61951ede8e609d70919d7c702f2963e61aac5438a4db25d3962fa237f2ffb",
+      "bytes": 3168
+    },
+    {
+      "path": "icons/icon-baggage-attache.png",
+      "sha256": "d6abedfd79b30b44cf88c5a03cd9875d4e6815e64eb8a44f57a8bb016142c8f2",
+      "bytes": 6553
+    },
+    {
+      "path": "icons/icon-baggage-attache.svg",
+      "sha256": "d75b93aae29ece4d5323b991e978e615624943029af7d8cc906977f25a559366",
+      "bytes": 2827
+    },
+    {
+      "path": "icons/icon-baggage-carryall.png",
+      "sha256": "7e36d0d6683cb985d463919eaf4ecd6651870c49ed5c0d0bd9935fd4ee494971",
+      "bytes": 11326
+    },
+    {
+      "path": "icons/icon-baggage-carryall.svg",
+      "sha256": "1a932e8464aebc8de1fdb36a988f9d0bd82a641e89f8ca8283897728464b1766",
+      "bytes": 2610
+    },
+    {
+      "path": "icons/icon-baggage-cosmetic.png",
+      "sha256": "a65f2878b462d836455f09f962f6d1c70c712d9e836bb2ca6a24a666a78af823",
+      "bytes": 8009
+    },
+    {
+      "path": "icons/icon-baggage-cosmetic.svg",
+      "sha256": "0870801672b2b9499e86b46803688eb06853b6c8fceec3c0f6255ec90acb6ed6",
+      "bytes": 2492
+    },
+    {
+      "path": "icons/icon-baggage-gladstone.png",
+      "sha256": "8cc142769e3df710e808dbaaaa4fbe01ee906db202885675df3c76556f4644f5",
+      "bytes": 10406
+    },
+    {
+      "path": "icons/icon-baggage-gladstone.svg",
+      "sha256": "1f947efeb20942fc3cfad612f0dfe7f51688d81704061e292ef057b9b9d06e9b",
+      "bytes": 3141
+    },
+    {
+      "path": "icons/icon-baggage-portmanteau.png",
+      "sha256": "f48e9dc8de32c3144e4d72e4de4f45cce866fd7512d81d73c6a72c74a1d4e403",
+      "bytes": 13437
+    },
+    {
+      "path": "icons/icon-baggage-portmanteau.svg",
+      "sha256": "cf778ebd9a9c04d5e38fc7bff694455050d9d737f46f24426f6916abf301eb39",
+      "bytes": 4811
+    },
+    {
+      "path": "icons/icon-baggage-suiter.png",
+      "sha256": "a231523959b8409784ef7ed706663bfb25a7ca861d220e339435c25810e0f75b",
+      "bytes": 6321
+    },
+    {
+      "path": "icons/icon-baggage-suiter.svg",
+      "sha256": "18a62a764910b23db2954ac191c231d65f8797305b85d76fdc6b9a60f4454bf7",
+      "bytes": 2378
+    },
+    {
+      "path": "icons/icon-baggage-trunk.png",
+      "sha256": "7797931779b699ffee575872195e29e5d9958e7096fc81d450b8ccfdcf00ea31",
+      "bytes": 5786
+    },
+    {
+      "path": "icons/icon-baggage-trunk.svg",
+      "sha256": "7594f493a470128f4707a7ce851430230a0cca01dcd597ddff15342bfc273ad1",
+      "bytes": 3738
+    },
+    {
+      "path": "icons/icon-baggage-valise.png",
+      "sha256": "6cad5ed03135c1bf9f5213429e588f8997b668c3124890aae11ab90205502bf5",
+      "bytes": 7185
+    },
+    {
+      "path": "icons/icon-baggage-valise.svg",
+      "sha256": "726456520845b4ebe0b6a2b698c2b994bc59d13bdcc5e1f146e73cd84e7cb293",
+      "bytes": 3991
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "c9a0ff09c16a68e5e9ea2dccc68fdd557ab80d8e85cf4b361e9ae9fbc42408d5",
+      "bytes": 118041
+    }
+  ]
+}

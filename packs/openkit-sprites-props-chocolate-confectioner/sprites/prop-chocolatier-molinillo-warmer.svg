@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-chocolatier-molinillo-warmer">
+  <!-- Open Kit CC0 original geometry: walnut side table with a brass spirit warmer under a hammered copper drinking chocolate pot with an upright molinillo whisk and two cream cups. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-chocolatier-molinillo-warmer</title>
+  <ellipse cx="128" cy="222" rx="84" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <rect x="64" y="156" width="12" height="50" rx="1" fill="#442814" stroke="#1c161e" stroke-width="4.2" stroke-linejoin="round"/>
+  <rect x="178" y="156" width="12" height="50" rx="1" fill="#442814" stroke="#1c161e" stroke-width="4.2" stroke-linejoin="round"/>
+  <polygon points="194,144 204,139 204,153 194,158" fill="#442814" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="54,144 64,139 204,139 194,144" fill="#94643e" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="54" y="144" width="140" height="14" rx="0" fill="#6a4228" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M98 144 L100 124 L132 124 L134 144 Z" fill="#d8aa44" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="116" cy="124" rx="16" ry="4" fill="#9a6e1a" stroke="#1c161e" stroke-width="2.4" />
+  <path d="M112 124 Q116 116 120 124 Z" fill="#f6a040" stroke="#1c161e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M96 118 L102 66 L130 66 L136 118 Z" fill="#c87a44" stroke="#1c161e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="116" cy="118" rx="20" ry="5" fill="#8a4a24" stroke="#1c161e" stroke-width="3.4" />
+  <ellipse cx="116" cy="66" rx="14" ry="4" fill="#8a4a24" stroke="#1c161e" stroke-width="3" />
+  <path d="M104 112 L108 74" fill="none" stroke="#f0a870" stroke-width="2.6" stroke-linecap="round"/>
+  <ellipse cx="122" cy="84" rx="2.2" ry="1.6" fill="#f0a870" />
+  <ellipse cx="126" cy="102" rx="2.2" ry="1.6" fill="#f0a870" />
+  <ellipse cx="112" cy="96" rx="2.2" ry="1.6" fill="#f0a870" />
+  <path d="M136 88 L164 84" fill="none" stroke="#1c161e" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M136 88 L164 84" fill="none" stroke="#94643e" stroke-width="4.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M100 70 L86 62" fill="none" stroke="#1c161e" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M100 70 L86 62" fill="none" stroke="#c87a44" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="114" y="30" width="4" height="34" rx="1" fill="#94643e" stroke="#1c161e" stroke-width="2" stroke-linejoin="round"/>
+  <ellipse cx="116" cy="42" rx="6" ry="4" fill="#6a4228" stroke="#1c161e" stroke-width="2" />
+  <ellipse cx="116" cy="30" rx="4" ry="4" fill="#6a4228" stroke="#1c161e" stroke-width="2" />
+  <path d="M98 56 Q94 48 100 40" fill="none" stroke="#ffffff" stroke-opacity="0.6" stroke-width="4" stroke-linecap="round"/>
+  <ellipse cx="154" cy="142" rx="12" ry="3" fill="#c4b89c" stroke="#1c161e" stroke-width="2" />
+  <path d="M146 140 L148 128 L160 128 L162 140 Z" fill="#f2e8d4" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="154" cy="128" rx="6" ry="2" fill="#4a2a1c" stroke="#1c161e" stroke-width="1.6" />
+  <ellipse cx="180" cy="142" rx="12" ry="3" fill="#c4b89c" stroke="#1c161e" stroke-width="2" />
+  <path d="M172 140 L174 128 L186 128 L188 140 Z" fill="#f2e8d4" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="180" cy="128" rx="6" ry="2" fill="#4a2a1c" stroke="#1c161e" stroke-width="1.6" />
+  </g>
+</svg>

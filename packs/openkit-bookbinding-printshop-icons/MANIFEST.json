@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-bookbinding-printshop-icons",
+  "family": "bookbinding-printshop-icons",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "inventory icon visual-center on an untrimmed 256x256 canvas",
+  "layout": "icons/<name>.svg + icons/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and carry their own listing",
+  "items": [
+    {
+      "id": "icon-bind-bone-folder",
+      "kind": "icon",
+      "function": "smooth tapered cream-ivory bookbinder's bone folder tool resting at a gentle diagonal with a polished sheen and a tiny leather lanyard hole at one end",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-bind-bone-folder.svg",
+      "png": "icons/icon-bind-bone-folder.png",
+      "sha256_svg": "fa36d8a47698d84aa5dafb6fbd201311c4cf14580038bca78165de5a04aaf424",
+      "bytes_svg": 2205,
+      "sha256_png": "2cd871c786b03ba4c528e9a53434acbf7f9f8b79707c9cd5d91f3b39a2f8c0e6",
+      "bytes_png": 14124
+    },
+    {
+      "id": "icon-bind-brass-clasp",
+      "kind": "icon",
+      "function": "ornate hinged antique-brass book clasp hardware with curved scalloped leaves, decorative rivets, and a hooked catch",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-bind-brass-clasp.svg",
+      "png": "icons/icon-bind-brass-clasp.png",
+      "sha256_svg": "117d564d3064fa1262affe9b24807a2009f86c689295b6cf066b6dea4ef66fad",
+      "bytes_svg": 6257,
+      "sha256_png": "c533dc4ea8ef9f6dc121e37c17a0acfac825c75516557bdd01c3b1be5abeedf3",
+      "bytes_png": 16856
+    },
+    {
+      "id": "icon-bind-fillet-wheel",
+      "kind": "icon",
+      "function": "bookbinder's gilding fillet wheel tool with a turned walnut handle, a brass shank, and a decorated brass wheel ringed with tooling dots",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-bind-fillet-wheel.svg",
+      "png": "icons/icon-bind-fillet-wheel.png",
+      "sha256_svg": "470906800f02101562baf218732e29c1781a4b10883f122b5031d38c75a5600f",
+      "bytes_svg": 3710,
+      "sha256_png": "95721256504b29b861140efc209f94da75a49be722a404433542484390238cf8",
+      "bytes_png": 17563
+    },
+    {
+      "id": "icon-bind-gold-leaf-book",
+      "kind": "icon",
+      "function": "small open red-paper gilder's booklet revealing a gleaming square sheet of hammered bright gold leaf resting inside with a curled corner",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-bind-gold-leaf-book.svg",
+      "png": "icons/icon-bind-gold-leaf-book.png",
+      "sha256_svg": "266873837778b9adfe9f69edefe9443abe93f00352be572f01448389f89289c7",
+      "bytes_svg": 2369,
+      "sha256_png": "2adec21cc3b5c69901dcb0876ff4c39c3453db16f4ac5782e7da3749dd8f15d8",
+      "bytes_png": 8848
+    },
+    {
+      "id": "icon-bind-ink-brayer",
+      "kind": "icon",
+      "function": "angled wooden-handled rubber printmaker's ink roller brayer with a glossy charcoal-black ink sheen across the cylindrical roller and a brass yoke frame",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-bind-ink-brayer.svg",
+      "png": "icons/icon-bind-ink-brayer.png",
+      "sha256_svg": "5bf2f45e450fb01d82aebfa852a12f2b4929cf077173f9f12b7a0016be2636a6",
+      "bytes_svg": 3271,
+      "sha256_png": "2effb72482ed6fdd9ef87d7f522f6a80a245ff5ca1d6d8ae25d00e6efeb288e5",
+      "bytes_png": 15092
+    },
+    {
+      "id": "icon-bind-lead-type",
+      "kind": "icon",
+      "function": "chunky upright metal movable-type sort block in cool gunmetal pewter with a raised reversed abstract serif glyph relief on its face and a characteristic front nick groove",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-bind-lead-type.svg",
+      "png": "icons/icon-bind-lead-type.png",
+      "sha256_svg": "1bc87295ebe75360e19d0fa856da1252d4c943d308f34d13bddcb07d36b82613",
+      "bytes_svg": 2644,
+      "sha256_png": "2f7523d54f155e7b0182d26aaba347d0990ba4aeacc8f2bf4aa0a4c2abdf9522",
+      "bytes_png": 6137
+    },
+    {
+      "id": "icon-bind-marbled-sheet",
+      "kind": "icon",
+      "function": "single curled rectangular sheet of handmade combed marbled endpaper swirling with turquoise, cream, ochre, and burgundy ripple patterns",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-bind-marbled-sheet.svg",
+      "png": "icons/icon-bind-marbled-sheet.png",
+      "sha256_svg": "2f95d1dc6bf8c1c97598e0fd86afd8e7903c3426bb0e6161bbdc5e4960847a26",
+      "bytes_svg": 7300,
+      "sha256_png": "c4b38c8a208308eb2c285735babb4a5f5ff52d3dbb8af0d6e52d034db9dc319a",
+      "bytes_png": 20196
+    },
+    {
+      "id": "icon-bind-nipping-press",
+      "kind": "icon",
+      "function": "compact cast-iron and walnut tabletop bookbinding screw press with two parallel press plates, a central vertical threaded screw, and a curved brass top wheel handle clamping a burgundy book block",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-bind-nipping-press.svg",
+      "png": "icons/icon-bind-nipping-press.png",
+      "sha256_svg": "6bb2a9e050bc8b1503ae42e88cfb57842e97ad0f5de5f0af6419613dd75c6f86",
+      "bytes_svg": 3847,
+      "sha256_png": "f9d08e662052b1accbe59cfacd9e723bb3ae7750c087c171b9d063e876915687",
+      "bytes_png": 8604
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "aa9170df10a004560b05cd4e71608b377d323df7fa9df528990257bb4019289f",
+      "bytes": 2603
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "f93b7e1ab1c41b259dbe3a8921d8b582c0edd7ac30244e2e8bfc093e6d3f2a72",
+      "bytes": 990
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "55abcaaa2b44e672f3fe034425daa7661f4cadc77a18924e8f818dcce5b8390a",
+      "bytes": 3967
+    },
+    {
+      "path": "icons/icon-bind-bone-folder.png",
+      "sha256": "2cd871c786b03ba4c528e9a53434acbf7f9f8b79707c9cd5d91f3b39a2f8c0e6",
+      "bytes": 14124
+    },
+    {
+      "path": "icons/icon-bind-bone-folder.svg",
+      "sha256": "fa36d8a47698d84aa5dafb6fbd201311c4cf14580038bca78165de5a04aaf424",
+      "bytes": 2205
+    },
+    {
+      "path": "icons/icon-bind-brass-clasp.png",
+      "sha256": "c533dc4ea8ef9f6dc121e37c17a0acfac825c75516557bdd01c3b1be5abeedf3",
+      "bytes": 16856
+    },
+    {
+      "path": "icons/icon-bind-brass-clasp.svg",
+      "sha256": "117d564d3064fa1262affe9b24807a2009f86c689295b6cf066b6dea4ef66fad",
+      "bytes": 6257
+    },
+    {
+      "path": "icons/icon-bind-fillet-wheel.png",
+      "sha256": "95721256504b29b861140efc209f94da75a49be722a404433542484390238cf8",
+      "bytes": 17563
+    },
+    {
+      "path": "icons/icon-bind-fillet-wheel.svg",
+      "sha256": "470906800f02101562baf218732e29c1781a4b10883f122b5031d38c75a5600f",
+      "bytes": 3710
+    },
+    {
+      "path": "icons/icon-bind-gold-leaf-book.png",
+      "sha256": "2adec21cc3b5c69901dcb0876ff4c39c3453db16f4ac5782e7da3749dd8f15d8",
+      "bytes": 8848
+    },
+    {
+      "path": "icons/icon-bind-gold-leaf-book.svg",
+      "sha256": "266873837778b9adfe9f69edefe9443abe93f00352be572f01448389f89289c7",
+      "bytes": 2369
+    },
+    {
+      "path": "icons/icon-bind-ink-brayer.png",
+      "sha256": "2effb72482ed6fdd9ef87d7f522f6a80a245ff5ca1d6d8ae25d00e6efeb288e5",
+      "bytes": 15092
+    },
+    {
+      "path": "icons/icon-bind-ink-brayer.svg",
+      "sha256": "5bf2f45e450fb01d82aebfa852a12f2b4929cf077173f9f12b7a0016be2636a6",
+      "bytes": 3271
+    },
+    {
+      "path": "icons/icon-bind-lead-type.png",
+      "sha256": "2f7523d54f155e7b0182d26aaba347d0990ba4aeacc8f2bf4aa0a4c2abdf9522",
+      "bytes": 6137
+    },
+    {
+      "path": "icons/icon-bind-lead-type.svg",
+      "sha256": "1bc87295ebe75360e19d0fa856da1252d4c943d308f34d13bddcb07d36b82613",
+      "bytes": 2644
+    },
+    {
+      "path": "icons/icon-bind-marbled-sheet.png",
+      "sha256": "c4b38c8a208308eb2c285735babb4a5f5ff52d3dbb8af0d6e52d034db9dc319a",
+      "bytes": 20196
+    },
+    {
+      "path": "icons/icon-bind-marbled-sheet.svg",
+      "sha256": "2f95d1dc6bf8c1c97598e0fd86afd8e7903c3426bb0e6161bbdc5e4960847a26",
+      "bytes": 7300
+    },
+    {
+      "path": "icons/icon-bind-nipping-press.png",
+      "sha256": "f9d08e662052b1accbe59cfacd9e723bb3ae7750c087c171b9d063e876915687",
+      "bytes": 8604
+    },
+    {
+      "path": "icons/icon-bind-nipping-press.svg",
+      "sha256": "6bb2a9e050bc8b1503ae42e88cfb57842e97ad0f5de5f0af6419613dd75c6f86",
+      "bytes": 3847
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "3e1bf06a3d43a74af8f57764db9c32f7d2a0bf498789b5c5b9711927dbb3fde2",
+      "bytes": 173102
+    }
+  ]
+}

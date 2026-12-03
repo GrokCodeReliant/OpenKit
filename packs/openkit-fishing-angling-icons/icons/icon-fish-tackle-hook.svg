@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-fish-tackle-hook">
+  <!-- Open Kit CC0 original geometry: gleaming curved forged-steel barbed fishing hook with a coiled brass eye loop and a bright feather-tuft dry fly tied to the shank. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-fish-tackle-hook</title>
+  <g transform="translate(4 14)">
+  <path d="M128 62 V150 C128 214 62 220 62 156 L72 138" fill="none" stroke="#1c161e" stroke-width="20" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 62 V150 C128 214 62 220 62 156 L72 138" fill="none" stroke="#8e98a4" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M123 68 V150 C123 196 80 204 70 168" fill="none" stroke="#f2f6fa" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity="0.9"/>
+  <path d="M72 138 L88 140 L76 152 Z" fill="#c4ccd6" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M60 148 L72 138 L74 150 Z" fill="#c4ccd6" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <ellipse cx="128" cy="36" rx="16" ry="16" fill="none" stroke="#1c161e" stroke-width="17"/>
+  <ellipse cx="128" cy="36" rx="16" ry="16" fill="none" stroke="#d4aa58" stroke-width="8"/>
+  <path d="M118 54 H138 V86 H118 Z" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M118 60 H138" fill="none" stroke="#6a4a24" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M118 68 H138" fill="none" stroke="#6a4a24" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M118 76 H138" fill="none" stroke="#6a4a24" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M118 84 H138" fill="none" stroke="#6a4a24" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M122 56 V84" fill="none" stroke="#f0d890" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+  <g transform="rotate(70 136 112)">
+  <path d="M136 112 C124 94.0 126 64.0 136 52 C146 64.0 148 94.0 136 112 Z" fill="#d8a040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M136 110 L136 61.0" fill="none" stroke="#8a5a18" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+  </g>
+  <g transform="rotate(40 136 112)">
+  <path d="M136 112 C124 91.0 126 56.0 136 42 C146 56.0 148 91.0 136 112 Z" fill="#e8c070" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M136 110 L136 52.5" fill="none" stroke="#a87a28" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+  </g>
+  <g transform="rotate(100 136 112)">
+  <path d="M136 112 C124 95.2 126 67.19999999999999 136 56 C146 67.19999999999999 148 95.2 136 112 Z" fill="#98a8b8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M136 110 L136 64.4" fill="none" stroke="#5a6a7a" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+  </g>
+  <g transform="rotate(10 136 112)">
+  <path d="M136 112 C124 93.4 126 62.4 136 50 C146 62.4 148 93.4 136 112 Z" fill="#d8a040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M136 110 L136 59.300000000000004" fill="none" stroke="#8a5a18" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+  </g>
+  <g transform="rotate(128 136 112)">
+  <path d="M136 112 C124 97.0 126 72.0 136 62 C146 72.0 148 97.0 136 112 Z" fill="#e8d8b0" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M136 110 L136 69.5" fill="none" stroke="#a89a70" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+  </g>
+  <path d="M118 104 H150 V120 H118 Z" fill="#c42438" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M122 108 H146" fill="none" stroke="#ee5a6a" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+</svg>

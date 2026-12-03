@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-mine-timber-frame">
+  <!-- Open Kit CC0 original geometry: sturdy oak mine tunnel support arch with two vertical pit posts, a heavy horizontal headbeam, iron corner straps and small wooden wedges at the top. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-mine-timber-frame</title>
+  <ellipse cx="128" cy="222" rx="100" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <rect x="76" y="70" width="104" height="134" rx="0" fill="#2a2c38"/>
+  <ellipse cx="128" cy="150" rx="46" ry="60" fill="#ffb43a" fill-opacity="0.12"/>
+  <polygon points="76,204 180,204 180,190 150,184 100,186 76,192" fill="#3a3a48" stroke="#1c161e" stroke-width="0" stroke-linejoin="round" />
+  <polygon points="90,100 120,92 116,124 88,128" fill="#ffffff" fill-opacity="0.05"/>
+  <polygon points="105.7,197.9 103,202.9 95.3,203.7 90.6,201.3 91.9,194.5 96.4,190.9 102.2,192.7" fill="#4a505e" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" />
+  <polygon points="97.6,197.6 91.9,194.5 96.4,190.9" fill="#7a8294" fill-opacity="0.75"/>
+  <polygon points="98,198.4 105.7,197.9 103,202.9" fill="#000000" fill-opacity="0.22"/>
+  <polygon points="127.3,199.9 123.1,206.5 115.5,206.7 110.9,203.8 108.8,198.2 115.5,193.4 123,193.8" fill="#4a505e" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" />
+  <polygon points="117.5,199.6 108.8,198.2 115.5,193.4" fill="#7a8294" fill-opacity="0.75"/>
+  <polygon points="118,200.4 127.3,199.9 123.1,206.5" fill="#000000" fill-opacity="0.22"/>
+  <polygon points="161.9,198.1 158.5,204.6 151.7,204.9 147.2,201.2 147.1,196.7 151.5,192.1 158.8,193.9" fill="#4a505e" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" />
+  <polygon points="153.6,198.6 147.1,196.7 151.5,192.1" fill="#7a8294" fill-opacity="0.75"/>
+  <polygon points="154,199.4 161.9,198.1 158.5,204.6" fill="#000000" fill-opacity="0.22"/>
+  <polygon points="141.9,202 140.9,204.2 134.3,206.3 131.4,203.6 131.6,197.6 133.6,195.8 139.9,196.9" fill="#4a505e" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" />
+  <polygon points="135.7,200.7 131.6,197.6 133.6,195.8" fill="#7a8294" fill-opacity="0.75"/>
+  <polygon points="136,201.3 141.9,202 140.9,204.2" fill="#000000" fill-opacity="0.22"/>
+  <rect x="46" y="202" width="40" height="10" rx="0" fill="#5a3a20" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round"/>
+  <rect x="170" y="202" width="40" height="10" rx="0" fill="#5a3a20" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round"/>
+  <rect x="52" y="72" width="26" height="132" rx="0" fill="#8a6238" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <polygon points="78,72 90,64 90,196 78,204" fill="#5e3e22" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="178" y="72" width="26" height="132" rx="0" fill="#8a6238" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <polygon points="204,72 216,64 216,196 204,204" fill="#5e3e22" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="57" y="76" width="1.8" height="124" fill="#000000" fill-opacity="0.18"/>
+  <rect x="64" y="76" width="1.8" height="124" fill="#000000" fill-opacity="0.18"/>
+  <rect x="71" y="76" width="1.8" height="124" fill="#000000" fill-opacity="0.18"/>
+  <rect x="55" y="76" width="3" height="124" fill="#ffffff" fill-opacity="0.3"/>
+  <rect x="183" y="76" width="1.8" height="124" fill="#000000" fill-opacity="0.18"/>
+  <rect x="190" y="76" width="1.8" height="124" fill="#000000" fill-opacity="0.18"/>
+  <rect x="197" y="76" width="1.8" height="124" fill="#000000" fill-opacity="0.18"/>
+  <rect x="181" y="76" width="3" height="124" fill="#ffffff" fill-opacity="0.3"/>
+  <polygon points="216,40 230,30 230,60 216,70" fill="#5e3e22" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="38,40 52,30 230,30 216,40" fill="#b08454" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="38" y="40" width="178" height="30" rx="0" fill="#8a6238" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="41" y="50" width="172" height="2" fill="#5e3e22" fill-opacity="0.6"/>
+  <rect x="41" y="60" width="172" height="2" fill="#5e3e22" fill-opacity="0.6"/>
+  <polygon points="78,72 112,72 78,106" fill="#3a3a46" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round" />
+  <circle cx="84" cy="78" r="2.2" fill="#8a90a0" stroke="#1c161e" stroke-width="1.2"/>
+  <circle cx="84" cy="98" r="2.2" fill="#8a90a0" stroke="#1c161e" stroke-width="1.2"/>
+  <circle cx="100" cy="78" r="2.2" fill="#8a90a0" stroke="#1c161e" stroke-width="1.2"/>
+  <polygon points="178,72 144,72 178,106" fill="#3a3a46" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round" />
+  <circle cx="172" cy="78" r="2.2" fill="#8a90a0" stroke="#1c161e" stroke-width="1.2"/>
+  <circle cx="172" cy="98" r="2.2" fill="#8a90a0" stroke="#1c161e" stroke-width="1.2"/>
+  <circle cx="156" cy="78" r="2.2" fill="#8a90a0" stroke="#1c161e" stroke-width="1.2"/>
+  <polygon points="60,40 90,40 90,28" fill="#b08454" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round" />
+  <polygon points="166,40 196,40 166,28" fill="#b08454" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round" />
+  <circle cx="62" cy="112" r="2.2" fill="#8a90a0" stroke="#1c161e" stroke-width="1.2"/>
+  <circle cx="62" cy="164" r="2.2" fill="#8a90a0" stroke="#1c161e" stroke-width="1.2"/>
+  <circle cx="198" cy="112" r="2.2" fill="#8a90a0" stroke="#1c161e" stroke-width="1.2"/>
+  <circle cx="198" cy="164" r="2.2" fill="#8a90a0" stroke="#1c161e" stroke-width="1.2"/>
+</svg>

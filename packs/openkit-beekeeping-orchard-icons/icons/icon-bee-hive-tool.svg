@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-bee-hive-tool">
+  <!-- Open Kit CC0 original geometry: angled painted crimson-and-steel flat beekeeper J-hook prying hive tool with a round thumb hole. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-bee-hive-tool</title>
+  <g transform="translate(0 4) rotate(-26 128 128) translate(128 128) scale(0.98) translate(-128 -128)">
+  <path d="M74 112 H48 C26 112 22 150 46 158" fill="none" stroke="#1c161e" stroke-width="28" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M74 112 H48 C26 112 22 150 46 158" fill="none" stroke="#98a2ac" stroke-width="18" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M74 112 H48 C26 112 22 150 46 158" fill="none" stroke="#eef2f6" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" transform="translate(0 -4)" opacity="0.9"/>
+  <path d="M60 90 H146 Q160 90 160 104 V136 Q160 150 146 150 H60 Q54 150 54 144 V96 Q54 90 60 90 Z" fill="#c8202c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <path d="M62 98 H146 V110 H62 Z" fill="#f0584c" opacity="0.9"/>
+  <path d="M62 134 H152 V144 H62 Z" fill="#7c0c14" opacity="0.55"/>
+  <circle cx="98" cy="120" r="12" fill="#241812" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M156 96 H198 L228 86 Q238 86 238 96 V144 Q238 154 228 154 L198 144 H156 Z" fill="#98a2ac" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <path d="M162 102 H198 L230 92 V102 L198 110 H162 Z" fill="#eef2f6" opacity="0.9"/>
+  <path d="M162 134 H198 L232 142 V148 L198 140 H162 Z" fill="#5a636c" opacity="0.4"/>
+  <path d="M148 94 H162 V146 H148 Z" fill="#c8d0d8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  </g>
+</svg>

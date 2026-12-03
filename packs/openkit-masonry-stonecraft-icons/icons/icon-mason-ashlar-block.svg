@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-mason-ashlar-block">
+  <!-- Open Kit CC0 original geometry: corner-dressed grey granite ashlar stone block with crisp chiselled border margins and a rough pitched textured centre panel. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-mason-ashlar-block</title>
+  <g transform="translate(2 -9)">
+  <path d="M34 96 L168 96 L220 58 L86 58 Z" fill="#a8b8cc" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M168 96 L220 58 L220 176 L168 214 Z" fill="#46526a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M34 96 L168 96 L168 214 L34 214 Z" fill="#7a8aa2" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M42 104 L160 104 L160 206 L42 206 Z" fill="#a8b8cc" opacity="0.85"/>
+  <path d="M54.9 115.9 L71.9 115.4 L86.2 117.2 L98.3 118 L113.2 117.6 L128.4 115.5 L145.5 120 L143.7 129 L146.8 146 L146.5 155.4 L148.9 165.9 L148.2 180.1 L143.9 191.7 L129.9 195.9 L114.1 194.5 L101.8 193.2 L86.3 191.4 L68.4 192.2 L57.1 193.6 L54.9 181.8 L55.7 167.5 L57.8 157.2 L54.5 143.8 L56.2 132.9 Z" fill="#46526a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M124.4 141.8 L120.4 153.3 L105 148.1 L105.5 140.1 L119.5 135.2 Z" fill="#a8b8cc" opacity="0.9"/>
+  <path d="M138.5 152.5 L132.3 160.7 L122.5 158.1 L125.7 149.4 L135.4 148.7 Z" fill="#7a8aa2" opacity="0.9"/>
+  <path d="M99.8 176.6 L95.6 183.6 L86.4 178.7 L89.9 173.1 L96.8 171.7 Z" fill="#7a8aa2" opacity="0.9"/>
+  <path d="M93.9 127.6 L87.1 136.6 L76.7 131.2 L78.5 123.6 L87.8 122.7 Z" fill="#a8b8cc" opacity="0.9"/>
+  <path d="M77.9 130.6 L74.4 138.8 L67.4 135.9 L66 129.9 L72.8 126.6 Z" fill="#a8b8cc" opacity="0.9"/>
+  <path d="M140.5 152.7 L138.9 160.6 L128.2 159.2 L127.6 150.5 L138.6 146.3 Z" fill="#a8b8cc" opacity="0.9"/>
+  <path d="M93.2 149.8 L87.6 155.5 L78 151.7 L79.9 145.4 L86.2 143.8 Z" fill="#7a8aa2" opacity="0.9"/>
+  <path d="M95 144.5 L89.2 149.2 L78.8 145.7 L79.7 134.7 L91.6 135 Z" fill="#a8b8cc" opacity="0.9"/>
+  <path d="M83.1 166.8 L75.6 173.6 L65.6 171.8 L63.2 161.7 L77.7 158.3 Z" fill="#a8b8cc" opacity="0.9"/>
+  <circle cx="126.1" cy="131.9" r="2.4" fill="#d6dfeb" opacity="0.8"/>
+  <circle cx="140.4" cy="166.7" r="1.8" fill="#d6dfeb" opacity="0.8"/>
+  <circle cx="105" cy="130.9" r="1.4" fill="#d6dfeb" opacity="0.8"/>
+  <circle cx="139.6" cy="166.2" r="2" fill="#d6dfeb" opacity="0.8"/>
+  <circle cx="136.6" cy="151.5" r="2.4" fill="#d6dfeb" opacity="0.8"/>
+  <circle cx="127.7" cy="136.4" r="1.7" fill="#d6dfeb" opacity="0.8"/>
+  <circle cx="84" cy="138.4" r="2.1" fill="#d6dfeb" opacity="0.8"/>
+  <circle cx="81.3" cy="150.5" r="1.6" fill="#d6dfeb" opacity="0.8"/>
+  <circle cx="134.6" cy="146.1" r="1.9" fill="#d6dfeb" opacity="0.8"/>
+  <circle cx="107.8" cy="183.5" r="1.9" fill="#d6dfeb" opacity="0.8"/>
+  <circle cx="135.3" cy="156.1" r="2" fill="#d6dfeb" opacity="0.8"/>
+  <circle cx="102.9" cy="123.3" r="1.9" fill="#d6dfeb" opacity="0.8"/>
+  <circle cx="75" cy="122.3" r="2.4" fill="#d6dfeb" opacity="0.8"/>
+  <circle cx="74.1" cy="154.2" r="2.3" fill="#d6dfeb" opacity="0.8"/>
+  <path d="M44 106 H158" fill="none" stroke="#d6dfeb" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity="0.85"/>
+  <path d="M60 90 L160 90 L200 64 L100 64 Z" fill="#7a8aa2" opacity="0.9"/>
+  <circle cx="100" cy="78" r="2.4" fill="#d6dfeb" opacity="0.9"/>
+  <circle cx="130" cy="76" r="2.4" fill="#d6dfeb" opacity="0.9"/>
+  <circle cx="156" cy="72" r="2.4" fill="#d6dfeb" opacity="0.9"/>
+  <circle cx="118" cy="82" r="2.4" fill="#d6dfeb" opacity="0.9"/>
+  <circle cx="84" cy="84" r="2.4" fill="#d6dfeb" opacity="0.9"/>
+  <path d="M176 108 L212 80 V164 L176 196 Z" fill="none" stroke="#7a8aa2" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" opacity="0.7"/>
+  </g>
+</svg>

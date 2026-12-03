@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-market-handcart">
+  <!-- Open Kit CC0 original geometry: two-wheeled oak merchant pushcart with long curved handles, a prop leg, a five-spoke wheel, and a canvas-covered cargo bundle. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. No fonts/scripts/external refs. -->
+  <title>prop-market-handcart</title>
+  <ellipse cx="118" cy="220" rx="100" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <path d="M96 128 C74 128 56 124 36 118" fill="none" stroke="#1c161e" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M96 128 C74 128 56 124 36 118" fill="none" stroke="#48291a" stroke-width="6.5" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="46" y="132" width="10" height="82" rx="0" fill="#48291a" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <ellipse cx="51" cy="214" rx="9" ry="3.5" fill="#33201a" stroke="#1c161e" stroke-width="3" />
+  <rect x="84" y="112" width="128" height="50" rx="0" fill="#b8854e" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <line x1="86" y1="128" x2="210" y2="128" stroke="#8a5e34" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="86" y1="144" x2="210" y2="144" stroke="#8a5e34" stroke-width="2.4" stroke-linecap="round"/>
+  <rect x="84" y="108" width="10" height="58" rx="0" fill="#8a5e34" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="202" y="108" width="10" height="58" rx="0" fill="#8a5e34" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="80" y="156" width="136" height="9" rx="0" fill="#6a4328" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M94 112 C92 74 128 62 156 64 C194 66 210 84 204 112 Z" fill="#cdb27a" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M118 70 C112 84 112 98 116 112" fill="none" stroke="#8a6a3a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M168 66 C174 82 176 98 172 112" fill="none" stroke="#8a6a3a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M104 86 C108 80 120 74 136 72" fill="none" stroke="#e8d6a0" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M134 66 L134 112" fill="none" stroke="#a88a52" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="144" cy="88" rx="5" ry="5" fill="#8a6a3a" stroke="#1c161e" stroke-width="2.5" />
+  <ellipse cx="144" cy="88" rx="1.8" ry="1.8" fill="#e8d6a0" />
+  <path d="M128 112 C128 98 150 98 150 112" fill="none" stroke="#8a6a3a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="150" cy="177" rx="31" ry="31" fill="none" />
+  <circle cx="150" cy="177" r="31" fill="none" stroke="#1c161e" stroke-width="13"/>
+  <line x1="150" y1="177" x2="150" y2="149" stroke="#1c161e" stroke-width="8" stroke-linecap="round"/>
+  <line x1="150" y1="177" x2="176.6" y2="168.3" stroke="#1c161e" stroke-width="8" stroke-linecap="round"/>
+  <line x1="150" y1="177" x2="166.5" y2="199.7" stroke="#1c161e" stroke-width="8" stroke-linecap="round"/>
+  <line x1="150" y1="177" x2="133.5" y2="199.7" stroke="#1c161e" stroke-width="8" stroke-linecap="round"/>
+  <line x1="150" y1="177" x2="123.4" y2="168.3" stroke="#1c161e" stroke-width="8" stroke-linecap="round"/>
+  <line x1="150" y1="177" x2="150" y2="149" stroke="#b8854e" stroke-width="4.2" stroke-linecap="round"/>
+  <line x1="150" y1="177" x2="176.6" y2="168.3" stroke="#b8854e" stroke-width="4.2" stroke-linecap="round"/>
+  <line x1="150" y1="177" x2="166.5" y2="199.7" stroke="#b8854e" stroke-width="4.2" stroke-linecap="round"/>
+  <line x1="150" y1="177" x2="133.5" y2="199.7" stroke="#b8854e" stroke-width="4.2" stroke-linecap="round"/>
+  <line x1="150" y1="177" x2="123.4" y2="168.3" stroke="#b8854e" stroke-width="4.2" stroke-linecap="round"/>
+  <circle cx="150" cy="177" r="31" fill="none" stroke="#8a5e34" stroke-width="7"/>
+  <circle cx="150" cy="177" r="32.5" fill="none" stroke="#dcae70" stroke-width="1.6" stroke-dasharray="40 200"/>
+  <ellipse cx="150" cy="177" rx="8" ry="8" fill="#d8a93c" stroke="#1c161e" stroke-width="3.5" />
+  <ellipse cx="148" cy="175" rx="2.6" ry="2.6" fill="#f4d57c" />
+  <path d="M84 138 C66 138 50 134 34 128" fill="none" stroke="#1c161e" stroke-width="13" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M84 138 C66 138 50 134 34 128" fill="none" stroke="#b8854e" stroke-width="7.5" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="34" cy="128" rx="6" ry="6" fill="#dcae70" stroke="#1c161e" stroke-width="4" />
+</svg>

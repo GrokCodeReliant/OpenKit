@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-clock-songbird-cage">
+  <!-- Open Kit CC0 original geometry: antique brass songbird automaton cage with parallel curved brass bars over a walnut musical base a ruby breasted mechanical bird and a winding crank. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-clock-songbird-cage</title>
+  <ellipse cx="126" cy="222" rx="98" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <polygon points="196,178 214,170 214,198 196,206" fill="#38220f" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="60,178 78,170 214,170 196,178" fill="#7a5636" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="60" y="178" width="136" height="28" rx="0" fill="#5a3a24" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="70" y="188" width="56" height="12" rx="2" fill="#38220f" stroke="#1c161e" stroke-width="3.2" stroke-linejoin="round"/>
+  <ellipse cx="98" cy="194" rx="3" ry="3" fill="#d8aa44" stroke="#1c161e" stroke-width="2" />
+  <path d="M200 192 L218 192 L218 176" fill="none" stroke="#1c161e" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M200 192 L218 192 L218 176" fill="none" stroke="#d8aa44" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="218" cy="172" rx="6" ry="6" fill="#d8aa44" stroke="#1c161e" stroke-width="3.4" />
+  <rect x="124" y="140" width="8" height="40" rx="2" fill="#d8aa44" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <path d="M106 132 C104 112 120 102 138 108 C152 112 156 126 150 134 C140 140 116 140 106 132 Z" fill="#c8203c" stroke="#1c161e" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M138 110 C150 92 166 96 170 110 C160 108 150 114 146 122 Z" fill="#3a5a8a" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M96 114 L106 110 L106 120 Z" fill="#d8aa44" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <circle cx="116" cy="114" r="2.4" fill="#ffb43a" stroke="#1c161e" stroke-width="1.2"/>
+  <path d="M150 124 L166 134 L152 132 Z" fill="#223a5c" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M110 126 Q126 134 142 126" fill="none" stroke="#f05a74" stroke-width="3" stroke-linecap="round" stroke-opacity="0.8"/>
+  <path d="M68.0 178 C57.2 130 95.0 90 118.4 56" fill="none" stroke="#1c161e" stroke-width="5.4" stroke-linecap="round"/>
+  <path d="M88.0 178 C80.8 130 106.0 90 121.6 56" fill="none" stroke="#1c161e" stroke-width="5.4" stroke-linecap="round"/>
+  <path d="M108.0 178 C104.4 130 117.0 90 124.8 56" fill="none" stroke="#1c161e" stroke-width="5.4" stroke-linecap="round"/>
+  <path d="M128.0 178 C128.0 130 128.0 90 128.0 56" fill="none" stroke="#1c161e" stroke-width="5.4" stroke-linecap="round"/>
+  <path d="M148.0 178 C151.6 130 139.0 90 131.2 56" fill="none" stroke="#1c161e" stroke-width="5.4" stroke-linecap="round"/>
+  <path d="M168.0 178 C175.2 130 150.0 90 134.4 56" fill="none" stroke="#1c161e" stroke-width="5.4" stroke-linecap="round"/>
+  <path d="M188.0 178 C198.8 130 161.0 90 137.6 56" fill="none" stroke="#1c161e" stroke-width="5.4" stroke-linecap="round"/>
+  <path d="M68.0 178 C57.2 130 95.0 90 118.4 56" fill="none" stroke="#d8aa44" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M88.0 178 C80.8 130 106.0 90 121.6 56" fill="none" stroke="#d8aa44" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M108.0 178 C104.4 130 117.0 90 124.8 56" fill="none" stroke="#d8aa44" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M128.0 178 C128.0 130 128.0 90 128.0 56" fill="none" stroke="#d8aa44" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M148.0 178 C151.6 130 139.0 90 131.2 56" fill="none" stroke="#d8aa44" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M168.0 178 C175.2 130 150.0 90 134.4 56" fill="none" stroke="#d8aa44" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M188.0 178 C198.8 130 161.0 90 137.6 56" fill="none" stroke="#d8aa44" stroke-width="2.6" stroke-linecap="round"/>
+  <ellipse cx="128" cy="178" rx="62" ry="9" fill="#9a6e1a" stroke="#1c161e" stroke-width="4.6" />
+  <path d="M66 178 A62 9 0 0 0 190 178" fill="none" stroke="#d8aa44" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="128" cy="54" rx="12" ry="5" fill="#d8aa44" stroke="#1c161e" stroke-width="3.6" />
+  <path d="M118 50 Q128 22 138 50" fill="none" stroke="#1c161e" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M118 50 Q128 22 138 50" fill="none" stroke="#d8aa44" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+</svg>

@@ -1,0 +1,520 @@
+{
+ "item_counts": {
+  "PASS": 12,
+  "FAIL": 0,
+  "denominator_items": 12
+ },
+ "atomic_checks": {
+  "total": 159,
+  "global": {
+   "unique_png_hashes": true,
+   "unique_svg_hashes": true,
+   "item_count_12": true,
+   "credits_exact_line": true,
+   "inventory_source_line_exact": true,
+   "license_byte_identical_cc0": true,
+   "manifest_lists_every_asset_and_doc_file": true,
+   "manifest_hashes_and_sizes_match": true,
+   "mark_word_grep_word_boundary_zero": true,
+   "no_wave_ids_in_docs_manifest_svgs": true,
+   "readme_first_line_exact": true,
+   "docs_positive_wording_zero_negations": true,
+   "contact_sheet_present_4x3": true,
+   "seam_preview_present": true
+  }
+ },
+ "sheet_sizes_px": {
+  "CONTACT_SHEET": [
+   1158,
+   966
+  ],
+  "SEAM_PREVIEW": [
+   1652,
+   1720
+  ]
+ },
+ "max_seam_ratio_to_interior_p90": 0.73,
+ "results": [
+  {
+   "name": "tile-town-cobble-street",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 4.73,
+     "interior_median": 4.78,
+     "interior_p90": 8.83,
+     "ratio_to_p90": 0.54
+    },
+    "y": {
+     "joint": 4.81,
+     "interior_median": 5.09,
+     "interior_p90": 9.15,
+     "ratio_to_p90": 0.53
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "f199c988d5ee60f08fa670cf71ba9841682b9862515781acec4a19df4b8cca7d",
+   "sha256_png": "dcefd251df1026738c4eadbd2a2ce585c091e89d7ba206d641b473bb162a1fe1"
+  },
+  {
+   "name": "tile-town-flagstone-plaza",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 0.08,
+     "interior_median": 0.31,
+     "interior_p90": 6.56,
+     "ratio_to_p90": 0.01
+    },
+    "y": {
+     "joint": 3.2,
+     "interior_median": 0.42,
+     "interior_p90": 7.22,
+     "ratio_to_p90": 0.44
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "e5beffd10e5f19128172d9ac9115214bb64816a65b4fe38969174ae9171eacb9",
+   "sha256_png": "26cc1972f36e3b61bb1cdcc2c2dfbc1f207a71bc63226fa4e298105ddc62bf37"
+  },
+  {
+   "name": "tile-town-dirt-lane",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 1.38,
+     "interior_median": 1.13,
+     "interior_p90": 1.9,
+     "ratio_to_p90": 0.73
+    },
+    "y": {
+     "joint": 2.23,
+     "interior_median": 3.35,
+     "interior_p90": 8.68,
+     "ratio_to_p90": 0.26
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "8dff5f69a3d2c4657e61597acb7f5f673f430fd5fafd5120ff94180bfb6469ed",
+   "sha256_png": "ab59356a1dae7e0d3bc0e58bede63c72165b7515894820d477de53ed7d7514a1"
+  },
+  {
+   "name": "tile-town-trimmed-lawn",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 0.67,
+     "interior_median": 1.31,
+     "interior_p90": 2.38,
+     "ratio_to_p90": 0.28
+    },
+    "y": {
+     "joint": 0.29,
+     "interior_median": 0.87,
+     "interior_p90": 3.0,
+     "ratio_to_p90": 0.09
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "6596fe4fef92e068c5c8d56c82d32d98e5f473bf21bbe291ac172a59aac37d48",
+   "sha256_png": "accbd4f730d698ece9f1c857501d4fa70a772d67a4279be427e83548528ded1c"
+  },
+  {
+   "name": "tile-town-canal-water",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 0.39,
+     "interior_median": 0.83,
+     "interior_p90": 1.23,
+     "ratio_to_p90": 0.32
+    },
+    "y": {
+     "joint": 0.15,
+     "interior_median": 2.78,
+     "interior_p90": 9.04,
+     "ratio_to_p90": 0.02
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "9e54f108220054bdcf5a7555f8d494516548e95e65654e77bfa77949792c215d",
+   "sha256_png": "f421bba839d771b3713571aeec87320962439ff24ebc5415801cc959091ad53a"
+  },
+  {
+   "name": "tile-town-quay-edge",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_corners": true,
+    "png_bottom_row_opaque": true,
+    "png_bottom_edge_near_canal_water_colour": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "bbox": [
+    0,
+    69,
+    255,
+    255
+   ],
+   "transparent_fraction": 0.271,
+   "bottom_edge_mean_rgb": [
+    51.0,
+    142.0,
+    173.0
+   ],
+   "seam": {
+    "x": {
+     "joint": 0.08,
+     "interior_median": 0.22,
+     "interior_p90": 3.75,
+     "ratio_to_p90": 0.02
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "bb307b4d8a865f9774d48b99e15edba47a55cc5f6aad26ae171d7e1d57a3cf5f",
+   "sha256_png": "fc5ff362d658f1750d7015a5f8a1cb5463bcaf4405c9352e6c290b703c578785"
+  },
+  {
+   "name": "tile-town-slate-roof-top",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 1.76,
+     "interior_median": 2.94,
+     "interior_p90": 11.24,
+     "ratio_to_p90": 0.16
+    },
+    "y": {
+     "joint": 1.08,
+     "interior_median": 1.07,
+     "interior_p90": 12.59,
+     "ratio_to_p90": 0.09
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "6f034e440c9694dec969db3c7a3babf06531fa013294e4e918d4df698a6155b7",
+   "sha256_png": "ce5e4359baf29dc57d9376924e667723dba22240faea9af4e7afda4c4a569e12"
+  },
+  {
+   "name": "tile-town-stone-wall-face",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 0.87,
+     "interior_median": 1.2,
+     "interior_p90": 8.83,
+     "ratio_to_p90": 0.1
+    },
+    "y": {
+     "joint": 2.82,
+     "interior_median": 1.23,
+     "interior_p90": 12.87,
+     "ratio_to_p90": 0.22
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "6c89f0459734db5bef34748cf60f7b95fc9fc9425431fc43c26d23cc7f677235",
+   "sha256_png": "26080bf9e09aeedbac8aeb75cac54f73432a6de5e253e16ab6ab39ad85f55f2b"
+  },
+  {
+   "name": "tile-town-slate-roof-corner",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_left_corner": true,
+    "png_right_and_bottom_edges_opaque": true,
+    "png_right_edge_matches_slate_roof_top": true,
+    "png_bottom_edge_matches_slate_roof_top": true
+   },
+   "bbox": [
+    0,
+    0,
+    255,
+    255
+   ],
+   "transparent_fraction": 0.056,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "c9bea37f8671b85deee55cdcc045af9ab20270f6e2151f65442c0a100b3a5e3e",
+   "sha256_png": "c0c32689cbd5e7ae6c1c337aee03f5f7d18ed132c4d7fe19820a00b5b021b5d1"
+  },
+  {
+   "name": "tile-town-flower-bed",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_8": true
+   },
+   "bbox": [
+    27,
+    38,
+    236,
+    238
+   ],
+   "transparent_fraction": 0.494,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "a5e55d7ed201f7fc7ce855f6b35e4df3d6a71446c060cc01f14441f2039bb456",
+   "sha256_png": "e526a813f40bff0d936a6b2a59f1b57641f55637e5ccfdc1d0c482cc8105ac12"
+  },
+  {
+   "name": "tile-town-fountain-basin",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_8": true
+   },
+   "bbox": [
+    32,
+    34,
+    231,
+    237
+   ],
+   "transparent_fraction": 0.484,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "9677ce0e33dff04c456673b4d7b6b8c63c700c9c411d82eac63a3cd35ec5c71b",
+   "sha256_png": "dbaab8693f00f0aa465485dfe048f704e1355906dd5fb97724f04ee2fe7959e2"
+  },
+  {
+   "name": "tile-town-arch-bridge",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_and_bottom_rows": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "bbox": [
+    0,
+    37,
+    255,
+    221
+   ],
+   "transparent_fraction": 0.277,
+   "seam": {
+    "x": {
+     "joint": 1.09,
+     "interior_median": 2.92,
+     "interior_p90": 11.68,
+     "ratio_to_p90": 0.09
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "1d785235f3a663ae33cdccf53d7a050900dc0210e6b45d0a31010e7f71f1864e",
+   "sha256_png": "21216a9b1508b2420eefc6753546970478abc19926fd068b40590caebd552403"
+  }
+ ],
+ "manifest_sha256": "6c5ecfd5ff0933b6c9d434b09f2c6db95868a85fed07a4093439285cd8ed8c4b"
+}

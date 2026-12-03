@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-dyehouse-madder-quern">
+  <!-- Open Kit CC0 original geometry: stained oak stand holding a two stone hand quern with an upright handle grinding madder root into a crimson heap in a walnut bowl beside a bundle of dried roots. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-dyehouse-madder-quern</title>
+  <ellipse cx="126" cy="222" rx="104" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <rect x="50" y="150" width="12" height="56" rx="1" fill="#5a4228" stroke="#1c161e" stroke-width="4.2" stroke-linejoin="round"/>
+  <rect x="190" y="150" width="12" height="56" rx="1" fill="#5a4228" stroke="#1c161e" stroke-width="4.2" stroke-linejoin="round"/>
+  <polygon points="214,136 224,131 224,147 214,152" fill="#5a4228" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="38,136 48,131 224,131 214,136" fill="#ae8c66" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="38" y="136" width="176" height="16" rx="0" fill="#8a6a48" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M76 132 L76 112 A40 10 0 0 0 156 112 L156 132 A40 10 0 0 1 76 132 Z" fill="#6a6a66" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M80 112 L80 96 A36 9 0 0 0 152 96 L152 112 A36 9 0 0 1 80 112 Z" fill="#9a9a94" stroke="#1c161e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="116" cy="96" rx="36" ry="9" fill="#c4c4bc" stroke="#1c161e" stroke-width="4" />
+  <ellipse cx="116" cy="96" rx="8" ry="2.6" fill="#5a4a40" stroke="#1c161e" stroke-width="2" />
+  <rect x="140" y="62" width="7" height="34" rx="3" fill="#ae8c66" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M156 118 L170 124 L168 130 L156 128 Z" fill="#6a6a66" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M162 132 Q166 126 174 132 Z" fill="#a82a2e" stroke="#1c161e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M164 136 Q164 124 186 124 Q208 124 208 136 Z" fill="#6a4a30" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M170 125 Q186 116 202 125 Z" fill="#a82a2e" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M44 132.0 L70 124.0" fill="none" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M44 132.0 L70 124.0" fill="none" stroke="#d85a5a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M44 135.6 L70 127.6" fill="none" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M44 135.6 L70 127.6" fill="none" stroke="#d85a5a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M44 139.2 L70 131.2" fill="none" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M44 139.2 L70 131.2" fill="none" stroke="#d85a5a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M44 142.8 L70 134.8" fill="none" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M44 142.8 L70 134.8" fill="none" stroke="#d85a5a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+</svg>

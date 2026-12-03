@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-coffee-roasting-icons",
+  "family": "coffee-roasting-icons",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "inventory icon visual-center on an untrimmed 256x256 canvas",
+  "layout": "icons/<name>.svg + icons/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and carry their own listing",
+  "items": [
+    {
+      "id": "icon-coffee-cherry-branch",
+      "kind": "icon",
+      "function": "leafy coffee branch carrying glossy ripe red and golden coffee cherries on green stems",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-coffee-cherry-branch.svg",
+      "png": "icons/icon-coffee-cherry-branch.png",
+      "sha256_svg": "7b38eb55118900cb091b8a91c43dbbd89bd886005edc87eed12d4a8d1a0f2e12",
+      "bytes_svg": 3936,
+      "sha256_png": "3ce8783fb7d5f2c80528049ce9ec7d2179c53891fdeb2c6fd099f0a443fbd033",
+      "bytes_png": 19610
+    },
+    {
+      "id": "icon-coffee-drum-roaster",
+      "kind": "icon",
+      "function": "horizontal gunmetal drum coffee roaster with brass bands, a round sight door glowing with roasted beans, a crimson hopper funnel, a wooden crank knob, and a stand",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-coffee-drum-roaster.svg",
+      "png": "icons/icon-coffee-drum-roaster.png",
+      "sha256_svg": "74bd17de658b2674cd12c474e31ae426fd6db3c1c148e89d71060e04b1d1a47e",
+      "bytes_svg": 3221,
+      "sha256_png": "28570e1b9c35c0b86d08138287dd49840888d2616710a304558a4c482da2dca2",
+      "bytes_png": 9790
+    },
+    {
+      "id": "icon-coffee-french-press",
+      "kind": "icon",
+      "function": "glass plunger press coffee pot with dark brewed coffee, steel base and rim bands, a spouted lid, a round plunger knob, and a black side handle",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-coffee-french-press.svg",
+      "png": "icons/icon-coffee-french-press.png",
+      "sha256_svg": "ac4177160010dd74876caedd5dc6f2602b6d7630e8e6ffcf24ad3e8eaa6e62fb",
+      "bytes_svg": 2732,
+      "sha256_png": "88d4e8555fab29d1ab7bfa1d2f11bc78f634e8d30bae0a8bbdedc94450e7c0d3",
+      "bytes_png": 7215
+    },
+    {
+      "id": "icon-coffee-portafilter",
+      "kind": "icon",
+      "function": "gleaming steel espresso portafilter basket packed with dark grounds, with a double spout and a turned walnut handle",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-coffee-portafilter.svg",
+      "png": "icons/icon-coffee-portafilter.png",
+      "sha256_svg": "60790665d69ea5ec31e8c7838b3984df3cef9fded263be625ef9738c5ab70f3b",
+      "bytes_svg": 2576,
+      "sha256_png": "e4860e6d6c3417fe20f20a12a926636a8268aae1a9d45ae454cdd7703d207dff",
+      "bytes_png": 8927
+    },
+    {
+      "id": "icon-coffee-pour-carafe",
+      "kind": "icon",
+      "function": "hourglass clear glass pour-over coffee carafe with dark brewed coffee inside, a stitched leather collar, and a wooden toggle bead on a cord",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-coffee-pour-carafe.svg",
+      "png": "icons/icon-coffee-pour-carafe.png",
+      "sha256_svg": "57148b18c04796b048a2c21dcfb5cbfdc41812d8e03f14e0b0f5e65f59fd857c",
+      "bytes_svg": 2191,
+      "sha256_png": "163b08f139bdbbc3bf56e9eaf8202c92011241e962b25101dc723ace445fc2ef",
+      "bytes_png": 10690
+    },
+    {
+      "id": "icon-coffee-roasted-bean",
+      "kind": "icon",
+      "function": "pair of glossy dark-mahogany roasted coffee beans with curved centre clefts and golden highlights",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-coffee-roasted-bean.svg",
+      "png": "icons/icon-coffee-roasted-bean.png",
+      "sha256_svg": "dfa4221ec65f79332a3bcb67220739a61efcea1ffb3395b8744999e1e31bebcc",
+      "bytes_svg": 2188,
+      "sha256_png": "f23b5da89d87de7b548cc7600808285563a133234fd3e27b15560136a83fed9c",
+      "bytes_png": 14570
+    },
+    {
+      "id": "icon-coffee-siphon-brewer",
+      "kind": "icon",
+      "function": "twin-globe glass vacuum coffee siphon brewer with dark coffee below, grounds above, a brass stand, and a glowing amber spirit flame underneath",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-coffee-siphon-brewer.svg",
+      "png": "icons/icon-coffee-siphon-brewer.png",
+      "sha256_svg": "8c86e9765fe3ced3af4d47baea8cccbfc54969a6af1fe4cecf3cc60ef63d1d9a",
+      "bytes_svg": 3122,
+      "sha256_png": "536a291f04f92a4fab89dc232206861da736ed1644f7f7e2235a1ace53cd4859",
+      "bytes_png": 9630
+    },
+    {
+      "id": "icon-coffee-stovetop-brewer",
+      "kind": "icon",
+      "function": "octagonal aluminum stovetop espresso pot with faceted panels, a flared waist, a hinged domed lid with a black knob, a spout, and a black side handle",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-coffee-stovetop-brewer.svg",
+      "png": "icons/icon-coffee-stovetop-brewer.png",
+      "sha256_svg": "0117740f2dde74e4a9960481647c4e45971e1ccbc3f34dd75ff7ebb07c6eb498",
+      "bytes_svg": 2550,
+      "sha256_png": "17f461fa09d026288145954f56f8fba9941a08ce27e6cd70551620dbcc7d0970",
+      "bytes_png": 7357
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "aad4b72c296390136c89e2d47fb8bce277ad677e8c6f52fbb1879703e19e7b8b",
+      "bytes": 2041
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "02e4aad1c2c8c8f96ad9efe07ef7577f6223dcf7370991271b632c881d0224d2",
+      "bytes": 988
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "114e15955fb51a1b7ee09ee0bf9cebf09a977594a1f0b6b0561545a0b415cd98",
+      "bytes": 3823
+    },
+    {
+      "path": "icons/icon-coffee-cherry-branch.png",
+      "sha256": "3ce8783fb7d5f2c80528049ce9ec7d2179c53891fdeb2c6fd099f0a443fbd033",
+      "bytes": 19610
+    },
+    {
+      "path": "icons/icon-coffee-cherry-branch.svg",
+      "sha256": "7b38eb55118900cb091b8a91c43dbbd89bd886005edc87eed12d4a8d1a0f2e12",
+      "bytes": 3936
+    },
+    {
+      "path": "icons/icon-coffee-drum-roaster.png",
+      "sha256": "28570e1b9c35c0b86d08138287dd49840888d2616710a304558a4c482da2dca2",
+      "bytes": 9790
+    },
+    {
+      "path": "icons/icon-coffee-drum-roaster.svg",
+      "sha256": "74bd17de658b2674cd12c474e31ae426fd6db3c1c148e89d71060e04b1d1a47e",
+      "bytes": 3221
+    },
+    {
+      "path": "icons/icon-coffee-french-press.png",
+      "sha256": "88d4e8555fab29d1ab7bfa1d2f11bc78f634e8d30bae0a8bbdedc94450e7c0d3",
+      "bytes": 7215
+    },
+    {
+      "path": "icons/icon-coffee-french-press.svg",
+      "sha256": "ac4177160010dd74876caedd5dc6f2602b6d7630e8e6ffcf24ad3e8eaa6e62fb",
+      "bytes": 2732
+    },
+    {
+      "path": "icons/icon-coffee-portafilter.png",
+      "sha256": "e4860e6d6c3417fe20f20a12a926636a8268aae1a9d45ae454cdd7703d207dff",
+      "bytes": 8927
+    },
+    {
+      "path": "icons/icon-coffee-portafilter.svg",
+      "sha256": "60790665d69ea5ec31e8c7838b3984df3cef9fded263be625ef9738c5ab70f3b",
+      "bytes": 2576
+    },
+    {
+      "path": "icons/icon-coffee-pour-carafe.png",
+      "sha256": "163b08f139bdbbc3bf56e9eaf8202c92011241e962b25101dc723ace445fc2ef",
+      "bytes": 10690
+    },
+    {
+      "path": "icons/icon-coffee-pour-carafe.svg",
+      "sha256": "57148b18c04796b048a2c21dcfb5cbfdc41812d8e03f14e0b0f5e65f59fd857c",
+      "bytes": 2191
+    },
+    {
+      "path": "icons/icon-coffee-roasted-bean.png",
+      "sha256": "f23b5da89d87de7b548cc7600808285563a133234fd3e27b15560136a83fed9c",
+      "bytes": 14570
+    },
+    {
+      "path": "icons/icon-coffee-roasted-bean.svg",
+      "sha256": "dfa4221ec65f79332a3bcb67220739a61efcea1ffb3395b8744999e1e31bebcc",
+      "bytes": 2188
+    },
+    {
+      "path": "icons/icon-coffee-siphon-brewer.png",
+      "sha256": "536a291f04f92a4fab89dc232206861da736ed1644f7f7e2235a1ace53cd4859",
+      "bytes": 9630
+    },
+    {
+      "path": "icons/icon-coffee-siphon-brewer.svg",
+      "sha256": "8c86e9765fe3ced3af4d47baea8cccbfc54969a6af1fe4cecf3cc60ef63d1d9a",
+      "bytes": 3122
+    },
+    {
+      "path": "icons/icon-coffee-stovetop-brewer.png",
+      "sha256": "17f461fa09d026288145954f56f8fba9941a08ce27e6cd70551620dbcc7d0970",
+      "bytes": 7357
+    },
+    {
+      "path": "icons/icon-coffee-stovetop-brewer.svg",
+      "sha256": "0117740f2dde74e4a9960481647c4e45971e1ccbc3f34dd75ff7ebb07c6eb498",
+      "bytes": 2550
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "420e9e69bc9932e799394aeddbb536ffb35102857812a4cdd637afa0de905629",
+      "bytes": 137698
+    }
+  ]
+}

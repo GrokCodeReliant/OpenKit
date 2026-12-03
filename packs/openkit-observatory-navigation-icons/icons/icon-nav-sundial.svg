@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-nav-sundial">
+  <!-- Open Kit CC0 original geometry: octagonal stone dial plate with a brass ring, etched hour ticks and a slanted brass gnomon, in three-quarter view. Inventory icon; visual center alignment on 256 canvas (not an engine ground pivot). No fonts/scripts/external refs. -->
+  <title>icon-nav-sundial</title>
+  <g transform="translate(0 4) translate(128 128) scale(0.94) translate(-128 -128)">
+  <path d="M228 152.7 L169.4 182 L169.4 206 L228 176.7 Z" fill="#6a6560" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M169.4 182 L86.6 182 L86.6 206 L169.4 206 Z" fill="#8a8480" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M86.6 182 L28 152.7 L28 176.7 L86.6 206 Z" fill="#8a8480" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M28 152.7 L28 111.3 L28 135.3 L28 176.7 Z" fill="#6a6560" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M228 152.7 L169.4 182 L86.6 182 L28 152.7 L28 111.3 L86.6 82 L169.4 82 L228 111.3 Z" fill="#b8b2a8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M216 150.2 L164.5 176 L91.5 176 L40 150.2 L40 113.8 L91.5 88 L164.5 88 L216 113.8 Z" fill="#8a8480" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  <ellipse cx="128" cy="132" rx="70" ry="35" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <ellipse cx="128" cy="132" rx="58" ry="28" fill="#8a8480" />
+  <ellipse cx="128" cy="130" rx="58" ry="27" fill="#a09a90" />
+  <path d="M193.4 136.3 L183.5 135.5" fill="none" stroke="#6a6560" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M189 144.6 L179.7 142.3" fill="none" stroke="#6a6560" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M180.4 152.1 L172.4 148.4" fill="none" stroke="#6a6560" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M168.2 158.2 L162.1 153.4" fill="none" stroke="#6a6560" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M153.3 162.5 L149.4 156.9" fill="none" stroke="#6a6560" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M136.6 164.7 L135.3 158.8" fill="none" stroke="#6a6560" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M119.4 164.7 L120.7 158.8" fill="none" stroke="#6a6560" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M102.7 162.5 L106.6 156.9" fill="none" stroke="#6a6560" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M87.8 158.2 L93.9 153.4" fill="none" stroke="#6a6560" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M75.6 152.1 L83.6 148.4" fill="none" stroke="#6a6560" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M67 144.6 L76.3 142.3" fill="none" stroke="#6a6560" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M62.6 136.3 L72.5 135.5" fill="none" stroke="#6a6560" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M62.6 127.7 L72.5 128.5" fill="none" stroke="#6a6560" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M67 119.4 L76.3 121.7" fill="none" stroke="#6a6560" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M75.6 111.9 L83.6 115.6" fill="none" stroke="#6a6560" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M87.8 105.8 L93.9 110.6" fill="none" stroke="#6a6560" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M102.7 101.5 L106.6 107.1" fill="none" stroke="#6a6560" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M119.4 99.3 L120.7 105.2" fill="none" stroke="#6a6560" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M136.6 99.3 L135.3 105.2" fill="none" stroke="#6a6560" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M153.3 101.5 L149.4 107.1" fill="none" stroke="#6a6560" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M168.2 105.8 L162.1 110.6" fill="none" stroke="#6a6560" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M180.4 111.9 L172.4 115.6" fill="none" stroke="#6a6560" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M189 119.4 L179.7 121.7" fill="none" stroke="#6a6560" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M193.4 127.7 L183.5 128.5" fill="none" stroke="#6a6560" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M28 151.7 L86.6 181" fill="none" stroke="#e0dad0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M118 134 L150 114 L186 134 Z" fill="#4a4640" opacity="0.55"/>
+  <path d="M108 142 L162 124 L162 40 Z" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M122 134 L155 122 L155 66 Z" fill="#d4aa58" />
+  <path d="M159 50 L159 120" fill="none" stroke="#f0d890" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <circle cx="112" cy="140" r="5" fill="#6a4a24" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  </g>
+</svg>

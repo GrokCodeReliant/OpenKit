@@ -1,0 +1,396 @@
+{
+ "item_counts": {
+  "PASS": 8,
+  "FAIL": 0,
+  "denominator_items": 8
+ },
+ "atomic_checks": {
+  "per_item": 13,
+  "total": 104,
+  "global": {
+   "unique_png_hashes": true,
+   "unique_svg_hashes": true,
+   "item_count_8": true,
+   "credits_exact_line": true,
+   "readme_line1_exact": true,
+   "negation_words_zero": true,
+   "no_batch_ids_or_internal_names": true,
+   "manifest_lists_every_asset_and_doc_file": true,
+   "manifest_hashes_and_sizes_match": true
+  }
+ },
+ "results": [
+  {
+   "name": "icon-nmarket-baozi",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    27,
+    64,
+    228,
+    206
+   ],
+   "margin_min": 27,
+   "bbox_centre": [
+    127.5,
+    135.0
+   ],
+   "coverage": {
+    "32": 0.343,
+    "48": 0.339,
+    "64": 0.334
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "63f1a75d7df891562c4bde7fec74cf51903eb46f62c5224813cc4e7952fd4573",
+   "sha256_png": "da21c2e8b55dd11816c27f056c311591b0d1b08d45d8d5f40254ae2bfea0706e"
+  },
+  {
+   "name": "icon-nmarket-boba",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    53,
+    25,
+    202,
+    226
+   ],
+   "margin_min": 25,
+   "bbox_centre": [
+    127.5,
+    125.5
+   ],
+   "coverage": {
+    "32": 0.298,
+    "48": 0.29,
+    "64": 0.289
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "32dba754c757bcccd990bac2f05f020df6abf6715ca5cd9f9fd9182439e8c4fd",
+   "sha256_png": "c7865d05634004e957b8fa8c5d4eabff0625fdfb84d79883344ffdea6f67047b"
+  },
+  {
+   "name": "icon-nmarket-dango",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    65,
+    18,
+    195,
+    237
+   ],
+   "margin_min": 18,
+   "bbox_centre": [
+    130.0,
+    127.5
+   ],
+   "coverage": {
+    "32": 0.213,
+    "48": 0.205,
+    "64": 0.203
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "0c413aaeb8d415bb3e008e5369b79ac819f13d60fc4a59d32130a3f2972276e5",
+   "sha256_png": "a15ff5065ad0e27cc9877cb8c07364d2b3a182af68f771ea96c58691357d0aed"
+  },
+  {
+   "name": "icon-nmarket-gyoza",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    28,
+    85,
+    228,
+    181
+   ],
+   "margin_min": 27,
+   "bbox_centre": [
+    128.0,
+    133.0
+   ],
+   "coverage": {
+    "32": 0.227,
+    "48": 0.222,
+    "64": 0.219
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "b76d7556e4790371f4caf3df55232854b4bf3a1356a56ea0260b8a09b0e9134f",
+   "sha256_png": "1204d717ca862263a62a4d2d865886799a39048a5ea3d5a59268a9bce11afb8a"
+  },
+  {
+   "name": "icon-nmarket-onigiri",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    35,
+    37,
+    220,
+    218
+   ],
+   "margin_min": 35,
+   "bbox_centre": [
+    127.5,
+    127.5
+   ],
+   "coverage": {
+    "32": 0.393,
+    "48": 0.376,
+    "64": 0.377
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "f5d3134b4a6e5a58cd02c4bd0302774ced0d4ab84ba9da743ee067aa9d63ce21",
+   "sha256_png": "b5cb6b9036a637d9066559382293b729cd1cbcdf0fe2a13b1970d0e094d990b2"
+  },
+  {
+   "name": "icon-nmarket-ramen",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    25,
+    23,
+    230,
+    224
+   ],
+   "margin_min": 23,
+   "bbox_centre": [
+    127.5,
+    123.5
+   ],
+   "coverage": {
+    "32": 0.376,
+    "48": 0.355,
+    "64": 0.354
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "66fa47ade54e3332243b956e6bbabcd98766ec1c0e59f5f6772cc123ce1264a3",
+   "sha256_png": "80fd21f68ca5c6dc5a5cc36d00c850e2d4282dea7fefd96becd6e24dd88b0e5c"
+  },
+  {
+   "name": "icon-nmarket-taiyaki",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    23,
+    62,
+    233,
+    194
+   ],
+   "margin_min": 22,
+   "bbox_centre": [
+    128.0,
+    128.0
+   ],
+   "coverage": {
+    "32": 0.292,
+    "48": 0.294,
+    "64": 0.292
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "de3db37b91403a22a519cc4c3482efad0136457eca4b1632a9a658bba027db74",
+   "sha256_png": "932dafcb5158838b71b7f53e9cf171938ced7efa37b7a5200ffa52632377be2b"
+  },
+  {
+   "name": "icon-nmarket-takoyaki",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    23,
+    59,
+    232,
+    198
+   ],
+   "margin_min": 23,
+   "bbox_centre": [
+    127.5,
+    128.5
+   ],
+   "coverage": {
+    "32": 0.377,
+    "48": 0.368,
+    "64": 0.366
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "ff62c5c5d6a3570af9a461049aaadcc75ec6410117671f79fb8d2656f5cfbbd7",
+   "sha256_png": "bbb9a561a0a7b4d40a41da1a786d4e8e090eb71746467c610b2711d4ee1c6709"
+  }
+ ],
+ "manifest_sha256": "0e3fe93bcba04f43b5c9308bd542b2aff0c881566b7a7183c96dc1de88103f0e"
+}

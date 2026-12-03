@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-alpine-ice-screw">
+  <!-- Open Kit CC0 original geometry: hollow threaded tubular steel ice screw with a folding crank hanger, a hanging eye and a toothed tip. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-alpine-ice-screw</title>
+  <g transform="translate(-6 2) rotate(-12 128 128) translate(128 128) scale(0.94) translate(-128 -128)">
+  <path d="M106 80 H150 V198 H106 Z" fill="#a0abba" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M110 84 H120 V196 H110 Z" fill="#f6f9fc" opacity="0.9"/>
+  <path d="M142 84 H148 V196 H142 Z" fill="#5e6876" opacity="0.5"/>
+  <path d="M108 102 L148 92" fill="none" stroke="#5e6876" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M110 98 L130 93" fill="none" stroke="#f6f9fc" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" opacity="0.95"/>
+  <path d="M108 114 L148 104" fill="none" stroke="#5e6876" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M110 110 L130 105" fill="none" stroke="#f6f9fc" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" opacity="0.95"/>
+  <path d="M108 126 L148 116" fill="none" stroke="#5e6876" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M110 122 L130 117" fill="none" stroke="#f6f9fc" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" opacity="0.95"/>
+  <path d="M108 138 L148 128" fill="none" stroke="#5e6876" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M110 134 L130 129" fill="none" stroke="#f6f9fc" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" opacity="0.95"/>
+  <path d="M108 150 L148 140" fill="none" stroke="#5e6876" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M110 146 L130 141" fill="none" stroke="#f6f9fc" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" opacity="0.95"/>
+  <path d="M108 162 L148 152" fill="none" stroke="#5e6876" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M110 158 L130 153" fill="none" stroke="#f6f9fc" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" opacity="0.95"/>
+  <path d="M108 174 L148 164" fill="none" stroke="#5e6876" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M110 170 L130 165" fill="none" stroke="#f6f9fc" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" opacity="0.95"/>
+  <path d="M108 186 L148 176" fill="none" stroke="#5e6876" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M110 182 L130 177" fill="none" stroke="#f6f9fc" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" opacity="0.95"/>
+  <path d="M108 198 L148 188" fill="none" stroke="#5e6876" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M110 194 L130 189" fill="none" stroke="#f6f9fc" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" opacity="0.95"/>
+  <path d="M106 196 L114 226 L122 200 L128 228 L134 200 L142 226 L150 196 Z" fill="#d4dde8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <ellipse cx="128" cy="197" rx="18" ry="5" fill="#202833" />
+  <path d="M100 66 H156 V84 H100 Z" fill="#d4dde8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <circle cx="128" cy="75" r="6" fill="#0c1016" />
+  <path d="M128 62 L208 62" fill="none" stroke="#1c161e" stroke-width="22" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 62 L208 62" fill="none" stroke="#a0abba" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M134 58 L200 58" fill="none" stroke="#f6f9fc" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" opacity="0.9"/>
+  <circle cx="208" cy="62" r="11" fill="#c81e3c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <circle cx="128" cy="62" r="9" fill="#d4dde8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <circle cx="128" cy="62" r="3" fill="#0c1016" />
+  <ellipse cx="128" cy="36" rx="20" ry="16" fill="none" stroke="#1c161e" stroke-width="13"/>
+  <ellipse cx="128" cy="36" rx="20" ry="16" fill="none" stroke="#a0abba" stroke-width="6"/>
+  </g>
+</svg>

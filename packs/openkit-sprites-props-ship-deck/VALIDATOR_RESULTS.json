@@ -1,0 +1,396 @@
+{
+ "item_counts": {
+  "PASS": 8,
+  "FAIL": 0,
+  "denominator_items": 8
+ },
+ "atomic_checks": {
+  "per_item": 16,
+  "total": 128,
+  "global": {
+   "unique_png_hashes": true,
+   "unique_svg_hashes": true,
+   "item_count_8": true,
+   "credits_exact_line": true,
+   "license_byte_identical_cc0": true,
+   "inventory_source_line": true,
+   "mark_word_grep_word_boundary_zero": true,
+   "release_ids_absent_from_docs_and_manifest": true,
+   "readme_line1_exact": true,
+   "honest_look_line3_exact": true,
+   "docs_positive_wording_only": true,
+   "manifest_lists_every_asset_and_doc_file": true,
+   "manifest_hashes_and_sizes_match": true,
+   "sheet_png_present": true
+  }
+ },
+ "results": [
+  {
+   "name": "prop-deck-binnacle",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    34,
+    53,
+    217,
+    229
+   ],
+   "margin_min": 26,
+   "footing_row": 218,
+   "coverage": {
+    "32": 0.217,
+    "48": 0.219,
+    "64": 0.221
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "6d2bd1624c2f794b7d4e368279a6231626f8c6bef8935f63694665188b69d9bc",
+   "sha256_png": "a1df400e99d5a1ee4b4e56cf361831b9a3f1dc7a9b8e1fb2d27dd33d75a89403"
+  },
+  {
+   "name": "prop-deck-bow-rail",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    22,
+    78,
+    238,
+    229
+   ],
+   "margin_min": 17,
+   "footing_row": 213,
+   "coverage": {
+    "32": 0.347,
+    "48": 0.345,
+    "64": 0.335
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "bf34de27955c76d1777b6c4e9ed47f14f862c99ea959eeff83aa154d3ce1e469",
+   "sha256_png": "5943494dcbf0346fe20bb224bb3593800730cace7b5d2b7dace0923ec15bbf14"
+  },
+  {
+   "name": "prop-deck-cannon",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    22,
+    97,
+    229,
+    229
+   ],
+   "margin_min": 22,
+   "footing_row": 215,
+   "coverage": {
+    "32": 0.247,
+    "48": 0.252,
+    "64": 0.242
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "f8b073e0298e0fe0ed2f92e3f99500267c971b7da544095e8a65c4340d9798b8",
+   "sha256_png": "1cd60d4c4f1ee0a873c0d3c924476dea9a1d44d431f7df03084c6c15af530144"
+  },
+  {
+   "name": "prop-deck-cargo-hatch",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    22,
+    129,
+    229,
+    229
+   ],
+   "margin_min": 22,
+   "footing_row": 215,
+   "coverage": {
+    "32": 0.237,
+    "48": 0.247,
+    "64": 0.242
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "6cf827d9806dd05e79ffd8127165fdbd621dc942a5c0f5fedf555637c8ca6aa5",
+   "sha256_png": "7807a4278f024144679dbea7daa3a15bbd73dcd32aa028fcb953299266f81a13"
+  },
+  {
+   "name": "prop-deck-fire-bucket",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    20,
+    29,
+    227,
+    229
+   ],
+   "margin_min": 20,
+   "footing_row": 209,
+   "coverage": {
+    "32": 0.206,
+    "48": 0.207,
+    "64": 0.212
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "475d7d671583f72c7dfba2a01fd2e104866315dd37ceef8d09773c5d1b2fe30d",
+   "sha256_png": "32a86abc3e6da3b7dfc78827111bdb713cf31215d60992f1b90c014185e70d9c"
+  },
+  {
+   "name": "prop-deck-galley-cookstove",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    22,
+    25,
+    229,
+    229
+   ],
+   "margin_min": 22,
+   "footing_row": 209,
+   "coverage": {
+    "32": 0.292,
+    "48": 0.289,
+    "64": 0.285
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "ca92182645cf4f0ea0dfe07b04696e9c1ed2a46f618526c1fcab4861cf9f8dc7",
+   "sha256_png": "f0555fd942bc354f3ba49a14b5d097c1eddb3e35bff5750aa9e94138d53f2f37"
+  },
+  {
+   "name": "prop-deck-pinrail",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    22,
+    87,
+    230,
+    229
+   ],
+   "margin_min": 22,
+   "footing_row": 211,
+   "coverage": {
+    "32": 0.24,
+    "48": 0.248,
+    "64": 0.243
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "6cd16ac7a1f7f00bb05f9a1de32e0f33145b0c1e4fce72eb5e5c7b7a3f5a8b5f",
+   "sha256_png": "ac7dcf5b78e614e5bd57fa46770b1884661b92cb7be46fe0358cc79a6829b973"
+  },
+  {
+   "name": "prop-deck-rope-capstan",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    26,
+    84,
+    225,
+    229
+   ],
+   "margin_min": 26,
+   "footing_row": 217,
+   "coverage": {
+    "32": 0.229,
+    "48": 0.229,
+    "64": 0.228
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "0f0a994e90b5510b63f6d916103471299206805b5071618e49c9290cd6753953",
+   "sha256_png": "4af27660e7d91ba466b85fdabe08bdf0e3fc66bf0349612f8497c8641822208a"
+  }
+ ],
+ "manifest_sha256": "1d4d6c6c1a35c1a484e7cf4e4a53f6103690f0041ba58522403a2b96b4315a34"
+}

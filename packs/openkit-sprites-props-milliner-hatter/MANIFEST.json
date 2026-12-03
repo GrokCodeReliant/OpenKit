@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-sprites-props-milliner-hatter",
+  "family": "milliner-hatter-props",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "world-prop footing: floor-contact centre near x=128, y=216 on the untrimmed 256x256 canvas; pivot (128, 216); the soft contact shadow sits under the footing",
+  "layout": "sprites/<name>.svg + sprites/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and are listed in the checksum file",
+  "items": [
+    {
+      "id": "prop-milliner-crownform-shelfwall",
+      "kind": "sprite",
+      "function": "open mahogany shelf wall with three level boards of turned beechwood crown forms in dome cloche boater and pinched shapes",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-milliner-crownform-shelfwall.svg",
+      "png": "sprites/prop-milliner-crownform-shelfwall.png",
+      "sha256_svg": "0e34451b3cdccf966ae0221566ec31e27161ab861650c13c359b640fb2889a61",
+      "bytes_svg": 4943,
+      "sha256_png": "a9d5b10d5a8230755248c9e70d6a6d64b0edc16f3036db841b7a6cb131ab3820",
+      "bytes_png": 13310
+    },
+    {
+      "id": "prop-milliner-hood-stretcher",
+      "kind": "sprite",
+      "function": "cast iron hood stretcher with a brass collar curved iron fingers a side lever and a burgundy felt hood pulled over its dome",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-milliner-hood-stretcher.svg",
+      "png": "sprites/prop-milliner-hood-stretcher.png",
+      "sha256_svg": "4f24de656a65d2348984ad58fe16a8bcc5fdb88823284deb00fddabbc6fd3286",
+      "bytes_svg": 2634,
+      "sha256_png": "6cd2d18f7acbfde1123547ec5e0fd1100d864a8e3d7298d79a4e0c7c5b56f424",
+      "bytes_png": 8481
+    },
+    {
+      "id": "prop-milliner-plait-coiler",
+      "kind": "sprite",
+      "function": "mahogany work table with a flat spiral coil of cream panama straw plait and a half sewn straw crown with a small plait hank",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-milliner-plait-coiler.svg",
+      "png": "sprites/prop-milliner-plait-coiler.png",
+      "sha256_svg": "284e029656009a38e9f2c0571d4669127d005c89c7fee90ae8fce5d07b72d0b6",
+      "bytes_svg": 3562,
+      "sha256_png": "1e79cf941f22c94401b684598cf815215b462b3bce3ee7f0d3972fdbd11c7f73",
+      "bytes_png": 8221
+    },
+    {
+      "id": "prop-milliner-hatpin-jardiniere",
+      "kind": "sprite",
+      "function": "slim mahogany pedestal holding a rose glazed jardiniere with an evenly spaced fan of steel hatpins tipped with jewel and pearl heads",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-milliner-hatpin-jardiniere.svg",
+      "png": "sprites/prop-milliner-hatpin-jardiniere.png",
+      "sha256_svg": "14b73fca2e27fb3b46a59653ed3c594c5e02701f8f37c24911631ea73c5ca099",
+      "bytes_svg": 4218,
+      "sha256_png": "dd091d455245a4254370e538a303cf4e02af7bed2141b94b8e16e81c98bf1c1d",
+      "bytes_png": 14316
+    },
+    {
+      "id": "prop-milliner-marotte-heads",
+      "kind": "sprite",
+      "function": "long mahogany bench with three cream papier mache milliner heads on turned stems wearing a navy cloche a straw boater and a burgundy pillbox with an emerald plume",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-milliner-marotte-heads.svg",
+      "png": "sprites/prop-milliner-marotte-heads.png",
+      "sha256_svg": "43608510c0f550debd2f1a78be76790016b5754d2cac7696de0841774c46d772",
+      "bytes_svg": 4252,
+      "sha256_png": "69189ff97ccbdc041035a194357489595453db26bbae1e52506fb6b073f798e8",
+      "bytes_png": 10770
+    },
+    {
+      "id": "prop-milliner-salon-slipperchair",
+      "kind": "sprite",
+      "function": "rose velvet tufted salon slipper chair on short mahogany legs with a cream straw sunhat with a navy band resting on the seat",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-milliner-salon-slipperchair.svg",
+      "png": "sprites/prop-milliner-salon-slipperchair.png",
+      "sha256_svg": "c8efaa0b4029faea078d4c38c4771d3c536ab369ae7edf81772a740456a86368",
+      "bytes_svg": 2829,
+      "sha256_png": "93feae3ee5011ed00dd5d7e45298491af346e1543dd07b4025530576e1832430",
+      "bytes_png": 6881
+    },
+    {
+      "id": "prop-milliner-feltcone-bushel",
+      "kind": "sprite",
+      "function": "banded beech bushel holding upright raw felt hood cones in navy burgundy plum emerald and cream",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-milliner-feltcone-bushel.svg",
+      "png": "sprites/prop-milliner-feltcone-bushel.png",
+      "sha256_svg": "8204849bacf06c65dc6ea40b4cb8d33973bd2bbd07572701fb3417114453cca2",
+      "bytes_svg": 3006,
+      "sha256_png": "4d9685b49f3d51335f0deea42b23bbfc4a713c423a671e2552807a3046807499",
+      "bytes_png": 11963
+    },
+    {
+      "id": "prop-milliner-brimcard-pegwall",
+      "kind": "sprite",
+      "function": "freestanding mahogany pegwall with staggered pegs hanging cream and straw brim pattern cards a crown pattern card and a coiled brass tape measure",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-milliner-brimcard-pegwall.svg",
+      "png": "sprites/prop-milliner-brimcard-pegwall.png",
+      "sha256_svg": "9c18eae3e6400bbedf63e0c52d7bd2e42c21091fd1d1c22939dd1b1946fe2548",
+      "bytes_svg": 3356,
+      "sha256_png": "33fc777d4f49ad937229b004deb1534444dda3f9314aa8fcf8d1e4686b74461b",
+      "bytes_png": 12856
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "27c0d296c770df0458063533cbea2fbb6c620ce2f8e434809f387e7f7bddf73b",
+      "bytes": 2413
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "de9d8557a295ed86588d0a6f4950f60973ac1fd040b9b7fa195eb622e8483fd4",
+      "bytes": 1036
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "7285c283a5959014ee51208d353a729544180c05b9cef827b239883a58cc36b4",
+      "bytes": 3591
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "b0121a5a7453f33e3f66cf5c9baa786cd7340cbdc078fddee51743c14437e5d6",
+      "bytes": 84097
+    },
+    {
+      "path": "sprites/prop-milliner-brimcard-pegwall.png",
+      "sha256": "33fc777d4f49ad937229b004deb1534444dda3f9314aa8fcf8d1e4686b74461b",
+      "bytes": 12856
+    },
+    {
+      "path": "sprites/prop-milliner-brimcard-pegwall.svg",
+      "sha256": "9c18eae3e6400bbedf63e0c52d7bd2e42c21091fd1d1c22939dd1b1946fe2548",
+      "bytes": 3356
+    },
+    {
+      "path": "sprites/prop-milliner-crownform-shelfwall.png",
+      "sha256": "a9d5b10d5a8230755248c9e70d6a6d64b0edc16f3036db841b7a6cb131ab3820",
+      "bytes": 13310
+    },
+    {
+      "path": "sprites/prop-milliner-crownform-shelfwall.svg",
+      "sha256": "0e34451b3cdccf966ae0221566ec31e27161ab861650c13c359b640fb2889a61",
+      "bytes": 4943
+    },
+    {
+      "path": "sprites/prop-milliner-feltcone-bushel.png",
+      "sha256": "4d9685b49f3d51335f0deea42b23bbfc4a713c423a671e2552807a3046807499",
+      "bytes": 11963
+    },
+    {
+      "path": "sprites/prop-milliner-feltcone-bushel.svg",
+      "sha256": "8204849bacf06c65dc6ea40b4cb8d33973bd2bbd07572701fb3417114453cca2",
+      "bytes": 3006
+    },
+    {
+      "path": "sprites/prop-milliner-hatpin-jardiniere.png",
+      "sha256": "dd091d455245a4254370e538a303cf4e02af7bed2141b94b8e16e81c98bf1c1d",
+      "bytes": 14316
+    },
+    {
+      "path": "sprites/prop-milliner-hatpin-jardiniere.svg",
+      "sha256": "14b73fca2e27fb3b46a59653ed3c594c5e02701f8f37c24911631ea73c5ca099",
+      "bytes": 4218
+    },
+    {
+      "path": "sprites/prop-milliner-hood-stretcher.png",
+      "sha256": "6cd2d18f7acbfde1123547ec5e0fd1100d864a8e3d7298d79a4e0c7c5b56f424",
+      "bytes": 8481
+    },
+    {
+      "path": "sprites/prop-milliner-hood-stretcher.svg",
+      "sha256": "4f24de656a65d2348984ad58fe16a8bcc5fdb88823284deb00fddabbc6fd3286",
+      "bytes": 2634
+    },
+    {
+      "path": "sprites/prop-milliner-marotte-heads.png",
+      "sha256": "69189ff97ccbdc041035a194357489595453db26bbae1e52506fb6b073f798e8",
+      "bytes": 10770
+    },
+    {
+      "path": "sprites/prop-milliner-marotte-heads.svg",
+      "sha256": "43608510c0f550debd2f1a78be76790016b5754d2cac7696de0841774c46d772",
+      "bytes": 4252
+    },
+    {
+      "path": "sprites/prop-milliner-plait-coiler.png",
+      "sha256": "1e79cf941f22c94401b684598cf815215b462b3bce3ee7f0d3972fdbd11c7f73",
+      "bytes": 8221
+    },
+    {
+      "path": "sprites/prop-milliner-plait-coiler.svg",
+      "sha256": "284e029656009a38e9f2c0571d4669127d005c89c7fee90ae8fce5d07b72d0b6",
+      "bytes": 3562
+    },
+    {
+      "path": "sprites/prop-milliner-salon-slipperchair.png",
+      "sha256": "93feae3ee5011ed00dd5d7e45298491af346e1543dd07b4025530576e1832430",
+      "bytes": 6881
+    },
+    {
+      "path": "sprites/prop-milliner-salon-slipperchair.svg",
+      "sha256": "c8efaa0b4029faea078d4c38c4771d3c536ab369ae7edf81772a740456a86368",
+      "bytes": 2829
+    }
+  ]
+}

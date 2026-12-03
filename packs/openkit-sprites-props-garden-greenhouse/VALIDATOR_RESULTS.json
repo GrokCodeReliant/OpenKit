@@ -1,0 +1,401 @@
+{
+ "item_counts": {
+  "PASS": 8,
+  "FAIL": 0,
+  "denominator_items": 8
+ },
+ "atomic_checks": {
+  "per_item": 16,
+  "total": 128,
+  "global": {
+   "unique_png_hashes": true,
+   "unique_svg_hashes": true,
+   "item_count_8": true,
+   "credits_exact_line": true,
+   "license_byte_identical_cc0": true,
+   "inventory_source_line": true,
+   "mark_word_grep_word_boundary_zero": true,
+   "no_wave_ids_in_docs_or_manifest": true,
+   "readme_line1_exact": true,
+   "honest_look_line3_exact": true,
+   "docs_positive_wording_only": true,
+   "manifest_lists_every_asset_and_doc_file": true,
+   "manifest_hashes_and_sizes_match": true,
+   "sheet_png_present": true
+  }
+ },
+ "results": [
+  {
+   "name": "prop-garden-beehive-skep",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    36,
+    50,
+    220,
+    230
+   ],
+   "margin_min": 25,
+   "footing_row": 215,
+   "coverage": {
+    "32": 0.305,
+    "48": 0.293,
+    "64": 0.289
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "d8fe4b4e6943f0f3e8f9791ea2394151e7ef1d94212cd836979f5c8f6349b05e",
+   "sha256_png": "a242ebe75e519a10d6157b94a9bd30538fc68e50449b5ffd5ddeec6e0436af55"
+  },
+  {
+   "name": "prop-garden-cold-frame",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    20,
+    72,
+    231,
+    230
+   ],
+   "margin_min": 20,
+   "footing_row": 213,
+   "coverage": {
+    "32": 0.447,
+    "48": 0.436,
+    "64": 0.44
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "82962de1796c4bca6786548835499e9295ccfdd6e25101ab75eaf0463c9049bd",
+   "sha256_png": "d2b30307e05b420cb5f3a498ca87db4ab1386cb68fd26a314497ac9bd948d01f"
+  },
+  {
+   "name": "prop-garden-compost-bin",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    22,
+    63,
+    229,
+    230
+   ],
+   "margin_min": 22,
+   "footing_row": 217,
+   "coverage": {
+    "32": 0.408,
+    "48": 0.404,
+    "64": 0.4
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "2948ba7e76b0dac8a1767f38af943beae7db5d3c13825a4c20f64cf9b833bf91",
+   "sha256_png": "5ed3d915f2431a5a2173dd418b7f556810243686e9f60d02e62f38033ef979aa"
+  },
+  {
+   "name": "prop-garden-potting-bench",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    20,
+    68,
+    228,
+    230
+   ],
+   "margin_min": 20,
+   "footing_row": 217,
+   "coverage": {
+    "32": 0.331,
+    "48": 0.336,
+    "64": 0.332
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "f19ae1f35e7b5eac1bf00cc3a66cde7aec4357e336d943e691b9ece420900817",
+   "sha256_png": "c3b2af1436a33bade0f11138272daeee9ff292d57305767fe0b32fcd4fb426c8"
+  },
+  {
+   "name": "prop-garden-stone-birdbath",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    40,
+    67,
+    211,
+    230
+   ],
+   "margin_min": 25,
+   "footing_row": 215,
+   "coverage": {
+    "32": 0.229,
+    "48": 0.232,
+    "64": 0.23
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "153301e3e70df3ce5ae8367ed2d5b40d64fb62d4fb4366d681b6711685811175",
+   "sha256_png": "f37eebe6fc9eed96fde5a8eab625dbd54f7b84eb40fa96f12354b2c8107cf51b"
+  },
+  {
+   "name": "prop-garden-terracotta-pots",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    18,
+    63,
+    233,
+    230
+   ],
+   "margin_min": 18,
+   "footing_row": 220,
+   "coverage": {
+    "32": 0.311,
+    "48": 0.308,
+    "64": 0.298
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "d5c236d5afcfebbe5e7693436116f83d04e116b5576ecb97fd2dd98660452343",
+   "sha256_png": "b49325868c20ad1e433eca3e7584503cc4822b8a404a5d7ff3a98f16f688abdc"
+  },
+  {
+   "name": "prop-garden-watering-can",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    19,
+    95,
+    223,
+    230
+   ],
+   "margin_min": 19,
+   "footing_row": 216,
+   "coverage": {
+    "32": 0.285,
+    "48": 0.283,
+    "64": 0.275
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "0b53dea5b985cf5185ce595b1d5dd4ef2264b42fd84977a8c9ddd94d2ee86707",
+   "sha256_png": "65247985f7ae6dc1ab8b05ee7bb3c8fab91e3a4685c6eba0b8f684a7ea2de295"
+  },
+  {
+   "name": "prop-garden-wheelbarrow",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    16,
+    47,
+    232,
+    230
+   ],
+   "margin_min": 16,
+   "footing_row": 215,
+   "coverage": {
+    "32": 0.328,
+    "48": 0.331,
+    "64": 0.319
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "5bb572a1af2c63d3bab131d09688ca1f3aabbf4540660ea2994073c72988f1ff",
+   "sha256_png": "81eda37f85403dc69e78ab4b4e719dbe18c8f7fbacfb184f8b49de90a4788d94"
+  }
+ ],
+ "manifest_sha256": "587aeb92291ed74ef91cf67c71142b4764bea4d5219524da76572c2b53a6cfeb"
+}

@@ -1,0 +1,393 @@
+{
+ "item_counts": {
+  "PASS": 8,
+  "FAIL": 0,
+  "denominator_items": 8
+ },
+ "atomic_checks": {
+  "per_item": 13,
+  "total": 104,
+  "global": {
+   "unique_png_hashes": true,
+   "unique_svg_hashes": true,
+   "item_count_8": true,
+   "credits_exact_line": true,
+   "readme_line1_exact": true,
+   "negation_words_zero": true,
+   "no_batch_ids_or_internal_names": true,
+   "manifest_lists_every_asset_and_doc_file": true,
+   "manifest_hashes_and_sizes_match": true
+  }
+ },
+ "results": [
+  {
+   "name": "icon-craft-candle-mold",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    50,
+    23,
+    202,
+    230
+   ],
+   "margin_min": 23,
+   "bbox_centre": [
+    126.0,
+    126.5
+   ],
+   "coverage": {
+    "32": 0.31,
+    "48": 0.305,
+    "64": 0.299
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "cf4d99bf5117ae584894588c93f7851da0d586477fc57039d76abe3d907bffdd",
+   "sha256_png": "a40b83e7b7ec90688097059c45a89f38ba778815fd490e97ec01d10fe4ad53e4"
+  },
+  {
+   "name": "icon-craft-candle-snuffer",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    19,
+    42,
+    235,
+    215
+   ],
+   "margin_min": 19,
+   "bbox_centre": [
+    127.0,
+    128.5
+   ],
+   "coverage": {
+    "32": 0.196,
+    "48": 0.188,
+    "64": 0.186
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "243501f058f80b3179645d0c6adfd27f335ce5a9d844bb3e7dba2b661c004ada",
+   "sha256_png": "6ef26d77199016fda79decb6f723b99e30c9921fe7958f8090af0eb81e04e8e2"
+  },
+  {
+   "name": "icon-craft-dipped-tapers",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    59,
+    23,
+    198,
+    227
+   ],
+   "margin_min": 23,
+   "bbox_centre": [
+    128.5,
+    125.0
+   ],
+   "coverage": {
+    "32": 0.251,
+    "48": 0.245,
+    "64": 0.239
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "215a5225d0e8f2545a5928772704dcdf39d460902259b973077065a9ae4050b5",
+   "sha256_png": "f01a1bae61b56a8f015f979af73dbc09d6a3cac35859ad6b6cafc2e7a53f4616"
+  },
+  {
+   "name": "icon-craft-soap-dish",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    27,
+    48,
+    228,
+    209
+   ],
+   "margin_min": 27,
+   "bbox_centre": [
+    127.5,
+    128.5
+   ],
+   "coverage": {
+    "32": 0.329,
+    "48": 0.315,
+    "64": 0.316
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "bc1aa9ae6faf6cc3067da2e908c9706c80532309988b078bf65d80b83ca57db3",
+   "sha256_png": "a0b5abd10a1b386ccb98494ea9eb23b351d7be0650a7ae1ad512c7c73d822eb7"
+  },
+  {
+   "name": "icon-craft-soap-loaf",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    24,
+    80,
+    235,
+    182
+   ],
+   "margin_min": 20,
+   "bbox_centre": [
+    129.5,
+    131.0
+   ],
+   "coverage": {
+    "32": 0.285,
+    "48": 0.283,
+    "64": 0.279
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "02f953bcf61ea0d0a6ed62ca0c35f7221018bc97207c7f2e37361b0df5b2a1a2",
+   "sha256_png": "aebb7cec4d953d21856df733928b0fe9371ca7ad0a0944f54c41d22a19bb4774"
+  },
+  {
+   "name": "icon-craft-wax-chips",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    35,
+    44,
+    220,
+    206
+   ],
+   "margin_min": 35,
+   "bbox_centre": [
+    127.5,
+    125.0
+   ],
+   "coverage": {
+    "32": 0.353,
+    "48": 0.347,
+    "64": 0.341
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "a0084437b963ffffc5beb4400ead89ac141455b03ec68ddec4f9290c157e8bce",
+   "sha256_png": "f79ab325a8ca3ab69bfd53c964e72343498fe92046a6dc821941c984de83e214"
+  },
+  {
+   "name": "icon-craft-wax-pitcher",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    20,
+    46,
+    237,
+    208
+   ],
+   "margin_min": 18,
+   "bbox_centre": [
+    128.5,
+    127.0
+   ],
+   "coverage": {
+    "32": 0.347,
+    "48": 0.344,
+    "64": 0.341
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "cb6ff1c68490549893b8280878e5c2323e6592330f455ae38bdec96a6a36b912",
+   "sha256_png": "f2e5d97e1a072a46c51c38130f46b72b2077182753c645d8c60158881de95188"
+  },
+  {
+   "name": "icon-craft-wire-cutter",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    38,
+    33,
+    217,
+    224
+   ],
+   "margin_min": 31,
+   "bbox_centre": [
+    127.5,
+    128.5
+   ],
+   "coverage": {
+    "32": 0.277,
+    "48": 0.273,
+    "64": 0.273
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "03c2a98679391962f1e57812f894b21d5dbfe440dad0aa7fd7686e9fb363fa8e",
+   "sha256_png": "b599b605c239ae4de2cd2fbbbc1198226b30bc0c2249c29755642513c30cf2aa"
+  }
+ ],
+ "manifest_sha256": "73c4d727542ed31cbf95ff9c97a3f0c33f15459823439d52633438592506804a"
+}

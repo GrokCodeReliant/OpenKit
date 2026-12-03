@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-cactus-saguaro">
+  <!-- Open Kit CC0 original geometry: ribbed emerald saguaro column with a lower left arm and a higher right arm curving upward, a five-petal golden crown blossom and a sandy pebble mound. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-cactus-saguaro</title>
+  <g transform="translate(0 2) translate(128 128) scale(0.92) translate(-128 -128)">
+  <path d="M100 160 L74 160 C62 160 58 152 58 140 L58 108 C58 96 80 96 80 108 L80 138 L100 138 Z" fill="#34a060" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M69 104 L69 150" fill="none" stroke="#1e6a42" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M156 118 L180 118 C192 118 196 110 196 98 L196 74 C196 62 174 62 174 74 L174 96 L156 96 Z" fill="#34a060" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M185 70 L185 108" fill="none" stroke="#1e6a42" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M98 214 L98 52 C98 16.0 158 16.0 158 52 L158 214 Z" fill="#34a060" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M110 48 L110 212" fill="none" stroke="#1e6a42" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M122 48 L122 212" fill="none" stroke="#1e6a42" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M134 48 L134 212" fill="none" stroke="#1e6a42" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M146 48 L146 212" fill="none" stroke="#1e6a42" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M104 58 L104 208" fill="none" stroke="#86d494" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+  <circle cx="116" cy="80" r="1.8" fill="#ffe27a" />
+  <circle cx="140" cy="110" r="1.8" fill="#ffe27a" />
+  <circle cx="116" cy="150" r="1.8" fill="#ffe27a" />
+  <circle cx="140" cy="180" r="1.8" fill="#ffe27a" />
+  <circle cx="128" cy="66" r="1.8" fill="#ffe27a" />
+  <g transform="translate(128 30) rotate(-90)">
+  <path d="M0 0 C6.4 -4.8 14.4 -4.8 16 0 C14.4 4.8 6.4 4.8 0 0 Z" fill="#ffb81e" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  </g>
+  <g transform="translate(128 30) rotate(-18)">
+  <path d="M0 0 C6.4 -4.8 14.4 -4.8 16 0 C14.4 4.8 6.4 4.8 0 0 Z" fill="#ffb81e" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  </g>
+  <g transform="translate(128 30) rotate(54)">
+  <path d="M0 0 C6.4 -4.8 14.4 -4.8 16 0 C14.4 4.8 6.4 4.8 0 0 Z" fill="#ffb81e" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  </g>
+  <g transform="translate(128 30) rotate(126)">
+  <path d="M0 0 C6.4 -4.8 14.4 -4.8 16 0 C14.4 4.8 6.4 4.8 0 0 Z" fill="#ffb81e" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  </g>
+  <g transform="translate(128 30) rotate(198)">
+  <path d="M0 0 C6.4 -4.8 14.4 -4.8 16 0 C14.4 4.8 6.4 4.8 0 0 Z" fill="#ffb81e" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  </g>
+  <circle cx="128" cy="30" r="5.1" fill="#c86a3a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" />
+  <path d="M58 226 C79.0 204 177.0 204 198 226 Z" fill="#d8b070" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <ellipse cx="93" cy="220.5" rx="6.5" ry="5" fill="#f2d8a2" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" />
+  <ellipse cx="149" cy="218.3" rx="5.2" ry="4" fill="#f2d8a2" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" />
+  <ellipse cx="171.4" cy="222.7" rx="7.8" ry="6" fill="#f2d8a2" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" />
+  <ellipse cx="114" cy="215" rx="4.5" ry="3.5" fill="#f2d8a2" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" />
+  </g>
+</svg>

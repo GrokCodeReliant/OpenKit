@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-fair-jester-cutout">
+  <!-- Open Kit CC0 original geometry: painted plywood face in hole jester cutout board with a cheerful teal and gold motley jester a round face opening and two prop up legs behind. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-fair-jester-cutout</title>
+  <ellipse cx="126" cy="222" rx="104" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <path d="M96 140 L66 206" fill="none" stroke="#1c161e" stroke-width="17" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M96 140 L66 206" fill="none" stroke="#8a5a28" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M160 140 L190 206" fill="none" stroke="#1c161e" stroke-width="17" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M160 140 L190 206" fill="none" stroke="#8a5a28" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+  <polygon points="194,74 202,70 202,192 194,196" fill="#8a5a28" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round" />
+  <path d="M58 196 L58 74 Q58 30 126 30 Q194 30 194 74 L194 196 Z" fill="#7a2a66" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M66 190 L66 76 Q66 38 126 38 Q186 38 186 76 L186 190 Z" fill="#f8eed4" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M102 80 C86 70 76 56 76 46 C90 52 104 62 112 72 Z" fill="#1f9a9a" stroke="#1c161e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M154 80 C170 70 180 56 180 46 C166 52 152 62 144 72 Z" fill="#f0b82a" stroke="#1c161e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="76" cy="46" rx="6" ry="6" fill="#d8aa44" stroke="#1c161e" stroke-width="3.4" />
+  <ellipse cx="180" cy="46" rx="6" ry="6" fill="#d8aa44" stroke="#1c161e" stroke-width="3.4" />
+  <path d="M104 74 C112 56 140 56 148 74 Z" fill="#7a2a66" stroke="#1c161e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="126" cy="58" rx="5" ry="5" fill="#d8aa44" stroke="#1c161e" stroke-width="3" />
+  <rect x="100" y="72" width="52" height="12" rx="3" fill="#1f9a9a" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M96 128 C80 134 72 148 72 164" fill="none" stroke="#1c161e" stroke-width="17" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M96 128 C80 134 72 148 72 164" fill="none" stroke="#1f9a9a" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M156 128 C172 134 180 148 180 164" fill="none" stroke="#1c161e" stroke-width="17" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M156 128 C172 134 180 148 180 164" fill="none" stroke="#f0b82a" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="72" cy="168" rx="7" ry="7" fill="#f8eed4" stroke="#1c161e" stroke-width="3.4" />
+  <ellipse cx="180" cy="168" rx="7" ry="7" fill="#f8eed4" stroke="#1c161e" stroke-width="3.4" />
+  <polygon points="96,124 126,124 126,186 92,186" fill="#1f9a9a" stroke="#1c161e" stroke-width="4" stroke-linejoin="round" />
+  <polygon points="126,124 156,124 160,186 126,186" fill="#f0b82a" stroke="#1c161e" stroke-width="4" stroke-linejoin="round" />
+  <ellipse cx="126" cy="140" rx="4" ry="4" fill="#7a2a66" stroke="#1c161e" stroke-width="2.6" />
+  <ellipse cx="126" cy="156" rx="4" ry="4" fill="#7a2a66" stroke="#1c161e" stroke-width="2.6" />
+  <ellipse cx="126" cy="172" rx="4" ry="4" fill="#7a2a66" stroke="#1c161e" stroke-width="2.6" />
+  <ellipse cx="106" cy="124" rx="7" ry="6" fill="#f8eed4" stroke="#1c161e" stroke-width="3" />
+  <ellipse cx="116" cy="124" rx="7" ry="6" fill="#f8eed4" stroke="#1c161e" stroke-width="3" />
+  <ellipse cx="126" cy="124" rx="7" ry="6" fill="#f8eed4" stroke="#1c161e" stroke-width="3" />
+  <ellipse cx="136" cy="124" rx="7" ry="6" fill="#f8eed4" stroke="#1c161e" stroke-width="3" />
+  <ellipse cx="146" cy="124" rx="7" ry="6" fill="#f8eed4" stroke="#1c161e" stroke-width="3" />
+  <ellipse cx="126" cy="98" rx="26" ry="26" fill="#f0b82a" stroke="#1c161e" stroke-width="4.6" />
+  <ellipse cx="126" cy="98" rx="20" ry="20" fill="#2a1a30" stroke="#1c161e" stroke-width="3.6" />
+</svg>

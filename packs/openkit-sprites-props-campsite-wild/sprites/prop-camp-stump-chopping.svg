@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-camp-stump-chopping">
+  <!-- Open Kit CC0 original geometry: sturdy wide oak tree stump with a small hand hatchet embedded cleanly at an angle in its pale ringed top face and split firewood pieces stacked beside its base. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-camp-stump-chopping</title>
+  <defs><clipPath id="st"><path d="M50 150 C46 178 54 192 30 208 Q110 226 190 208 C166 192 174 178 170 150 Z"/></clipPath></defs>
+  <ellipse cx="118" cy="222" rx="100" ry="9" fill="#1c161e" fill-opacity="0.32"/>
+  <path d="M50 150 C46 178 54 192 30 208 Q110 226 190 208 C166 192 174 178 170 150 Z" fill="#7a5230" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <g clip-path="url(#st)">
+  <path d="M44.8 157.3 q1.5 11.1 -2 22.2" fill="none" stroke="#52341c" stroke-width="2" stroke-linecap="round" stroke-opacity="0.8"/>
+  <path d="M55 167.5 q0.2 10.5 0.5 21.1" fill="none" stroke="#52341c" stroke-width="2" stroke-linecap="round" stroke-opacity="0.8"/>
+  <path d="M62.2 157.4 q-0.2 16.6 0.9 33.2" fill="none" stroke="#52341c" stroke-width="2" stroke-linecap="round" stroke-opacity="0.8"/>
+  <path d="M72.9 154.6 q0 10.8 1.7 21.7" fill="none" stroke="#52341c" stroke-width="2" stroke-linecap="round" stroke-opacity="0.8"/>
+  <path d="M85.5 165.1 q1 13.5 -1.6 27" fill="none" stroke="#52341c" stroke-width="2" stroke-linecap="round" stroke-opacity="0.8"/>
+  <path d="M93.7 163.1 q-0.3 16.8 -1.6 33.7" fill="none" stroke="#52341c" stroke-width="2" stroke-linecap="round" stroke-opacity="0.8"/>
+  <path d="M103.6 154.1 q1.2 12.5 -1.2 25" fill="none" stroke="#52341c" stroke-width="2" stroke-linecap="round" stroke-opacity="0.8"/>
+  <path d="M117.3 167.1 q-0.5 10.3 -0 20.6" fill="none" stroke="#52341c" stroke-width="2" stroke-linecap="round" stroke-opacity="0.8"/>
+  <path d="M122.1 158.3 q-1.6 18.6 0.4 37.2" fill="none" stroke="#52341c" stroke-width="2" stroke-linecap="round" stroke-opacity="0.8"/>
+  <path d="M132.7 161.3 q-1.2 18.5 -2 37" fill="none" stroke="#52341c" stroke-width="2" stroke-linecap="round" stroke-opacity="0.8"/>
+  <path d="M142.5 160.5 q-1.7 9.9 -0 19.8" fill="none" stroke="#52341c" stroke-width="2" stroke-linecap="round" stroke-opacity="0.8"/>
+  <path d="M157.5 158.2 q0.6 13.6 -1.6 27.3" fill="none" stroke="#52341c" stroke-width="2" stroke-linecap="round" stroke-opacity="0.8"/>
+  <path d="M165.5 153.4 q1.8 15.7 -1.8 31.4" fill="none" stroke="#52341c" stroke-width="2" stroke-linecap="round" stroke-opacity="0.8"/>
+  <path d="M175.3 161.8 q-0.9 11.2 2 22.4" fill="none" stroke="#52341c" stroke-width="2" stroke-linecap="round" stroke-opacity="0.8"/>
+  <rect x="140" y="140" width="60" height="90" fill="#1c161e" fill-opacity="0.28"/><rect x="54" y="152" width="12" height="50" fill="#ffffff" fill-opacity="0.14"/></g>
+  <ellipse cx="110" cy="148" rx="62" ry="22" fill="#e6cc98" stroke="#1c161e" stroke-width="5" />
+  <ellipse cx="110" cy="148" rx="50" ry="17" fill="none" stroke="#c8a868" stroke-width="2"/>
+  <ellipse cx="110" cy="148" rx="36" ry="12" fill="none" stroke="#c8a868" stroke-width="2"/>
+  <ellipse cx="110" cy="148" rx="22" ry="8" fill="none" stroke="#c8a868" stroke-width="2"/>
+  <ellipse cx="110" cy="148" rx="9" ry="3.4" fill="none" stroke="#c8a868" stroke-width="2"/>
+  <ellipse cx="92" cy="152" rx="12" ry="3" fill="#3a2a1c" fill-opacity="0.8"/>
+  <g transform="translate(94 146) rotate(-30)">
+  <rect x="0" y="-4" width="92" height="8" rx="3" fill="#c89860" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <rect x="8" y="-2" width="78" height="2.2" fill="#f4e4b8"/>
+  <polygon points="-8,-12 10,-12 14,-4 14,4 12,20 -12,26 -14,8" fill="#3a3a44" stroke="#1c161e" stroke-width="4" stroke-linejoin="round" />
+  <polygon points="-4,-8 8,-8 10,0 -8,2" fill="#6a6a78" fill-opacity="0.9"/>
+  <polygon points="-14,8 12,20 -12,26" fill="#c4cad6" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round" />
+  </g>
+  <path d="M191.0 186 L233.0 186 Q233.0 209.1 212 209.1 Q191.0 209.1 191.0 186 Z" fill="#e6cc98" stroke="#1c161e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M199.4 189 Q199.4 200.7 212 201.96 Q224.6 200.7 224.6 189" fill="none" stroke="#c8a868" stroke-width="1.8"/>
+  <path d="M192.0 194.4 Q193.0 207.0 203.6 209.1" fill="none" stroke="#7a5230" stroke-width="3"/>
+  <path d="M196.0 160 L232.0 160 Q232.0 179.8 214 179.8 Q196.0 179.8 196.0 160 Z" fill="#e6cc98" stroke="#1c161e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M203.2 163 Q203.2 172.6 214 173.68 Q224.8 172.6 224.8 163" fill="none" stroke="#c8a868" stroke-width="1.8"/>
+  <path d="M197.0 167.2 Q198.0 178.0 206.8 179.8" fill="none" stroke="#7a5230" stroke-width="3"/>
+</svg>

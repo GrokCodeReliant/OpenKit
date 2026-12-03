@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-falconry-hunting-icons",
+  "family": "falconry-hunting-icons",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "inventory icon visual-center on an untrimmed 256x256 canvas",
+  "layout": "icons/<name>.svg + icons/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and carry their own listing",
+  "items": [
+    {
+      "id": "icon-hawk-bone-whistle",
+      "kind": "icon",
+      "function": "short curved ivory-carved bone falconer's signal whistle with a notched fipple sound hole, a brass end ferrule, and a crimson lanyard cord loop",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-hawk-bone-whistle.svg",
+      "png": "icons/icon-hawk-bone-whistle.png",
+      "sha256_svg": "dc240d82286674c43af0c489ffaef568ba84ab395fc5e16bbe2bed77cc108e81",
+      "bytes_svg": 2619,
+      "sha256_png": "5c1f73b3b761dad927653aef6dbf079b02876358d9a59ba7a746db15192e9f9d",
+      "bytes_png": 15103
+    },
+    {
+      "id": "icon-hawk-creance-reel",
+      "kind": "icon",
+      "function": "open wooden winding card with notched ends, wrapped with neat parallel turns of pale hemp falconry creance training line that trails to a brass snap swivel",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-hawk-creance-reel.svg",
+      "png": "icons/icon-hawk-creance-reel.png",
+      "sha256_svg": "0302731ffdc9e16bce76c97687bcc9d9e4077e46d8ee0f295394b4c3403171ae",
+      "bytes_svg": 4583,
+      "sha256_png": "f404ad043c0849c910bda2f1e4daf052e970a813fac4ca6cf5daf6116d18cc66",
+      "bytes_png": 21354
+    },
+    {
+      "id": "icon-hawk-imping-needles",
+      "kind": "icon",
+      "function": "golden bamboo imping needle case with a brass mouth collar and a fan of three straight steel imping needles rising from the opening",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-hawk-imping-needles.svg",
+      "png": "icons/icon-hawk-imping-needles.png",
+      "sha256_svg": "4ec3df2dc7406d681c0a527eea237e819706815fa623972df11206e34ccc3ed7",
+      "bytes_svg": 2676,
+      "sha256_png": "cf4377c5c9cab6fe0b3e4fef5a892a8f838e9b2a1fafccddb0e93785e6987a7e",
+      "bytes_png": 7645
+    },
+    {
+      "id": "icon-hawk-jesses-bell",
+      "kind": "icon",
+      "function": "spherical burnished-brass Acorn falconry ankle bell with a curved bottom sound slot, clipped to a short tan leather bewit strap",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-hawk-jesses-bell.svg",
+      "png": "icons/icon-hawk-jesses-bell.png",
+      "sha256_svg": "b2607e1bef9311a53b6cfbaafee6a7f7d0a3de14d7b1b96591851913b470bbe8",
+      "bytes_svg": 2055,
+      "sha256_png": "63a170dfb7f122dfdc7059c5bcd8313a6494151b1733b577c3549d5b2252db35",
+      "bytes_png": 12166
+    },
+    {
+      "id": "icon-hawk-leather-hood",
+      "kind": "icon",
+      "function": "classic Dutch-style domed crimson-and-tan stitched leather falconry hood topped with a small golden feather plume and two hanging chin-brace leather tassels",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-hawk-leather-hood.svg",
+      "png": "icons/icon-hawk-leather-hood.png",
+      "sha256_svg": "6541d6de00a61ed821344ddeb0322e31f336bee594cb904dba8a7fbbf9a5b8a5",
+      "bytes_svg": 5502,
+      "sha256_png": "76cec9caa38b5ac5a7a171e4399a5bc1138fe09e04852e91d369805ac1f831fe",
+      "bytes_png": 13074
+    },
+    {
+      "id": "icon-hawk-lure-wing",
+      "kind": "icon",
+      "function": "padded horseshoe-shaped leather falconry swinging lure flanked by a pair of chestnut-and-cream hawk feathers and attached to a looped leather lanyard cord",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-hawk-lure-wing.svg",
+      "png": "icons/icon-hawk-lure-wing.png",
+      "sha256_svg": "a19eb85234a226b9b80e991515d9de052c088443448bcedf71c001840f3ab1be",
+      "bytes_svg": 6987,
+      "sha256_png": "06f65981891fdfe6d78091f5240fc501084f7ab06360164a92af3ea1763fa1bf",
+      "bytes_png": 20225
+    },
+    {
+      "id": "icon-hawk-perch-block",
+      "kind": "icon",
+      "function": "stout hourglass-turned ash-wood falconry block perch topped with a padded green turf-felt cap and a short iron ground spike below, with a brass leash swivel ring",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-hawk-perch-block.svg",
+      "png": "icons/icon-hawk-perch-block.png",
+      "sha256_svg": "93677f6c5af96c309b28cd445245c8c320e98f48f8fdbc6dd4e70ce4847923e3",
+      "bytes_svg": 2864,
+      "sha256_png": "e5fa5d59de148df5a1190dd1b6185599b05d929de99e0a77fa79e3c97a0fac7e",
+      "bytes_png": 13925
+    },
+    {
+      "id": "icon-hawk-spring-scale",
+      "kind": "icon",
+      "function": "burnished brass hawk-weighing spring balance with a hanging ring, a slotted tube with a red pointer and graduation marks, and a steel hook",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-hawk-spring-scale.svg",
+      "png": "icons/icon-hawk-spring-scale.png",
+      "sha256_svg": "5ea3734e7a64427aee6da43566f70663ea4fb299cd5600f357183b388a5cb5ec",
+      "bytes_svg": 4480,
+      "sha256_png": "eb939522c27136559cbd790afd2cfcccc5efb28e0a7dd20acf873683911f3af9",
+      "bytes_png": 9110
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "9c441b0bd3135f05b88b539575718622bede76c1d3ee6f7390f4be53e426c78d",
+      "bytes": 2284
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "d474a88e84d45b39dba0f29c0491cac788414a90149400ad8ea3dccdb74eff63",
+      "bytes": 970
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "3761d2ba1c25c0f62f26b383e7944c3a5298a629361f81634f867ba6d1852769",
+      "bytes": 3892
+    },
+    {
+      "path": "icons/icon-hawk-bone-whistle.png",
+      "sha256": "5c1f73b3b761dad927653aef6dbf079b02876358d9a59ba7a746db15192e9f9d",
+      "bytes": 15103
+    },
+    {
+      "path": "icons/icon-hawk-bone-whistle.svg",
+      "sha256": "dc240d82286674c43af0c489ffaef568ba84ab395fc5e16bbe2bed77cc108e81",
+      "bytes": 2619
+    },
+    {
+      "path": "icons/icon-hawk-creance-reel.png",
+      "sha256": "f404ad043c0849c910bda2f1e4daf052e970a813fac4ca6cf5daf6116d18cc66",
+      "bytes": 21354
+    },
+    {
+      "path": "icons/icon-hawk-creance-reel.svg",
+      "sha256": "0302731ffdc9e16bce76c97687bcc9d9e4077e46d8ee0f295394b4c3403171ae",
+      "bytes": 4583
+    },
+    {
+      "path": "icons/icon-hawk-imping-needles.png",
+      "sha256": "cf4377c5c9cab6fe0b3e4fef5a892a8f838e9b2a1fafccddb0e93785e6987a7e",
+      "bytes": 7645
+    },
+    {
+      "path": "icons/icon-hawk-imping-needles.svg",
+      "sha256": "4ec3df2dc7406d681c0a527eea237e819706815fa623972df11206e34ccc3ed7",
+      "bytes": 2676
+    },
+    {
+      "path": "icons/icon-hawk-jesses-bell.png",
+      "sha256": "63a170dfb7f122dfdc7059c5bcd8313a6494151b1733b577c3549d5b2252db35",
+      "bytes": 12166
+    },
+    {
+      "path": "icons/icon-hawk-jesses-bell.svg",
+      "sha256": "b2607e1bef9311a53b6cfbaafee6a7f7d0a3de14d7b1b96591851913b470bbe8",
+      "bytes": 2055
+    },
+    {
+      "path": "icons/icon-hawk-leather-hood.png",
+      "sha256": "76cec9caa38b5ac5a7a171e4399a5bc1138fe09e04852e91d369805ac1f831fe",
+      "bytes": 13074
+    },
+    {
+      "path": "icons/icon-hawk-leather-hood.svg",
+      "sha256": "6541d6de00a61ed821344ddeb0322e31f336bee594cb904dba8a7fbbf9a5b8a5",
+      "bytes": 5502
+    },
+    {
+      "path": "icons/icon-hawk-lure-wing.png",
+      "sha256": "06f65981891fdfe6d78091f5240fc501084f7ab06360164a92af3ea1763fa1bf",
+      "bytes": 20225
+    },
+    {
+      "path": "icons/icon-hawk-lure-wing.svg",
+      "sha256": "a19eb85234a226b9b80e991515d9de052c088443448bcedf71c001840f3ab1be",
+      "bytes": 6987
+    },
+    {
+      "path": "icons/icon-hawk-perch-block.png",
+      "sha256": "e5fa5d59de148df5a1190dd1b6185599b05d929de99e0a77fa79e3c97a0fac7e",
+      "bytes": 13925
+    },
+    {
+      "path": "icons/icon-hawk-perch-block.svg",
+      "sha256": "93677f6c5af96c309b28cd445245c8c320e98f48f8fdbc6dd4e70ce4847923e3",
+      "bytes": 2864
+    },
+    {
+      "path": "icons/icon-hawk-spring-scale.png",
+      "sha256": "eb939522c27136559cbd790afd2cfcccc5efb28e0a7dd20acf873683911f3af9",
+      "bytes": 9110
+    },
+    {
+      "path": "icons/icon-hawk-spring-scale.svg",
+      "sha256": "5ea3734e7a64427aee6da43566f70663ea4fb299cd5600f357183b388a5cb5ec",
+      "bytes": 4480
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "5f03d0b33ab38156fc4a0dc5a88db8de369b61d28fd5d5f6e210224643e48d38",
+      "bytes": 163491
+    }
+  ]
+}

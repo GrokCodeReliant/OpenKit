@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-bee-orchard-apple">
+  <!-- Open Kit CC0 original geometry: glossy plump crimson-and-gold orchard apple with a short curved brown stem and a single bright emerald leaf. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-bee-orchard-apple</title>
+  <g transform="translate(0 6)">
+  <path d="M128 88 C110 68 60 74 52 128 C46 180 86 230 128 216 C170 230 210 180 204 128 C196 74 146 68 128 88 Z" fill="#c8202c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <path d="M116 116 C140 100 196 108 198 148 C196 190 160 222 128 214 C112 218 90 208 78 188 C108 196 140 186 150 160 C156 138 136 124 116 116 Z" fill="#f2b630" opacity="0.4"/>
+  <path d="M172 150 C170 180 156 202 134 210 C168 214 198 184 200 140 Z" fill="#7c0c14" opacity="0.55"/>
+  <path d="M66 124 C70 92 92 80 112 84 C92 94 82 108 80 140 C76 150 68 140 66 124 Z" fill="#f0584c" opacity="0.9"/>
+  <ellipse cx="88" cy="112" rx="7" ry="12" fill="#ffd0c4" transform="rotate(20 88 112)" opacity="0.9"/>
+  <ellipse cx="128" cy="94" rx="12" ry="4" fill="#7c0c14" opacity="0.8"/>
+  <path d="M128 94 C128 70 136 52 152 40" fill="none" stroke="#1c161e" stroke-width="16" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 94 C128 70 136 52 152 40" fill="none" stroke="#5e3a24" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 94 C128 70 136 52 152 40" fill="none" stroke="#8a5a38" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" transform="translate(-1 0)"/>
+  <path d="M142 66 C148 28 196 22 214 38 C208 70 174 84 142 66 Z" fill="#1ea450" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M150 56 C160 40 182 34 200 38 C184 44 166 52 154 62 Z" fill="#74dc8c" opacity="0.9"/>
+  <path d="M146 64 C168 58 192 48 208 40" fill="none" stroke="#0c6a34" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+</svg>

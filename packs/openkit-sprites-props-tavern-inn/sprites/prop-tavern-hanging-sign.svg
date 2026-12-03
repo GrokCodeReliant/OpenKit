@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-tavern-hanging-sign">
+  <!-- Open Kit CC0 original geometry: wrought-iron bracket with a curved scroll arm on a timber wall post, hanging a painted wooden signboard showing a golden wheat sheaf. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. No fonts/scripts/external refs. -->
+  <title>prop-tavern-hanging-sign</title>
+  <ellipse cx="78" cy="219" rx="40" ry="7" fill="#1c161e" fill-opacity="0.32"/>
+  <polygon points="76,204 82,200 82,212 76,216" fill="#48291a" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="48,204 54,200 82,200 76,204" fill="#8a5a38" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="48" y="204" width="28" height="12" rx="0" fill="#6a4328" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <polygon points="70,34 76,30 76,202 70,206" fill="#48291a" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="52,34 58,30 76,30 70,34" fill="#8a5a38" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="52" y="34" width="18" height="172" rx="0" fill="#6a4328" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <polygon points="74,26 80,22 80,32 74,36" fill="#48291a" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="48,26 54,22 80,22 74,26" fill="#a26e48" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="48" y="26" width="26" height="10" rx="0" fill="#8a5a38" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M74 52 L206 52" fill="none" stroke="#1c161e" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M74 52 L206 52" fill="none" stroke="#3c3c48" stroke-width="6.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M74 112 C84 104 92 80 98 58" fill="none" stroke="#1c161e" stroke-width="10" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M74 112 C84 104 92 80 98 58" fill="none" stroke="#3c3c48" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M206 52 C220 52 220 70 208 68 C200 66 202 58 208 58" fill="none" stroke="#1c161e" stroke-width="10" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M206 52 C220 52 220 70 208 68 C200 66 202 58 208 58" fill="none" stroke="#3c3c48" stroke-width="4.8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M74 110 C66 118 74 126 80 120" fill="none" stroke="#1c161e" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M74 110 C66 118 74 126 80 120" fill="none" stroke="#3c3c48" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M114 54 L114 84" fill="none" stroke="#1c161e" stroke-width="6.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M114 54 L114 84" fill="none" stroke="#6a6a78" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="114" cy="62" rx="3.6" ry="5" fill="#3c3c48" stroke="#1c161e" stroke-width="2.5" />
+  <ellipse cx="114" cy="76" rx="3.6" ry="5" fill="#3c3c48" stroke="#1c161e" stroke-width="2.5" />
+  <path d="M192 54 L192 84" fill="none" stroke="#1c161e" stroke-width="6.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M192 54 L192 84" fill="none" stroke="#6a6a78" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="192" cy="62" rx="3.6" ry="5" fill="#3c3c48" stroke="#1c161e" stroke-width="2.5" />
+  <ellipse cx="192" cy="76" rx="3.6" ry="5" fill="#3c3c48" stroke="#1c161e" stroke-width="2.5" />
+  <ellipse cx="61" cy="70" rx="2.6" ry="2.6" fill="#6a6a78" stroke="#1c161e" stroke-width="1.5" />
+  <ellipse cx="61" cy="130" rx="2.6" ry="2.6" fill="#6a6a78" stroke="#1c161e" stroke-width="1.5" />
+  <rect x="98" y="84" width="112" height="90" rx="4" fill="#6a4328" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="105" y="91" width="98" height="76" rx="0" fill="#2a5a5e" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="109" y="95" width="90" height="68" rx="0" fill="none"/>
+  <rect x="109" y="95" width="90" height="68" fill="none" stroke="#e8d5a0" stroke-width="2"/>
+  <path d="M154.0 152 L126.5 122" fill="none" stroke="#1c161e" stroke-width="6.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M154.0 152 L140.25 122" fill="none" stroke="#1c161e" stroke-width="6.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M154.0 152 L154.0 122" fill="none" stroke="#1c161e" stroke-width="6.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M154.0 152 L167.75 122" fill="none" stroke="#1c161e" stroke-width="6.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M154.0 152 L181.5 122" fill="none" stroke="#1c161e" stroke-width="6.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M154.0 152 L126.5 122" fill="none" stroke="#e0a82a" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M154.0 152 L140.25 122" fill="none" stroke="#e0a82a" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M154.0 152 L154.0 122" fill="none" stroke="#e0a82a" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M154.0 152 L167.75 122" fill="none" stroke="#e0a82a" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M154.0 152 L181.5 122" fill="none" stroke="#e0a82a" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M126.5 124 c-8 -5 -8 -17 0 -22 c8 5 8 17 0 22 Z" fill="#f0c040" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M140.2 124 c-8 -5 -8 -17 0 -22 c8 5 8 17 0 22 Z" fill="#f0c040" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M154 124 c-8 -5 -8 -17 0 -22 c8 5 8 17 0 22 Z" fill="#f0c040" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M167.8 124 c-8 -5 -8 -17 0 -22 c8 5 8 17 0 22 Z" fill="#f0c040" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M181.5 124 c-8 -5 -8 -17 0 -22 c8 5 8 17 0 22 Z" fill="#f0c040" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M142.0 152 L137.0 160 L171.0 160 L166.0 152 Z" fill="#d49a2c" stroke="#1c161e" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="140" y="146" width="28" height="6" rx="0" fill="#a82a3a" stroke="#1c161e" stroke-width="2.5" stroke-linejoin="round"/>
+</svg>

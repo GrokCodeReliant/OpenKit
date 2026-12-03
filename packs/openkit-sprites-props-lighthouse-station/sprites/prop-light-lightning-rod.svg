@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-light-lightning-rod">
+  <!-- Open Kit CC0 original geometry: tall verdigris copper lightning rod with three pale aqua glass insulator globes a brass spear tip and a copper cable running to a ground plate on a slate plinth. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-light-lightning-rod</title>
+  <ellipse cx="126" cy="222" rx="92" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <polygon points="178,186 196,178 196,198 178,206" fill="#363e50" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="78,186 96,178 196,178 178,186" fill="#8a96aa" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="78" y="186" width="100" height="20" rx="0" fill="#5a6478" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="150" y="176" width="40" height="10" rx="2" fill="#c8743c" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <circle cx="158" cy="181" r="2.2" fill="#d8aa44" stroke="#1c161e" stroke-width="1.2"/>
+  <circle cx="182" cy="181" r="2.2" fill="#d8aa44" stroke="#1c161e" stroke-width="1.2"/>
+  <path d="M134 130 C170 134 168 160 168 176" fill="none" stroke="#1c161e" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M134 130 C170 134 168 160 168 176" fill="none" stroke="#c8743c" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M122 190 L124 52 L128 24 L132 52 L134 190 Z" fill="#4aa898" stroke="#1c161e" stroke-width="4.8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M125 180 L126 54" stroke="#8ad8c8" stroke-width="3" stroke-opacity="0.8"/>
+  <ellipse cx="128" cy="70" rx="13" ry="13" fill="#bfeef0" stroke="#1c161e" stroke-width="4.4" />
+  <ellipse cx="128" cy="70" rx="7" ry="7" fill="#7ccbd2" stroke="#1c161e" stroke-width="2.6" />
+  <ellipse cx="123" cy="66" rx="3.4" ry="2.6" fill="#ffffff" fill-opacity="0.7"/>
+  <rect x="121" y="80" width="14" height="5" rx="2" fill="#d8aa44" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="128" cy="110" rx="13" ry="13" fill="#bfeef0" stroke="#1c161e" stroke-width="4.4" />
+  <ellipse cx="128" cy="110" rx="7" ry="7" fill="#7ccbd2" stroke="#1c161e" stroke-width="2.6" />
+  <ellipse cx="123" cy="106" rx="3.4" ry="2.6" fill="#ffffff" fill-opacity="0.7"/>
+  <rect x="121" y="120" width="14" height="5" rx="2" fill="#d8aa44" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="128" cy="150" rx="13" ry="13" fill="#bfeef0" stroke="#1c161e" stroke-width="4.4" />
+  <ellipse cx="128" cy="150" rx="7" ry="7" fill="#7ccbd2" stroke="#1c161e" stroke-width="2.6" />
+  <ellipse cx="123" cy="146" rx="3.4" ry="2.6" fill="#ffffff" fill-opacity="0.7"/>
+  <rect x="121" y="160" width="14" height="5" rx="2" fill="#d8aa44" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M124 46 L128 18 L132 46 Z" fill="#d8aa44" stroke="#1c161e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="128" cy="46" rx="6" ry="4" fill="#9a6e1a" stroke="#1c161e" stroke-width="3" />
+  <rect x="120" y="176" width="16" height="12" rx="2" fill="#d8aa44" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  </g>
+</svg>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-tea-jubako-box">
+  <!-- Open Kit CC0 original geometry: three-tier lacquered sweets box with alternating black and cinnabar tiers, brass band seams and a round brass lid crest. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-tea-jubako-box</title>
+  <g transform="translate(0 -14)">
+  <path d="M44 96 L148 118 L148 148 L44 126 Z" fill="#24202a" />
+  <path d="M148 118 L212 92 L212 122 L148 148 Z" fill="#24202a" />
+  <path d="M148 118 L212 92 L212 122 L148 148 Z" fill="#000000" opacity="0.3"/>
+  <path d="M44 98 L148 120 L148 124 L44 102 Z" fill="#4a4452" opacity="0.8"/>
+  <path d="M44 126 L148 148 L148 182 L44 160 Z" fill="#c8321e" />
+  <path d="M148 148 L212 122 L212 156 L148 182 Z" fill="#c8321e" />
+  <path d="M148 148 L212 122 L212 156 L148 182 Z" fill="#000000" opacity="0.3"/>
+  <path d="M44 128 L148 150 L148 154 L44 132 Z" fill="#f06a4a" opacity="0.8"/>
+  <path d="M44 160 L148 182 L148 216 L44 194 Z" fill="#24202a" />
+  <path d="M148 182 L212 156 L212 190 L148 216 Z" fill="#24202a" />
+  <path d="M148 182 L212 156 L212 190 L148 216 Z" fill="#000000" opacity="0.3"/>
+  <path d="M44 162 L148 184 L148 188 L44 166 Z" fill="#4a4452" opacity="0.8"/>
+  <path d="M44 124 L148 146 L212 120 L212 124 L148 150 L44 128 Z" fill="#c8963a" />
+  <path d="M44 158 L148 180 L212 154 L212 158 L148 184 L44 162 Z" fill="#c8963a" />
+  <path d="M44 96 L148 118 L212 92 L212 190 L148 216 L44 194 Z" fill="none" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M44 96 L110 70 L212 92 L148 118 Z" fill="#4a4452" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M60 96 L110 76 L130 80 L78 100 Z" fill="#7a7284" opacity="0.8"/>
+  <ellipse cx="128" cy="94" rx="18" ry="7" fill="#c8963a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <ellipse cx="124" cy="92" rx="6" ry="2.4" fill="#fff0b0" />
+  </g>
+</svg>

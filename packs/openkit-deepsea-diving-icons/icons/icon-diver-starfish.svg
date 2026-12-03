@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-diver-starfish">
+  <!-- Open Kit CC0 original geometry: five-armed orange sea star with rounded arm tips and rows of pale bumps along each arm. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-diver-starfish</title>
+  <g transform="translate(0 -4) rotate(8 128 128) translate(128 128) scale(0.84) translate(-128 -128)">
+  <path d="M128 34 L151.5 101.6 L223.1 103.1 L166 146.4 L186.8 214.9 L128 174 L69.2 214.9 L90 146.4 L32.9 103.1 L104.5 101.6 Z" fill="#f07a2c" stroke="#1c161e" stroke-width="30" stroke-linejoin="round"/>
+  <path d="M128 34 L151.5 101.6 L223.1 103.1 L166 146.4 L186.8 214.9 L128 174 L69.2 214.9 L90 146.4 L32.9 103.1 L104.5 101.6 Z" fill="#f07a2c" stroke="#f07a2c" stroke-width="12" stroke-linejoin="round"/>
+  <path d="M128 134 L164.1 151.1 L182.1 208.4 Z" fill="#a8400c" opacity="0.35"/>
+  <path d="M128 134 L88.7 141.4 L40.5 105.6 Z" fill="#a8400c" opacity="0.35"/>
+  <circle cx="128" cy="112" r="5.6" fill="#ffb070" />
+  <circle cx="128" cy="92" r="4.8" fill="#ffb070" />
+  <circle cx="128" cy="72" r="4" fill="#ffb070" />
+  <circle cx="128" cy="54" r="3.3" fill="#ffb070" />
+  <circle cx="148.9" cy="127.2" r="5.6" fill="#ffb070" />
+  <circle cx="167.9" cy="121" r="4.8" fill="#ffb070" />
+  <circle cx="187" cy="114.8" r="4" fill="#ffb070" />
+  <circle cx="204.1" cy="109.3" r="3.3" fill="#ffb070" />
+  <circle cx="140.9" cy="151.8" r="5.6" fill="#ffb070" />
+  <circle cx="152.7" cy="168" r="4.8" fill="#ffb070" />
+  <circle cx="164.4" cy="184.2" r="4" fill="#ffb070" />
+  <circle cx="175" cy="198.7" r="3.3" fill="#ffb070" />
+  <circle cx="115.1" cy="151.8" r="5.6" fill="#ffb070" />
+  <circle cx="103.3" cy="168" r="4.8" fill="#ffb070" />
+  <circle cx="91.6" cy="184.2" r="4" fill="#ffb070" />
+  <circle cx="81" cy="198.7" r="3.3" fill="#ffb070" />
+  <circle cx="107.1" cy="127.2" r="5.6" fill="#ffb070" />
+  <circle cx="88.1" cy="121" r="4.8" fill="#ffb070" />
+  <circle cx="69" cy="114.8" r="4" fill="#ffb070" />
+  <circle cx="51.9" cy="109.3" r="3.3" fill="#ffb070" />
+  <circle cx="128" cy="134" r="8" fill="#ffd8a8" />
+  </g>
+</svg>

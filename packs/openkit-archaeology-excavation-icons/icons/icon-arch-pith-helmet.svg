@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-arch-pith-helmet">
+  <!-- Open Kit CC0 original geometry: domed khaki-tan field expedition pith helmet with a wide brim, a folded puggaree band, a brass vent button and a leather chinstrap. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-arch-pith-helmet</title>
+  <g transform="translate(0 6) translate(128 128) scale(0.92) translate(-128 -128)">
+  <path d="M176 170 C190 200 176 222 150 214" fill="none" stroke="#1c161e" stroke-width="14" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M176 170 C190 200 176 222 150 214" fill="none" stroke="#8a5428" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M140 206 H158 V224 H140 Z" fill="#c8963a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <ellipse cx="128" cy="156" rx="108" ry="34" fill="#d8bc82" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <ellipse cx="128" cy="150" rx="100" ry="26" fill="#f0dca8" opacity="0.9"/>
+  <ellipse cx="128" cy="168" rx="100" ry="14" fill="#a88c52" opacity="0.35"/>
+  <path d="M56 150 C54 70 90 46 128 46 C166 46 202 70 200 150 Z" fill="#d8bc82" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M66 130 C66 82 90 60 112 56 C92 76 90 110 92 138 Z" fill="#f0dca8" opacity="0.95"/>
+  <path d="M190 130 C192 90 176 64 160 56 C174 80 176 110 172 140 Z" fill="#a88c52" opacity="0.5"/>
+  <path d="M128 46 C112 80 108 114 110 146" fill="none" stroke="#a88c52" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+  <path d="M128 46 C144 80 148 114 146 146" fill="none" stroke="#a88c52" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+  <path d="M54 126 C90 144 166 144 202 126 L204 150 C168 168 88 168 52 150 Z" fill="#a88c52" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M58 130 C92 146 164 146 198 130 L198 138 C164 154 92 154 58 138 Z" fill="#f0dca8" opacity="0.7"/>
+  <circle cx="128" cy="40" r="11" fill="#c8963a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <circle cx="125" cy="37" r="3.5" fill="#fff0b0" />
+  <circle cx="188" cy="142" r="6" fill="#c8963a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  </g>
+</svg>

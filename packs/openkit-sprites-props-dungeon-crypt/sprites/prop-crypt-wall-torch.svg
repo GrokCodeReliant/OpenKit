@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-crypt-wall-torch">
+  <!-- Open Kit CC0 original geometry: heavy wrought iron dungeon torch stand holding a wooden torch topped with a bright orange gold flame and a soft warm glow halo. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-crypt-wall-torch</title>
+  <defs><radialGradient id="tg" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#ffb030" stop-opacity="0.8"/><stop offset="1" stop-color="#ff7a1c" stop-opacity="0"/></radialGradient></defs>
+  <ellipse cx="126" cy="222" rx="90" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <ellipse cx="128" cy="86" rx="72" ry="62" fill="url(#tg)"/>
+  <ellipse cx="128" cy="210" rx="40" ry="10" fill="#22222c" stroke="#1c161e" stroke-width="5" />
+  <ellipse cx="128" cy="206" rx="40" ry="10" fill="#3a3a46" stroke="#1c161e" stroke-width="5" />
+  <path d="M128 206 L128 128" fill="none" stroke="#1c161e" stroke-width="14" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 206 L128 128" fill="none" stroke="#3a3a46" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 206 L128 128" fill="none" stroke="#6a6a7a" stroke-width="2.24" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 196 C106 196 92 204 94 214" fill="none" stroke="#1c161e" stroke-width="11" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 196 C106 196 92 204 94 214" fill="none" stroke="#3a3a46" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 196 C106 196 92 204 94 214" fill="none" stroke="#6a6a7a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 196 C150 196 164 204 162 214" fill="none" stroke="#1c161e" stroke-width="11" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 196 C150 196 164 204 162 214" fill="none" stroke="#3a3a46" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 196 C150 196 164 204 162 214" fill="none" stroke="#6a6a7a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="121" y="160" width="14" height="6" rx="1" fill="#3a3a46" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="121" y="178" width="14" height="6" rx="1" fill="#3a3a46" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <polygon points="104,106 152,106 144,134 112,134" fill="#3a3a46" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round" />
+  <rect x="100" y="100" width="56" height="9" rx="2" fill="#22222c" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="116" cy="120" r="1.8" fill="#8a90a0" stroke="#1c161e" stroke-width="1.2"/>
+  <circle cx="128" cy="120" r="1.8" fill="#8a90a0" stroke="#1c161e" stroke-width="1.2"/>
+  <circle cx="140" cy="120" r="1.8" fill="#8a90a0" stroke="#1c161e" stroke-width="1.2"/>
+  <g transform="translate(0 8)">
+  <rect x="120" y="54" width="16" height="54" rx="0" fill="#8a6238" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round"/>
+  <rect x="123" y="58" width="2.4" height="46" fill="#ffffff" fill-opacity="0.35"/>
+  <rect x="118" y="84" width="20" height="7" rx="1" fill="#22222c" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="128" cy="56" rx="12" ry="6" fill="#3a2a22" stroke="#1c161e" stroke-width="3.4" />
+  <path d="M128 14 C148 34 156 50 142 62 C136 68 120 68 114 62 C100 50 108 34 128 14 Z" fill="#ff7a1c" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 30 C142 44 146 54 136 62 C132 66 124 66 120 62 C112 54 116 44 128 30 Z" fill="#ffb030" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 44 C136 52 138 58 132 62 C130 64 126 64 124 62 C118 58 120 52 128 44 Z" fill="#fff0a0" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+</svg>

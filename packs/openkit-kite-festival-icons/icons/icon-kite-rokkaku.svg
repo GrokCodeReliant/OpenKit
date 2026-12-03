@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-kite-rokkaku">
+  <!-- Open Kit CC0 original geometry: six-sided rokkaku fighting kite in cream sailcloth with two parallel cobalt bands and a vermilion sun disc at its centre. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-kite-rokkaku</title>
+  <g transform="translate(0 -2) translate(128 128) scale(0.96) translate(-128 -128)">
+  <path d="M86 34 L170 34 L210 92 L172 222 L84 222 L46 92 Z" fill="#fffaec" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M66.7 62 L189.3 62 L205.9 86 L50.1 86 Z" fill="#2a5ad0" />
+  <path d="M68.8 170 L187.2 170 L180.2 194 L75.8 194 Z" fill="#2a5ad0" />
+  <circle cx="128" cy="128" r="30" fill="#e8481e" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <circle cx="118" cy="118" r="9" fill="#ff8a5a" opacity="0.8"/>
+  <path d="M86 34 L170 34 L210 92 L172 222 L84 222 L46 92 Z" fill="none" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  </g>
+</svg>

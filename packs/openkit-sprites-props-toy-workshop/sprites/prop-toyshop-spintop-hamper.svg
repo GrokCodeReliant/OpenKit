@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-toyshop-spintop-hamper">
+  <!-- Open Kit CC0 original geometry: flared maple floor hamper with red and blue bands overflowing with striped lathe turned spinning tops in red yellow and cobalt. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-toyshop-spintop-hamper</title>
+  <ellipse cx="126" cy="222" rx="96" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <g transform="rotate(-16 92 100)">
+  <path d="M72.8 100 Q72.8 82.7 92 82.7 Q111.2 82.7 111.2 100 L94.4 123 L89.6 123 Z" fill="#2850b0" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <polygon points="74.3,97.6 109.7,97.6 107.4,104.8 76.6,104.8" fill="#f4c830" stroke="#1c161e" stroke-width="0" stroke-linejoin="round" />
+  <polygon points="81.4,110.8 102.6,110.8 99.3,115.6 84.7,115.6" fill="#c8283a" stroke="#1c161e" stroke-width="0" stroke-linejoin="round" />
+  <rect x="88.9" y="71.9" width="6.2" height="12" rx="2" fill="#d8a060" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round"/>
+  </g>
+  <g transform="rotate(18 162 98)">
+  <path d="M142.8 98 Q142.8 80.7 162 80.7 Q181.2 80.7 181.2 98 L164.4 121 L159.6 121 Z" fill="#f4c830" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <polygon points="144.3,95.6 179.7,95.6 177.4,102.8 146.6,102.8" fill="#c8283a" stroke="#1c161e" stroke-width="0" stroke-linejoin="round" />
+  <polygon points="151.4,108.8 172.6,108.8 169.3,113.6 154.7,113.6" fill="#2850b0" stroke="#1c161e" stroke-width="0" stroke-linejoin="round" />
+  <rect x="158.9" y="69.9" width="6.2" height="12" rx="2" fill="#d8a060" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round"/>
+  </g>
+  <g transform="rotate(0 126 82)">
+  <path d="M105.2 82 Q105.2 63.3 126 63.3 Q146.8 63.3 146.8 82 L128.6 107 L123.4 107 Z" fill="#c8283a" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <polygon points="106.7,79.4 145.3,79.4 142.6,87.2 109.4,87.2" fill="#2850b0" stroke="#1c161e" stroke-width="0" stroke-linejoin="round" />
+  <polygon points="114.6,93.7 137.4,93.7 133.9,98.9 118.1,98.9" fill="#f4c830" stroke="#1c161e" stroke-width="0" stroke-linejoin="round" />
+  <rect x="122.6" y="51.6" width="6.8" height="13" rx="2" fill="#d8a060" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round"/>
+  </g>
+  <path d="M60 122 L196 122 L182 206 L74 206 Z" fill="#d8a060" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <polygon points="62,140 193,140 191,152 64,152" fill="#c8283a" stroke="#1c161e" stroke-width="0" stroke-linejoin="round" />
+  <polygon points="66,176 188,176 187,182 67,182" fill="#2850b0" stroke="#1c161e" stroke-width="0" stroke-linejoin="round" />
+  <rect x="78" y="128" width="6" height="70" fill="#ffffff" fill-opacity="0.25"/>
+  <path d="M60 122 L196 122 L182 206 L74 206 Z" fill="none" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="54" y="116" width="148" height="10" rx="3" fill="#f0c890" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round"/>
+  <g transform="rotate(70 210 192)">
+  <path d="M198.8 192 Q198.8 181.9 210 181.9 Q221.2 181.9 221.2 192 L211.4 205.4 L208.6 205.4 Z" fill="#c8283a" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <polygon points="200.3,190.6 219.7,190.6 219,194.8 201,194.8" fill="#f4c830" stroke="#1c161e" stroke-width="0" stroke-linejoin="round" />
+  <polygon points="203.8,198.3 216.2,198.3 214.3,201.1 205.7,201.1" fill="#2850b0" stroke="#1c161e" stroke-width="0" stroke-linejoin="round" />
+  <rect x="208.2" y="175.6" width="3.6" height="7" rx="2" fill="#d8a060" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round"/>
+  </g>
+  </g>
+</svg>

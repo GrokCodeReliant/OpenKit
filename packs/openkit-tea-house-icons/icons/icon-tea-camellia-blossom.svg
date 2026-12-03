@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-tea-camellia-blossom">
+  <!-- Open Kit CC0 original geometry: seasonal red camellia blossom with five rounded petals, a golden stamen centre, two glossy dark-green leaves and a short stem. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-tea-camellia-blossom</title>
+  <g transform="translate(0 -4) translate(128 128) scale(0.86) translate(-128 -128)">
+  <g transform="translate(70 168) rotate(28)">
+  <path d="M-56 0 C-30 -28 30 -28 56 0 C30 28 -30 28 -56 0 Z" fill="#2e5a1e" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M-48 -4 C-26 -22 20 -22 44 -6 C20 -12 -20 -10 -48 -4 Z" fill="#5a9a34" opacity="0.9"/>
+  <path d="M-52 0 H50" fill="none" stroke="#d8f4a8" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" opacity="0.7"/>
+  </g>
+  <g transform="translate(184 92) rotate(-40)">
+  <path d="M-56 0 C-30 -28 30 -28 56 0 C30 28 -30 28 -56 0 Z" fill="#2e5a1e" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M-48 -4 C-26 -22 20 -22 44 -6 C20 -12 -20 -10 -48 -4 Z" fill="#5a9a34" opacity="0.9"/>
+  <path d="M-52 0 H50" fill="none" stroke="#d8f4a8" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" opacity="0.7"/>
+  </g>
+  <path d="M98 190 L74 236" fill="none" stroke="#1c161e" stroke-width="11" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M98 190 L74 236" fill="none" stroke="#7a4c28" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <circle cx="128" cy="92" r="38" fill="#c8321e" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <circle cx="166" cy="119.6" r="38" fill="#c8321e" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <circle cx="151.5" cy="164.4" r="38" fill="#c8321e" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <circle cx="104.5" cy="164.4" r="38" fill="#c8321e" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <circle cx="90" cy="119.6" r="38" fill="#c8321e" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <circle cx="128" cy="92" r="30" fill="#c8321e" />
+  <ellipse cx="122" cy="92" rx="12" ry="7" fill="#f06a4a" transform="rotate(-90.0 122 92)" opacity="0.8"/>
+  <circle cx="166" cy="119.6" r="30" fill="#c8321e" />
+  <ellipse cx="152.4" cy="114.1" rx="12" ry="7" fill="#f06a4a" transform="rotate(-18.0 152.4 114.1)" opacity="0.8"/>
+  <circle cx="151.5" cy="164.4" r="30" fill="#c8321e" />
+  <ellipse cx="140.8" cy="149.9" rx="12" ry="7" fill="#f06a4a" transform="rotate(54.0 140.8 149.9)" opacity="0.8"/>
+  <circle cx="104.5" cy="164.4" r="30" fill="#c8321e" />
+  <ellipse cx="103.2" cy="149.9" rx="12" ry="7" fill="#f06a4a" transform="rotate(126.0 103.2 149.9)" opacity="0.8"/>
+  <circle cx="90" cy="119.6" r="30" fill="#c8321e" />
+  <ellipse cx="91.6" cy="114.1" rx="12" ry="7" fill="#f06a4a" transform="rotate(198.0 91.6 114.1)" opacity="0.8"/>
+  <circle cx="128" cy="132" r="34" fill="#8a1a10" opacity="0.45"/>
+  <circle cx="128" cy="132" r="20" fill="#f0c864" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <circle cx="139" cy="132" r="3.4" fill="#7a5218" />
+  <circle cx="134.9" cy="140.6" r="3.4" fill="#7a5218" />
+  <circle cx="125.6" cy="142.7" r="3.4" fill="#7a5218" />
+  <circle cx="118.1" cy="136.8" r="3.4" fill="#7a5218" />
+  <circle cx="118.1" cy="127.2" r="3.4" fill="#7a5218" />
+  <circle cx="125.6" cy="121.3" r="3.4" fill="#7a5218" />
+  <circle cx="134.9" cy="123.4" r="3.4" fill="#7a5218" />
+  <circle cx="128" cy="132" r="4" fill="#fff0b0" />
+  </g>
+</svg>

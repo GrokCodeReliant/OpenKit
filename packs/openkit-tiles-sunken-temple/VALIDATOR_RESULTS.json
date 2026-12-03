@@ -1,0 +1,531 @@
+{
+ "item_counts": {
+  "PASS": 12,
+  "FAIL": 0,
+  "denominator_items": 12
+ },
+ "atomic_checks": {
+  "total": 171,
+  "global": {
+   "unique_png_hashes": true,
+   "unique_svg_hashes": true,
+   "item_count_12": true,
+   "credits_exact_line": true,
+   "inventory_source_line_exact": true,
+   "license_byte_identical_cc0": true,
+   "running_bond_min_wrap_sep_ge_20px": true,
+   "manifest_lists_every_asset_and_doc_file": true,
+   "manifest_hashes_and_sizes_match": true,
+   "mark_word_grep_word_boundary_zero": true,
+   "no_batch_ids_in_docs_manifest_svgs": true,
+   "readme_first_line_exact": true,
+   "docs_positive_wording_zero_negations": true,
+   "contact_sheet_present_4x3": true,
+   "seam_preview_present": true
+  }
+ },
+ "sheet_sizes_px": {
+  "CONTACT_SHEET": [
+   1158,
+   966
+  ],
+  "SEAM_PREVIEW": [
+   1652,
+   1720
+  ]
+ },
+ "max_seam_ratio_to_interior_p90": 0.96,
+ "results": [
+  {
+   "name": "tile-sunken-verdigris-ashlar",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 1.28,
+     "interior_median": 0.51,
+     "interior_p90": 5.63,
+     "ratio_to_p90": 0.23
+    },
+    "y": {
+     "joint": 1.43,
+     "interior_median": 0.71,
+     "interior_p90": 7.95,
+     "ratio_to_p90": 0.18
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "c7ede031e1fcd96961d06b1dd2bd5928e2bf4470000a20588ded04a5f5d9df50",
+   "sha256_png": "d22b02ec72bfa520da77917a692cab608c452de705906e4a0b15e9294627bd53"
+  },
+  {
+   "name": "tile-sunken-silt-shoal",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 0.68,
+     "interior_median": 0.99,
+     "interior_p90": 1.49,
+     "ratio_to_p90": 0.46
+    },
+    "y": {
+     "joint": 1.87,
+     "interior_median": 2.24,
+     "interior_p90": 4.15,
+     "ratio_to_p90": 0.45
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "06bfdffa4285c2a05b1e7e801d10796c527cb1723e8a180f78b0e07d378fc340",
+   "sha256_png": "116354d228fe43172cedee21298de718d5b93cbc92855ddf681550b2295a81bd"
+  },
+  {
+   "name": "tile-sunken-jade-shallows",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 2.71,
+     "interior_median": 2.48,
+     "interior_p90": 4.69,
+     "ratio_to_p90": 0.58
+    },
+    "y": {
+     "joint": 2.19,
+     "interior_median": 2.62,
+     "interior_p90": 4.8,
+     "ratio_to_p90": 0.46
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "31032a271c0822ac8e9a16973860150566dd5ffbc54802c1f2a05db30f5ab8e1",
+   "sha256_png": "88879ffb86b7d06a77fd452f421e6dfe5198f33e63e1f46b64bbaf04912586cb"
+  },
+  {
+   "name": "tile-sunken-mosaic-court",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 1.22,
+     "interior_median": 6.7,
+     "interior_p90": 12.42,
+     "ratio_to_p90": 0.1
+    },
+    "y": {
+     "joint": 17.47,
+     "interior_median": 7.53,
+     "interior_p90": 18.19,
+     "ratio_to_p90": 0.96
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "6f0276c7ce95a3f73b3412d46f1ebec2ad62ae4fac908d48c8a0677b3156e683",
+   "sha256_png": "c5fea70a1b0d74511959c52d379825ea67ffad860eb92c492e39d08ab00dbb2a"
+  },
+  {
+   "name": "tile-sunken-patina-inlay",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 1.37,
+     "interior_median": 1.69,
+     "interior_p90": 5.78,
+     "ratio_to_p90": 0.24
+    },
+    "y": {
+     "joint": 0.4,
+     "interior_median": 1.44,
+     "interior_p90": 13.58,
+     "ratio_to_p90": 0.03
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "a1431c3560c2cca573c81abd71e522fb0c7547a76985dbf5f027323e063ae6d8",
+   "sha256_png": "db26bbee799c942424a3463750daff2b370e7448a62043cca9cdd5f465b25499"
+  },
+  {
+   "name": "tile-sunken-quayside-coping",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_corners": true,
+    "png_bottom_row_opaque": true,
+    "png_bottom_edge_near_jade_shallows_colour": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "bbox": [
+    0,
+    55,
+    255,
+    255
+   ],
+   "transparent_fraction": 0.227,
+   "bottom_edge_mean_rgb": [
+    19.0,
+    91.0,
+    77.0
+   ],
+   "seam": {
+    "x": {
+     "joint": 0.23,
+     "interior_median": 0.45,
+     "interior_p90": 1.73,
+     "ratio_to_p90": 0.13
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "35b3c2462feda6ea2898863ffe1fb8f9c441176f1492058fe79b80b7e2450aec",
+   "sha256_png": "542ef5380b0032cec828fd593450be431cfc5897d5eb57f6787a39b8b76d2f65"
+  },
+  {
+   "name": "tile-sunken-shrine-tiers",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 1.65,
+     "interior_median": 2.28,
+     "interior_p90": 5.78,
+     "ratio_to_p90": 0.29
+    },
+    "y": {
+     "joint": 0.5,
+     "interior_median": 1.48,
+     "interior_p90": 12.5,
+     "ratio_to_p90": 0.04
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "4a249f7c749013d2358a16bbdef2b6f9ca1a2c7a63bf56bf9a1175c2a85d42a4",
+   "sha256_png": "02254842103488066618f548074bc02bf715f0a9c5a82361e907df9e24eae7a4"
+  },
+  {
+   "name": "tile-sunken-kelp-ribbons",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 1.43,
+     "interior_median": 1.17,
+     "interior_p90": 1.89,
+     "ratio_to_p90": 0.76
+    },
+    "y": {
+     "joint": 1.02,
+     "interior_median": 2.96,
+     "interior_p90": 13.9,
+     "ratio_to_p90": 0.07
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "96839a91bfc3fb409b5d20674da22c2b5ecf1d52f36198c593b9f79ec4bf1072",
+   "sha256_png": "c1d447e778455b7a6a3dc392c6bb2a652eed20b1a6c113b9c135b8e1cc5a2f7b"
+  },
+  {
+   "name": "tile-sunken-ashlar-corner",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_left_corner": true,
+    "png_right_and_bottom_edges_opaque": true,
+    "png_right_edge_matches_verdigris_ashlar": true,
+    "png_bottom_edge_matches_verdigris_ashlar": true
+   },
+   "bbox": [
+    0,
+    0,
+    255,
+    255
+   ],
+   "transparent_fraction": 0.062,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "9e78bf0acede96bd1dc7289497579472589cbbfbedda238be1b8841724b7114c",
+   "sha256_png": "cc6a97a258330481fcf4b29785b4dfd17309c4fc408e96330784e6a50de26101"
+  },
+  {
+   "name": "tile-sunken-column-drum",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_8": true
+   },
+   "bbox": [
+    39,
+    75,
+    231,
+    197
+   ],
+   "transparent_fraction": 0.641,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "011c5ed9221e26b99183c1335549dacfb6c29ab97fdfdde070ae5d76169fe10b",
+   "sha256_png": "9d07425a7569aee79582bcdb51cafc1583c12778193883bcc0fedb9ad629f1c8"
+  },
+  {
+   "name": "tile-sunken-brazier-plinth",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_8": true
+   },
+   "bbox": [
+    35,
+    29,
+    225,
+    225
+   ],
+   "transparent_fraction": 0.549,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "574fc76f20c77f1a91e4a2e605df001d6350a6ef8592fdef9dcf9098de13afc4",
+   "sha256_png": "91f5f4355d31ebc53500115c26ffcb334f1f4e5b76f1280d91c460bb60bdae5b"
+  },
+  {
+   "name": "tile-sunken-flooded-promenade",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "bbox": [
+    0,
+    57,
+    255,
+    199
+   ],
+   "transparent_fraction": 0.447,
+   "seam": {
+    "x": {
+     "joint": 0.29,
+     "interior_median": 0.69,
+     "interior_p90": 12.02,
+     "ratio_to_p90": 0.02
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "a04a99dda9aa17e7a18b9b436feb39f4ebd758201fe95912bbf63781b2694b70",
+   "sha256_png": "a3c39b18003d9aa61f7efebbc64e9cb799cae9492e714cb72ef815fb5b9defb8"
+  }
+ ],
+ "manifest_sha256": "447119e758067838f98878600002919262edba38226b404f6b6d4485b24bdb26"
+}

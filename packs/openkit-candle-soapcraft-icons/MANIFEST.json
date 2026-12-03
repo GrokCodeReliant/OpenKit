@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-candle-soapcraft-icons",
+  "family": "candle-soapcraft-icons",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "inventory icon visual-center on an untrimmed 256x256 canvas",
+  "layout": "icons/<name>.svg + icons/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and carry their own listing",
+  "items": [
+    {
+      "id": "icon-craft-candle-mold",
+      "kind": "icon",
+      "function": "fluted tin cylindrical pillar-candle mold with a conical tip, a brass side handle and a natural cotton wick threaded straight through the center",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-craft-candle-mold.svg",
+      "png": "icons/icon-craft-candle-mold.png",
+      "sha256_svg": "cf4d99bf5117ae584894588c93f7851da0d586477fc57039d76abe3d907bffdd",
+      "bytes_svg": 4068,
+      "sha256_png": "a40b83e7b7ec90688097059c45a89f38ba778815fd490e97ec01d10fe4ad53e4",
+      "bytes_png": 11246
+    },
+    {
+      "id": "icon-craft-candle-snuffer",
+      "kind": "icon",
+      "function": "long slender antique-brass candle snuffer wand with a ring grip, tipped with a hinged bell-shaped brass extinguishing cone",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-craft-candle-snuffer.svg",
+      "png": "icons/icon-craft-candle-snuffer.png",
+      "sha256_svg": "243501f058f80b3179645d0c6adfd27f335ce5a9d844bb3e7dba2b661c004ada",
+      "bytes_svg": 2689,
+      "sha256_png": "6ef26d77199016fda79decb6f723b99e30c9921fe7958f8090af0eb81e04e8e2",
+      "bytes_png": 15042
+    },
+    {
+      "id": "icon-craft-dipped-tapers",
+      "kind": "icon",
+      "function": "pair of hand-dipped golden beeswax taper candles hanging parallel side by side, joined at the top by a braided natural cotton dipping loop",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-craft-dipped-tapers.svg",
+      "png": "icons/icon-craft-dipped-tapers.png",
+      "sha256_svg": "215a5225d0e8f2545a5928772704dcdf39d460902259b973077065a9ae4050b5",
+      "bytes_svg": 3917,
+      "sha256_png": "f01a1bae61b56a8f015f979af73dbc09d6a3cac35859ad6b6cafc2e7a53f4616",
+      "bytes_png": 11032
+    },
+    {
+      "id": "icon-craft-soap-dish",
+      "kind": "icon",
+      "function": "slatted pale-cedar draining soap dish holding a rounded sage-green botanical soap bar with tiny white suds bubbles",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-craft-soap-dish.svg",
+      "png": "icons/icon-craft-soap-dish.png",
+      "sha256_svg": "bc1aa9ae6faf6cc3067da2e908c9706c80532309988b078bf65d80b83ca57db3",
+      "bytes_svg": 4268,
+      "sha256_png": "a0b5abd10a1b386ccb98494ea9eb23b351d7be0650a7ae1ad512c7c73d822eb7",
+      "bytes_png": 9525
+    },
+    {
+      "id": "icon-craft-soap-loaf",
+      "kind": "icon",
+      "function": "rectangular artisanal cream-and-lavender swirled handmade soap loaf with one freshly sliced bar leaning right beside it",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-craft-soap-loaf.svg",
+      "png": "icons/icon-craft-soap-loaf.png",
+      "sha256_svg": "02f953bcf61ea0d0a6ed62ca0c35f7221018bc97207c7f2e37361b0df5b2a1a2",
+      "bytes_svg": 8182,
+      "sha256_png": "aebb7cec4d953d21856df733928b0fe9371ca7ad0a0944f54c41d22a19bb4774",
+      "bytes_png": 12241
+    },
+    {
+      "id": "icon-craft-wax-chips",
+      "kind": "icon",
+      "function": "shallow walnut bowl heaped with small golden beeswax pastille chips",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-craft-wax-chips.svg",
+      "png": "icons/icon-craft-wax-chips.png",
+      "sha256_svg": "a0084437b963ffffc5beb4400ead89ac141455b03ec68ddec4f9290c157e8bce",
+      "bytes_svg": 5497,
+      "sha256_png": "f79ab325a8ca3ab69bfd53c964e72343498fe92046a6dc821941c984de83e214",
+      "bytes_png": 16102
+    },
+    {
+      "id": "icon-craft-wax-pitcher",
+      "kind": "icon",
+      "function": "hammered copper pouring pitcher with a long pointed spout, brim-full of warm melted golden wax, and a curved side handle",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-craft-wax-pitcher.svg",
+      "png": "icons/icon-craft-wax-pitcher.png",
+      "sha256_svg": "cb6ff1c68490549893b8280878e5c2323e6592330f455ae38bdec96a6a36b912",
+      "bytes_svg": 3510,
+      "sha256_png": "f2e5d97e1a072a46c51c38130f46b72b2077182753c645d8c60158881de95188",
+      "bytes_png": 16832
+    },
+    {
+      "id": "icon-craft-wire-cutter",
+      "kind": "icon",
+      "function": "u-shaped wooden-and-brass harp soap cutter holding a single taut thin steel cutting wire across the open arch",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-craft-wire-cutter.svg",
+      "png": "icons/icon-craft-wire-cutter.png",
+      "sha256_svg": "03c2a98679391962f1e57812f894b21d5dbfe440dad0aa7fd7686e9fb363fa8e",
+      "bytes_svg": 2480,
+      "sha256_png": "b599b605c239ae4de2cd2fbbbc1198226b30bc0c2249c29755642513c30cf2aa",
+      "bytes_png": 8127
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "3917cfd1dec06fcb2a34f0477023a675755e15cd3d1eeb91c7fb9f4c77697ce3",
+      "bytes": 2296
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "c55198ffba19741db0a8ec6ac454a6e54c6d03bdfb3d19609ccca844d7b9e121",
+      "bytes": 972
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "70b89435ae6f7d67163f24c099f6b7c7dfae4a95dcd3d653d783dde92625cb60",
+      "bytes": 3648
+    },
+    {
+      "path": "icons/icon-craft-candle-mold.png",
+      "sha256": "a40b83e7b7ec90688097059c45a89f38ba778815fd490e97ec01d10fe4ad53e4",
+      "bytes": 11246
+    },
+    {
+      "path": "icons/icon-craft-candle-mold.svg",
+      "sha256": "cf4d99bf5117ae584894588c93f7851da0d586477fc57039d76abe3d907bffdd",
+      "bytes": 4068
+    },
+    {
+      "path": "icons/icon-craft-candle-snuffer.png",
+      "sha256": "6ef26d77199016fda79decb6f723b99e30c9921fe7958f8090af0eb81e04e8e2",
+      "bytes": 15042
+    },
+    {
+      "path": "icons/icon-craft-candle-snuffer.svg",
+      "sha256": "243501f058f80b3179645d0c6adfd27f335ce5a9d844bb3e7dba2b661c004ada",
+      "bytes": 2689
+    },
+    {
+      "path": "icons/icon-craft-dipped-tapers.png",
+      "sha256": "f01a1bae61b56a8f015f979af73dbc09d6a3cac35859ad6b6cafc2e7a53f4616",
+      "bytes": 11032
+    },
+    {
+      "path": "icons/icon-craft-dipped-tapers.svg",
+      "sha256": "215a5225d0e8f2545a5928772704dcdf39d460902259b973077065a9ae4050b5",
+      "bytes": 3917
+    },
+    {
+      "path": "icons/icon-craft-soap-dish.png",
+      "sha256": "a0b5abd10a1b386ccb98494ea9eb23b351d7be0650a7ae1ad512c7c73d822eb7",
+      "bytes": 9525
+    },
+    {
+      "path": "icons/icon-craft-soap-dish.svg",
+      "sha256": "bc1aa9ae6faf6cc3067da2e908c9706c80532309988b078bf65d80b83ca57db3",
+      "bytes": 4268
+    },
+    {
+      "path": "icons/icon-craft-soap-loaf.png",
+      "sha256": "aebb7cec4d953d21856df733928b0fe9371ca7ad0a0944f54c41d22a19bb4774",
+      "bytes": 12241
+    },
+    {
+      "path": "icons/icon-craft-soap-loaf.svg",
+      "sha256": "02f953bcf61ea0d0a6ed62ca0c35f7221018bc97207c7f2e37361b0df5b2a1a2",
+      "bytes": 8182
+    },
+    {
+      "path": "icons/icon-craft-wax-chips.png",
+      "sha256": "f79ab325a8ca3ab69bfd53c964e72343498fe92046a6dc821941c984de83e214",
+      "bytes": 16102
+    },
+    {
+      "path": "icons/icon-craft-wax-chips.svg",
+      "sha256": "a0084437b963ffffc5beb4400ead89ac141455b03ec68ddec4f9290c157e8bce",
+      "bytes": 5497
+    },
+    {
+      "path": "icons/icon-craft-wax-pitcher.png",
+      "sha256": "f2e5d97e1a072a46c51c38130f46b72b2077182753c645d8c60158881de95188",
+      "bytes": 16832
+    },
+    {
+      "path": "icons/icon-craft-wax-pitcher.svg",
+      "sha256": "cb6ff1c68490549893b8280878e5c2323e6592330f455ae38bdec96a6a36b912",
+      "bytes": 3510
+    },
+    {
+      "path": "icons/icon-craft-wire-cutter.png",
+      "sha256": "b599b605c239ae4de2cd2fbbbc1198226b30bc0c2249c29755642513c30cf2aa",
+      "bytes": 8127
+    },
+    {
+      "path": "icons/icon-craft-wire-cutter.svg",
+      "sha256": "03c2a98679391962f1e57812f894b21d5dbfe440dad0aa7fd7686e9fb363fa8e",
+      "bytes": 2480
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "e2f31507cb4aed8c0c481eb8c8da4156dc92c0e3d86836a7e19380e0823ba3ef",
+      "bytes": 162726
+    }
+  ]
+}

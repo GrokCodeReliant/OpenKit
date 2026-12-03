@@ -1,0 +1,400 @@
+{
+ "item_counts": {
+  "PASS": 8,
+  "FAIL": 0,
+  "denominator_items": 8
+ },
+ "atomic_checks": {
+  "per_item": 16,
+  "total": 128,
+  "global": {
+   "unique_png_hashes": true,
+   "unique_svg_hashes": true,
+   "item_count_8": true,
+   "credits_exact_line": true,
+   "license_byte_identical_cc0": true,
+   "inventory_source_line": true,
+   "mark_word_grep_word_boundary_zero": true,
+   "no_wave_ids_in_docs_or_manifest": true,
+   "readme_line1_exact": true,
+   "honest_look_line3_exact": true,
+   "docs_positive_wording_only": true,
+   "manifest_lists_every_asset_and_doc_file": true,
+   "manifest_hashes_and_sizes_match": true,
+   "sheet_png_present": true
+  }
+ },
+ "results": [
+  {
+   "name": "prop-bakery-bread-rack",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    40,
+    24,
+    218,
+    228
+   ],
+   "margin_min": 24,
+   "footing_row": 218,
+   "coverage": {
+    "32": 0.381,
+    "48": 0.367,
+    "64": 0.366
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "fef8a449d0f36de868d0c37e5ce5016a093dfa2b0a63b28af4cc2ceca5af4e73",
+   "sha256_png": "5cb7e199d300ac68c8551c1491ce5a7964e3877501a1468c6f5b52916442875e"
+  },
+  {
+   "name": "prop-bakery-brick-oven",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    22,
+    22,
+    233,
+    228
+   ],
+   "margin_min": 22,
+   "footing_row": 217,
+   "coverage": {
+    "32": 0.415,
+    "48": 0.412,
+    "64": 0.416
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "5f9bb22bb5f37ba8ccef1ad1139520f03c7e5d6f169e7fe377788f576d3d9c6c",
+   "sha256_png": "ac49aa618b4814d5ad037e038f60283774cb02786bfa1534e7fcfb19536fc4b7"
+  },
+  {
+   "name": "prop-bakery-butter-churn",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    30,
+    21,
+    221,
+    229
+   ],
+   "margin_min": 21,
+   "footing_row": 220,
+   "coverage": {
+    "32": 0.209,
+    "48": 0.21,
+    "64": 0.211
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "0950b9e756c442df7c71e02e8bdb8343285de5a2ecacae9055b462944342c972",
+   "sha256_png": "9d3bebb28b89b652d8a990211992b5d02757d2d2a4e2d2b4e0ba24a1812e42b1"
+  },
+  {
+   "name": "prop-bakery-flour-sack-stack",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    34,
+    83,
+    221,
+    229
+   ],
+   "margin_min": 26,
+   "footing_row": 219,
+   "coverage": {
+    "32": 0.255,
+    "48": 0.262,
+    "64": 0.258
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "a40ed4b40b4dbf5a2dfb13a4d6ea1bdadd0644bf017794795893ec7b73d536b0",
+   "sha256_png": "1dc7b8084a8501e6e92e89868d4a041972908fb49f02ef9b2153bb065beb14e3"
+  },
+  {
+   "name": "prop-bakery-iron-cauldron",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    24,
+    46,
+    231,
+    229
+   ],
+   "margin_min": 24,
+   "footing_row": 217,
+   "coverage": {
+    "32": 0.314,
+    "48": 0.317,
+    "64": 0.316
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "bff3cf92dd065d4b54f96e3915abc6900bb9abe302d8614b5a0e95e4e9c5873a",
+   "sha256_png": "09edb3b9f837c2936f9a0b607914666ebc1da56e5f9b2de5f43ff00e13653a05"
+  },
+  {
+   "name": "prop-bakery-kneading-table",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    23,
+    101,
+    223,
+    228
+   ],
+   "margin_min": 23,
+   "footing_row": 215,
+   "coverage": {
+    "32": 0.299,
+    "48": 0.307,
+    "64": 0.298
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "0175920badff32d027ce4a26cd2477724bd018ac8230b98bb39b77eeaa187267",
+   "sha256_png": "d932d69e445c86ba1158065d45de28b744cc56f83a3f95b017f22a130cada135"
+  },
+  {
+   "name": "prop-bakery-pie-cooling-table",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    24,
+    100,
+    223,
+    229
+   ],
+   "margin_min": 24,
+   "footing_row": 218,
+   "coverage": {
+    "32": 0.278,
+    "48": 0.273,
+    "64": 0.275
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "932321993e4e7653caaae381a465337a7d8e1287f4f975593148902d3c727694",
+   "sha256_png": "3689f7b94accee29fcb98047c9df91bcb7e22898816285af53ae111ef88aba2e"
+  },
+  {
+   "name": "prop-bakery-spice-cabinet",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    30,
+    28,
+    225,
+    228
+   ],
+   "margin_min": 27,
+   "footing_row": 217,
+   "coverage": {
+    "32": 0.478,
+    "48": 0.47,
+    "64": 0.465
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "723d20afe2267c1c281155e15f37b996881f6cfc126f4d37df81a1152989490c",
+   "sha256_png": "e44c41bfaef9ef4183206b2882db7fb1dafb531db013d8a89a1cb74cff5bc5d0"
+  }
+ ],
+ "manifest_sha256": "6ed8ea91d780bb3e75176d2e902faaf520b5adbddea16d80c453da3e4460f691"
+}

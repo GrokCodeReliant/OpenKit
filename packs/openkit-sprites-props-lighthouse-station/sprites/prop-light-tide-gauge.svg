@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-light-tide-gauge">
+  <!-- Open Kit CC0 original geometry: tall weathered timber coastal tide measurement post painted with alternating crimson and white horizontal depth bands on a slate footing. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-light-tide-gauge</title>
+  <defs><clipPath id="tg"><rect x="110" y="40" width="36" height="150"/></clipPath></defs>
+  <ellipse cx="126" cy="222" rx="92" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <polygon points="168,186 182,180 182,200 168,206" fill="#363e50" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="88,186 102,180 182,180 168,186" fill="#8a96aa" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="88" y="186" width="80" height="20" rx="0" fill="#5a6478" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="110" y="40" width="36" height="150" rx="0" fill="#f4f2ea" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="110" y="40" width="36" height="15" fill="#c8283c" stroke="#1c161e" stroke-width="2.6" clip-path="url(#tg)"/>
+  <rect x="110" y="70" width="36" height="15" fill="#c8283c" stroke="#1c161e" stroke-width="2.6" clip-path="url(#tg)"/>
+  <rect x="110" y="100" width="36" height="15" fill="#c8283c" stroke="#1c161e" stroke-width="2.6" clip-path="url(#tg)"/>
+  <rect x="110" y="130" width="36" height="15" fill="#c8283c" stroke="#1c161e" stroke-width="2.6" clip-path="url(#tg)"/>
+  <rect x="110" y="160" width="36" height="15" fill="#c8283c" stroke="#1c161e" stroke-width="2.6" clip-path="url(#tg)"/>
+  <rect x="110" y="55" width="36" height="15" fill="#f4f2ea" stroke="#1c161e" stroke-width="2.6" clip-path="url(#tg)"/>
+  <rect x="110" y="85" width="36" height="15" fill="#f4f2ea" stroke="#1c161e" stroke-width="2.6" clip-path="url(#tg)"/>
+  <rect x="110" y="115" width="36" height="15" fill="#f4f2ea" stroke="#1c161e" stroke-width="2.6" clip-path="url(#tg)"/>
+  <rect x="110" y="145" width="36" height="15" fill="#f4f2ea" stroke="#1c161e" stroke-width="2.6" clip-path="url(#tg)"/>
+  <rect x="110" y="175" width="36" height="15" fill="#f4f2ea" stroke="#1c161e" stroke-width="2.6" clip-path="url(#tg)"/>
+  <rect x="113" y="42" width="4" height="146" fill="#ffffff" fill-opacity="0.35"/>
+  <rect x="110" y="40" width="36" height="150" rx="0" fill="none" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <polygon points="146,40 156,34 156,184 146,190" fill="#7a5430" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round" />
+  <rect x="104" y="28" width="48" height="14" rx="3" fill="#d8aa44" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round"/>
+  <ellipse cx="128" cy="26" rx="6" ry="6" fill="#d8aa44" stroke="#1c161e" stroke-width="3.4" />
+  <rect x="106" y="176" width="44" height="14" rx="2" fill="#363e50" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  </g>
+</svg>

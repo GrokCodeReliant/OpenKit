@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-dairy-butter-paddle">
+  <!-- Open Kit CC0 original geometry: carved beechwood butter-working paddle with a broad blade of parallel grooved ridges, a smear of fresh butter and a short turned handle. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-dairy-butter-paddle</title>
+  <g transform="translate(0 -2) rotate(-28 128 128) translate(128 128) scale(0.96) translate(-128 -128)">
+  <path d="M104 150 H152 V176 C162 180 162 196 152 200 V214 C160 218 160 232 148 234 H108 C96 232 96 218 104 214 V200 C94 196 94 180 104 176 Z" fill="#d9944f" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M110 156 H118 V228 H110 Z" fill="#f2c284" opacity="0.9"/>
+  <path d="M138 156 H146 V228 H138 Z" fill="#b06a32" opacity="0.5"/>
+  <path d="M104 178 H152" fill="none" stroke="#b06a32" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+  <path d="M104 198 H152" fill="none" stroke="#b06a32" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+  <path d="M70 140 C58 90 66 40 128 24 C190 40 198 90 186 140 Q128 160 70 140 Z" fill="#d9944f" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M78 128 C70 90 76 52 112 36 C92 60 90 96 96 138 Z" fill="#f2c284" opacity="0.9"/>
+  <path d="M178 128 C186 92 182 62 160 40 C176 66 170 100 166 140 Z" fill="#b06a32" opacity="0.5"/>
+  <path d="M100 84 V136" fill="none" stroke="#b06a32" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round" opacity="0.85"/>
+  <path d="M96 84 V136" fill="none" stroke="#f2c284" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="0.85"/>
+  <path d="M116 76 V138" fill="none" stroke="#b06a32" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round" opacity="0.85"/>
+  <path d="M112 76 V138" fill="none" stroke="#f2c284" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="0.85"/>
+  <path d="M132 68 V140" fill="none" stroke="#b06a32" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round" opacity="0.85"/>
+  <path d="M128 68 V140" fill="none" stroke="#f2c284" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="0.85"/>
+  <path d="M148 76 V138" fill="none" stroke="#b06a32" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round" opacity="0.85"/>
+  <path d="M144 76 V138" fill="none" stroke="#f2c284" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="0.85"/>
+  <path d="M164 84 V136" fill="none" stroke="#b06a32" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round" opacity="0.85"/>
+  <path d="M160 84 V136" fill="none" stroke="#f2c284" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="0.85"/>
+  <path d="M92 128 Q128 142 164 128 Q164 138 128 146 Q92 138 92 128 Z" fill="#ffe070" opacity="0.95"/>
+  <path d="M92 124 H164 V132 H92 Z" fill="none" />
+  </g>
+</svg>

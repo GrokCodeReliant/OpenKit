@@ -1,0 +1,311 @@
+{
+  "pack": "openkit-tiles-cloud-citadel",
+  "family": "tiles-cloud-citadel",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "tiling_convention": "world-grid tiles on an untrimmed 256x256 canvas; seamless-xy tiles wrap on both axes, seamless-x tiles wrap on the horizontal axis, overlay tiles keep alpha for placement on any floor",
+  "layout": "tiles/<name>.svg + tiles/<name>.png; sheet/CONTACT_SHEET.png; sheet/SEAM_PREVIEW.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and sit outside in files[]",
+  "items": [
+    {
+      "id": "tile-cloud-cumulus-sea",
+      "kind": "tile",
+      "function": "seamless billowing silver-white and soft periwinkle-blue cumulus cloud deck seen from above, with warm sunlit golden-cream cloud crests",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-cloud-cumulus-sea.svg",
+      "png": "tiles/tile-cloud-cumulus-sea.png",
+      "sha256_svg": "94c47dc5f4416cd894c172e03bb354adcf36a5633bcebd16779d755fdd10efc4",
+      "bytes_svg": 933992,
+      "sha256_png": "4e3b6f312a0c28c200f368907bfa9d944b39a8c231c766febe7653feb6cfb59e",
+      "bytes_png": 100199
+    },
+    {
+      "id": "tile-cloud-marble-floor",
+      "kind": "tile",
+      "function": "seamless polished ivory-white celestial marble flagstones in staggered running bond, threaded with delicate diagonal pale-gold mineral veins",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-cloud-marble-floor.svg",
+      "png": "tiles/tile-cloud-marble-floor.png",
+      "sha256_svg": "ca89e4ce718ed37b614a5f17028b76e894d96628478c158d339c65414606b2df",
+      "bytes_svg": 243076,
+      "sha256_png": "6670ef6ae61f8bce2fc55ec67988ff75e1297779f188426a23b6e90e2f1eea0a",
+      "bytes_png": 60569
+    },
+    {
+      "id": "tile-cloud-alabaster-pebble",
+      "kind": "tile",
+      "function": "seamless smooth rounded pale pearl-white and celadon alabaster courtyard stones set in warm ivory grout",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-cloud-alabaster-pebble.svg",
+      "png": "tiles/tile-cloud-alabaster-pebble.png",
+      "sha256_svg": "1c829475ac130be6c7a101551be55dd88024962289b7b6e979ff57182bf1d1f8",
+      "bytes_svg": 191070,
+      "sha256_png": "909170e825a876e5ab525f091607f62d51ec7fa6d8ec089731e43954d9aee4c4",
+      "bytes_png": 93407
+    },
+    {
+      "id": "tile-cloud-sky-moss",
+      "kind": "tile",
+      "function": "seamless soft luminous celadon-mint sky-garden turf dotted with tiny five-petal golden-white star blossoms",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-cloud-sky-moss.svg",
+      "png": "tiles/tile-cloud-sky-moss.png",
+      "sha256_svg": "f977af8d957512912353d1067558b2d1a57bb9242b8f8bc13e80d1f16df0af87",
+      "bytes_svg": 299811,
+      "sha256_png": "052693841c38fb74949b389ee160722b29bb27c796348a2428b32e3a24aeae49",
+      "bytes_png": 74441
+    },
+    {
+      "id": "tile-cloud-azure-pool",
+      "kind": "tile",
+      "function": "seamless radiant sky-cerulean reflecting pool water with shimmering pale-gold light ripples and soft drifting cloud reflections",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-cloud-azure-pool.svg",
+      "png": "tiles/tile-cloud-azure-pool.png",
+      "sha256_svg": "5e70a3db2ccceb2aca8e2bcf8938796f619de9e1a04bf7c396532cc92ccc8774",
+      "bytes_svg": 115732,
+      "sha256_png": "29625b78b666f2586f5a059258be8fd24d24e94a62124647687fd1276864e4a2",
+      "bytes_png": 49995
+    },
+    {
+      "id": "tile-cloud-pool-edge",
+      "kind": "tile",
+      "function": "carved ivory marble coping rim and celadon moss terrace that meet the azure-pool water colour cleanly at the bottom edge; transparent top edge; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-cloud-pool-edge.svg",
+      "png": "tiles/tile-cloud-pool-edge.png",
+      "sha256_svg": "1df180b6b9ee9c66a7752c42cbaa09965220d02c2bdc1d9b6ecec4fbb2054387",
+      "bytes_svg": 116798,
+      "sha256_png": "918e0899a88c57e7365a509b3160b72053024a074886b04da58a003c827ed5be",
+      "bytes_png": 24989
+    },
+    {
+      "id": "tile-cloud-gilded-terrace",
+      "kind": "tile",
+      "function": "seamless hexagonal pale-cream and champagne-gold inlaid sanctuary terrace pavers with three-way junctions",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-cloud-gilded-terrace.svg",
+      "png": "tiles/tile-cloud-gilded-terrace.png",
+      "sha256_svg": "ddbdfa883ab05dfabd43ecd2d4c165d3f13e11aab88495a246d5ada882f3a91d",
+      "bytes_svg": 297271,
+      "sha256_png": "439f0fe70479dcdccebfa4894401cbced35949f30a29f3e0445d8d1897c93b6e",
+      "bytes_png": 124242
+    },
+    {
+      "id": "tile-cloud-parapet-wall",
+      "kind": "tile",
+      "function": "seamless horizontal layered ivory marble and gold-trimmed cloud-citadel masonry courses with fine recessed shadow grooves",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-cloud-parapet-wall.svg",
+      "png": "tiles/tile-cloud-parapet-wall.png",
+      "sha256_svg": "bbdbafdf89703a2c741da971affc35aa2d03e66ad959f35850c936cf53c25768",
+      "bytes_svg": 112532,
+      "sha256_png": "5dc69e5b485e29864be6e41ebb803b1f63bf090f08ab16e2585a532e70873c32",
+      "bytes_png": 40432
+    },
+    {
+      "id": "tile-cloud-terrace-corner",
+      "kind": "tile",
+      "function": "rounded transparent top-left outer gilded marble terrace corner; the right and bottom edges carry the gilded-terrace pavers",
+      "tiling": "edge-piece",
+      "svg": "tiles/tile-cloud-terrace-corner.svg",
+      "png": "tiles/tile-cloud-terrace-corner.png",
+      "sha256_svg": "c280a825f9ba0dedd8eca8b7ee7bc80808bf46265499389f0939307c6d172fec",
+      "bytes_svg": 897181,
+      "sha256_png": "0a937727f3b305d252debec7deeba8d74966a0e8cb621b99296959a192505590",
+      "bytes_png": 120033
+    },
+    {
+      "id": "tile-cloud-golden-bonsai",
+      "kind": "tile",
+      "function": "sculpted wind-swept sky-island cloud-pine tree with layered celadon-emerald foliage pads tipped in gold, casting a soft periwinkle shadow on a transparent ground; a floor overlay",
+      "tiling": "overlay",
+      "svg": "tiles/tile-cloud-golden-bonsai.svg",
+      "png": "tiles/tile-cloud-golden-bonsai.png",
+      "sha256_svg": "1f93bd852d2c019b68d2f306f49284f7d7d1c60eec494e5f2e1bc98d1fad1deb",
+      "bytes_svg": 98443,
+      "sha256_png": "da8bb1d1df87b621272177beb92b03e27b12fcb57f7df351083f57f59f967417",
+      "bytes_png": 55288
+    },
+    {
+      "id": "tile-cloud-lotus-cluster",
+      "kind": "tile",
+      "function": "radiant cluster of three multi-petal pale-pearl and rose-gold celestial lotus blooms resting on broad celadon lily pads on a transparent ground; a floor overlay",
+      "tiling": "overlay",
+      "svg": "tiles/tile-cloud-lotus-cluster.svg",
+      "png": "tiles/tile-cloud-lotus-cluster.png",
+      "sha256_svg": "c2196b6b85e968a3baa21bf26e81636effd42a2d9e973b8a597bf996811e0336",
+      "bytes_svg": 70796,
+      "sha256_png": "2c2ac7f048819079c8efa5781078381e87ae8a37d35639a47f7a138306f5b686",
+      "bytes_png": 42690
+    },
+    {
+      "id": "tile-cloud-sky-bridge",
+      "kind": "tile",
+      "function": "luminous ivory marble parallel-slab aerial footbridge bordered by twin gold-trimmed marble parapet rails along the top and bottom over a transparent gap; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-cloud-sky-bridge.svg",
+      "png": "tiles/tile-cloud-sky-bridge.png",
+      "sha256_svg": "32da7bb1308d2c9409fb7535f3667b63164f01d640044c91466ba0543cfc031c",
+      "bytes_svg": 35842,
+      "sha256_png": "a0f5d0ce4b4660821b9e1677924e5f48acd81b62f2f8a22a257f04e2f44d8a5a",
+      "bytes_png": 15478
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "2c76c62a254fef29d1bb51cfca8a0b3b5c4d6989025f4cab19ace27229511d82",
+      "bytes": 77
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "6f1725524814afa9a163b3a23b39629d98a59187524076cf4165a7ff772152a4",
+      "bytes": 3316
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "74f953f9178f3967a8e58aabb06838455376bdc3c75ef11422997594017a0994",
+      "bytes": 1200
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "da582159ec6f6d1d9abe87c22a91b807335803542e46906e1ddf4a3036a52cac",
+      "bytes": 5246
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "67ae4f5ac6480795bcc87dce6ce903c3ae91b72a537918ad986046162b73246f",
+      "bytes": 783591
+    },
+    {
+      "path": "sheet/SEAM_PREVIEW.png",
+      "sha256": "79e0f7cfa854e83861cc6cf91bbbfb54912e913a903b4f953be6c96e5f45083a",
+      "bytes": 1030433
+    },
+    {
+      "path": "tiles/tile-cloud-alabaster-pebble.png",
+      "sha256": "909170e825a876e5ab525f091607f62d51ec7fa6d8ec089731e43954d9aee4c4",
+      "bytes": 93407
+    },
+    {
+      "path": "tiles/tile-cloud-alabaster-pebble.svg",
+      "sha256": "1c829475ac130be6c7a101551be55dd88024962289b7b6e979ff57182bf1d1f8",
+      "bytes": 191070
+    },
+    {
+      "path": "tiles/tile-cloud-azure-pool.png",
+      "sha256": "29625b78b666f2586f5a059258be8fd24d24e94a62124647687fd1276864e4a2",
+      "bytes": 49995
+    },
+    {
+      "path": "tiles/tile-cloud-azure-pool.svg",
+      "sha256": "5e70a3db2ccceb2aca8e2bcf8938796f619de9e1a04bf7c396532cc92ccc8774",
+      "bytes": 115732
+    },
+    {
+      "path": "tiles/tile-cloud-cumulus-sea.png",
+      "sha256": "4e3b6f312a0c28c200f368907bfa9d944b39a8c231c766febe7653feb6cfb59e",
+      "bytes": 100199
+    },
+    {
+      "path": "tiles/tile-cloud-cumulus-sea.svg",
+      "sha256": "94c47dc5f4416cd894c172e03bb354adcf36a5633bcebd16779d755fdd10efc4",
+      "bytes": 933992
+    },
+    {
+      "path": "tiles/tile-cloud-gilded-terrace.png",
+      "sha256": "439f0fe70479dcdccebfa4894401cbced35949f30a29f3e0445d8d1897c93b6e",
+      "bytes": 124242
+    },
+    {
+      "path": "tiles/tile-cloud-gilded-terrace.svg",
+      "sha256": "ddbdfa883ab05dfabd43ecd2d4c165d3f13e11aab88495a246d5ada882f3a91d",
+      "bytes": 297271
+    },
+    {
+      "path": "tiles/tile-cloud-golden-bonsai.png",
+      "sha256": "da8bb1d1df87b621272177beb92b03e27b12fcb57f7df351083f57f59f967417",
+      "bytes": 55288
+    },
+    {
+      "path": "tiles/tile-cloud-golden-bonsai.svg",
+      "sha256": "1f93bd852d2c019b68d2f306f49284f7d7d1c60eec494e5f2e1bc98d1fad1deb",
+      "bytes": 98443
+    },
+    {
+      "path": "tiles/tile-cloud-lotus-cluster.png",
+      "sha256": "2c2ac7f048819079c8efa5781078381e87ae8a37d35639a47f7a138306f5b686",
+      "bytes": 42690
+    },
+    {
+      "path": "tiles/tile-cloud-lotus-cluster.svg",
+      "sha256": "c2196b6b85e968a3baa21bf26e81636effd42a2d9e973b8a597bf996811e0336",
+      "bytes": 70796
+    },
+    {
+      "path": "tiles/tile-cloud-marble-floor.png",
+      "sha256": "6670ef6ae61f8bce2fc55ec67988ff75e1297779f188426a23b6e90e2f1eea0a",
+      "bytes": 60569
+    },
+    {
+      "path": "tiles/tile-cloud-marble-floor.svg",
+      "sha256": "ca89e4ce718ed37b614a5f17028b76e894d96628478c158d339c65414606b2df",
+      "bytes": 243076
+    },
+    {
+      "path": "tiles/tile-cloud-parapet-wall.png",
+      "sha256": "5dc69e5b485e29864be6e41ebb803b1f63bf090f08ab16e2585a532e70873c32",
+      "bytes": 40432
+    },
+    {
+      "path": "tiles/tile-cloud-parapet-wall.svg",
+      "sha256": "bbdbafdf89703a2c741da971affc35aa2d03e66ad959f35850c936cf53c25768",
+      "bytes": 112532
+    },
+    {
+      "path": "tiles/tile-cloud-pool-edge.png",
+      "sha256": "918e0899a88c57e7365a509b3160b72053024a074886b04da58a003c827ed5be",
+      "bytes": 24989
+    },
+    {
+      "path": "tiles/tile-cloud-pool-edge.svg",
+      "sha256": "1df180b6b9ee9c66a7752c42cbaa09965220d02c2bdc1d9b6ecec4fbb2054387",
+      "bytes": 116798
+    },
+    {
+      "path": "tiles/tile-cloud-sky-bridge.png",
+      "sha256": "a0f5d0ce4b4660821b9e1677924e5f48acd81b62f2f8a22a257f04e2f44d8a5a",
+      "bytes": 15478
+    },
+    {
+      "path": "tiles/tile-cloud-sky-bridge.svg",
+      "sha256": "32da7bb1308d2c9409fb7535f3667b63164f01d640044c91466ba0543cfc031c",
+      "bytes": 35842
+    },
+    {
+      "path": "tiles/tile-cloud-sky-moss.png",
+      "sha256": "052693841c38fb74949b389ee160722b29bb27c796348a2428b32e3a24aeae49",
+      "bytes": 74441
+    },
+    {
+      "path": "tiles/tile-cloud-sky-moss.svg",
+      "sha256": "f977af8d957512912353d1067558b2d1a57bb9242b8f8bc13e80d1f16df0af87",
+      "bytes": 299811
+    },
+    {
+      "path": "tiles/tile-cloud-terrace-corner.png",
+      "sha256": "0a937727f3b305d252debec7deeba8d74966a0e8cb621b99296959a192505590",
+      "bytes": 120033
+    },
+    {
+      "path": "tiles/tile-cloud-terrace-corner.svg",
+      "sha256": "c280a825f9ba0dedd8eca8b7ee7bc80808bf46265499389f0939307c6d172fec",
+      "bytes": 897181
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-parlor-chess-charger">
+  <!-- Open Kit CC0 original geometry: carved ebony chess horse head with a notched mane and a pale eye, standing on a round stepped base. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-parlor-chess-charger</title>
+  <g transform="translate(0 -6) translate(128 128) scale(0.98) translate(-128 -128)">
+  <ellipse cx="128" cy="212" rx="66" ry="16" fill="#141012" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M66 210 L66 196 C66 186 190 186 190 196 L190 210 C190 222 66 222 66 210 Z" fill="#2e2628" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M84 194 C84 180 172 180 172 194 C172 200 84 200 84 194 Z" fill="#2e2628" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M92 186 C92 160 100 138 114 122 C100 120 84 126 70 122 C58 118 56 104 64 96 C78 82 94 64 108 50 L112 30 L126 46 C152 46 176 66 182 100 C188 132 182 162 168 186 Z" fill="#2e2628" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M118 54 C146 56 166 76 170 104 C174 130 170 152 160 176 C164 150 164 126 156 104 C148 82 136 66 118 54 Z" fill="#5e5054" opacity="0.9"/>
+  <path d="M172 70 L186 78 L174 84 Z" fill="#141012" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <path d="M175.4 92 L189.4 100 L177.4 106 Z" fill="#141012" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <path d="M175.6 114 L189.6 122 L177.6 128 Z" fill="#141012" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <path d="M172.6 136 L186.6 144 L174.6 150 Z" fill="#141012" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <path d="M169 158 L183 166 L171 172 Z" fill="#141012" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <circle cx="104" cy="78" r="5" fill="#fbf3de" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" />
+  <ellipse cx="72" cy="110" rx="4" ry="3" fill="#141012" />
+  <path d="M112 34 L118 42 L114 44 Z" fill="#5e5054" />
+  </g>
+</svg>

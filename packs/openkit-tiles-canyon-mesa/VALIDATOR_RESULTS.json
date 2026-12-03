@@ -1,0 +1,520 @@
+{
+ "item_counts": {
+  "PASS": 12,
+  "FAIL": 0,
+  "denominator_items": 12
+ },
+ "atomic_checks": {
+  "total": 158,
+  "global": {
+   "unique_png_hashes": true,
+   "unique_svg_hashes": true,
+   "item_count_12": true,
+   "credits_exact_line": true,
+   "inventory_source_line_exact": true,
+   "license_byte_identical_cc0": true,
+   "manifest_lists_every_asset_and_doc_file": true,
+   "manifest_hashes_and_sizes_match": true,
+   "mark_word_grep_word_boundary_zero": true,
+   "no_batch_ids_in_docs_manifest_svgs": true,
+   "readme_first_line_exact": true,
+   "docs_positive_wording_zero_negations": true,
+   "contact_sheet_present_4x3": true,
+   "seam_preview_present": true
+  }
+ },
+ "sheet_sizes_px": {
+  "CONTACT_SHEET": [
+   1158,
+   966
+  ],
+  "SEAM_PREVIEW": [
+   1652,
+   1720
+  ]
+ },
+ "max_seam_ratio_to_interior_p90": 0.99,
+ "results": [
+  {
+   "name": "tile-canyon-red-sandstone",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 0.53,
+     "interior_median": 1.06,
+     "interior_p90": 1.47,
+     "ratio_to_p90": 0.36
+    },
+    "y": {
+     "joint": 4.45,
+     "interior_median": 6.04,
+     "interior_p90": 10.07,
+     "ratio_to_p90": 0.44
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "722abb937baa78fff36909a5f6660839798771a69dfbe2cd0db4afb9228df166",
+   "sha256_png": "52c3c7c2196f3ed3cebed461eb90005d041aeaedfc7156282163a38d71d82036"
+  },
+  {
+   "name": "tile-canyon-cracked-clay",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 4.4,
+     "interior_median": 5.67,
+     "interior_p90": 9.14,
+     "ratio_to_p90": 0.48
+    },
+    "y": {
+     "joint": 5.58,
+     "interior_median": 5.76,
+     "interior_p90": 9.45,
+     "ratio_to_p90": 0.59
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "632211fa837b665ae4ca777fdc58eeb7cd98b69c98eb9dcb84952f32d6608ea3",
+   "sha256_png": "9577525ad16d954d468d804dba52bbbf0bbb5fb13d13ff3ae2da9c8146fa7936"
+  },
+  {
+   "name": "tile-canyon-red-gravel",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 4.62,
+     "interior_median": 3.47,
+     "interior_p90": 4.76,
+     "ratio_to_p90": 0.97
+    },
+    "y": {
+     "joint": 1.47,
+     "interior_median": 4.04,
+     "interior_p90": 5.55,
+     "ratio_to_p90": 0.26
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "01af3ef4a7cd84f87dadb142e0f3727721091d34aefdbc07de3b75fb77d1809c",
+   "sha256_png": "5ea8cca782ae609ca834d322ef7817cd551a8b9b20b019f8d3fdb41b548d96ef"
+  },
+  {
+   "name": "tile-canyon-sagebrush-dust",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 3.99,
+     "interior_median": 2.71,
+     "interior_p90": 4.02,
+     "ratio_to_p90": 0.99
+    },
+    "y": {
+     "joint": 5.61,
+     "interior_median": 3.42,
+     "interior_p90": 5.71,
+     "ratio_to_p90": 0.98
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "65b30d6fa27ca0b8e46f68bf03a4e31e3d48ed7110949e6932d393722ce3c022",
+   "sha256_png": "0f3c7333f9e0b95a84bb823a960ac7b7ccc0e1241280a3314edf0c3f98862afb"
+  },
+  {
+   "name": "tile-canyon-river-gorge",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 0.63,
+     "interior_median": 1.26,
+     "interior_p90": 1.54,
+     "ratio_to_p90": 0.41
+    },
+    "y": {
+     "joint": 1.4,
+     "interior_median": 4.36,
+     "interior_p90": 8.28,
+     "ratio_to_p90": 0.17
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "5c374a7e50f7d46fd626cd35fc7bbbba23f6705e52da546be80ae03f4a79fa5e",
+   "sha256_png": "fdf8951aebf0b7010eec7fd0ab965bfacff673bfbfde829b16f18016878ef862"
+  },
+  {
+   "name": "tile-canyon-gorge-bank",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_corners": true,
+    "png_bottom_row_opaque": true,
+    "png_bottom_edge_near_river_water_colour": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "bbox": [
+    0,
+    57,
+    255,
+    255
+   ],
+   "transparent_fraction": 0.237,
+   "bottom_edge_mean_rgb": [
+    30.0,
+    178.0,
+    177.0
+   ],
+   "seam": {
+    "x": {
+     "joint": 1.33,
+     "interior_median": 0.47,
+     "interior_p90": 1.41,
+     "ratio_to_p90": 0.94
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "9216ca078b35425af78c6f38ba582af1aaf5adb463e1c9ca4f40223b076b6e58",
+   "sha256_png": "ffc54e084bb52a186dfb031fddb1b2977effbd5c749bebbf36723de81265cf8c"
+  },
+  {
+   "name": "tile-canyon-mesa-cap",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 1.16,
+     "interior_median": 1.71,
+     "interior_p90": 8.36,
+     "ratio_to_p90": 0.14
+    },
+    "y": {
+     "joint": 1.02,
+     "interior_median": 1.51,
+     "interior_p90": 13.92,
+     "ratio_to_p90": 0.07
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "afe2f3bd1693931dd4f15f1218a7117ef3a6ad5d6aa0d702000b932a83be566b",
+   "sha256_png": "646fbcffd4b347234f4007428b92608271fa73d29f80837e6ffa9e727354d493"
+  },
+  {
+   "name": "tile-canyon-cliff-strata",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 0.88,
+     "interior_median": 1.26,
+     "interior_p90": 1.74,
+     "ratio_to_p90": 0.51
+    },
+    "y": {
+     "joint": 2.74,
+     "interior_median": 6.61,
+     "interior_p90": 23.76,
+     "ratio_to_p90": 0.12
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "32aa127e8d24da94f1cbdd532dcbb35a7beeb0937e57387a0078649468527525",
+   "sha256_png": "75ea9fd0b22ad1f6e544359620b7b234bb7c2fe84b308ccfbccea617f9b948ea"
+  },
+  {
+   "name": "tile-canyon-mesa-corner",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_left_corner": true,
+    "png_right_and_bottom_edges_opaque": true,
+    "png_right_edge_matches_mesa_cap": true,
+    "png_bottom_edge_matches_mesa_cap": true
+   },
+   "bbox": [
+    0,
+    0,
+    255,
+    255
+   ],
+   "transparent_fraction": 0.056,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "ad03175112cd2012dfe4c0575acf7e8f30848638c53c526391704e7785918376",
+   "sha256_png": "8d88b96b67dfd0737b140622128446139bf4e562310a065b23a24dd10bc48b45"
+  },
+  {
+   "name": "tile-canyon-prickly-pear",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_8": true
+   },
+   "bbox": [
+    36,
+    63,
+    229,
+    236
+   ],
+   "transparent_fraction": 0.681,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "346b6314a8e387f7a598a313226142ff66f4c1d1664afb6365dc274257814ea8",
+   "sha256_png": "3ea9a347b207fdca3e927598fe6d009a7e31693dec997964cdc21ffdb70baa15"
+  },
+  {
+   "name": "tile-canyon-layered-hoodoo",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_8": true
+   },
+   "bbox": [
+    40,
+    34,
+    227,
+    238
+   ],
+   "transparent_fraction": 0.724,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "16b621466cf687679d84d11d636f2e74ce564b78bfe2f8e086c8d8ae6a5606ce",
+   "sha256_png": "98dd7a59845f4208bf6a4e8e0b2c25c03ceb0003fd0a9dbdd49e09809b5943d6"
+  },
+  {
+   "name": "tile-canyon-plank-bridge",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "bbox": [
+    0,
+    52,
+    255,
+    207
+   ],
+   "transparent_fraction": 0.431,
+   "seam": {
+    "x": {
+     "joint": 1.04,
+     "interior_median": 2.86,
+     "interior_p90": 8.98,
+     "ratio_to_p90": 0.12
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "ebd71bbbc22f6019a3fef760820d1f5a4e02f174cdf544d7470618aad962ac11",
+   "sha256_png": "c07c96fde28983ee01595e921f5414813b2f74401551fe89c851c6bfc9dd70eb"
+  }
+ ],
+ "manifest_sha256": "7f1a46e7e0fa632a5fbb1a315f967d3e44641458bcaead0b5dda651c62cf4010"
+}

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-deck-rope-capstan">
+  <!-- Open Kit CC0 original geometry: drum shaped wooden capstan with parallel vertical whelps and a few coils of tarred hemp rope. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-deck-rope-capstan</title>
+  <defs><clipPath id="cb"><path d="M88 100 L84 180 A44 12 0 0 0 172 180 L168 100 Z"/></clipPath></defs>
+  <ellipse cx="126" cy="222" rx="100" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <ellipse cx="128" cy="202" rx="58" ry="14" fill="#7a4c28" stroke="#1c161e" stroke-width="5" />
+  <ellipse cx="128" cy="198" rx="58" ry="14" fill="#a87040" stroke="#1c161e" stroke-width="5" />
+  <ellipse cx="128" cy="198" rx="44" ry="9" fill="#7a4c28" stroke="#1c161e" stroke-width="3" />
+  <path d="M88 100 L84 180 A44 12 0 0 0 172 180 L168 100 Z" fill="#d4b27c" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="84" y="96" width="5.5" height="52" fill="#a8844c" fill-opacity="0.85" clip-path="url(#cb)"/>
+  <rect x="95" y="96" width="5.5" height="52" fill="#a8844c" fill-opacity="0.85" clip-path="url(#cb)"/>
+  <rect x="106" y="96" width="5.5" height="52" fill="#a8844c" fill-opacity="0.85" clip-path="url(#cb)"/>
+  <rect x="117" y="96" width="5.5" height="52" fill="#a8844c" fill-opacity="0.85" clip-path="url(#cb)"/>
+  <rect x="128" y="96" width="5.5" height="52" fill="#a8844c" fill-opacity="0.85" clip-path="url(#cb)"/>
+  <rect x="139" y="96" width="5.5" height="52" fill="#a8844c" fill-opacity="0.85" clip-path="url(#cb)"/>
+  <rect x="150" y="96" width="5.5" height="52" fill="#a8844c" fill-opacity="0.85" clip-path="url(#cb)"/>
+  <rect x="161" y="96" width="5.5" height="52" fill="#a8844c" fill-opacity="0.85" clip-path="url(#cb)"/>
+  <rect x="172" y="96" width="5.5" height="52" fill="#a8844c" fill-opacity="0.85" clip-path="url(#cb)"/>
+  <rect x="92" y="102" width="5" height="44" fill="#ffffff" fill-opacity="0.35" clip-path="url(#cb)"/>
+  <rect x="84" y="146" width="88" height="4" fill="#1c161e" fill-opacity="0.5" clip-path="url(#cb)"/>
+  <path d="M85 156 A43 11 0 0 0 171 156" fill="none" stroke="#1c161e" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M85 156 A43 11 0 0 0 171 156" fill="none" stroke="#4a3a2a" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M85 156 A43 11 0 0 0 171 156" fill="none" stroke="#8a6e48" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 4"/>
+  <path d="M85 170 A43 11 0 0 0 171 170" fill="none" stroke="#1c161e" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M85 170 A43 11 0 0 0 171 170" fill="none" stroke="#4a3a2a" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M85 170 A43 11 0 0 0 171 170" fill="none" stroke="#8a6e48" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 4"/>
+  <path d="M85 184 A43 11 0 0 0 171 184" fill="none" stroke="#1c161e" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M85 184 A43 11 0 0 0 171 184" fill="none" stroke="#4a3a2a" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M85 184 A43 11 0 0 0 171 184" fill="none" stroke="#8a6e48" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 4"/>
+  <path d="M88 100 L84 180 A44 12 0 0 0 172 180 L168 100 Z" fill="none" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="128" cy="100" rx="41" ry="13" fill="#a87040" stroke="#1c161e" stroke-width="5" />
+  <ellipse cx="128" cy="100" rx="32" ry="9" fill="#7a4c28" stroke="#1c161e" stroke-width="3" />
+  <ellipse cx="128" cy="98" rx="9" ry="5" fill="#d8a93c" stroke="#1c161e" stroke-width="3.4" />
+  <ellipse cx="125" cy="96" rx="3" ry="1.6" fill="#ffffff" fill-opacity="0.7"/>
+  <ellipse cx="153.5" cy="101.4" rx="2.6" ry="1.6" fill="#1a100a"/>
+  <ellipse cx="142.4" cy="105.8" rx="2.6" ry="1.6" fill="#1a100a"/>
+  <ellipse cx="122.8" cy="106.9" rx="2.6" ry="1.6" fill="#1a100a"/>
+  <ellipse cx="106.3" cy="103.9" rx="2.6" ry="1.6" fill="#1a100a"/>
+  <ellipse cx="102.5" cy="98.6" rx="2.6" ry="1.6" fill="#1a100a"/>
+  <ellipse cx="113.6" cy="94.2" rx="2.6" ry="1.6" fill="#1a100a"/>
+  <ellipse cx="133.2" cy="93.1" rx="2.6" ry="1.6" fill="#1a100a"/>
+  <ellipse cx="149.7" cy="96.1" rx="2.6" ry="1.6" fill="#1a100a"/>
+  <ellipse cx="190" cy="204" rx="22" ry="8" fill="#4a3a2a" stroke="#1c161e" stroke-width="4.4" />
+  <ellipse cx="190" cy="200" rx="18" ry="7" fill="#4a3a2a" stroke="#1c161e" stroke-width="4" />
+  <ellipse cx="190" cy="199" rx="8" ry="3" fill="#2a1e14" stroke="#1c161e" stroke-width="2.4" />
+</svg>

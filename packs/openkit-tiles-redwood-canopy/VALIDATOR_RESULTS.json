@@ -1,0 +1,538 @@
+{
+ "item_counts": {
+  "PASS": 12,
+  "FAIL": 0,
+  "denominator_items": 12
+ },
+ "atomic_checks": {
+  "total": 171,
+  "global": {
+   "unique_png_hashes": true,
+   "unique_svg_hashes": true,
+   "item_count_12": true,
+   "credits_exact_line": true,
+   "inventory_source_line_exact": true,
+   "license_byte_identical_cc0": true,
+   "running_bond_min_wrap_sep_ge_20px": true,
+   "manifest_lists_every_asset_and_doc_file": true,
+   "manifest_hashes_and_sizes_match": true,
+   "mark_word_grep_word_boundary_zero": true,
+   "no_batch_ids_in_docs_manifest_svgs": true,
+   "readme_first_line_exact": true,
+   "docs_positive_wording_zero_negations": true,
+   "contact_sheet_present_4x3": true,
+   "seam_preview_present": true
+  }
+ },
+ "sheet_sizes_px": {
+  "CONTACT_SHEET": [
+   1158,
+   966
+  ],
+  "SEAM_PREVIEW": [
+   1652,
+   1720
+  ]
+ },
+ "max_seam_ratio_to_interior_p90": 0.94,
+ "results": [
+  {
+   "name": "tile-sequoia-needle-duff",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 9.08,
+     "interior_median": 9.79,
+     "interior_p90": 10.98,
+     "ratio_to_p90": 0.83
+    },
+    "y": {
+     "joint": 13.76,
+     "interior_median": 13.55,
+     "interior_p90": 15.96,
+     "ratio_to_p90": 0.86
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "b8aebd823a80a9d1ea88337fffc75f167d32dc3f53c2b293462e3fd7870af855",
+   "sha256_png": "26ba5dfdb0400b5b52b3a10403eb301c43ff65bddae5ecc0d0c38368261f01df"
+  },
+  {
+   "name": "tile-sequoia-sorrel-carpet",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 6.45,
+     "interior_median": 7.66,
+     "interior_p90": 9.6,
+     "ratio_to_p90": 0.67
+    },
+    "y": {
+     "joint": 7.15,
+     "interior_median": 7.81,
+     "interior_p90": 9.77,
+     "ratio_to_p90": 0.73
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "7adf7fa60f65aa078b59357de7d1c578f4860e603ffd2ab1f818e3028ca18447",
+   "sha256_png": "f5bf01fd733aa6eea9e5b51b1d006c123436f3d1cb879ed710f4dcecd88575cf"
+  },
+  {
+   "name": "tile-sequoia-swordfern-understory",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 5.29,
+     "interior_median": 5.91,
+     "interior_p90": 8.1,
+     "ratio_to_p90": 0.65
+    },
+    "y": {
+     "joint": 8.79,
+     "interior_median": 7.42,
+     "interior_p90": 9.39,
+     "ratio_to_p90": 0.94
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "7229230a4a908e85455d9646e46cd456349ccd75de025d99f28cb53f167bbc10",
+   "sha256_png": "22db8347b72e403886d8152b7f6b2c6da68ec244786a82390cbe7e012fdf25a3"
+  },
+  {
+   "name": "tile-sequoia-cushion-humus",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 2.4,
+     "interior_median": 4.41,
+     "interior_p90": 6.5,
+     "ratio_to_p90": 0.37
+    },
+    "y": {
+     "joint": 3.22,
+     "interior_median": 5.03,
+     "interior_p90": 7.01,
+     "ratio_to_p90": 0.46
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "2c316d34436ae24507113faa8c5ea38976564b2a2c0207e62905e0f852ca83bf",
+   "sha256_png": "8c27ad43cdb40f1c6a89864e51ffba0894d9e08494ea35b496f468d7d665eee8"
+  },
+  {
+   "name": "tile-sequoia-bole-cribbing",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "bbox": [
+    0,
+    26,
+    255,
+    255
+   ],
+   "transparent_fraction": 0.113,
+   "seam": {
+    "x": {
+     "joint": 0.86,
+     "interior_median": 1.77,
+     "interior_p90": 3.01,
+     "ratio_to_p90": 0.29
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "9a14e89e9531f7bd36b27911b909ef8624f1af8576abb9d6f8fbdf458712afb4",
+   "sha256_png": "223ae228fe6d138dc8622963b52592f0008e8ae2a7a9a5dcfa5f45e203dacbd4"
+  },
+  {
+   "name": "tile-sequoia-tannin-shoreline",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_corners": true,
+    "png_bottom_row_opaque": true,
+    "png_bottom_edge_near_tannin_rill_colour": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "bbox": [
+    0,
+    39,
+    255,
+    255
+   ],
+   "transparent_fraction": 0.168,
+   "bottom_edge_mean_rgb": [
+    123.0,
+    80.0,
+    41.0
+   ],
+   "seam": {
+    "x": {
+     "joint": 1.07,
+     "interior_median": 1.41,
+     "interior_p90": 2.21,
+     "ratio_to_p90": 0.48
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "4c53f647593db6b4f43a893b862f31c036cbd8650105d427fae9d34496357afc",
+   "sha256_png": "f828cde34b7a5d17941315ef1276f7761551e03ce73cfcfd278365379bbf5625"
+  },
+  {
+   "name": "tile-sequoia-root-treads",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 0.79,
+     "interior_median": 0.23,
+     "interior_p90": 5.4,
+     "ratio_to_p90": 0.15
+    },
+    "y": {
+     "joint": 2.37,
+     "interior_median": 2.07,
+     "interior_p90": 13.86,
+     "ratio_to_p90": 0.17
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "e3809f73459f34e36e71c43065144a06f53dce6e9dff5a22d9d0bc6cf2ad92ab",
+   "sha256_png": "e3b16e39bca6bb00d411819a1caff97b1762af38d3a3a67946ce0cc85158233d"
+  },
+  {
+   "name": "tile-sequoia-tannin-rill",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 0.99,
+     "interior_median": 0.89,
+     "interior_p90": 1.38,
+     "ratio_to_p90": 0.71
+    },
+    "y": {
+     "joint": 0.18,
+     "interior_median": 1.58,
+     "interior_p90": 8.73,
+     "ratio_to_p90": 0.02
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "af3e768577b900c33d3e7d72885aa747105bcb8f6339768bd98cde04e7164e5b",
+   "sha256_png": "777e4ff190d74155bbffb3638caefe2d656d6fa1db4cf72b78f309d5d4c7ad9f"
+  },
+  {
+   "name": "tile-sequoia-duff-corner",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_left_corner": true,
+    "png_right_and_bottom_edges_opaque": true,
+    "png_right_edge_matches_needle_duff": true,
+    "png_bottom_edge_matches_needle_duff": true
+   },
+   "bbox": [
+    0,
+    0,
+    255,
+    255
+   ],
+   "transparent_fraction": 0.062,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "05ad565d20aa3baef1fedd1ffeb49cff13d5530d91fe4bde639c8b3dcbb8d0f7",
+   "sha256_png": "5a5a2bd77c63c2b5e671a81a5b19acd195c4b0bbbfe6d84fd739928f51600b0e"
+  },
+  {
+   "name": "tile-sequoia-heartwood-rings",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_8": true
+   },
+   "bbox": [
+    13,
+    17,
+    247,
+    236
+   ],
+   "transparent_fraction": 0.436,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "2429bf52d35f6b84f345603290cec7e5f6f4732e1b273c5e04b212b324c8a1b3",
+   "sha256_png": "aca4ec42aa96045cc6c26be374cac37c7a771cb8aab49455e815cbe56fdc99b9"
+  },
+  {
+   "name": "tile-sequoia-fairy-circle",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_8": true
+   },
+   "bbox": [
+    20,
+    24,
+    246,
+    235
+   ],
+   "transparent_fraction": 0.443,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "c7ebb68cbd8a9b1739aad4a0fc176707fd3b7c889fb9c02834093ad7a1814ba1",
+   "sha256_png": "699bd71bdf4062a74cfd6657d6238cc012ba9970669e078b044eba6d5591684b"
+  },
+  {
+   "name": "tile-sequoia-puncheon-footwalk",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_and_bottom_rows": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "bbox": [
+    0,
+    13,
+    255,
+    242
+   ],
+   "transparent_fraction": 0.102,
+   "seam": {
+    "x": {
+     "joint": 0.76,
+     "interior_median": 2.35,
+     "interior_p90": 6.39,
+     "ratio_to_p90": 0.12
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "1deb31fc4ac00ba8bef8b79616a794e08601b258fb443002704ecbc2b66522c3",
+   "sha256_png": "4aa4f9ccb3367212c41f98005f76ed06f253524f8a030b5f2474be34cf2ce608"
+  }
+ ],
+ "manifest_sha256": "ce8c69840a1637376e7957d576f0fcfad1517de43cc9b9f0ed030c8e68034512"
+}

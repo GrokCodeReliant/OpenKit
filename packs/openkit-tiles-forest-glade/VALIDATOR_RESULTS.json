@@ -1,0 +1,520 @@
+{
+ "item_counts": {
+  "PASS": 12,
+  "FAIL": 0,
+  "denominator_items": 12
+ },
+ "atomic_checks": {
+  "total": 157,
+  "global": {
+   "unique_png_hashes": true,
+   "unique_svg_hashes": true,
+   "item_count_12": true,
+   "credits_exact_line": true,
+   "inventory_source_line_exact": true,
+   "license_byte_identical_cc0": true,
+   "manifest_lists_every_asset_and_doc_file": true,
+   "manifest_hashes_and_sizes_match": true,
+   "mark_word_grep_word_boundary_zero": true,
+   "no_wave_ids_in_docs_manifest_svgs": true,
+   "contact_sheet_present_4x3": true,
+   "seam_preview_present": true
+  }
+ },
+ "sheet_sizes_px": {
+  "CONTACT_SHEET": [
+   1158,
+   966
+  ],
+  "SEAM_PREVIEW": [
+   1652,
+   1720
+  ]
+ },
+ "max_seam_ratio_to_interior_p90": 1.09,
+ "results": [
+  {
+   "name": "tile-forest-grass-lush",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 3.36,
+     "interior_median": 3.0,
+     "interior_p90": 4.92,
+     "ratio_to_p90": 0.68
+    },
+    "y": {
+     "joint": 2.24,
+     "interior_median": 2.19,
+     "interior_p90": 3.08,
+     "ratio_to_p90": 0.73
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "afef76ad639adb5a8d67ca701c66db75212816d66452cd794d35fda1a507c272",
+   "sha256_png": "1702c56ea308f612aa44f566759e698eca425c88a4b9d5a1095fb585b8fa6f9b"
+  },
+  {
+   "name": "tile-forest-grass-wildflower",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 3.0,
+     "interior_median": 2.73,
+     "interior_p90": 4.89,
+     "ratio_to_p90": 0.61
+    },
+    "y": {
+     "joint": 2.12,
+     "interior_median": 2.28,
+     "interior_p90": 3.73,
+     "ratio_to_p90": 0.57
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "8dace8727ba478e0a57711e934d4cfdf428dbee881206c7796205b19303bfd6a",
+   "sha256_png": "5663004805fcd7108c9a377f2724f409c3b02ce1d723aa26cd0bb61f36bd8b5f"
+  },
+  {
+   "name": "tile-forest-soil-trail",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 0.98,
+     "interior_median": 1.36,
+     "interior_p90": 2.3,
+     "ratio_to_p90": 0.43
+    },
+    "y": {
+     "joint": 1.21,
+     "interior_median": 1.31,
+     "interior_p90": 2.33,
+     "ratio_to_p90": 0.52
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "92933025ae08bf91cf5fd6e3af7e3a64f83396cc4d4b8a45a49bee237552e152",
+   "sha256_png": "7a8e2ded747d72cb82fa7c856884226c8b803f1367b44fce988f114094da9ee8"
+  },
+  {
+   "name": "tile-forest-moss-floor",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 2.8,
+     "interior_median": 2.21,
+     "interior_p90": 3.69,
+     "ratio_to_p90": 0.76
+    },
+    "y": {
+     "joint": 1.59,
+     "interior_median": 2.16,
+     "interior_p90": 3.46,
+     "ratio_to_p90": 0.46
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "ec1f3324a2b15f1649f8e1d2930fa9c35e63e6edb61416e90b90c339585581a0",
+   "sha256_png": "a9957dd762961e9aebae28897d20a212f5b450d2947a2702dc0f28c458f7a5ee"
+  },
+  {
+   "name": "tile-forest-brook-water",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 1.31,
+     "interior_median": 0.82,
+     "interior_p90": 1.39,
+     "ratio_to_p90": 0.94
+    },
+    "y": {
+     "joint": 0.84,
+     "interior_median": 2.82,
+     "interior_p90": 7.3,
+     "ratio_to_p90": 0.12
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "399f6ff07af11503d1e48e91eb04f2dabf5d4185f9ade286f7c6833b8be39ad0",
+   "sha256_png": "28f36b2ce5a7cd4af7f6d79beef4e60c20155f5cfe5f2f020ad1738e1af5966b"
+  },
+  {
+   "name": "tile-forest-brook-bank",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_corners": true,
+    "png_bottom_row_opaque": true,
+    "png_bottom_edge_near_brook_water_colour": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "bbox": [
+    0,
+    12,
+    255,
+    255
+   ],
+   "transparent_fraction": 0.169,
+   "bottom_edge_mean_rgb": [
+    46.0,
+    154.0,
+    160.0
+   ],
+   "seam": {
+    "x": {
+     "joint": 1.17,
+     "interior_median": 2.54,
+     "interior_p90": 4.1,
+     "ratio_to_p90": 0.28
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "913af320b857a1848d5f7a3cdbd6fdc3ab406bfbd6353e318f5241ddd5533f68",
+   "sha256_png": "702de61cb537475bbcb2b9e79e54095d7317118720d5cd9b237907db96c62b90"
+  },
+  {
+   "name": "tile-forest-canopy-top",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 3.91,
+     "interior_median": 3.35,
+     "interior_p90": 4.53,
+     "ratio_to_p90": 0.86
+    },
+    "y": {
+     "joint": 3.34,
+     "interior_median": 3.46,
+     "interior_p90": 4.5,
+     "ratio_to_p90": 0.74
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "7b242d5a1418d20918db0de1704024ce3c24f2845cc5b039801629e2432ab299",
+   "sha256_png": "71886d42d92dc394b74546b06bf4ef00bdc00894a291d1d16f250e872dc65711"
+  },
+  {
+   "name": "tile-forest-cliff-hedge",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 2.77,
+     "interior_median": 3.11,
+     "interior_p90": 7.18,
+     "ratio_to_p90": 0.39
+    },
+    "y": {
+     "joint": 9.15,
+     "interior_median": 4.06,
+     "interior_p90": 8.37,
+     "ratio_to_p90": 1.09
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "599cb3258937e6540028c2c707b6de88aae04c1544efe6583658a3053325b0a1",
+   "sha256_png": "8408f85aa84262019da1fa68d942f68662c243b00fbd695d82d0c766aacd830c"
+  },
+  {
+   "name": "tile-forest-canopy-corner",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_left_corner": true,
+    "png_right_and_bottom_edges_opaque": true,
+    "png_right_edge_matches_canopy_top_within_1_level": true,
+    "png_bottom_edge_matches_canopy_top_within_1_level": true
+   },
+   "bbox": [
+    0,
+    0,
+    255,
+    255
+   ],
+   "transparent_fraction": 0.057,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "37d240f21edbd86acd52c33ae3036b0b3007786e55813b6e610546d2a7f2909b",
+   "sha256_png": "32f1029795f5fafc335b3f639892dc9629f79109ee6df6235b2c0bc0a6389a98"
+  },
+  {
+   "name": "tile-forest-fern-cluster",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_8": true
+   },
+   "bbox": [
+    19,
+    35,
+    236,
+    238
+   ],
+   "transparent_fraction": 0.521,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "4d22ef5ce116d14b903cf1b26a7d4f2734affa21ddfd833c285274e6e0ae665e",
+   "sha256_png": "a71c30c51dc3acb45f47a1789064fb1932dfcbc7249590fd55f91e1e03a7c62d"
+  },
+  {
+   "name": "tile-forest-fallen-log",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_8": true
+   },
+   "bbox": [
+    25,
+    76,
+    242,
+    198
+   ],
+   "transparent_fraction": 0.652,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "9e3c64474848be7ceb935e5d0ffa2baf2c9564d755514d9d8efaab88a0b1d051",
+   "sha256_png": "1e9823f617ff75fba5690ec24c05b6cb3ef9a9d6c9dce9d7372ac3ec6daf0769"
+  },
+  {
+   "name": "tile-forest-footbridge",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_and_bottom_rows": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "bbox": [
+    0,
+    39,
+    255,
+    225
+   ],
+   "transparent_fraction": 0.27,
+   "seam": {
+    "x": {
+     "joint": 2.33,
+     "interior_median": 2.87,
+     "interior_p90": 19.92,
+     "ratio_to_p90": 0.12
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "2b88d1e02eeb0c0d659ef6e91be17a13b019ca5d50d002f04ced18aba930a5b7",
+   "sha256_png": "d29d9b818e8723dfdd2611cfd107a092d4cc6cf4c1f94f5f09c73c0a08a44ffa"
+  }
+ ],
+ "manifest_sha256": "3d4014ba7b6e101faef63f5c142652bff16854f1c80bae7ecfc618d5dc7ea4c1"
+}

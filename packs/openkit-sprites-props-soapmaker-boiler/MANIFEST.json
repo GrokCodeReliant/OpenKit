@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-sprites-props-soapmaker-boiler",
+  "family": "soapmaker-boiler-props",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "world-prop footing: floor-contact centre near x=128, y=216 on the untrimmed 256x256 canvas; pivot (128, 216); the soft contact shadow sits under the footing",
+  "layout": "sprites/<name>.svg + sprites/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and are listed in the checksum file",
+  "items": [
+    {
+      "id": "prop-soapery-potash-leacher",
+      "kind": "sprite",
+      "function": "tapered pine trough hopper heaped with pale wood ash on a top rail and straight pine legs dripping amber lye into a grey stone crock beneath its spout",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-soapery-potash-leacher.svg",
+      "png": "sprites/prop-soapery-potash-leacher.png",
+      "sha256_svg": "0c87149d562de8ee40d728a9a270a45747aaaad1bf57d752afb62813c2e7a4db",
+      "bytes_svg": 2575,
+      "sha256_png": "d66791b0d66303b41bb063b030e8e2b554097fa23fd0a0f24f2c2afb164c6260",
+      "bytes_png": 8535
+    },
+    {
+      "id": "prop-soapery-batter-brickpan",
+      "kind": "sprite",
+      "function": "low terracotta brick firebox with a glowing arched fire opening under a wide shallow iron pan brimming with ivory soap batter and an upright pine paddle standing at one end",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-soapery-batter-brickpan.svg",
+      "png": "sprites/prop-soapery-batter-brickpan.png",
+      "sha256_svg": "cceec4e52e70b8026cd5a2e44de5e4f6b09e351726e5663aa1427973c606ec2b",
+      "bytes_svg": 3876,
+      "sha256_png": "fa9b234cfa4514265dd5332c5846e4f0561d6e053f4cab2cd1ab3e548084e1cf",
+      "bytes_png": 9727
+    },
+    {
+      "id": "prop-soapery-pourslab-castbox",
+      "kind": "sprite",
+      "function": "long pine pouring mould box with its front side hinged down showing a cream soap slab with three sage ripples on a low oak plinth with a wooden smoothing scraper",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-soapery-pourslab-castbox.svg",
+      "png": "sprites/prop-soapery-pourslab-castbox.png",
+      "sha256_svg": "426686004adc1c1f084cf4f82cc1b6a0565d81cde1299a064ec5985ddd0c83c9",
+      "bytes_svg": 2581,
+      "sha256_png": "e38d7ee6b26bd06ad19d403f6c3655756d7474f8e99c91898de5d76fb3a8466f",
+      "bytes_png": 5651
+    },
+    {
+      "id": "prop-soapery-multistring-slicer",
+      "kind": "sprite",
+      "function": "oak slicing base with an arched steel harp frame strung with six parallel upright wires dividing a cream soap loaf into neat bars",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-soapery-multistring-slicer.svg",
+      "png": "sprites/prop-soapery-multistring-slicer.png",
+      "sha256_svg": "174d4cde0f832e5bda1704bb418b2923184947a5e1c3bd900a2c441e005f50d2",
+      "bytes_svg": 3604,
+      "sha256_png": "254a37f594d9f90a1037fccf034e2824778639534cf1b041d0fc3dee8a55d1a0",
+      "bytes_png": 6385
+    },
+    {
+      "id": "prop-soapery-curing-slatstand",
+      "kind": "sprite",
+      "function": "open stepped pine curing stand of three slatted tiers each resting on its own straight posts with spaced rows of ivory sage and honey soap bars",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-soapery-curing-slatstand.svg",
+      "png": "sprites/prop-soapery-curing-slatstand.png",
+      "sha256_svg": "b7f87e7392b4ecb9597112e48e361d72246440e3de73cd8f2a69d39057885461",
+      "bytes_svg": 4415,
+      "sha256_png": "5bab3edf8e995e0536f3a75eda22bebb80e449fcd50be047b7d11b2e95c74c2f",
+      "bytes_png": 4999
+    },
+    {
+      "id": "prop-soapery-olivejug-nestbox",
+      "kind": "sprite",
+      "function": "low oak nest box with scooped saddles holding two cork stoppered sea green glass olive oil jugs and a grey stoneware lye pitcher in a row",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-soapery-olivejug-nestbox.svg",
+      "png": "sprites/prop-soapery-olivejug-nestbox.png",
+      "sha256_svg": "9e642f9cdebfaf65231d67ae6a64bcb46a268a6652684591b680d0ca5a216b4e",
+      "bytes_svg": 2799,
+      "sha256_png": "c45c33afddb29c54bcab514d6c648b713dc4d1f1599cd474221acba61a159b22",
+      "bytes_png": 10680
+    },
+    {
+      "id": "prop-soapery-botanic-claybowls",
+      "kind": "sprite",
+      "function": "low pine trestle table with straight legs holding a grey stone grinding basin with a pestle tied lavender and chamomile bundles and three small terracotta bowls of oatmeal green clay and ochre",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-soapery-botanic-claybowls.svg",
+      "png": "sprites/prop-soapery-botanic-claybowls.png",
+      "sha256_svg": "e1be8e5e536c9d39ae903d878e5f0f1ea43568bc04dad6035fd40759eec52028",
+      "bytes_svg": 3612,
+      "sha256_png": "34aa485c20484e19d93d02dc21ad47b9cfe44ec6085a6bf0023e7ae78aa7f08e",
+      "bytes_png": 7134
+    },
+    {
+      "id": "prop-soapery-wrappedbar-stepcase",
+      "kind": "sprite",
+      "function": "stepped oak shop display of three solid tiers with stacked cream and sage soap bars linen paper wrapped bundles each tied with one level band and a small wooden hand stamp",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-soapery-wrappedbar-stepcase.svg",
+      "png": "sprites/prop-soapery-wrappedbar-stepcase.png",
+      "sha256_svg": "48d528437c638382d1abee99b68887f68301611e52bb6e3c40813d110d858ccd",
+      "bytes_svg": 4911,
+      "sha256_png": "545a75668faf3d19177c4f7a94d180bf74e67c4119ef49951505052dd7094294",
+      "bytes_png": 5238
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "ce668c1e9a8484a931f02478a2e66b7cb244aca8276ee51c7dbe212c609f3536",
+      "bytes": 2492
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "2fd3a1432bf92ad0c4ccb91ddda0c1b8608f19d0a9dd376d2f54b67aa16240c8",
+      "bytes": 1057
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "1a4f82c9401a460e985aaff9254992853710f20f6969c44cfc3f5a67c8605e66",
+      "bytes": 3805
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "7e492c28cda55d49486cca85ad137e774531dd5ea573560b998d25190c643e06",
+      "bytes": 62238
+    },
+    {
+      "path": "sprites/prop-soapery-batter-brickpan.png",
+      "sha256": "fa9b234cfa4514265dd5332c5846e4f0561d6e053f4cab2cd1ab3e548084e1cf",
+      "bytes": 9727
+    },
+    {
+      "path": "sprites/prop-soapery-batter-brickpan.svg",
+      "sha256": "cceec4e52e70b8026cd5a2e44de5e4f6b09e351726e5663aa1427973c606ec2b",
+      "bytes": 3876
+    },
+    {
+      "path": "sprites/prop-soapery-botanic-claybowls.png",
+      "sha256": "34aa485c20484e19d93d02dc21ad47b9cfe44ec6085a6bf0023e7ae78aa7f08e",
+      "bytes": 7134
+    },
+    {
+      "path": "sprites/prop-soapery-botanic-claybowls.svg",
+      "sha256": "e1be8e5e536c9d39ae903d878e5f0f1ea43568bc04dad6035fd40759eec52028",
+      "bytes": 3612
+    },
+    {
+      "path": "sprites/prop-soapery-curing-slatstand.png",
+      "sha256": "5bab3edf8e995e0536f3a75eda22bebb80e449fcd50be047b7d11b2e95c74c2f",
+      "bytes": 4999
+    },
+    {
+      "path": "sprites/prop-soapery-curing-slatstand.svg",
+      "sha256": "b7f87e7392b4ecb9597112e48e361d72246440e3de73cd8f2a69d39057885461",
+      "bytes": 4415
+    },
+    {
+      "path": "sprites/prop-soapery-multistring-slicer.png",
+      "sha256": "254a37f594d9f90a1037fccf034e2824778639534cf1b041d0fc3dee8a55d1a0",
+      "bytes": 6385
+    },
+    {
+      "path": "sprites/prop-soapery-multistring-slicer.svg",
+      "sha256": "174d4cde0f832e5bda1704bb418b2923184947a5e1c3bd900a2c441e005f50d2",
+      "bytes": 3604
+    },
+    {
+      "path": "sprites/prop-soapery-olivejug-nestbox.png",
+      "sha256": "c45c33afddb29c54bcab514d6c648b713dc4d1f1599cd474221acba61a159b22",
+      "bytes": 10680
+    },
+    {
+      "path": "sprites/prop-soapery-olivejug-nestbox.svg",
+      "sha256": "9e642f9cdebfaf65231d67ae6a64bcb46a268a6652684591b680d0ca5a216b4e",
+      "bytes": 2799
+    },
+    {
+      "path": "sprites/prop-soapery-potash-leacher.png",
+      "sha256": "d66791b0d66303b41bb063b030e8e2b554097fa23fd0a0f24f2c2afb164c6260",
+      "bytes": 8535
+    },
+    {
+      "path": "sprites/prop-soapery-potash-leacher.svg",
+      "sha256": "0c87149d562de8ee40d728a9a270a45747aaaad1bf57d752afb62813c2e7a4db",
+      "bytes": 2575
+    },
+    {
+      "path": "sprites/prop-soapery-pourslab-castbox.png",
+      "sha256": "e38d7ee6b26bd06ad19d403f6c3655756d7474f8e99c91898de5d76fb3a8466f",
+      "bytes": 5651
+    },
+    {
+      "path": "sprites/prop-soapery-pourslab-castbox.svg",
+      "sha256": "426686004adc1c1f084cf4f82cc1b6a0565d81cde1299a064ec5985ddd0c83c9",
+      "bytes": 2581
+    },
+    {
+      "path": "sprites/prop-soapery-wrappedbar-stepcase.png",
+      "sha256": "545a75668faf3d19177c4f7a94d180bf74e67c4119ef49951505052dd7094294",
+      "bytes": 5238
+    },
+    {
+      "path": "sprites/prop-soapery-wrappedbar-stepcase.svg",
+      "sha256": "48d528437c638382d1abee99b68887f68301611e52bb6e3c40813d110d858ccd",
+      "bytes": 4911
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-sprites-props-printshop-press",
+  "family": "printshop-press-props",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "world-prop footing: floor-contact centre near x=128, y=216 on the untrimmed 256x256 canvas; pivot (128, 216); the soft contact shadow sits under the footing",
+  "layout": "sprites/<name>.svg + sprites/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and are listed in the checksum file",
+  "items": [
+    {
+      "id": "prop-print-platen-tympan",
+      "kind": "sprite",
+      "function": "upright walnut and iron hand platen press with a threaded iron screw a flat iron platen a walnut pull lever and a proof sheet on the bed",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-print-platen-tympan.svg",
+      "png": "sprites/prop-print-platen-tympan.png",
+      "sha256_svg": "4d75efe6797d773a68ba4684a30b3140a8a4d18bfcf68ce8a7f5ed367b90eaa1",
+      "bytes_svg": 4503,
+      "sha256_png": "cce98d897dc2a1592988117dca58e2a72be42ffd4db18eb44fb18864da8d554d",
+      "bytes_png": 6327
+    },
+    {
+      "id": "prop-print-compositor-hutch",
+      "kind": "sprite",
+      "function": "walnut compositor hutch with a sloped type case of staggered brick style lead type compartments above two rows of brass handled drawers",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-print-compositor-hutch.svg",
+      "png": "sprites/prop-print-compositor-hutch.png",
+      "sha256_svg": "62d4b38f29a5d3e40f83a8919dac6250e48b196f2c49bb93b6b9301ba6cf371d",
+      "bytes_svg": 10625,
+      "sha256_png": "d7ed1d50a103fdcc5a52f1b0a6359aded054b67c3cf14fd7504346041f46b2a8",
+      "bytes_png": 6649
+    },
+    {
+      "id": "prop-print-broadside-airer",
+      "kind": "sprite",
+      "function": "tall walnut broadside airer with two parallel drying cords hung with pinned ivory printed sheets in crimson and ink black",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-print-broadside-airer.svg",
+      "png": "sprites/prop-print-broadside-airer.png",
+      "sha256_svg": "ba1528cd929f21c401cca1a0967a415c7e75ae589d4d9c3e8799fa02c45d1a7b",
+      "bytes_svg": 6201,
+      "sha256_png": "10cbf3a1a0c74d847190b15955988a6b8b78367af14be15bdac97678e0e2289c",
+      "bytes_png": 4683
+    },
+    {
+      "id": "prop-print-ream-guillotine",
+      "kind": "sprite",
+      "function": "heavy cast iron and walnut ream guillotine table with a curved steel blade arm raised over a stacked ivory paper ream",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-print-ream-guillotine.svg",
+      "png": "sprites/prop-print-ream-guillotine.png",
+      "sha256_svg": "e9ccddc36e1c25f55c29e762ffc0856134e2dff39efb439d679ecd2ccd409aa6",
+      "bytes_svg": 2609,
+      "sha256_png": "65fd61a049e4ed15e5afbb6934070a31ab4c4b5e1a693ca772c5fa4511a4a308",
+      "bytes_png": 8825
+    },
+    {
+      "id": "prop-print-lampblack-cask",
+      "kind": "sprite",
+      "function": "stout brass hooped iron lampblack ink cask on a walnut dolly with a glossy black ink surface and a walnut mixing paddle resting on the rim",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-print-lampblack-cask.svg",
+      "png": "sprites/prop-print-lampblack-cask.png",
+      "sha256_svg": "377493a004b0670e2bf30d1c96a4e566be686e9b7740c4c32c88cbfb6439b684",
+      "bytes_svg": 2289,
+      "sha256_png": "297d95d361e70b551d44c8f98e5208f419f42bb2e8c9f1dbfaa549fd58a17738",
+      "bytes_png": 8999
+    },
+    {
+      "id": "prop-print-inking-sideboard",
+      "kind": "sprite",
+      "function": "walnut inking sideboard with a grey stone ink slab and a rack holding three black rubber brayer rollers on brass ends",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-print-inking-sideboard.svg",
+      "png": "sprites/prop-print-inking-sideboard.png",
+      "sha256_svg": "90351eba538245679a320c04abb1a2adf5b5f6ee172d646acbe910dc694e1a4d",
+      "bytes_svg": 3531,
+      "sha256_png": "6441ee02c94704f1897b0d951a7cdcef2170c23f526551ae24d0c3b736422df5",
+      "bytes_png": 3876
+    },
+    {
+      "id": "prop-print-folio-dray",
+      "kind": "sprite",
+      "function": "low walnut folio dray on five spoke iron wheels stacked with twine tied ivory folded signatures and a crimson bound proof bundle",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-print-folio-dray.svg",
+      "png": "sprites/prop-print-folio-dray.png",
+      "sha256_svg": "7fc4696dc0c9700b2c6d92707acb18ce6ef4b82a70abdd41405ec7dac7bdd06f",
+      "bytes_svg": 6874,
+      "sha256_png": "de77e17aefe0bd706e03a1a58bb56d5e119656c03ecaa5d19a0d06cee3d868e1",
+      "bytes_png": 7321
+    },
+    {
+      "id": "prop-print-proof-slantboard",
+      "kind": "sprite",
+      "function": "sloped walnut proof slantboard on straight legs holding an open ivory broadsheet with a brass magnifying glass and a small brass oil lamp",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-print-proof-slantboard.svg",
+      "png": "sprites/prop-print-proof-slantboard.png",
+      "sha256_svg": "cb3570cdb0a0807a25177afa134e4b6e8d1dca38e1b8318da135c9b40cc8dbba",
+      "bytes_svg": 3723,
+      "sha256_png": "d932c5979aed3ebc9d41d488d289e2948b7ec145f3bdd5bb9ce2e3cabd64d3b8",
+      "bytes_png": 8301
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "d9621f61a4c6d202f53be6cd32f02edf4b26d73b41b2524796b0ea5b5e9fc90a",
+      "bytes": 2940
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "621e9c57429de8db01fbec1bcb1f01f58ff59f85b9fb8e2908d64d4907b5cb8f",
+      "bytes": 1003
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "3ee02ab34636ebb9cddeaaf10900ebfec6f97f98abd7d170de4eff770cc29d8c",
+      "bytes": 3866
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "11f47d1a74dbdce98671bd6432d8433ba356fa4e2922959f42b1445d317c3455",
+      "bytes": 50205
+    },
+    {
+      "path": "sprites/prop-print-broadside-airer.png",
+      "sha256": "10cbf3a1a0c74d847190b15955988a6b8b78367af14be15bdac97678e0e2289c",
+      "bytes": 4683
+    },
+    {
+      "path": "sprites/prop-print-broadside-airer.svg",
+      "sha256": "ba1528cd929f21c401cca1a0967a415c7e75ae589d4d9c3e8799fa02c45d1a7b",
+      "bytes": 6201
+    },
+    {
+      "path": "sprites/prop-print-compositor-hutch.png",
+      "sha256": "d7ed1d50a103fdcc5a52f1b0a6359aded054b67c3cf14fd7504346041f46b2a8",
+      "bytes": 6649
+    },
+    {
+      "path": "sprites/prop-print-compositor-hutch.svg",
+      "sha256": "62d4b38f29a5d3e40f83a8919dac6250e48b196f2c49bb93b6b9301ba6cf371d",
+      "bytes": 10625
+    },
+    {
+      "path": "sprites/prop-print-folio-dray.png",
+      "sha256": "de77e17aefe0bd706e03a1a58bb56d5e119656c03ecaa5d19a0d06cee3d868e1",
+      "bytes": 7321
+    },
+    {
+      "path": "sprites/prop-print-folio-dray.svg",
+      "sha256": "7fc4696dc0c9700b2c6d92707acb18ce6ef4b82a70abdd41405ec7dac7bdd06f",
+      "bytes": 6874
+    },
+    {
+      "path": "sprites/prop-print-inking-sideboard.png",
+      "sha256": "6441ee02c94704f1897b0d951a7cdcef2170c23f526551ae24d0c3b736422df5",
+      "bytes": 3876
+    },
+    {
+      "path": "sprites/prop-print-inking-sideboard.svg",
+      "sha256": "90351eba538245679a320c04abb1a2adf5b5f6ee172d646acbe910dc694e1a4d",
+      "bytes": 3531
+    },
+    {
+      "path": "sprites/prop-print-lampblack-cask.png",
+      "sha256": "297d95d361e70b551d44c8f98e5208f419f42bb2e8c9f1dbfaa549fd58a17738",
+      "bytes": 8999
+    },
+    {
+      "path": "sprites/prop-print-lampblack-cask.svg",
+      "sha256": "377493a004b0670e2bf30d1c96a4e566be686e9b7740c4c32c88cbfb6439b684",
+      "bytes": 2289
+    },
+    {
+      "path": "sprites/prop-print-platen-tympan.png",
+      "sha256": "cce98d897dc2a1592988117dca58e2a72be42ffd4db18eb44fb18864da8d554d",
+      "bytes": 6327
+    },
+    {
+      "path": "sprites/prop-print-platen-tympan.svg",
+      "sha256": "4d75efe6797d773a68ba4684a30b3140a8a4d18bfcf68ce8a7f5ed367b90eaa1",
+      "bytes": 4503
+    },
+    {
+      "path": "sprites/prop-print-proof-slantboard.png",
+      "sha256": "d932c5979aed3ebc9d41d488d289e2948b7ec145f3bdd5bb9ce2e3cabd64d3b8",
+      "bytes": 8301
+    },
+    {
+      "path": "sprites/prop-print-proof-slantboard.svg",
+      "sha256": "cb3570cdb0a0807a25177afa134e4b6e8d1dca38e1b8318da135c9b40cc8dbba",
+      "bytes": 3723
+    },
+    {
+      "path": "sprites/prop-print-ream-guillotine.png",
+      "sha256": "65fd61a049e4ed15e5afbb6934070a31ab4c4b5e1a693ca772c5fa4511a4a308",
+      "bytes": 8825
+    },
+    {
+      "path": "sprites/prop-print-ream-guillotine.svg",
+      "sha256": "e9ccddc36e1c25f55c29e762ffc0856134e2dff39efb439d679ecd2ccd409aa6",
+      "bytes": 2609
+    }
+  ]
+}

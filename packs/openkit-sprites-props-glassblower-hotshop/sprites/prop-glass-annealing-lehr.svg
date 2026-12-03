@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-glass-annealing-lehr">
+  <!-- Open Kit CC0 original geometry: boxy cream and firebrick annealing lehr with a heavy arched iron chamber door a glowing amber peek slit a brass dial and a steel flue. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-glass-annealing-lehr</title>
+  <ellipse cx="126" cy="222" rx="104" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <rect x="150" y="30" width="16" height="34" rx="2" fill="#3c4250" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <polygon points="204,60 218,53 218,173 204,180" fill="#bca88a" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="40,60 54,53 218,53 204,60" fill="#fff4e0" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="40" y="60" width="164" height="120" rx="0" fill="#ecdcc0" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <polygon points="208,176 220,170 220,200 208,206" fill="#7a3018" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="36,176 48,170 220,170 208,176" fill="#d87a4e" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="36" y="176" width="172" height="30" rx="0" fill="#7a3018" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="39" y="179" width="166" height="24" rx="0" fill="#7a3018"/>
+  <rect x="40" y="180" width="22" height="10" fill="#b8542e"/>
+  <rect x="64" y="180" width="22" height="10" fill="#b8542e"/>
+  <rect x="88" y="180" width="22" height="10" fill="#b8542e"/>
+  <rect x="112" y="180" width="22" height="10" fill="#b8542e"/>
+  <rect x="136" y="180" width="22" height="10" fill="#b8542e"/>
+  <rect x="160" y="180" width="22" height="10" fill="#b8542e"/>
+  <rect x="184" y="180" width="20" height="10" fill="#b8542e"/>
+  <rect x="40" y="192" width="10" height="10" fill="#b8542e"/>
+  <rect x="52" y="192" width="22" height="10" fill="#b8542e"/>
+  <rect x="76" y="192" width="22" height="10" fill="#b8542e"/>
+  <rect x="100" y="192" width="22" height="10" fill="#b8542e"/>
+  <rect x="124" y="192" width="22" height="10" fill="#b8542e"/>
+  <rect x="148" y="192" width="22" height="10" fill="#b8542e"/>
+  <rect x="172" y="192" width="22" height="10" fill="#b8542e"/>
+  <rect x="196" y="192" width="8" height="10" fill="#b8542e"/>
+  <rect x="36" y="176" width="172" height="30" rx="0" fill="none" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M66 176 L66 112 A42 40 0 0 1 150 112 L150 176 Z" fill="#b8542e" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M76 172 L76 114 A32 30 0 0 1 140 114 L140 172 Z" fill="#3c4250" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round" stroke-linecap="round" />
+  <circle cx="84" cy="120" r="2.2" fill="#6a7484" stroke="#1c161e" stroke-width="1.2"/>
+  <circle cx="132" cy="120" r="2.2" fill="#6a7484" stroke="#1c161e" stroke-width="1.2"/>
+  <circle cx="84" cy="160" r="2.2" fill="#6a7484" stroke="#1c161e" stroke-width="1.2"/>
+  <circle cx="132" cy="160" r="2.2" fill="#6a7484" stroke="#1c161e" stroke-width="1.2"/>
+  <circle cx="108" cy="92" r="2.2" fill="#6a7484" stroke="#1c161e" stroke-width="1.2"/>
+  <rect x="86" y="136" width="44" height="6" rx="2" fill="#ffb030" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  <rect x="92" y="137.6" width="32" height="2.4" fill="#fff0a0"/>
+  <path d="M140 150 L152 150" fill="none" stroke="#1c161e" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M140 150 L152 150" fill="none" stroke="#6a7484" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="180" cy="92" rx="14" ry="14" fill="#d8aa44" stroke="#1c161e" stroke-width="4" />
+  <ellipse cx="180" cy="92" rx="10" ry="10" fill="#fff4e0" stroke="#1c161e" stroke-width="2" />
+  <path d="M180 92 L186 84" fill="none" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="166" y="130" width="26" height="6" rx="2" fill="#d8aa44" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  </g>
+</svg>

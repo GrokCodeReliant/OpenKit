@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-entomology-specimens-icons",
+  "family": "entomology-specimens-icons",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "inventory icon visual-center on an untrimmed 256x256 canvas",
+  "layout": "icons/<name>.svg + icons/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and carry their own listing",
+  "items": [
+    {
+      "id": "icon-insect-amber-cicada",
+      "kind": "icon",
+      "function": "bronze-bodied cicada with green eyes, a segmented abdomen, and translucent cream swept-back wings with curved lengthwise veins",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-insect-amber-cicada.svg",
+      "png": "icons/icon-insect-amber-cicada.png",
+      "sha256_svg": "05bdfd048e86411de93bf03bba3ec2936348eb24cabd269bb52ab28f78ada53a",
+      "bytes_svg": 4111,
+      "sha256_png": "5827bdc1b1f918f040a122212ff860cca011d3880769726468419d2bfef849d4",
+      "bytes_png": 21881
+    },
+    {
+      "id": "icon-insect-banded-caterpillar",
+      "kind": "icon",
+      "function": "plump arching caterpillar banded in cream, black, and monarch amber with black head and tail filaments, crawling along a veined emerald leaf",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-insect-banded-caterpillar.svg",
+      "png": "icons/icon-insect-banded-caterpillar.png",
+      "sha256_svg": "18c806d390dbaec5571e7279fae9ec93157330f3e404235f9ec2e725fc84a0d7",
+      "bytes_svg": 4097,
+      "sha256_png": "1cbfbc9f0944fb455ee85a393a316efcf6e1c04d1bcf6f90ea9754b0e8bc484f",
+      "bytes_png": 16683
+    },
+    {
+      "id": "icon-insect-jewel-scarab",
+      "kind": "icon",
+      "function": "iridescent emerald scarab beetle with a gold-edged oval wing case, a gold head rim, metallic green and gold sheen, and toothed digging forelegs",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-insect-jewel-scarab.svg",
+      "png": "icons/icon-insect-jewel-scarab.png",
+      "sha256_svg": "87e28e8d4a91f6a8065beef04fc8aebf73f6cd17e0325ec2d5dd0cf5895b2d3e",
+      "bytes_svg": 3912,
+      "sha256_png": "5794269a1ee505a19d213b613f49025bdfd7354dad90fa49e2f227ca62dfc367",
+      "bytes_png": 17600
+    },
+    {
+      "id": "icon-insect-luna-moth",
+      "kind": "icon",
+      "function": "pale seafoam-green luna moth with long curved hindwing tails, indigo leading edges, golden eye-spots, curved wing veins, and feathered gold antennae",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-insect-luna-moth.svg",
+      "png": "icons/icon-insect-luna-moth.png",
+      "sha256_svg": "031c3f0a56402e78aa8cba99923ab0b88b2071c138d38fd2259f62cb6a7b051e",
+      "bytes_svg": 3995,
+      "sha256_png": "3812e3cc0e4339a3097914f9edbffdf2d4022e9ad8de1648d06dd17ecb804a7b",
+      "bytes_png": 21627
+    },
+    {
+      "id": "icon-insect-monarch-chrysalis",
+      "kind": "icon",
+      "function": "jade-green monarch chrysalis with a black and gold crown band and gold dots, hanging on a silk stalk from a twig with a milkweed leaf",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-insect-monarch-chrysalis.svg",
+      "png": "icons/icon-insect-monarch-chrysalis.png",
+      "sha256_svg": "57dc6fa8a954593c2d95300050e1fd5c9df88ced102a81470cb6ef809e78bb2b",
+      "bytes_svg": 2662,
+      "sha256_png": "ff883bef9ea503934a9b6fddd527a965046067f86e1736c9ee6ab2cca05b03f8",
+      "bytes_png": 14352
+    },
+    {
+      "id": "icon-insect-orchid-mantis",
+      "kind": "icon",
+      "function": "pale pink and cream orchid mantis with a triangular head, a petal-shaped abdomen, petal-lobed walking legs, and folded praying forelegs",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-insect-orchid-mantis.svg",
+      "png": "icons/icon-insect-orchid-mantis.png",
+      "sha256_svg": "b142d6baa14b7782ff6e70dbf17f4c2e6a76d6e34e2abe3c9bae7f42e0bd9bbf",
+      "bytes_svg": 4656,
+      "sha256_png": "22500bebee3c918c82aa9311fd7d810774fcb8fff368ecf4f273c0aac6419a11",
+      "bytes_png": 18139
+    },
+    {
+      "id": "icon-insect-spotted-ladybug",
+      "kind": "icon",
+      "function": "bright crimson domed ladybug with bold black spots, a black head shield with cream patches, short bent legs, and a glossy highlight",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-insect-spotted-ladybug.svg",
+      "png": "icons/icon-insect-spotted-ladybug.png",
+      "sha256_svg": "4829bed139f9eb673200d7e8a22c9f889ee0e82b56c8a88f8c9d0db94f266bb1",
+      "bytes_svg": 4180,
+      "sha256_png": "24275fc5c0c045cd55dfd1a5ddc62a8ab0537d6c003d0d613fb193a40809b311",
+      "bytes_png": 12176
+    },
+    {
+      "id": "icon-insect-stag-beetle",
+      "kind": "icon",
+      "function": "glossy mahogany and bronze stag beetle seen from above with curved antler mandibles, elbowed antennae, and tucked bent legs",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-insect-stag-beetle.svg",
+      "png": "icons/icon-insect-stag-beetle.png",
+      "sha256_svg": "3a74bf1685bbdc948ec9a6f1e18e27fa3f08c8d4d84c1e111b198d17f1bb2676",
+      "bytes_svg": 4255,
+      "sha256_png": "306aadb3e2d70a8e0a1e6916338bb38723fbea3a6d917eb729e8bff74f5aecc0",
+      "bytes_png": 15551
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "9c5ed565e4ffdd64600afda26904ab1481a40e62a411192eb04e49614249d08e",
+      "bytes": 2107
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "bfd328f2b7f6a8845421ff72ca919c31204adb843a2777bd24adc921d3ee978c",
+      "bytes": 1016
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "8aaf0db3b32af35aba71a41f353c648f28c7b01f6b1f77889f86117e6bc58b58",
+      "bytes": 3770
+    },
+    {
+      "path": "icons/icon-insect-amber-cicada.png",
+      "sha256": "5827bdc1b1f918f040a122212ff860cca011d3880769726468419d2bfef849d4",
+      "bytes": 21881
+    },
+    {
+      "path": "icons/icon-insect-amber-cicada.svg",
+      "sha256": "05bdfd048e86411de93bf03bba3ec2936348eb24cabd269bb52ab28f78ada53a",
+      "bytes": 4111
+    },
+    {
+      "path": "icons/icon-insect-banded-caterpillar.png",
+      "sha256": "1cbfbc9f0944fb455ee85a393a316efcf6e1c04d1bcf6f90ea9754b0e8bc484f",
+      "bytes": 16683
+    },
+    {
+      "path": "icons/icon-insect-banded-caterpillar.svg",
+      "sha256": "18c806d390dbaec5571e7279fae9ec93157330f3e404235f9ec2e725fc84a0d7",
+      "bytes": 4097
+    },
+    {
+      "path": "icons/icon-insect-jewel-scarab.png",
+      "sha256": "5794269a1ee505a19d213b613f49025bdfd7354dad90fa49e2f227ca62dfc367",
+      "bytes": 17600
+    },
+    {
+      "path": "icons/icon-insect-jewel-scarab.svg",
+      "sha256": "87e28e8d4a91f6a8065beef04fc8aebf73f6cd17e0325ec2d5dd0cf5895b2d3e",
+      "bytes": 3912
+    },
+    {
+      "path": "icons/icon-insect-luna-moth.png",
+      "sha256": "3812e3cc0e4339a3097914f9edbffdf2d4022e9ad8de1648d06dd17ecb804a7b",
+      "bytes": 21627
+    },
+    {
+      "path": "icons/icon-insect-luna-moth.svg",
+      "sha256": "031c3f0a56402e78aa8cba99923ab0b88b2071c138d38fd2259f62cb6a7b051e",
+      "bytes": 3995
+    },
+    {
+      "path": "icons/icon-insect-monarch-chrysalis.png",
+      "sha256": "ff883bef9ea503934a9b6fddd527a965046067f86e1736c9ee6ab2cca05b03f8",
+      "bytes": 14352
+    },
+    {
+      "path": "icons/icon-insect-monarch-chrysalis.svg",
+      "sha256": "57dc6fa8a954593c2d95300050e1fd5c9df88ced102a81470cb6ef809e78bb2b",
+      "bytes": 2662
+    },
+    {
+      "path": "icons/icon-insect-orchid-mantis.png",
+      "sha256": "22500bebee3c918c82aa9311fd7d810774fcb8fff368ecf4f273c0aac6419a11",
+      "bytes": 18139
+    },
+    {
+      "path": "icons/icon-insect-orchid-mantis.svg",
+      "sha256": "b142d6baa14b7782ff6e70dbf17f4c2e6a76d6e34e2abe3c9bae7f42e0bd9bbf",
+      "bytes": 4656
+    },
+    {
+      "path": "icons/icon-insect-spotted-ladybug.png",
+      "sha256": "24275fc5c0c045cd55dfd1a5ddc62a8ab0537d6c003d0d613fb193a40809b311",
+      "bytes": 12176
+    },
+    {
+      "path": "icons/icon-insect-spotted-ladybug.svg",
+      "sha256": "4829bed139f9eb673200d7e8a22c9f889ee0e82b56c8a88f8c9d0db94f266bb1",
+      "bytes": 4180
+    },
+    {
+      "path": "icons/icon-insect-stag-beetle.png",
+      "sha256": "306aadb3e2d70a8e0a1e6916338bb38723fbea3a6d917eb729e8bff74f5aecc0",
+      "bytes": 15551
+    },
+    {
+      "path": "icons/icon-insect-stag-beetle.svg",
+      "sha256": "3a74bf1685bbdc948ec9a6f1e18e27fa3f08c8d4d84c1e111b198d17f1bb2676",
+      "bytes": 4255
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "6e9090ffb8c7bf15da9c52398282d00226f3b524c8a61d79f5ac7cd416c4fb7f",
+      "bytes": 202451
+    }
+  ]
+}

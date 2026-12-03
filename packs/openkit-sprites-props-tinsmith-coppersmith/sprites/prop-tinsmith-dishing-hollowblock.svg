@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-tinsmith-dishing-hollowblock">
+  <!-- Open Kit CC0 original geometry: square oak dishing block with a carved hollow holding a half hammered rosy copper bowl and an ash mallet standing beside it. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-tinsmith-dishing-hollowblock</title>
+  <ellipse cx="128" cy="222" rx="90" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <polygon points="182,116 196,109 196,199 182,206" fill="#7a5228" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="62,116 76,109 196,109 182,116" fill="#d8a468" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="62" y="116" width="120" height="90" rx="0" fill="#b07c44" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M82 126 L83 198" fill="none" stroke="#7a5228" stroke-width="1.6" stroke-opacity="1" stroke-linecap="round"/>
+  <path d="M110 126 L111 198" fill="none" stroke="#7a5228" stroke-width="1.6" stroke-opacity="1" stroke-linecap="round"/>
+  <path d="M140 126 L141 198" fill="none" stroke="#7a5228" stroke-width="1.6" stroke-opacity="1" stroke-linecap="round"/>
+  <path d="M166 126 L167 198" fill="none" stroke="#7a5228" stroke-width="1.6" stroke-opacity="1" stroke-linecap="round"/>
+  <ellipse cx="122" cy="112" rx="40" ry="8" fill="#7a5228" />
+  <ellipse cx="120" cy="112" rx="30" ry="6" fill="#5a3a1c" stroke="#1c161e" stroke-width="2.6" />
+  <path d="M92 108 Q96 88 120 86 Q144 88 148 108 Q120 116 92 108 Z" fill="#d88466" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="120" cy="88" rx="24" ry="5" fill="#9a5038" stroke="#1c161e" stroke-width="2.6" />
+  <ellipse cx="104" cy="100" rx="2.4" ry="1.6" fill="#f4b49a" />
+  <ellipse cx="116" cy="96" rx="2.4" ry="1.6" fill="#f4b49a" />
+  <ellipse cx="130" cy="100" rx="2.4" ry="1.6" fill="#f4b49a" />
+  <ellipse cx="140" cy="96" rx="2.4" ry="1.6" fill="#f4b49a" />
+  <ellipse cx="110" cy="106" rx="2.4" ry="1.6" fill="#f4b49a" />
+  <path d="M192 206 L198 140 L206 140 L204 206 Z" fill="#a48e6a" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="186" y="120" width="30" height="20" rx="4" fill="#d6c09a" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round"/>
+  </g>
+</svg>

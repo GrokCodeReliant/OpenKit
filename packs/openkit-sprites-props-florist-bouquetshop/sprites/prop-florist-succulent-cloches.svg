@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-florist-succulent-cloches">
+  <!-- Open Kit CC0 original geometry: round whitewashed pedestal table holding three glass cloches over potted succulents and a mossy bloom garden. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-florist-succulent-cloches</title>
+  <ellipse cx="128" cy="222" rx="90" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <ellipse cx="128" cy="200" rx="36" ry="8" fill="#b8b0a0" stroke="#1c161e" stroke-width="4" />
+  <path d="M118 196 L120 150 L136 150 L138 196 Z" fill="#ece6d8" stroke="#1c161e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="128" cy="170" rx="12" ry="4" fill="#ffffff" stroke="#1c161e" stroke-width="2.4" />
+  <polygon points="214,134 222,130 222,144 214,148" fill="#b8b0a0" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round" />
+  <polygon points="42,134 50,130 222,130 214,134" fill="#ffffff" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round" />
+  <rect x="42" y="134" width="172" height="14" rx="0" fill="#ece6d8" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round"/>
+  <rect x="51" y="128" width="50" height="6" rx="2" fill="#d8b888" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M65.5 119 L68 128 L84 128 L86.5 119 Z" fill="#c4683c" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="63.5" y="114" width="25" height="6" rx="1.5" fill="#8a4222" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  <ellipse cx="68" cy="112.4" rx="5" ry="7" fill="#9cb49a" stroke="#1c161e" stroke-width="2" />
+  <ellipse cx="76" cy="110" rx="5" ry="7" fill="#8cc474" stroke="#1c161e" stroke-width="2" />
+  <ellipse cx="84" cy="112.4" rx="5" ry="7" fill="#9cb49a" stroke="#1c161e" stroke-width="2" />
+  <path d="M55.0 128 L55.0 99.9 Q55.0 72 76 72 Q97.0 72 97.0 99.9 L97.0 128 Z" fill="#cfe8ec" stroke="#1c161e" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" fill-opacity="0.45"/>
+  <path d="M60.0 122 L60.0 96.80000000000001" stroke="#ffffff" stroke-width="3" stroke-opacity="0.8"/>
+  <ellipse cx="76" cy="68" rx="5" ry="4" fill="#8ab4bc" stroke="#1c161e" stroke-width="2.4" />
+  <rect x="101" y="128" width="54" height="6" rx="2" fill="#d8b888" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  <ellipse cx="128" cy="124" rx="18.4" ry="5" fill="#5e9a4a" stroke="#1c161e" stroke-width="2.4" />
+  <ellipse cx="122" cy="111" rx="3" ry="3" fill="#f08068" stroke="#1c161e" stroke-width="2" />
+  <ellipse cx="124.9" cy="113.1" rx="3" ry="3" fill="#f08068" stroke="#1c161e" stroke-width="2" />
+  <ellipse cx="123.8" cy="116.4" rx="3" ry="3" fill="#f08068" stroke="#1c161e" stroke-width="2" />
+  <ellipse cx="120.2" cy="116.4" rx="3" ry="3" fill="#f08068" stroke="#1c161e" stroke-width="2" />
+  <ellipse cx="119.1" cy="113.1" rx="3" ry="3" fill="#f08068" stroke="#1c161e" stroke-width="2" />
+  <ellipse cx="122" cy="114" rx="1.8" ry="1.8" fill="#f4cc3c" stroke="#1c161e" stroke-width="1.6" />
+  <ellipse cx="136" cy="113.5" rx="2.5" ry="2.5" fill="#a898d8" stroke="#1c161e" stroke-width="2" />
+  <ellipse cx="138.4" cy="115.2" rx="2.5" ry="2.5" fill="#a898d8" stroke="#1c161e" stroke-width="2" />
+  <ellipse cx="137.5" cy="118" rx="2.5" ry="2.5" fill="#a898d8" stroke="#1c161e" stroke-width="2" />
+  <ellipse cx="134.5" cy="118" rx="2.5" ry="2.5" fill="#a898d8" stroke="#1c161e" stroke-width="2" />
+  <ellipse cx="133.6" cy="115.2" rx="2.5" ry="2.5" fill="#a898d8" stroke="#1c161e" stroke-width="2" />
+  <ellipse cx="136" cy="116" rx="1.5" ry="1.5" fill="#f4cc3c" stroke="#1c161e" stroke-width="1.6" />
+  <path d="M105.0 128 L105.0 90.0 Q105.0 54 128 54 Q151.0 54 151.0 90.0 L151.0 128 Z" fill="#cfe8ec" stroke="#1c161e" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" fill-opacity="0.45"/>
+  <path d="M110.0 122 L110.0 86.0" stroke="#ffffff" stroke-width="3" stroke-opacity="0.8"/>
+  <ellipse cx="128" cy="50" rx="5" ry="4" fill="#8ab4bc" stroke="#1c161e" stroke-width="2.4" />
+  <rect x="155" y="128" width="46" height="6" rx="2" fill="#d8b888" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M168.5 119 L170.8 128 L185.2 128 L187.5 119 Z" fill="#c4683c" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="166.5" y="114" width="23" height="6" rx="1.5" fill="#8a4222" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  <ellipse cx="170" cy="112.4" rx="5" ry="7" fill="#9cb49a" stroke="#1c161e" stroke-width="2" />
+  <ellipse cx="178" cy="110" rx="5" ry="7" fill="#8cc474" stroke="#1c161e" stroke-width="2" />
+  <ellipse cx="186" cy="112.4" rx="5" ry="7" fill="#9cb49a" stroke="#1c161e" stroke-width="2" />
+  <path d="M159.0 128 L159.0 104.3 Q159.0 80 178 80 Q197.0 80 197.0 104.3 L197.0 128 Z" fill="#cfe8ec" stroke="#1c161e" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" fill-opacity="0.45"/>
+  <path d="M164.0 122 L164.0 101.6" stroke="#ffffff" stroke-width="3" stroke-opacity="0.8"/>
+  <ellipse cx="178" cy="76" rx="5" ry="4" fill="#8ab4bc" stroke="#1c161e" stroke-width="2.4" />
+  </g>
+</svg>

@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-sprites-props-bathhouse-spa",
+  "family": "bathhouse-spa-props",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "world-prop footing: floor-contact centre near x=128, y=216 on the untrimmed 256x256 canvas; pivot (128, 216); the soft contact shadow sits under the footing",
+  "layout": "sprites/<name>.svg + sprites/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and are listed in the checksum file",
+  "items": [
+    {
+      "id": "prop-bath-cedar-soaking-tub",
+      "kind": "sprite",
+      "function": "deep oval stave built cedar soaking tub bound with two parallel brass hoops and brim full of turquoise hot spring water with curling white steam wisps",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-bath-cedar-soaking-tub.svg",
+      "png": "sprites/prop-bath-cedar-soaking-tub.png",
+      "sha256_svg": "21846717a737998e9b7a7036f5792c4462f60c1f23c56e1d1bac3a4355caaf17",
+      "bytes_svg": 3956,
+      "sha256_png": "cce309f472f3953ba2dcdc8f4a41db8ac29d23d6873d9a82d0accdf131474601",
+      "bytes_png": 17842
+    },
+    {
+      "id": "prop-bath-massage-table",
+      "kind": "sprite",
+      "function": "cedar massage table with a cream linen padded top, folded spa towels and a celadon oil bottle",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-bath-massage-table.svg",
+      "png": "sprites/prop-bath-massage-table.png",
+      "sha256_svg": "61d71011f0a0721f8ef69bbc09f80c3de7c7d8abd1e4228025879a83a6017628",
+      "bytes_svg": 2641,
+      "sha256_png": "dac61d5a88f7ed0b463645a9e8285ca298612484d9ce9359ac43b9cf9edcc1f6",
+      "bytes_png": 4812
+    },
+    {
+      "id": "prop-bath-folding-screen",
+      "kind": "sprite",
+      "function": "three panel hinged walnut and ivory shoji privacy screen standing in a gentle accordion fold with parallel horizontal wood muntins",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-bath-folding-screen.svg",
+      "png": "sprites/prop-bath-folding-screen.png",
+      "sha256_svg": "34e2c47c0fa6c3c25501ddec907c3b6540e95f1d006667c3761bdc54549fe97a",
+      "bytes_svg": 4349,
+      "sha256_png": "8df400a766e4d781a09f5cb9d4e5996e7281e94b5a80095ea840d96d93cbd391",
+      "bytes_png": 11772
+    },
+    {
+      "id": "prop-bath-towel-rack",
+      "kind": "sprite",
+      "function": "freestanding cedar A frame drying rail draped with two neat folded cream and indigo spa towels",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-bath-towel-rack.svg",
+      "png": "sprites/prop-bath-towel-rack.png",
+      "sha256_svg": "c478caca1450f8c8191794c4b7d48f6fe838d942080ee762a4b0b13aebb9fa31",
+      "bytes_svg": 3565,
+      "sha256_png": "2ff08c3505a42f3c23002d5dddd43f70cf206666e918faadd536131139d3d8ad",
+      "bytes_png": 12710
+    },
+    {
+      "id": "prop-bath-sauna-stove",
+      "kind": "sprite",
+      "function": "stout cylindrical cast iron sauna heater crowned with a heaped mound of smooth grey river stones glowing faintly orange from beneath with rising steam curls",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-bath-sauna-stove.svg",
+      "png": "sprites/prop-bath-sauna-stove.png",
+      "sha256_svg": "92fdad7b0f1c6d7561d4afc23fa92f50409967fdf368485493eaaaf5bf111680",
+      "bytes_svg": 7293,
+      "sha256_png": "d880c028a8e4a0d4c96d8d92c6c825284bc215c3013c47fb57eb5a5fba3f67b4",
+      "bytes_png": 16957
+    },
+    {
+      "id": "prop-bath-geta-rack",
+      "kind": "sprite",
+      "function": "slim cedar open shoe rack holding two shelves of wooden geta bath sandals with indigo thongs",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-bath-geta-rack.svg",
+      "png": "sprites/prop-bath-geta-rack.png",
+      "sha256_svg": "de700317480c70e64342ecc2f5fb1c9f5db711cb1285aae8feaa25920c2d7efa",
+      "bytes_svg": 4372,
+      "sha256_png": "e24fa832544f07b19b2e312aa12df51277649604da07955f64879026885f6a75",
+      "bytes_png": 5995
+    },
+    {
+      "id": "prop-bath-tea-table",
+      "kind": "sprite",
+      "function": "low cedar tea table set with a sage jade celadon teapot and two matching tea cups",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-bath-tea-table.svg",
+      "png": "sprites/prop-bath-tea-table.png",
+      "sha256_svg": "c34a2e8697b314e304abc9c360c595f19919212d5d4846f5729f47d5d5a93326",
+      "bytes_svg": 3409,
+      "sha256_png": "f5f01c95aeb6e60c6d408609a720f6a3973ee4bbf1f5929a7345688902868a5e",
+      "bytes_png": 9996
+    },
+    {
+      "id": "prop-bath-oil-caddy",
+      "kind": "sprite",
+      "function": "cedar carry caddy with an arched handle holding three celadon massage oil bottles and a rolled linen towel",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-bath-oil-caddy.svg",
+      "png": "sprites/prop-bath-oil-caddy.png",
+      "sha256_svg": "17480f14e9d30f19f40e397dee5b0969c5f61acc0d8e6e4348c9b822c094df37",
+      "bytes_svg": 3572,
+      "sha256_png": "73b972e30d87941e0ab33705c06c19e444eb1ff3bdee4fd5f5bbb1578df76090",
+      "bytes_png": 10984
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "cd030e295e146cd9567a27149be6b58ed9f4ea7dc4cae4f1783fe4eee3b6e68d",
+      "bytes": 3121
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "45137c578ef7a7838e9c0987f111d87c83208af48f1612530cceed6a2ca488f5",
+      "bytes": 964
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "e25e289765335b5d6faddabb1838445c62704d2dff7faa76a4988b2c24e09a88",
+      "bytes": 3712
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "4541a5ab338fb1d2ff9a097a88c2e7261378c620445e22f1eea2e1b7f9fcc81d",
+      "bytes": 88925
+    },
+    {
+      "path": "sprites/prop-bath-cedar-soaking-tub.png",
+      "sha256": "cce309f472f3953ba2dcdc8f4a41db8ac29d23d6873d9a82d0accdf131474601",
+      "bytes": 17842
+    },
+    {
+      "path": "sprites/prop-bath-cedar-soaking-tub.svg",
+      "sha256": "21846717a737998e9b7a7036f5792c4462f60c1f23c56e1d1bac3a4355caaf17",
+      "bytes": 3956
+    },
+    {
+      "path": "sprites/prop-bath-folding-screen.png",
+      "sha256": "8df400a766e4d781a09f5cb9d4e5996e7281e94b5a80095ea840d96d93cbd391",
+      "bytes": 11772
+    },
+    {
+      "path": "sprites/prop-bath-folding-screen.svg",
+      "sha256": "34e2c47c0fa6c3c25501ddec907c3b6540e95f1d006667c3761bdc54549fe97a",
+      "bytes": 4349
+    },
+    {
+      "path": "sprites/prop-bath-geta-rack.png",
+      "sha256": "e24fa832544f07b19b2e312aa12df51277649604da07955f64879026885f6a75",
+      "bytes": 5995
+    },
+    {
+      "path": "sprites/prop-bath-geta-rack.svg",
+      "sha256": "de700317480c70e64342ecc2f5fb1c9f5db711cb1285aae8feaa25920c2d7efa",
+      "bytes": 4372
+    },
+    {
+      "path": "sprites/prop-bath-massage-table.png",
+      "sha256": "dac61d5a88f7ed0b463645a9e8285ca298612484d9ce9359ac43b9cf9edcc1f6",
+      "bytes": 4812
+    },
+    {
+      "path": "sprites/prop-bath-massage-table.svg",
+      "sha256": "61d71011f0a0721f8ef69bbc09f80c3de7c7d8abd1e4228025879a83a6017628",
+      "bytes": 2641
+    },
+    {
+      "path": "sprites/prop-bath-oil-caddy.png",
+      "sha256": "73b972e30d87941e0ab33705c06c19e444eb1ff3bdee4fd5f5bbb1578df76090",
+      "bytes": 10984
+    },
+    {
+      "path": "sprites/prop-bath-oil-caddy.svg",
+      "sha256": "17480f14e9d30f19f40e397dee5b0969c5f61acc0d8e6e4348c9b822c094df37",
+      "bytes": 3572
+    },
+    {
+      "path": "sprites/prop-bath-sauna-stove.png",
+      "sha256": "d880c028a8e4a0d4c96d8d92c6c825284bc215c3013c47fb57eb5a5fba3f67b4",
+      "bytes": 16957
+    },
+    {
+      "path": "sprites/prop-bath-sauna-stove.svg",
+      "sha256": "92fdad7b0f1c6d7561d4afc23fa92f50409967fdf368485493eaaaf5bf111680",
+      "bytes": 7293
+    },
+    {
+      "path": "sprites/prop-bath-tea-table.png",
+      "sha256": "f5f01c95aeb6e60c6d408609a720f6a3973ee4bbf1f5929a7345688902868a5e",
+      "bytes": 9996
+    },
+    {
+      "path": "sprites/prop-bath-tea-table.svg",
+      "sha256": "c34a2e8697b314e304abc9c360c595f19919212d5d4846f5729f47d5d5a93326",
+      "bytes": 3409
+    },
+    {
+      "path": "sprites/prop-bath-towel-rack.png",
+      "sha256": "2ff08c3505a42f3c23002d5dddd43f70cf206666e918faadd536131139d3d8ad",
+      "bytes": 12710
+    },
+    {
+      "path": "sprites/prop-bath-towel-rack.svg",
+      "sha256": "c478caca1450f8c8191794c4b7d48f6fe838d942080ee762a4b0b13aebb9fa31",
+      "bytes": 3565
+    }
+  ]
+}

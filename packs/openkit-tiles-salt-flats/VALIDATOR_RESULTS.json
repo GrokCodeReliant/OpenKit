@@ -1,0 +1,531 @@
+{
+ "item_counts": {
+  "PASS": 12,
+  "FAIL": 0,
+  "denominator_items": 12
+ },
+ "atomic_checks": {
+  "total": 171,
+  "global": {
+   "unique_png_hashes": true,
+   "unique_svg_hashes": true,
+   "item_count_12": true,
+   "credits_exact_line": true,
+   "inventory_source_line_exact": true,
+   "license_byte_identical_cc0": true,
+   "running_bond_min_wrap_sep_ge_20px": true,
+   "manifest_lists_every_asset_and_doc_file": true,
+   "manifest_hashes_and_sizes_match": true,
+   "mark_word_grep_word_boundary_zero": true,
+   "no_batch_ids_in_docs_manifest_svgs": true,
+   "readme_first_line_exact": true,
+   "docs_positive_wording_zero_negations": true,
+   "contact_sheet_present_4x3": true,
+   "seam_preview_present": true
+  }
+ },
+ "sheet_sizes_px": {
+  "CONTACT_SHEET": [
+   1158,
+   966
+  ],
+  "SEAM_PREVIEW": [
+   1652,
+   1720
+  ]
+ },
+ "max_seam_ratio_to_interior_p90": 0.86,
+ "results": [
+  {
+   "name": "tile-salina-halite-coursing",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 0.52,
+     "interior_median": 0.12,
+     "interior_p90": 3.16,
+     "ratio_to_p90": 0.16
+    },
+    "y": {
+     "joint": 0.38,
+     "interior_median": 0.28,
+     "interior_p90": 2.55,
+     "ratio_to_p90": 0.15
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "fd876efae66c36c20faddffa66a953fa6c177f2208559d06ef8ea7dacd63fea6",
+   "sha256_png": "f8744ad995fc84f8616d2f30bb493e2e7970e0e708cb5ea7fbefd4fd14ad22aa"
+  },
+  {
+   "name": "tile-salina-crust-polygons",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 2.47,
+     "interior_median": 1.58,
+     "interior_p90": 2.88,
+     "ratio_to_p90": 0.86
+    },
+    "y": {
+     "joint": 1.94,
+     "interior_median": 1.49,
+     "interior_p90": 2.88,
+     "ratio_to_p90": 0.67
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "e3867292349331b5edf5711574bd0c990152b9fa6e2d75eb80d449e415f1ff2d",
+   "sha256_png": "a3bb27dd68c584cd14e19a86649491e09ba9c0314d010f3bbf3064f9a8e34f70"
+  },
+  {
+   "name": "tile-salina-alkali-mudflat",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 1.54,
+     "interior_median": 1.25,
+     "interior_p90": 1.82,
+     "ratio_to_p90": 0.85
+    },
+    "y": {
+     "joint": 0.93,
+     "interior_median": 1.67,
+     "interior_p90": 6.63,
+     "ratio_to_p90": 0.14
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "89a1ff5946ed267f86a7961acbaea6eab58c2bcf1f7f63017a93278c19f9ca27",
+   "sha256_png": "5140934114780a4b680195fe555ceaef15a126f0e7c449e143075abc3c697ce4"
+  },
+  {
+   "name": "tile-salina-brine-mirror",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 0.4,
+     "interior_median": 0.33,
+     "interior_p90": 0.47,
+     "ratio_to_p90": 0.84
+    },
+    "y": {
+     "joint": 0.22,
+     "interior_median": 0.58,
+     "interior_p90": 4.91,
+     "ratio_to_p90": 0.05
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "2a8446b008a096d91020a6e714fcc3f192c0f208e141e8e688fcbe3c44c17b64",
+   "sha256_png": "354d070ec2aaaed3e98ee0725389857820e2376b0292013364ca566832e9bcf4"
+  },
+  {
+   "name": "tile-salina-dike-retainer",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 0.66,
+     "interior_median": 0.9,
+     "interior_p90": 6.39,
+     "ratio_to_p90": 0.1
+    },
+    "y": {
+     "joint": 1.1,
+     "interior_median": 0.69,
+     "interior_p90": 16.54,
+     "ratio_to_p90": 0.07
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "0bece542a543da02998f994068012e1f75bfa344e6b221ad3f48ed919e0eba74",
+   "sha256_png": "c2cd88b6c7753a37685dd6b6578a325f10e92a886bbdede2b19a3f867d308d3e"
+  },
+  {
+   "name": "tile-salina-pan-brink",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_corners": true,
+    "png_bottom_row_opaque": true,
+    "png_bottom_edge_near_rose_brine_colour": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "bbox": [
+    0,
+    55,
+    255,
+    255
+   ],
+   "transparent_fraction": 0.221,
+   "bottom_edge_mean_rgb": [
+    215.0,
+    155.0,
+    161.0
+   ],
+   "seam": {
+    "x": {
+     "joint": 0.14,
+     "interior_median": 0.21,
+     "interior_p90": 1.15,
+     "ratio_to_p90": 0.12
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "7764fb0d1e670e67ea4acc70a64d874f8b90c92dcb753f58f63482296428ebbe",
+   "sha256_png": "5c1123226fff50687ae49be87e5909339d21b7499175ac4c3a685f2d706e7fe5"
+  },
+  {
+   "name": "tile-salina-evap-cascade",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 1.62,
+     "interior_median": 1.03,
+     "interior_p90": 4.38,
+     "ratio_to_p90": 0.37
+    },
+    "y": {
+     "joint": 0.0,
+     "interior_median": 0.96,
+     "interior_p90": 11.0,
+     "ratio_to_p90": 0.0
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "252d756c72454ec1a5c37eb121461f3de31a5ab9f1b9c9dcbb4422e4c69ccf6e",
+   "sha256_png": "429f76491b30006ff56cad90f0a44ff80b5ae6d52c42da0d37dd2ec67aef6907"
+  },
+  {
+   "name": "tile-salina-rose-brine",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 0.82,
+     "interior_median": 0.52,
+     "interior_p90": 1.0,
+     "ratio_to_p90": 0.81
+    },
+    "y": {
+     "joint": 0.39,
+     "interior_median": 1.03,
+     "interior_p90": 6.14,
+     "ratio_to_p90": 0.06
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "5000a8df6a12f1657c3641939a0e052fe0f7bea89acbbbf618d9a5b04a55be1f",
+   "sha256_png": "c4026e4c85bfd8d30517e5f3ea80e57612f5c78631636f695ede684c88e97622"
+  },
+  {
+   "name": "tile-salina-halite-corner",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_left_corner": true,
+    "png_right_and_bottom_edges_opaque": true,
+    "png_right_edge_matches_halite_coursing": true,
+    "png_bottom_edge_matches_halite_coursing": true
+   },
+   "bbox": [
+    0,
+    0,
+    255,
+    255
+   ],
+   "transparent_fraction": 0.062,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "017c53b468fda59e51085182df7b061d4919e5874d0efd69a7ebe94f747d5392",
+   "sha256_png": "b0ef2462d38c6f4c176b522e395cf18fc104c65f320192389806508add6cb46c"
+  },
+  {
+   "name": "tile-salina-halite-rosette",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_8": true
+   },
+   "bbox": [
+    28,
+    31,
+    234,
+    224
+   ],
+   "transparent_fraction": 0.57,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "4862cb086bf95ded626fbe9e8be9a71d53ee75b26dc5372a715feb4ffbf6a8fa",
+   "sha256_png": "72fa12cb01671ec20770360388e417b1f68a916ccb3cfb8cc816a94e71bf3fbb"
+  },
+  {
+   "name": "tile-salina-brine-sluice",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_8": true
+   },
+   "bbox": [
+    36,
+    33,
+    227,
+    227
+   ],
+   "transparent_fraction": 0.53,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "a95ffd22ca0cf684555a2d9bea313365813dd186fd1446d21177d3f2cc09133b",
+   "sha256_png": "3338911f3729a040898974db576d9defd2838e7c5b94378662c38baf108fa82e"
+  },
+  {
+   "name": "tile-salina-dike-duckboards",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "bbox": [
+    0,
+    61,
+    255,
+    193
+   ],
+   "transparent_fraction": 0.495,
+   "seam": {
+    "x": {
+     "joint": 2.34,
+     "interior_median": 2.23,
+     "interior_p90": 25.7,
+     "ratio_to_p90": 0.09
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "6aa58ffe25bb278ed0fb8815460d39dbfb4a20c6595735385efb10acd345166c",
+   "sha256_png": "a018493d877c89681cde90504f3427edcef7b4db57feb9be4333e5abbd0f72ea"
+  }
+ ],
+ "manifest_sha256": "7b84c6598df9ae26e289300a7d76e7d0f18ff672948f5a5fbde0e3d6147ac60e"
+}

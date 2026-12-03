@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-tropfruit-mango">
+  <!-- Open Kit CC0 original geometry: plump ripe mango in sunset gold with a crimson blush, a short stem and one curved emerald leaf. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-tropfruit-mango</title>
+  <g transform="translate(2 10) translate(128 128) scale(0.88) translate(-128 -128)">
+  <path d="M150 54 C206 60 226 120 210 166 C196 208 150 228 108 222 C62 216 36 180 42 138 C48 100 72 86 98 84 C120 82 128 52 150 54 Z" fill="#ffbe2a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M150 62 C198 70 214 116 204 150 C190 128 168 108 140 100 C126 92 132 64 150 62 Z" fill="#e0384a" opacity="0.85"/>
+  <path d="M150 66 C180 72 196 96 198 118 C182 102 164 92 148 88 C138 82 140 68 150 66 Z" fill="#ff8a2a" opacity="0.7"/>
+  <path d="M66 150 C70 186 100 208 132 210 C104 214 70 200 60 168 Z" fill="#d88a10" opacity="0.6"/>
+  <ellipse cx="92" cy="128" rx="18" ry="30" fill="#ffffff" transform="rotate(20 92 128)" opacity="0.45"/>
+  <path d="M140 62 C138 50 140 40 146 32" fill="none" stroke="#000" stroke-width="11" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M140 62 C138 50 140 40 146 32" fill="none" stroke="#6a4426" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <g transform="translate(146 36) rotate(70)">
+  <path d="M0 0 C22 -21.0 17.6 -56.0 0 -70 C-17.6 -56.0 -22 -21.0 0 0 Z" fill="#34a050" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M0 -4 C3.3 -28.0 2.2 -49.0 0 -62" fill="none" stroke="#1e6a3a" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  </g>
+</svg>

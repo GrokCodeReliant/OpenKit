@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-leather-belt-coil">
+  <!-- Open Kit CC0 original geometry: neatly coiled chestnut leather utility belt with a visible brass buckle, a row of punched eyelets, and stitched edge accents. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-leather-belt-coil</title>
+  <g transform="translate(4 -2) translate(128 128) scale(0.88) translate(-128 -128)">
+  <ellipse cx="112" cy="126" rx="88" ry="74" fill="none" stroke="#1c161e" stroke-width="35"/>
+  <ellipse cx="112" cy="126" rx="88" ry="74" fill="none" stroke="#7a4020" stroke-width="26"/>
+  <ellipse cx="112" cy="126" rx="88" ry="74" fill="none" stroke="#a86434" stroke-width="3.5" stroke-dasharray="150 900" transform="rotate(200 112 126)" opacity="0.9"/>
+  <ellipse cx="112" cy="126" rx="79" ry="65" fill="none" stroke="#4a2412" stroke-width="2.4" stroke-dasharray="6 5" opacity="0.9"/>
+  <ellipse cx="112" cy="126" rx="97" ry="83" fill="none" stroke="#4a2412" stroke-width="2.4" stroke-dasharray="6 5" opacity="0.9"/>
+  <ellipse cx="112" cy="130" rx="60" ry="50" fill="none" stroke="#1c161e" stroke-width="33"/>
+  <ellipse cx="112" cy="130" rx="60" ry="50" fill="none" stroke="#a86434" stroke-width="24"/>
+  <ellipse cx="112" cy="130" rx="60" ry="50" fill="none" stroke="#a86434" stroke-width="3.5" stroke-dasharray="150 900" transform="rotate(200 112 130)" opacity="0.9"/>
+  <ellipse cx="112" cy="130" rx="52" ry="42" fill="none" stroke="#4a2412" stroke-width="2.4" stroke-dasharray="6 5" opacity="0.9"/>
+  <ellipse cx="112" cy="130" rx="68" ry="58" fill="none" stroke="#4a2412" stroke-width="2.4" stroke-dasharray="6 5" opacity="0.9"/>
+  <ellipse cx="112" cy="134" rx="34" ry="26" fill="none" stroke="#1c161e" stroke-width="31"/>
+  <ellipse cx="112" cy="134" rx="34" ry="26" fill="none" stroke="#7a4020" stroke-width="22"/>
+  <ellipse cx="112" cy="134" rx="34" ry="26" fill="none" stroke="#a86434" stroke-width="3.5" stroke-dasharray="150 900" transform="rotate(200 112 134)" opacity="0.9"/>
+  <ellipse cx="112" cy="134" rx="27" ry="19" fill="none" stroke="#4a2412" stroke-width="2.4" stroke-dasharray="6 5" opacity="0.9"/>
+  <ellipse cx="112" cy="134" rx="41" ry="33" fill="none" stroke="#4a2412" stroke-width="2.4" stroke-dasharray="6 5" opacity="0.9"/>
+  <ellipse cx="112" cy="138" rx="14" ry="9" fill="#2a1810" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <circle cx="188.2" cy="163" r="5.5" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.5" />
+  <circle cx="188.2" cy="163" r="2.4" fill="#2a1810" />
+  <circle cx="172" cy="180.1" r="5.5" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.5" />
+  <circle cx="172" cy="180.1" r="2.4" fill="#2a1810" />
+  <circle cx="150.6" cy="192.5" r="5.5" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.5" />
+  <circle cx="150.6" cy="192.5" r="2.4" fill="#2a1810" />
+  <circle cx="125.8" cy="199.1" r="5.5" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.5" />
+  <circle cx="125.8" cy="199.1" r="2.4" fill="#2a1810" />
+  <circle cx="99.8" cy="199.3" r="5.5" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.5" />
+  <circle cx="99.8" cy="199.3" r="2.4" fill="#2a1810" />
+  <circle cx="74.8" cy="193.1" r="5.5" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.5" />
+  <circle cx="74.8" cy="193.1" r="2.4" fill="#2a1810" />
+  <circle cx="53.1" cy="181" r="5.5" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.5" />
+  <circle cx="53.1" cy="181" r="2.4" fill="#2a1810" />
+  <path d="M168 188 L236 214 L228 238 L156 212 Z" fill="#7a4020" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M168 196 L228 218" fill="none" stroke="#4a2412" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+  <path d="M36 66 H76 Q84 66 84 74 V104 Q84 112 76 112 H36 Q28 112 28 104 V74 Q28 66 36 66 Z" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" transform="rotate(-24 56 90)"/>
+  <path d="M42 78 H70 V100 H42 Z" fill="#2a1810" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" transform="rotate(-24 56 90)"/>
+  <path d="M46 88 L72 82 L72 90 L46 96 Z" fill="#d4aa58" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" transform="rotate(-24 56 90)"/>
+  </g>
+</svg>

@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-tailor-floor-loom">
+  <!-- Open Kit CC0 original geometry: upright timber weaving loom with a rolled cream warp beam and a half-woven crimson-and-gold tapestry cloth. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. No fonts/scripts/external refs. -->
+  <title>prop-tailor-floor-loom</title>
+  <ellipse cx="128" cy="220" rx="94" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <polygon points="64,44 72,39 72,201 64,206" fill="#8a5e34" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="50,44 58,39 72,39 64,44" fill="#dcae70" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="50" y="44" width="14" height="162" rx="0" fill="#b8854e" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <polygon points="72,204 80,199 80,211 72,216" fill="#48291a" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="42,204 50,199 80,199 72,204" fill="#8a5a38" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="42" y="204" width="30" height="12" rx="0" fill="#6a4328" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <polygon points="206,44 214,39 214,201 206,206" fill="#8a5e34" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="192,44 200,39 214,39 206,44" fill="#dcae70" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="192" y="44" width="14" height="162" rx="0" fill="#b8854e" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <polygon points="214,204 222,199 222,211 214,216" fill="#48291a" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="184,204 192,199 222,199 214,204" fill="#8a5a38" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="184" y="204" width="30" height="12" rx="0" fill="#6a4328" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <polygon points="218,28 228,22 228,38 218,44" fill="#8a5e34" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="40,28 50,22 228,22 218,28" fill="#dcae70" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="40" y="28" width="178" height="16" rx="0" fill="#b8854e" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="64" y="52" width="128" height="22" rx="8" fill="#efe0b8" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <line x1="70" y1="58" x2="186" y2="58" stroke="#c9b88a" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="70" y1="64" x2="186" y2="64" stroke="#c9b88a" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="70" y1="70" x2="186" y2="70" stroke="#c9b88a" stroke-width="1.8" stroke-linecap="round"/>
+  <ellipse cx="192" cy="63" rx="6" ry="11" fill="#d8c898" stroke="#1c161e" stroke-width="3.5" />
+  <line x1="72" y1="78" x2="72" y2="170" stroke="#e8dcc0" stroke-width="2" stroke-linecap="round"/>
+  <line x1="73.2" y1="78" x2="73.2" y2="170" stroke="#1c161e" stroke-opacity="0.35" stroke-width="0.8"/>
+  <line x1="78" y1="78" x2="78" y2="170" stroke="#e8dcc0" stroke-width="2" stroke-linecap="round"/>
+  <line x1="79.2" y1="78" x2="79.2" y2="170" stroke="#1c161e" stroke-opacity="0.35" stroke-width="0.8"/>
+  <line x1="84" y1="78" x2="84" y2="170" stroke="#e8dcc0" stroke-width="2" stroke-linecap="round"/>
+  <line x1="85.2" y1="78" x2="85.2" y2="170" stroke="#1c161e" stroke-opacity="0.35" stroke-width="0.8"/>
+  <line x1="90" y1="78" x2="90" y2="170" stroke="#e8dcc0" stroke-width="2" stroke-linecap="round"/>
+  <line x1="91.2" y1="78" x2="91.2" y2="170" stroke="#1c161e" stroke-opacity="0.35" stroke-width="0.8"/>
+  <line x1="96" y1="78" x2="96" y2="170" stroke="#e8dcc0" stroke-width="2" stroke-linecap="round"/>
+  <line x1="97.2" y1="78" x2="97.2" y2="170" stroke="#1c161e" stroke-opacity="0.35" stroke-width="0.8"/>
+  <line x1="102" y1="78" x2="102" y2="170" stroke="#e8dcc0" stroke-width="2" stroke-linecap="round"/>
+  <line x1="103.2" y1="78" x2="103.2" y2="170" stroke="#1c161e" stroke-opacity="0.35" stroke-width="0.8"/>
+  <line x1="108" y1="78" x2="108" y2="170" stroke="#e8dcc0" stroke-width="2" stroke-linecap="round"/>
+  <line x1="109.2" y1="78" x2="109.2" y2="170" stroke="#1c161e" stroke-opacity="0.35" stroke-width="0.8"/>
+  <line x1="114" y1="78" x2="114" y2="170" stroke="#e8dcc0" stroke-width="2" stroke-linecap="round"/>
+  <line x1="115.2" y1="78" x2="115.2" y2="170" stroke="#1c161e" stroke-opacity="0.35" stroke-width="0.8"/>
+  <line x1="120" y1="78" x2="120" y2="170" stroke="#e8dcc0" stroke-width="2" stroke-linecap="round"/>
+  <line x1="121.2" y1="78" x2="121.2" y2="170" stroke="#1c161e" stroke-opacity="0.35" stroke-width="0.8"/>
+  <line x1="126" y1="78" x2="126" y2="170" stroke="#e8dcc0" stroke-width="2" stroke-linecap="round"/>
+  <line x1="127.2" y1="78" x2="127.2" y2="170" stroke="#1c161e" stroke-opacity="0.35" stroke-width="0.8"/>
+  <line x1="132" y1="78" x2="132" y2="170" stroke="#e8dcc0" stroke-width="2" stroke-linecap="round"/>
+  <line x1="133.2" y1="78" x2="133.2" y2="170" stroke="#1c161e" stroke-opacity="0.35" stroke-width="0.8"/>
+  <line x1="138" y1="78" x2="138" y2="170" stroke="#e8dcc0" stroke-width="2" stroke-linecap="round"/>
+  <line x1="139.2" y1="78" x2="139.2" y2="170" stroke="#1c161e" stroke-opacity="0.35" stroke-width="0.8"/>
+  <line x1="144" y1="78" x2="144" y2="170" stroke="#e8dcc0" stroke-width="2" stroke-linecap="round"/>
+  <line x1="145.2" y1="78" x2="145.2" y2="170" stroke="#1c161e" stroke-opacity="0.35" stroke-width="0.8"/>
+  <line x1="150" y1="78" x2="150" y2="170" stroke="#e8dcc0" stroke-width="2" stroke-linecap="round"/>
+  <line x1="151.2" y1="78" x2="151.2" y2="170" stroke="#1c161e" stroke-opacity="0.35" stroke-width="0.8"/>
+  <line x1="156" y1="78" x2="156" y2="170" stroke="#e8dcc0" stroke-width="2" stroke-linecap="round"/>
+  <line x1="157.2" y1="78" x2="157.2" y2="170" stroke="#1c161e" stroke-opacity="0.35" stroke-width="0.8"/>
+  <line x1="162" y1="78" x2="162" y2="170" stroke="#e8dcc0" stroke-width="2" stroke-linecap="round"/>
+  <line x1="163.2" y1="78" x2="163.2" y2="170" stroke="#1c161e" stroke-opacity="0.35" stroke-width="0.8"/>
+  <line x1="168" y1="78" x2="168" y2="170" stroke="#e8dcc0" stroke-width="2" stroke-linecap="round"/>
+  <line x1="169.2" y1="78" x2="169.2" y2="170" stroke="#1c161e" stroke-opacity="0.35" stroke-width="0.8"/>
+  <line x1="174" y1="78" x2="174" y2="170" stroke="#e8dcc0" stroke-width="2" stroke-linecap="round"/>
+  <line x1="175.2" y1="78" x2="175.2" y2="170" stroke="#1c161e" stroke-opacity="0.35" stroke-width="0.8"/>
+  <line x1="180" y1="78" x2="180" y2="170" stroke="#e8dcc0" stroke-width="2" stroke-linecap="round"/>
+  <line x1="181.2" y1="78" x2="181.2" y2="170" stroke="#1c161e" stroke-opacity="0.35" stroke-width="0.8"/>
+  <line x1="186" y1="78" x2="186" y2="170" stroke="#e8dcc0" stroke-width="2" stroke-linecap="round"/>
+  <line x1="187.2" y1="78" x2="187.2" y2="170" stroke="#1c161e" stroke-opacity="0.35" stroke-width="0.8"/>
+  <rect x="60" y="96" width="136" height="9" rx="2" fill="#6a4328" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="66" y="97.5" width="124" height="2" rx="0" fill="#8a5a38"/>
+  <rect x="70" y="114" width="116" height="56" rx="0" fill="#a82a3a" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="70.5" y="114" width="115" height="8" rx="0" fill="#a82a3a"/>
+  <rect x="70.5" y="122" width="115" height="6" rx="0" fill="#e0a82a"/>
+  <rect x="70.5" y="128" width="115" height="8" rx="0" fill="#a82a3a"/>
+  <rect x="70.5" y="136" width="115" height="6" rx="0" fill="#e0a82a"/>
+  <rect x="70.5" y="142" width="115" height="12" rx="0" fill="#a82a3a"/>
+  <rect x="70.5" y="154" width="115" height="6" rx="0" fill="#e0a82a"/>
+  <rect x="70.5" y="160" width="115" height="10" rx="0" fill="#a82a3a"/>
+  <polygon points="88,143 95,148 88,153 81,148" fill="#e0a82a" stroke="#1c161e" stroke-width="2" stroke-linejoin="round" />
+  <polygon points="88,145.5 91.5,148 88,150.5 84.5,148" fill="#a82a3a" stroke="#1c161e" stroke-width="0" stroke-linejoin="round" />
+  <polygon points="110,143 117,148 110,153 103,148" fill="#e0a82a" stroke="#1c161e" stroke-width="2" stroke-linejoin="round" />
+  <polygon points="110,145.5 113.5,148 110,150.5 106.5,148" fill="#a82a3a" stroke="#1c161e" stroke-width="0" stroke-linejoin="round" />
+  <polygon points="132,143 139,148 132,153 125,148" fill="#e0a82a" stroke="#1c161e" stroke-width="2" stroke-linejoin="round" />
+  <polygon points="132,145.5 135.5,148 132,150.5 128.5,148" fill="#a82a3a" stroke="#1c161e" stroke-width="0" stroke-linejoin="round" />
+  <polygon points="154,143 161,148 154,153 147,148" fill="#e0a82a" stroke="#1c161e" stroke-width="2" stroke-linejoin="round" />
+  <polygon points="154,145.5 157.5,148 154,150.5 150.5,148" fill="#a82a3a" stroke="#1c161e" stroke-width="0" stroke-linejoin="round" />
+  <polygon points="176,143 183,148 176,153 169,148" fill="#e0a82a" stroke="#1c161e" stroke-width="2" stroke-linejoin="round" />
+  <polygon points="176,145.5 179.5,148 176,150.5 172.5,148" fill="#a82a3a" stroke="#1c161e" stroke-width="0" stroke-linejoin="round" />
+  <line x1="76" y1="114" x2="76" y2="170" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1.2"/>
+  <line x1="82" y1="114" x2="82" y2="170" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1.2"/>
+  <line x1="88" y1="114" x2="88" y2="170" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1.2"/>
+  <line x1="94" y1="114" x2="94" y2="170" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1.2"/>
+  <line x1="100" y1="114" x2="100" y2="170" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1.2"/>
+  <line x1="106" y1="114" x2="106" y2="170" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1.2"/>
+  <line x1="112" y1="114" x2="112" y2="170" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1.2"/>
+  <line x1="118" y1="114" x2="118" y2="170" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1.2"/>
+  <line x1="124" y1="114" x2="124" y2="170" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1.2"/>
+  <line x1="130" y1="114" x2="130" y2="170" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1.2"/>
+  <line x1="136" y1="114" x2="136" y2="170" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1.2"/>
+  <line x1="142" y1="114" x2="142" y2="170" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1.2"/>
+  <line x1="148" y1="114" x2="148" y2="170" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1.2"/>
+  <line x1="154" y1="114" x2="154" y2="170" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1.2"/>
+  <line x1="160" y1="114" x2="160" y2="170" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1.2"/>
+  <line x1="166" y1="114" x2="166" y2="170" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1.2"/>
+  <line x1="172" y1="114" x2="172" y2="170" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1.2"/>
+  <line x1="178" y1="114" x2="178" y2="170" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1.2"/>
+  <rect x="70" y="114" width="116" height="56" rx="0" fill="none" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="64" y="170" width="128" height="22" rx="8" fill="#8a2030" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <line x1="70" y1="176" x2="186" y2="176" stroke="#b0384a" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="70" y1="182" x2="186" y2="182" stroke="#b0384a" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="70" y1="188" x2="186" y2="188" stroke="#b0384a" stroke-width="1.8" stroke-linecap="round"/>
+  <ellipse cx="192" cy="181" rx="6" ry="11" fill="#a02a3a" stroke="#1c161e" stroke-width="3.5" />
+  <rect x="64" y="196" width="128" height="8" rx="0" fill="#8a5e34" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+</svg>

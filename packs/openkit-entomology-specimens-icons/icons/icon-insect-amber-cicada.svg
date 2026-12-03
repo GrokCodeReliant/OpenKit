@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-insect-amber-cicada">
+  <!-- Open Kit CC0 original geometry: bronze-bodied cicada with green eyes, a segmented abdomen and translucent cream swept-back wings with curved lengthwise veins. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-insect-amber-cicada</title>
+  <g transform="translate(0 -8) translate(128 128) scale(0.94) translate(-128 -128)">
+  <path d="M118 96 C90 98 66 130 62 170 C60 200 70 226 86 236 C98 220 110 180 120 140 Z" fill="#fff2d4" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" fill-opacity="0.55"/>
+  <path d="M114 104 C96 130 84 170 82 222" fill="none" stroke="#4a2a10" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M110 110 C88 136 72 170 70 200" fill="none" stroke="#4a2a10" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M118 120 C108 150 98 190 90 226" fill="none" stroke="#4a2a10" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M118 96 C90 98 66 130 62 170" fill="none" stroke="#c48a3c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M112 110 L92 104 L88 86" fill="none" stroke="#1c161e" stroke-width="10" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M112 110 L92 104 L88 86" fill="none" stroke="#4a2a10" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <g transform="translate(256 0) scale(-1 1)">
+  <path d="M118 96 C90 98 66 130 62 170 C60 200 70 226 86 236 C98 220 110 180 120 140 Z" fill="#fff2d4" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" fill-opacity="0.55"/>
+  <path d="M114 104 C96 130 84 170 82 222" fill="none" stroke="#4a2a10" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M110 110 C88 136 72 170 70 200" fill="none" stroke="#4a2a10" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M118 120 C108 150 98 190 90 226" fill="none" stroke="#4a2a10" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M118 96 C90 98 66 130 62 170" fill="none" stroke="#c48a3c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M112 110 L92 104 L88 86" fill="none" stroke="#1c161e" stroke-width="10" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M112 110 L92 104 L88 86" fill="none" stroke="#4a2a10" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <ellipse cx="128" cy="152" rx="18" ry="56" fill="#8a5424" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <ellipse cx="122" cy="140" rx="5" ry="30" fill="#f0c070" opacity="0.8"/>
+  <path d="M116 170 Q128 174 140 170" fill="none" stroke="#4a2a10" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M116 184 Q128 188 140 184" fill="none" stroke="#4a2a10" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M116 198 Q128 202 140 198" fill="none" stroke="#4a2a10" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M96 90 Q128 74 160 90 Q164 108 150 114 Q128 120 106 114 Q92 108 96 90 Z" fill="#8a5424" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M112 96 Q128 104 144 96" fill="none" stroke="#ffe07a" stroke-width="3" stroke-linecap="round"/>
+  <path d="M100 62 Q128 52 156 62 L154 80 Q128 88 102 80 Z" fill="#4a2a10" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <circle cx="92" cy="70" r="11" fill="#169a5e" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <circle cx="164" cy="70" r="11" fill="#169a5e" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <circle cx="89" cy="67" r="3.5" fill="#b8f4c8" />
+  <circle cx="161" cy="67" r="3.5" fill="#b8f4c8" />
+  </g>
+</svg>

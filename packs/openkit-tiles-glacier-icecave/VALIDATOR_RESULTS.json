@@ -1,0 +1,531 @@
+{
+ "item_counts": {
+  "PASS": 12,
+  "FAIL": 0,
+  "denominator_items": 12
+ },
+ "atomic_checks": {
+  "total": 170,
+  "global": {
+   "unique_png_hashes": true,
+   "unique_svg_hashes": true,
+   "item_count_12": true,
+   "credits_exact_line": true,
+   "inventory_source_line_exact": true,
+   "license_byte_identical_cc0": true,
+   "manifest_lists_every_asset_and_doc_file": true,
+   "manifest_hashes_and_sizes_match": true,
+   "mark_word_grep_word_boundary_zero": true,
+   "no_batch_ids_in_docs_manifest_svgs": true,
+   "readme_first_line_exact": true,
+   "docs_positive_wording_zero_negations": true,
+   "contact_sheet_present_4x3": true,
+   "seam_preview_present": true
+  }
+ },
+ "sheet_sizes_px": {
+  "CONTACT_SHEET": [
+   1158,
+   966
+  ],
+  "SEAM_PREVIEW": [
+   1652,
+   1720
+  ]
+ },
+ "max_seam_ratio_to_interior_p90": 0.88,
+ "results": [
+  {
+   "name": "tile-glacier-sapphire-floe",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 2.69,
+     "interior_median": 2.45,
+     "interior_p90": 5.56,
+     "ratio_to_p90": 0.48
+    },
+    "y": {
+     "joint": 1.47,
+     "interior_median": 2.32,
+     "interior_p90": 4.94,
+     "ratio_to_p90": 0.3
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "dcd6039e27bfe3e409a5663f2712fdd139f73784bd5c1c23289b6a6b97a3cd7b",
+   "sha256_png": "91181614dc646a52935762e120d41c2156bc687a040d76174a476ce89fc3f603"
+  },
+  {
+   "name": "tile-glacier-wind-firn",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 0.62,
+     "interior_median": 0.7,
+     "interior_p90": 1.08,
+     "ratio_to_p90": 0.57
+    },
+    "y": {
+     "joint": 0.45,
+     "interior_median": 2.23,
+     "interior_p90": 5.76,
+     "ratio_to_p90": 0.08
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "67c8f6c7338d345b955fba8677a16e6ed01bf2b7611ea2aff746326c28663e2b",
+   "sha256_png": "084f4874216cba7174f07d3265135cb49182bbb0bf08b0815b43c9f62b92856a"
+  },
+  {
+   "name": "tile-glacier-rime-masonry",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 2.43,
+     "interior_median": 2.08,
+     "interior_p90": 8.87,
+     "ratio_to_p90": 0.27
+    },
+    "y": {
+     "joint": 0.85,
+     "interior_median": 0.6,
+     "interior_p90": 20.1,
+     "ratio_to_p90": 0.04
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "04a24271c1fd366e8e54d515f07301eb6be441487b9b5a1dd09132be8349f0da",
+   "sha256_png": "e5411b4f9a00390e3487856715c49c6d5c33070c09e0b37012aab13bbb320e87"
+  },
+  {
+   "name": "tile-glacier-crevasse-plates",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 5.36,
+     "interior_median": 5.61,
+     "interior_p90": 10.34,
+     "ratio_to_p90": 0.52
+    },
+    "y": {
+     "joint": 6.25,
+     "interior_median": 5.62,
+     "interior_p90": 11.39,
+     "ratio_to_p90": 0.55
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "564572e2534f99aa878b7b2eaf2729c3a48e7e7350798f97f7af40ab77725411",
+   "sha256_png": "b9d1ec9639a35202408d5c29122d07f055888e8fb65201c9102592d25d10413f"
+  },
+  {
+   "name": "tile-glacier-meltwater",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 2.87,
+     "interior_median": 1.92,
+     "interior_p90": 3.24,
+     "ratio_to_p90": 0.88
+    },
+    "y": {
+     "joint": 0.44,
+     "interior_median": 5.33,
+     "interior_p90": 14.83,
+     "ratio_to_p90": 0.03
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "606c1ee15d5d8b5a6899e4659696df845de440839176be7e6b1abf3e1fb95f2b",
+   "sha256_png": "5434c6baf1260225aef70fc0be64172641e8863c503a8435b0bb245656db8536"
+  },
+  {
+   "name": "tile-glacier-melt-lip",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_corners": true,
+    "png_bottom_row_opaque": true,
+    "png_bottom_edge_near_meltwater_colour": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "bbox": [
+    0,
+    41,
+    255,
+    255
+   ],
+   "transparent_fraction": 0.197,
+   "bottom_edge_mean_rgb": [
+    37.0,
+    85.0,
+    98.0
+   ],
+   "seam": {
+    "x": {
+     "joint": 1.39,
+     "interior_median": 1.34,
+     "interior_p90": 2.08,
+     "ratio_to_p90": 0.67
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "11145b4e64f1361ca5620d898e50cd59e9b5367c4624895429c3cc4717578eb8",
+   "sha256_png": "a8233c24f27cdbd6cf9d7b9c4ff1ea788aebb55584a3deb34b2233272feff23a"
+  },
+  {
+   "name": "tile-glacier-icicle-wall",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 5.19,
+     "interior_median": 3.44,
+     "interior_p90": 6.23,
+     "ratio_to_p90": 0.83
+    },
+    "y": {
+     "joint": 1.41,
+     "interior_median": 1.6,
+     "interior_p90": 13.99,
+     "ratio_to_p90": 0.1
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "c78c6692cb44191550735822e2a303d0d6d7e6e747da0dbaaae48022dc7da3d7",
+   "sha256_png": "f126f47d142ae8a3d97e2ad38278abcbbf72aed54a08074a4a64e191633dd2d7"
+  },
+  {
+   "name": "tile-glacier-rime-setts",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 1.3,
+     "interior_median": 0.5,
+     "interior_p90": 10.4,
+     "ratio_to_p90": 0.13
+    },
+    "y": {
+     "joint": 0.77,
+     "interior_median": 0.48,
+     "interior_p90": 17.47,
+     "ratio_to_p90": 0.04
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "2d84a423d84cee49e58663fe255591a1033ffe97cbf7470506873ff97c212543",
+   "sha256_png": "c32d46b7add4ab60d3e287ba6580434a0d3d680b4f3994944b5ee63055212e15"
+  },
+  {
+   "name": "tile-glacier-sett-corner",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_left_corner": true,
+    "png_right_and_bottom_edges_opaque": true,
+    "png_right_edge_matches_rime_setts": true,
+    "png_bottom_edge_matches_rime_setts": true
+   },
+   "bbox": [
+    0,
+    0,
+    255,
+    255
+   ],
+   "transparent_fraction": 0.062,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "02f6037da40bff6df536c3a30840786fbfd6713d00599db754449e1b5d52590b",
+   "sha256_png": "8e2e611e4bf92c16a7f0a7543e5bb75bb440d4a27135d6ae8c2a459a85a803e3"
+  },
+  {
+   "name": "tile-glacier-serac-shards",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_8": true
+   },
+   "bbox": [
+    39,
+    41,
+    237,
+    231
+   ],
+   "transparent_fraction": 0.604,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "fa133722ef149786fdc7b780f969b1d90e8309049fd9b701fadaa0ca0bc6df0f",
+   "sha256_png": "194e72dab83aaeede5a8868b4f51fb09c29edbf0ca95223d902f6260ffc716f1"
+  },
+  {
+   "name": "tile-glacier-frost-drift",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_8": true
+   },
+   "bbox": [
+    31,
+    44,
+    238,
+    211
+   ],
+   "transparent_fraction": 0.595,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "fe4b5c9b041f8087a8bcb1bebeea1fbe2d24c180f7c5aeb6a8020fe0ce945035",
+   "sha256_png": "7e060430f2207ecedf9f8663d5cdf56abddbfe55f62c8ff11e34004a951d7d8e"
+  },
+  {
+   "name": "tile-glacier-frozen-span",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "bbox": [
+    0,
+    43,
+    255,
+    216
+   ],
+   "transparent_fraction": 0.32,
+   "seam": {
+    "x": {
+     "joint": 0.02,
+     "interior_median": 0.55,
+     "interior_p90": 10.93,
+     "ratio_to_p90": 0.0
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "05697eb26fe5eab04be4d190a1c273ec84883a32b11a3ebca205b17a301c2659",
+   "sha256_png": "65f1cda66c6387969c5f45352353ed07752dc7a684f9249b725bade46d98639d"
+  }
+ ],
+ "manifest_sha256": "43e5a7f417251624250561186d6728eb94ebc5aace5279d3ce0c68b359ea00d8"
+}

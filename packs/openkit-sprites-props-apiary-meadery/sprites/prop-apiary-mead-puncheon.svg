@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-apiary-mead-puncheon">
+  <!-- Open Kit CC0 original geometry: horizontal charred oak mead puncheon on twin curved timber chocks with iron hoops a wooden bung and a brass pouring spigot. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-apiary-mead-puncheon</title>
+  <ellipse cx="126" cy="222" rx="104" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <path d="M64 76 Q128 64 196 76 Q206 124 196 172 Q128 184 64 172 Z" fill="#6a4428" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M80 84 Q128 76 184 84" fill="none" stroke="#8e6440" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M88 74 Q98 124 88 176" fill="none" stroke="#1c161e" stroke-width="10" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M88 74 Q98 124 88 176" fill="none" stroke="#3a3a46" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M164 72 Q174 124 164 176" fill="none" stroke="#1c161e" stroke-width="10" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M164 72 Q174 124 164 176" fill="none" stroke="#3a3a46" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="64" cy="124" rx="20" ry="48" fill="#8e6440" stroke="#1c161e" stroke-width="5" />
+  <path d="M54 86.4 L54 161.6" fill="none" stroke="#6a4428" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M64 80 L64 168" fill="none" stroke="#6a4428" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M74 86.4 L74 161.6" fill="none" stroke="#6a4428" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="64" cy="124" rx="14" ry="42" fill="none" stroke="#1c161e" stroke-width="3" />
+  <rect x="122" y="60" width="14" height="10" rx="2" fill="#d09a60" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="52" y="146" width="12" height="8" rx="2" fill="#d8aa44" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="50" y="152" width="6" height="10" rx="1" fill="#d8aa44" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M74 206 L74 168 Q98 184 122 168 L122 206 Z" fill="#b07a40" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M146 206 L146 168 Q170 184 194 168 L194 206 Z" fill="#b07a40" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+</svg>

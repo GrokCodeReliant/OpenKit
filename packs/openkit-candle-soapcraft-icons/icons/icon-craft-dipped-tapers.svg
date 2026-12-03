@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-craft-dipped-tapers">
+  <!-- Open Kit CC0 original geometry: pair of hand-dipped golden beeswax taper candles hanging parallel and joined at the top by a braided cotton dipping loop. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-craft-dipped-tapers</title>
+  <g transform="translate(0 4)">
+  <path d="M86 80 C86 10 172 10 172 80" fill="none" stroke="#1c161e" stroke-width="17" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M86 80 C86 10 172 10 172 80" fill="none" stroke="#e8d8b0" stroke-width="10" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M86 80 C86 10 172 10 172 80" fill="none" stroke="#c4aa78" stroke-width="10" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 6" opacity="0.9"/>
+  <path d="M92 62 C96 34 118 26 128 26" fill="none" stroke="#fff4d8" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" opacity="0.9"/>
+  <path d="M72 82 L64 192 Q64 206 72 208 L82 209 Q102 210 108 194 L100 82 Z" fill="#efb52c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M91 86 L99 86 L105 192 Q104 204 90 204 Z" fill="#c07c0c" opacity="0.5"/>
+  <path d="M76 90 L80 90 L73 186 L69 186 Z" fill="#ffe070" opacity="0.8"/>
+  <ellipse cx="71.5" cy="124" rx="4.5" ry="10" fill="#ffe070" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <ellipse cx="72.5" cy="121" rx="1.6" ry="4" fill="#fff4b4" />
+  <ellipse cx="102.4" cy="154" rx="4.5" ry="10" fill="#ffe070" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <ellipse cx="101.4" cy="151" rx="1.6" ry="4" fill="#fff4b4" />
+  <ellipse cx="67.9" cy="180" rx="4.5" ry="10" fill="#ffe070" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <ellipse cx="68.9" cy="177" rx="1.6" ry="4" fill="#fff4b4" />
+  <ellipse cx="86" cy="82" rx="14" ry="5.5" fill="#ffe070" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <circle cx="86" cy="82" r="2.6" fill="#c4aa78" />
+  <path d="M88 210 V220" fill="none" stroke="#1c161e" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M88 210 V220" fill="none" stroke="#e8d8b0" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M158 82 L150 192 Q150 206 158 208 L168 209 Q188 210 194 194 L186 82 Z" fill="#efb52c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M177 86 L185 86 L191 192 Q190 204 176 204 Z" fill="#c07c0c" opacity="0.5"/>
+  <path d="M162 90 L166 90 L159 186 L155 186 Z" fill="#ffe070" opacity="0.8"/>
+  <ellipse cx="157.5" cy="124" rx="4.5" ry="10" fill="#ffe070" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <ellipse cx="158.5" cy="121" rx="1.6" ry="4" fill="#fff4b4" />
+  <ellipse cx="188.4" cy="154" rx="4.5" ry="10" fill="#ffe070" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <ellipse cx="187.4" cy="151" rx="1.6" ry="4" fill="#fff4b4" />
+  <ellipse cx="153.9" cy="180" rx="4.5" ry="10" fill="#ffe070" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <ellipse cx="154.9" cy="177" rx="1.6" ry="4" fill="#fff4b4" />
+  <ellipse cx="172" cy="82" rx="14" ry="5.5" fill="#ffe070" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <circle cx="172" cy="82" r="2.6" fill="#c4aa78" />
+  <path d="M174 210 V220" fill="none" stroke="#1c161e" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M174 210 V220" fill="none" stroke="#e8d8b0" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+</svg>

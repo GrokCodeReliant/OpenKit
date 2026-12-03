@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-sea-brass-bell">
+  <!-- Open Kit CC0 original geometry: flared polished brass ship bell hanging from a curved bracket with a short knotted clapper lanyard. Inventory icon; visual center alignment on 256 canvas (not an engine ground pivot). No fonts/scripts/external refs. -->
+  <title>icon-sea-brass-bell</title>
+  <g transform="translate(-12 0) translate(128 128) scale(0.88) translate(-128 -128)">
+  <path d="M200 24 H232 V92 H200 Z" fill="#6a4a24" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M204 34 V84" fill="none" stroke="#a88040" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <circle cx="216" cy="40" r="4" fill="#f0d890" />
+  <circle cx="216" cy="78" r="4" fill="#f0d890" />
+  <path d="M204 58 C170 18 126 14 118 52" fill="none" stroke="#1c161e" stroke-width="22" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M204 58 C170 18 126 14 118 52" fill="none" stroke="#a88040" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M196 44 C170 24 140 20 126 40" fill="none" stroke="#f0d890" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M104 54 H140 V74 H104 Z" fill="#6a4a24" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M122 196 C126 214 118 222 124 236" fill="none" stroke="#1c161e" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M122 196 C126 214 118 222 124 236" fill="none" stroke="#bf9f62" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <circle cx="124" cy="228" r="14" fill="#e2cb92" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M118 222 L130 230" fill="none" stroke="#8a6e3a" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M96 74 Q122 62 148 74 Q154 126 170 158 Q188 180 194 196 H50 Q56 180 74 158 Q90 126 96 74 Z" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <path d="M132 76 Q148 74 150 80 Q156 126 172 158 Q190 180 194 196 H160 Q164 170 152 140 Q140 110 132 76 Z" fill="#6a4a24" opacity="0.55"/>
+  <path d="M100 84 Q108 78 114 78 Q106 130 88 160 Q70 182 62 192 H58 Q66 178 82 158 Q96 126 100 84 Z" fill="#f0d890" opacity="0.85"/>
+  <path d="M84 160 Q122 148 160 160" fill="none" stroke="#6a4a24" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M72 176 Q122 166 176 176" fill="none" stroke="#d4aa58" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="122" cy="196" rx="72" ry="12" fill="#d4aa58" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <ellipse cx="122" cy="197" rx="60" ry="7" fill="#3a2418" />
+  <path d="M70 192 Q100 186 130 188" fill="none" stroke="#f0d890" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+</svg>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-hatter-garnish-console">
+  <!-- Open Kit CC0 original geometry: slim walnut salon console topped with a burgundy velvet trim cushion silk five petal rosebuds ostrich plumes closed brass shears and a rose ribbon. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-hatter-garnish-console</title>
+  <ellipse cx="126" cy="222" rx="104" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <rect x="54" y="138" width="12" height="68" rx="1" fill="#4a2a16" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round"/>
+  <rect x="186" y="138" width="12" height="68" rx="1" fill="#4a2a16" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round"/>
+  <polygon points="210,124 220,119 220,135 210,140" fill="#4a2a16" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="42,124 52,119 220,119 210,124" fill="#a06c44" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="42" y="124" width="168" height="16" rx="0" fill="#7a4a2a" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M150 128 Q154 146 146 160 L156 160 Q162 144 160 128 Z" fill="#d89098" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M62 124 Q58 104 74 100 L124 100 Q140 104 136 124 Z" fill="#8a1e36" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M72 106 Q98 102 126 106" fill="none" stroke="#b84a64" stroke-width="3"/>
+  <path d="M92 102 Q70 66 82 30 Q100 64 100 102 Z" fill="#1a8a8a" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M96 100 Q86 68 84 36" fill="none" stroke="#0c5050" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M104 102 Q118 66 146 50 Q132 80 110 104 Z" fill="#f4ecd8" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M108 102 Q124 74 142 54" fill="none" stroke="#c8bca0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="78" cy="102.4" rx="4.4" ry="4.4" fill="#d89098" stroke="#1c161e" stroke-width="1.8" />
+  <ellipse cx="83.3" cy="106.3" rx="4.4" ry="4.4" fill="#d89098" stroke="#1c161e" stroke-width="1.8" />
+  <ellipse cx="81.3" cy="112.5" rx="4.4" ry="4.4" fill="#d89098" stroke="#1c161e" stroke-width="1.8" />
+  <ellipse cx="74.7" cy="112.5" rx="4.4" ry="4.4" fill="#d89098" stroke="#1c161e" stroke-width="1.8" />
+  <ellipse cx="72.7" cy="106.3" rx="4.4" ry="4.4" fill="#d89098" stroke="#1c161e" stroke-width="1.8" />
+  <ellipse cx="78" cy="108" rx="2.8" ry="2.8" fill="#d8aa44" stroke="#1c161e" stroke-width="1.4" />
+  <ellipse cx="120" cy="105.1" rx="3.9" ry="3.9" fill="#d89098" stroke="#1c161e" stroke-width="1.8" />
+  <ellipse cx="124.7" cy="108.5" rx="3.9" ry="3.9" fill="#d89098" stroke="#1c161e" stroke-width="1.8" />
+  <ellipse cx="122.9" cy="114" rx="3.9" ry="3.9" fill="#d89098" stroke="#1c161e" stroke-width="1.8" />
+  <ellipse cx="117.1" cy="114" rx="3.9" ry="3.9" fill="#d89098" stroke="#1c161e" stroke-width="1.8" />
+  <ellipse cx="115.3" cy="108.5" rx="3.9" ry="3.9" fill="#d89098" stroke="#1c161e" stroke-width="1.8" />
+  <ellipse cx="120" cy="110" rx="2.4" ry="2.4" fill="#b84a64" stroke="#1c161e" stroke-width="1.4" />
+  <path d="M156 120 L194 116 L196 120 L158 124 Z" fill="#d8aa44" stroke="#1c161e" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="150" cy="114" rx="6" ry="5" fill="none" stroke="#1c161e" stroke-width="3.4" />
+  <ellipse cx="150" cy="124" rx="6" ry="5" fill="none" stroke="#1c161e" stroke-width="3.4" />
+  <ellipse cx="150" cy="114" rx="6" ry="5" fill="none" stroke="#d8aa44" stroke-width="2"/><ellipse cx="150" cy="124" rx="6" ry="5" fill="none" stroke="#d8aa44" stroke-width="2"/>
+  </g>
+</svg>

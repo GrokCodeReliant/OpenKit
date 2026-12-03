@@ -1,0 +1,518 @@
+{
+ "item_counts": {
+  "PASS": 12,
+  "FAIL": 0,
+  "denominator_items": 12
+ },
+ "atomic_checks": {
+  "total": 157,
+  "global": {
+   "unique_png_hashes": true,
+   "unique_svg_hashes": true,
+   "item_count_12": true,
+   "credits_exact_line": true,
+   "inventory_source_line_exact": true,
+   "license_byte_identical_cc0": true,
+   "manifest_lists_every_asset_and_doc_file": true,
+   "manifest_hashes_and_sizes_match": true,
+   "mark_word_grep_word_boundary_zero": true,
+   "no_wave_ids_in_docs_manifest_svgs": true,
+   "contact_sheet_present_4x3": true,
+   "seam_preview_present": true
+  }
+ },
+ "sheet_sizes_px": {
+  "CONTACT_SHEET": [
+   1158,
+   966
+  ],
+  "SEAM_PREVIEW": [
+   1652,
+   1720
+  ]
+ },
+ "max_seam_ratio_to_interior_p90": 0.95,
+ "results": [
+  {
+   "name": "tile-desert-sand-rippled",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 1.1,
+     "interior_median": 1.08,
+     "interior_p90": 1.37,
+     "ratio_to_p90": 0.8
+    },
+    "y": {
+     "joint": 5.03,
+     "interior_median": 4.83,
+     "interior_p90": 8.35,
+     "ratio_to_p90": 0.6
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "eb9a8903fa8446ebf8d27fe599031c7a42f22faf499b65da539684faefa9de66",
+   "sha256_png": "2c2c13cc4a2dcd3952119d3dba02e62fb189c77c99660b0e5d0cd4a2f8af9c12"
+  },
+  {
+   "name": "tile-desert-sand-cracked",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 5.3,
+     "interior_median": 4.39,
+     "interior_p90": 7.2,
+     "ratio_to_p90": 0.74
+    },
+    "y": {
+     "joint": 2.08,
+     "interior_median": 4.5,
+     "interior_p90": 7.34,
+     "ratio_to_p90": 0.28
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "6829e85badcf11f968a823abf959cd8a8f029f958ffe2dd7dfa37ef24af621f4",
+   "sha256_png": "ddb86e4e9b5b30e8c61680832bf37d9fca244fd50748d5dd7771458a82b31f3f"
+  },
+  {
+   "name": "tile-desert-flagstone",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 0.43,
+     "interior_median": 1.59,
+     "interior_p90": 8.45,
+     "ratio_to_p90": 0.05
+    },
+    "y": {
+     "joint": 5.65,
+     "interior_median": 1.06,
+     "interior_p90": 14.61,
+     "ratio_to_p90": 0.39
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "d92fd5227e7bd734d61b4dacaa29f39118c39879facbecae0470992a230304b1",
+   "sha256_png": "50bc31223cbbbf4ed871fb9abcacc11252959bc4e1e1815b47b291e4310b7f8f"
+  },
+  {
+   "name": "tile-desert-oasis-grass",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 5.08,
+     "interior_median": 3.15,
+     "interior_p90": 5.32,
+     "ratio_to_p90": 0.95
+    },
+    "y": {
+     "joint": 2.38,
+     "interior_median": 2.13,
+     "interior_p90": 3.23,
+     "ratio_to_p90": 0.74
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "c2714ac481aec899823462b0c35a71fcefabd3c36f8c759b6c555e2fd53b1fb7",
+   "sha256_png": "6022b9fedcc4796a5c1c3c521a3666f0d757435de0269fd18227284fe7b5ba73"
+  },
+  {
+   "name": "tile-desert-oasis-water",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 2.05,
+     "interior_median": 1.83,
+     "interior_p90": 3.41,
+     "ratio_to_p90": 0.6
+    },
+    "y": {
+     "joint": 2.84,
+     "interior_median": 2.82,
+     "interior_p90": 6.77,
+     "ratio_to_p90": 0.42
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "8f942c56d153ef219020354ccb232df1e834d0a5c5c31d22c8cf1665524d5dc9",
+   "sha256_png": "986efd247e70e89f0fd51927d08b8e773069600240e8269fb35d4b9931e49170"
+  },
+  {
+   "name": "tile-desert-oasis-shore",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_corners": true,
+    "png_bottom_row_opaque": true,
+    "png_bottom_edge_near_oasis_water_colour": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "bbox": [
+    0,
+    12,
+    255,
+    255
+   ],
+   "transparent_fraction": 0.173,
+   "bottom_edge_mean_rgb": [
+    43.0,
+    180.0,
+    172.0
+   ],
+   "seam": {
+    "x": {
+     "joint": 1.94,
+     "interior_median": 3.09,
+     "interior_p90": 4.81,
+     "ratio_to_p90": 0.4
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "50edc914f8f96a4f32ff0eca65c9ad2f1602b82ce854d122238e9d4fd90de911",
+   "sha256_png": "6b4fd5e34f0c4fbfc073e27b4d1797635db7cb98709b3110ee3eeac105a10e70"
+  },
+  {
+   "name": "tile-desert-mesa-top",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 2.11,
+     "interior_median": 3.37,
+     "interior_p90": 6.17,
+     "ratio_to_p90": 0.34
+    },
+    "y": {
+     "joint": 2.68,
+     "interior_median": 3.66,
+     "interior_p90": 7.35,
+     "ratio_to_p90": 0.36
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "d478fdde2d98e6c803be4da2bd75c1a3c1b70bb1b8593867c952257956035d68",
+   "sha256_png": "106610cb9897d2afd818accb4080c6c72e2e0d1ac122d38d556ba12db2e1b878"
+  },
+  {
+   "name": "tile-desert-mesa-face",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 2.1,
+     "interior_median": 1.85,
+     "interior_p90": 4.22,
+     "ratio_to_p90": 0.5
+    },
+    "y": {
+     "joint": 11.02,
+     "interior_median": 6.66,
+     "interior_p90": 13.82,
+     "ratio_to_p90": 0.8
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "b50317d447342f44f16e0e8b26146f90c02ec2b57e2a86d98930235262e872b7",
+   "sha256_png": "183e7d13e44fe78c2edbd33d93551b09d5ab454f20c08003e541dd369f802d66"
+  },
+  {
+   "name": "tile-desert-mesa-corner",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_left_corner": true,
+    "png_right_and_bottom_edges_opaque": true,
+    "png_right_edge_matches_mesa_top": true,
+    "png_bottom_edge_matches_mesa_top": true
+   },
+   "bbox": [
+    0,
+    0,
+    255,
+    255
+   ],
+   "transparent_fraction": 0.057,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "8b659a853e56d44ba19ef9aa80890965446bf987d4dbdaf4b6d7868e8638d58f",
+   "sha256_png": "d20dc09ae03bf9be000528e9d5e63875b1674f53a2d1ef8f7722ec0f5cde2479"
+  },
+  {
+   "name": "tile-desert-palm-cluster",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_8": true
+   },
+   "bbox": [
+    24,
+    24,
+    234,
+    231
+   ],
+   "transparent_fraction": 0.527,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "e3f063ab75a88ad24586364a24a472985643a17dd27b3cfa867676dbc7bd3dc9",
+   "sha256_png": "a24e082a39d9680ebe90f2437797a75145b25b35f926d660eafe8aa442994a1f"
+  },
+  {
+   "name": "tile-desert-cactus-rocks",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_8": true
+   },
+   "bbox": [
+    17,
+    60,
+    244,
+    238
+   ],
+   "transparent_fraction": 0.562,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "431fe21a402544088c430740b95a2cee0786145491eda5aca202449c0ebc35d1",
+   "sha256_png": "e270e97b79d6cb531790601b4197a997c64bec014f0014caf151248463413f60"
+  },
+  {
+   "name": "tile-desert-plank-walkway",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_and_bottom_rows": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "bbox": [
+    0,
+    37,
+    255,
+    226
+   ],
+   "transparent_fraction": 0.261,
+   "seam": {
+    "x": {
+     "joint": 2.44,
+     "interior_median": 2.46,
+     "interior_p90": 24.84,
+     "ratio_to_p90": 0.1
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "a95edaa7a5bb702dd2eaf222e08cbc2cb0671cd18b19e1cf265303a8d2708937",
+   "sha256_png": "442d9d2d5cafb34b766faa27c0af5ea5c87b39f19e8c0e440dceaa4c97b6675c"
+  }
+ ],
+ "manifest_sha256": "e3b9522782910db19773f59cc370bffe0ce6912de40225845cb61dbf62a63938"
+}

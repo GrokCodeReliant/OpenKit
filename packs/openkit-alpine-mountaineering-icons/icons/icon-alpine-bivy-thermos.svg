@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-alpine-bivy-thermos">
+  <!-- Open Kit CC0 original geometry: alpine orange-red vacuum thermos flask with a ribbed steel cup lid, a steel base cap, a cream band and a leather carry strap. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-alpine-bivy-thermos</title>
+  <g transform="translate(-6 0) translate(128 128) scale(0.94) translate(-128 -128)">
+  <path d="M168 112 C216 100 216 190 168 188" fill="none" stroke="#1c161e" stroke-width="20" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M168 112 C216 100 216 190 168 188" fill="none" stroke="#a0abba" stroke-width="11" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M176 108 C206 108 210 150 198 172" fill="none" stroke="#f6f9fc" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.9"/>
+  <path d="M70 104 Q70 84 96 80 H160 Q186 84 186 104 V206 Q186 226 166 226 H90 Q70 226 70 206 Z" fill="#e8501c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M78 106 Q80 94 96 90 H104 V212 Q96 210 78 202 Z" fill="#ff8a4c" opacity="0.95"/>
+  <path d="M172 104 Q172 94 158 90 H152 V214 Q164 214 174 206 Z" fill="#a82c0c" opacity="0.55"/>
+  <path d="M68 196 H188 V212 Q188 232 168 232 H88 Q68 232 68 212 Z" fill="#a0abba" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M74 200 H90 V224 H74 Z" fill="#f6f9fc" opacity="0.9"/>
+  <path d="M70 136 H186 V156 H70 Z" fill="#fff2dc" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M76 140 H92 V152 H76 Z" fill="#ffffff" opacity="0.8"/>
+  <path d="M88 40 H168 Q174 40 174 48 V82 H82 V48 Q82 40 88 40 Z" fill="#a0abba" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M90 46 H100 V76 H90 Z" fill="#f6f9fc" opacity="0.95"/>
+  <path d="M160 46 H168 V76 H160 Z" fill="#5e6876" opacity="0.5"/>
+  <path d="M114 48 V74" fill="none" stroke="#5e6876" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.7"/>
+  <path d="M128 48 V74" fill="none" stroke="#5e6876" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.7"/>
+  <path d="M142 48 V74" fill="none" stroke="#5e6876" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.7"/>
+  <path d="M76 76 H180 V92 H76 Z" fill="#d4dde8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  </g>
+</svg>

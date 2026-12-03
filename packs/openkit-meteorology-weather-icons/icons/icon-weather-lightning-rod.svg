@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-weather-lightning-rod">
+  <!-- Open Kit CC0 original geometry: copper-spired roof lightning arrestor finial with a copper ball, ribbed ceramic insulator rings, a copper base mount and a crackling golden-amber electric arc beside the tip. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-weather-lightning-rod</title>
+  <g transform="translate(-10 2) translate(128 128) scale(0.94) translate(-128 -128)">
+  <path d="M186 18 L164 58 L182 58 L158 106 L204 48 L186 48 L204 18 Z" fill="#f5a020" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M190 24 L174 54 L184 54 Z" fill="#ffe070" />
+  <circle cx="216" cy="70" r="4" fill="#ffe070" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" />
+  <circle cx="150" cy="108" r="3.4" fill="#ffe070" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" />
+  <circle cx="218" cy="34" r="3" fill="#ffe070" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" />
+  <path d="M128 14 L138 54 H118 Z" fill="#ee9250" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M124 52 H132 V116 H124 Z" fill="#c8642a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <circle cx="128" cy="70" r="13" fill="#c8642a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <circle cx="124" cy="66" r="4" fill="#ffc890" />
+  <path d="M112 116 H144 L160 138 Q160 144 152 144 H104 Q96 144 96 138 Z" fill="#f6ecd2" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M114 120 H124 L114 140 H104 Z" fill="#fffaee" opacity="0.95"/>
+  <path d="M146 122 L154 138 H146 Z" fill="#d8c8a0" opacity="0.7"/>
+  <path d="M112 140 H144 L160 162 Q160 168 152 168 H104 Q96 168 96 162 Z" fill="#f6ecd2" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M114 144 H124 L114 164 H104 Z" fill="#fffaee" opacity="0.95"/>
+  <path d="M146 146 L154 162 H146 Z" fill="#d8c8a0" opacity="0.7"/>
+  <path d="M112 164 H144 L160 186 Q160 192 152 192 H104 Q96 192 96 186 Z" fill="#f6ecd2" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M114 168 H124 L114 188 H104 Z" fill="#fffaee" opacity="0.95"/>
+  <path d="M146 170 L154 186 H146 Z" fill="#d8c8a0" opacity="0.7"/>
+  <path d="M110 192 H146 V214 H110 Z" fill="#c8642a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M78 212 H178 L170 236 H86 Z" fill="#8a3a12" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M90 216 H120 L118 230 H94 Z" fill="#ee9250" opacity="0.6"/>
+  <circle cx="100" cy="224" r="4" fill="#ffc890" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" />
+  <circle cx="156" cy="224" r="4" fill="#ffc890" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" />
+  </g>
+</svg>

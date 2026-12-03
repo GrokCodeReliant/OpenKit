@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-bind-nipping-press">
+  <!-- Open Kit CC0 original geometry: compact cast-iron and walnut tabletop bookbinding screw press with two parallel press plates, a central vertical threaded screw, and a curved brass top wheel handle clamping a burgundy book block. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-bind-nipping-press</title>
+  <g transform="translate(0 2) translate(128 128) scale(0.96) translate(-128 -128)">
+  <path d="M36 206 H220 V228 Q220 234 214 234 H42 Q36 234 36 228 Z" fill="#5e3a24" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M42 210 H214 V215 H42 Z" fill="#8a5a38" opacity="0.85"/>
+  <path d="M50 62 H66 V206 H50 Z" fill="#4a505c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M53 70 H57 V200 H53 Z" fill="#7a8290" opacity="0.8"/>
+  <path d="M190 62 H206 V206 H190 Z" fill="#4a505c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M193 70 H197 V200 H193 Z" fill="#7a8290" opacity="0.8"/>
+  <path d="M72 148 H184 V196 H72 Z" fill="#f6ecd0" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M78 160 H178" fill="none" stroke="#dccfa6" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+  <path d="M78 170 H178" fill="none" stroke="#dccfa6" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+  <path d="M78 180 H178" fill="none" stroke="#dccfa6" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+  <path d="M72 148 H184 V158 H72 Z" fill="#7a1426" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M72 186 H184 V196 H72 Z" fill="#7a1426" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M78 150 H178 V153 H78 Z" fill="#b0304a" opacity="0.9"/>
+  <path d="M64 196 H192 V208 H64 Z" fill="#4a505c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M64 134 H192 V148 H64 Z" fill="#4a505c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M70 137 H186 V140 H70 Z" fill="#7a8290" opacity="0.9"/>
+  <path d="M118 134 V70 H138 V134 Z" fill="#7a8290" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M120 87 L136 79" fill="none" stroke="#2a2e38" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" opacity="0.85"/>
+  <path d="M120 99 L136 91" fill="none" stroke="#2a2e38" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" opacity="0.85"/>
+  <path d="M120 111 L136 103" fill="none" stroke="#2a2e38" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" opacity="0.85"/>
+  <path d="M120 123 L136 115" fill="none" stroke="#2a2e38" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" opacity="0.85"/>
+  <path d="M44 54 H212 V76 H44 Z" fill="#4a505c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M50 58 H206 V62 H50 Z" fill="#7a8290" opacity="0.85"/>
+  <circle cx="128" cy="46" r="11" fill="#c8963a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <ellipse cx="128" cy="36" rx="54" ry="14" fill="none" stroke="#1c161e" stroke-width="16"/>
+  <ellipse cx="128" cy="36" rx="54" ry="14" fill="none" stroke="#c8963a" stroke-width="8"/>
+  <ellipse cx="128" cy="33" rx="54" ry="14" fill="none" stroke="#fff0b0" stroke-width="2.4" stroke-dasharray="70 400" transform="rotate(-8 128 33)" opacity="0.9"/>
+  </g>
+</svg>

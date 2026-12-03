@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-rail-bell-stand">
+  <!-- Open Kit CC0 original geometry: cast iron conductor bell stand with a gleaming brass bell hung from a curved bracket arm and a pull cord with a burgundy tassel. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-rail-bell-stand</title>
+  <ellipse cx="126" cy="222" rx="92" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(-14 3)">
+  <path d="M88 206 L96 182 L160 182 L168 206 Z" fill="#22222c" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="100" y="170" width="56" height="14" rx="2" fill="#8a1e34" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round"/>
+  <rect x="114" y="70" width="28" height="102" rx="2" fill="#3a3a46" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="118" y="74" width="3" height="94" fill="#ffffff" fill-opacity="0.3"/>
+  <rect x="109" y="84" width="38" height="8" rx="2" fill="#d8aa44" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <rect x="109" y="150" width="38" height="8" rx="2" fill="#d8aa44" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <ellipse cx="128" cy="66" rx="16" ry="8" fill="#3a3a46" stroke="#1c161e" stroke-width="4.4" />
+  <path d="M138 64 L196 64 Q210 64 210 78" fill="none" stroke="#1c161e" stroke-width="14" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M138 64 L196 64 Q210 64 210 78" fill="none" stroke="#3a3a46" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M138 100 Q170 100 190 66" fill="none" stroke="#1c161e" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M138 100 Q170 100 190 66" fill="none" stroke="#3a3a46" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="202" y="76" width="16" height="10" rx="2" fill="#9a6e1a" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round"/>
+  <path d="M196 88 C196 100 184 104 182 126 L178 134 L242 134 L238 126 C236 104 224 100 224 88 Z" fill="#d8aa44" stroke="#1c161e" stroke-width="4.8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M200 92 C200 104 190 108 188 126" fill="none" stroke="#f6dc88" stroke-width="3.6" stroke-linecap="round" stroke-opacity="0.85"/>
+  <ellipse cx="210" cy="134" rx="32" ry="6" fill="#9a6e1a" stroke="#1c161e" stroke-width="4" />
+  <ellipse cx="210" cy="140" rx="6" ry="6" fill="#3a3a46" stroke="#1c161e" stroke-width="3.4" />
+  <path d="M210 144 C214 160 204 172 210 184" fill="none" stroke="#1c161e" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M210 144 C214 160 204 172 210 184" fill="none" stroke="#f4ecd4" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M205 184 L215 184 L217 198 L203 198 Z" fill="#8a1e34" stroke="#1c161e" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+</svg>

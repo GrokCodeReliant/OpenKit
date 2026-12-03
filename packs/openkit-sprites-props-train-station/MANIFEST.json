@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-sprites-props-train-station",
+  "family": "train-station-props",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "world-prop footing: floor-contact centre near x=128, y=216 on the untrimmed 256x256 canvas; pivot (128, 216); the soft contact shadow sits under the footing",
+  "layout": "sprites/<name>.svg + sprites/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and are listed in the checksum file",
+  "items": [
+    {
+      "id": "prop-rail-ticket-booth",
+      "kind": "sprite",
+      "function": "classic arched wooden station ticket kiosk in forest green with an arched brass barred ticket window a brass counter ledge and a scalloped burgundy and cream canopy eave",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-rail-ticket-booth.svg",
+      "png": "sprites/prop-rail-ticket-booth.png",
+      "sha256_svg": "8e8a77645e872019d56942a2106178eb62a4f6de5da956e1bd5070c0e5ac5e58",
+      "bytes_svg": 4340,
+      "sha256_png": "86ce9933f62a5b252d6e418f893904bb45aa040fb455c5bb8e2bd02ea34586e3",
+      "bytes_png": 8099
+    },
+    {
+      "id": "prop-rail-platform-gate",
+      "kind": "sprite",
+      "function": "waist high forest green platform gate with parallel vertical pickets between oak rails hung between two cast iron posts with brass ball finials",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-rail-platform-gate.svg",
+      "png": "sprites/prop-rail-platform-gate.png",
+      "sha256_svg": "1cdbf88b5aecb249a59067b20c907c91e9f804e6438298ae303a51739ba7eb8c",
+      "bytes_svg": 5161,
+      "sha256_png": "e7b02dd3038093ce15a7c7cf1c9cadb46bd376501dd0558a25b7377637968b8d",
+      "bytes_png": 5377
+    },
+    {
+      "id": "prop-rail-semaphore-signal",
+      "kind": "sprite",
+      "function": "tall cast iron railway semaphore signal on a stepped post with an angled red and white blade and a small amber and green lamp housing",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-rail-semaphore-signal.svg",
+      "png": "sprites/prop-rail-semaphore-signal.png",
+      "sha256_svg": "1489d171b363ac0c39d7e5677447a1849e992c85801e0ccd738c98d86f74cc2d",
+      "bytes_svg": 2799,
+      "sha256_png": "8f6f3562c9b2274d1ff4c20c3392773d943dec780e4d064707fda66a7d55d4e0",
+      "bytes_png": 8722
+    },
+    {
+      "id": "prop-rail-water-column",
+      "kind": "sprite",
+      "function": "classic cast iron locomotive trackside water crane with a fluted vertical standpipe a pivoting horizontal spout arm and a hanging canvas hose",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-rail-water-column.svg",
+      "png": "sprites/prop-rail-water-column.png",
+      "sha256_svg": "cd893a6a8038ac20651e38e020fde14d1c5a25fa204d45ad9fb98db6dd2cf077",
+      "bytes_svg": 3748,
+      "sha256_png": "363fd3d938d7eda48364019f1af644d582ec9dc1b7a044d9a296174554aae6bf",
+      "bytes_png": 8604
+    },
+    {
+      "id": "prop-rail-bell-stand",
+      "kind": "sprite",
+      "function": "cast iron conductor bell stand with a gleaming brass bell hung from a curved bracket arm and a pull cord with a burgundy tassel",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-rail-bell-stand.svg",
+      "png": "sprites/prop-rail-bell-stand.png",
+      "sha256_svg": "d1395ab1768df7fa21f6636a8322da74192cafaa5f108be2e72cd80cfbc0be7b",
+      "bytes_svg": 3103,
+      "sha256_png": "41a24ca9122e47ce3d5f3decf04150eda8fadd03b6a3519e13bb8dbfbdd8da2b",
+      "bytes_png": 10948
+    },
+    {
+      "id": "prop-rail-mail-catcher",
+      "kind": "sprite",
+      "function": "trackside oak and cast iron mail catcher post with a swing arm and two burgundy leather mail pouches hanging from brass hooks",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-rail-mail-catcher.svg",
+      "png": "sprites/prop-rail-mail-catcher.png",
+      "sha256_svg": "e06f0e0d516370adb37f594215095ad707cce6836185e23113cf97ea13ccb910",
+      "bytes_svg": 3647,
+      "sha256_png": "4dc79453bc176ecc91ee6c92bc233b26e95a5cec2f3c2e53dad8f2838622af48",
+      "bytes_png": 8853
+    },
+    {
+      "id": "prop-rail-luggage-locker",
+      "kind": "sprite",
+      "function": "bank of three forest green left luggage lockers in an oak case with parallel vertical doors vent slits brass number plates and keyholes",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-rail-luggage-locker.svg",
+      "png": "sprites/prop-rail-luggage-locker.png",
+      "sha256_svg": "89b1011fd312b4fe654452259be3c61496037c9c86df6c079074583aa42fd05e",
+      "bytes_svg": 5552,
+      "sha256_png": "5fb8cf9bdfd076e17cdabaef5590913bc2e12d0e4fcd5e78bb151d6197b2abdc",
+      "bytes_png": 5232
+    },
+    {
+      "id": "prop-rail-switch-stand",
+      "kind": "sprite",
+      "function": "cast iron railway switch stand with a round red and cream target disc a small amber lamp and a ball tipped throw lever",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-rail-switch-stand.svg",
+      "png": "sprites/prop-rail-switch-stand.png",
+      "sha256_svg": "1627390603a452a3c2fc1119af10a5e662180ef4eca2319c9dbcb5fb36332988",
+      "bytes_svg": 2917,
+      "sha256_png": "f1a7065dc7da1cd87cfad1e8bd727ff143666a99de7bf83a6f50a81176b27e4f",
+      "bytes_png": 10373
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "687313f1dd8e91091ba1f2d6f0dd59268c46352c6f44de26dc6d162d40ed6386",
+      "bytes": 3339
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "d15a11dd8b1ff419626d790d8c7d4f6b85f597678c7551f909c48b85f0613d4f",
+      "bytes": 973
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "88452b26cbae78ff08e57e875f9f50ca14cd28d3daf4685d8ac856d25e05e970",
+      "bytes": 3883
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "7431e9977dee48a6f0c368954c62c99f8fb118a660407d3f6326f5d8f9169896",
+      "bytes": 61601
+    },
+    {
+      "path": "sprites/prop-rail-bell-stand.png",
+      "sha256": "41a24ca9122e47ce3d5f3decf04150eda8fadd03b6a3519e13bb8dbfbdd8da2b",
+      "bytes": 10948
+    },
+    {
+      "path": "sprites/prop-rail-bell-stand.svg",
+      "sha256": "d1395ab1768df7fa21f6636a8322da74192cafaa5f108be2e72cd80cfbc0be7b",
+      "bytes": 3103
+    },
+    {
+      "path": "sprites/prop-rail-luggage-locker.png",
+      "sha256": "5fb8cf9bdfd076e17cdabaef5590913bc2e12d0e4fcd5e78bb151d6197b2abdc",
+      "bytes": 5232
+    },
+    {
+      "path": "sprites/prop-rail-luggage-locker.svg",
+      "sha256": "89b1011fd312b4fe654452259be3c61496037c9c86df6c079074583aa42fd05e",
+      "bytes": 5552
+    },
+    {
+      "path": "sprites/prop-rail-mail-catcher.png",
+      "sha256": "4dc79453bc176ecc91ee6c92bc233b26e95a5cec2f3c2e53dad8f2838622af48",
+      "bytes": 8853
+    },
+    {
+      "path": "sprites/prop-rail-mail-catcher.svg",
+      "sha256": "e06f0e0d516370adb37f594215095ad707cce6836185e23113cf97ea13ccb910",
+      "bytes": 3647
+    },
+    {
+      "path": "sprites/prop-rail-platform-gate.png",
+      "sha256": "e7b02dd3038093ce15a7c7cf1c9cadb46bd376501dd0558a25b7377637968b8d",
+      "bytes": 5377
+    },
+    {
+      "path": "sprites/prop-rail-platform-gate.svg",
+      "sha256": "1cdbf88b5aecb249a59067b20c907c91e9f804e6438298ae303a51739ba7eb8c",
+      "bytes": 5161
+    },
+    {
+      "path": "sprites/prop-rail-semaphore-signal.png",
+      "sha256": "8f6f3562c9b2274d1ff4c20c3392773d943dec780e4d064707fda66a7d55d4e0",
+      "bytes": 8722
+    },
+    {
+      "path": "sprites/prop-rail-semaphore-signal.svg",
+      "sha256": "1489d171b363ac0c39d7e5677447a1849e992c85801e0ccd738c98d86f74cc2d",
+      "bytes": 2799
+    },
+    {
+      "path": "sprites/prop-rail-switch-stand.png",
+      "sha256": "f1a7065dc7da1cd87cfad1e8bd727ff143666a99de7bf83a6f50a81176b27e4f",
+      "bytes": 10373
+    },
+    {
+      "path": "sprites/prop-rail-switch-stand.svg",
+      "sha256": "1627390603a452a3c2fc1119af10a5e662180ef4eca2319c9dbcb5fb36332988",
+      "bytes": 2917
+    },
+    {
+      "path": "sprites/prop-rail-ticket-booth.png",
+      "sha256": "86ce9933f62a5b252d6e418f893904bb45aa040fb455c5bb8e2bd02ea34586e3",
+      "bytes": 8099
+    },
+    {
+      "path": "sprites/prop-rail-ticket-booth.svg",
+      "sha256": "8e8a77645e872019d56942a2106178eb62a4f6de5da956e1bd5070c0e5ac5e58",
+      "bytes": 4340
+    },
+    {
+      "path": "sprites/prop-rail-water-column.png",
+      "sha256": "363fd3d938d7eda48364019f1af644d582ec9dc1b7a044d9a296174554aae6bf",
+      "bytes": 8604
+    },
+    {
+      "path": "sprites/prop-rail-water-column.svg",
+      "sha256": "cd893a6a8038ac20651e38e020fde14d1c5a25fa204d45ad9fb98db6dd2cf077",
+      "bytes": 3748
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-tinsmith-sliproll-former">
+  <!-- Open Kit CC0 original geometry: cast iron slip roll former on straight side frames with three parallel tinplate rollers a side crank and a curved tin sheet emerging. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-tinsmith-sliproll-former</title>
+  <ellipse cx="128" cy="222" rx="100" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <path d="M52 206 L56 90 Q64 78 72 90 L76 206 Z" fill="#3e3e46" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M60 196 L61 96" fill="none" stroke="#62626e" stroke-width="2" stroke-opacity="1" stroke-linecap="round"/>
+  <path d="M180 206 L184 90 Q192 78 200 90 L204 206 Z" fill="#3e3e46" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M188 196 L189 96" fill="none" stroke="#62626e" stroke-width="2" stroke-opacity="1" stroke-linecap="round"/>
+  <path d="M84 142 L140 142 Q168 144 170 162 Q170 180 150 182 Q134 182 134 168" fill="none" stroke="#1c161e" stroke-width="10" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M84 142 L140 142 Q168 144 170 162 Q170 180 150 182 Q134 182 134 168" fill="none" stroke="#d4dbe2" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="72" y="91" width="112" height="14" rx="7" fill="#8e98a4" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M76 95 L180 95" fill="none" stroke="#f6faff" stroke-width="2" stroke-opacity="1" stroke-linecap="round"/>
+  <rect x="72" y="109" width="112" height="14" rx="7" fill="#8e98a4" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M76 113 L180 113" fill="none" stroke="#f6faff" stroke-width="2" stroke-opacity="1" stroke-linecap="round"/>
+  <rect x="72" y="129" width="112" height="14" rx="7" fill="#62626e" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M76 133 L180 133" fill="none" stroke="#f6faff" stroke-width="2" stroke-opacity="1" stroke-linecap="round"/>
+  <rect x="60" y="186" width="136" height="8" rx="1" fill="#24242c" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="196" cy="98" rx="8" ry="8" fill="#24242c" stroke="#1c161e" stroke-width="3" />
+  <path d="M196 98 L220 80" fill="none" stroke="#1c161e" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M196 98 L220 80" fill="none" stroke="#62626e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="216" y="62" width="8" height="20" rx="3" fill="#b07c44" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  </g>
+</svg>

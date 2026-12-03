@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-sprites-props-aquarium-gallery",
+  "family": "aquarium-gallery-props",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "world-prop footing: floor-contact centre near x=128, y=216 on the untrimmed 256x256 canvas; pivot (128, 216); the soft contact shadow sits under the footing",
+  "layout": "sprites/<name>.svg + sprites/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and are listed in the checksum file",
+  "items": [
+    {
+      "id": "prop-aqua-kelp-tank",
+      "kind": "sprite",
+      "function": "tall brass and slate arched glass aquarium tank glowing teal green with swaying kelp fronds small golden fish and rising bubbles",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-aqua-kelp-tank.svg",
+      "png": "sprites/prop-aqua-kelp-tank.png",
+      "sha256_svg": "a8932cff4eff018ff18cb565479d1646f56ad696cd25ce8586f4a670d6fe298d",
+      "bytes_svg": 6095,
+      "sha256_png": "0256a5787b71e1ce06dc85fddc9794ef0317965d9dc538ff83f9b2709611493e",
+      "bytes_png": 19176
+    },
+    {
+      "id": "prop-aqua-jellyfish-cylinder",
+      "kind": "sprite",
+      "function": "cylindrical backlit sapphire glass column tank on a riveted brass plinth holding three translucent glowing jellyfish",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-aqua-jellyfish-cylinder.svg",
+      "png": "sprites/prop-aqua-jellyfish-cylinder.png",
+      "sha256_svg": "f90442cbccda745f566119cf6e5b21bde864db202ee8758f48b324795b5fe472",
+      "bytes_svg": 5788,
+      "sha256_png": "c55eadc694649087b00527579c53046007a9fef6cfdcd0d2aede1f2e36c244ac",
+      "bytes_png": 14834
+    },
+    {
+      "id": "prop-aqua-diving-suit",
+      "kind": "sprite",
+      "function": "vintage brass helmeted deep sea diving suit with a round glass viewport canvas suit lead boots and an air hose on a wooden display base",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-aqua-diving-suit.svg",
+      "png": "sprites/prop-aqua-diving-suit.png",
+      "sha256_svg": "38c7ea9d35823394302807f5d3e23fbf1a0abd41e49f4dd12c3d912f6740ad14",
+      "bytes_svg": 5213,
+      "sha256_png": "3803b55c07e17a976a46b7fb89839a5bedde3b37212a880d48fcae91ac52b658",
+      "bytes_png": 16109
+    },
+    {
+      "id": "prop-aqua-tide-pool",
+      "kind": "sprite",
+      "function": "low oval cut stone touch pool basin filled with shallow turquoise water holding a pink sea anemone an orange five arm sea star and pebbles",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-aqua-tide-pool.svg",
+      "png": "sprites/prop-aqua-tide-pool.png",
+      "sha256_svg": "766c6d0be22ea3febc6601d85b88a620650190743e02015bec8c19b81d70cca1",
+      "bytes_svg": 7943,
+      "sha256_png": "70f7486ac66b3a0406a89baa0a69377902f55abca5bef25492242d46cf846e6f",
+      "bytes_png": 17972
+    },
+    {
+      "id": "prop-aqua-filter-sump",
+      "kind": "sprite",
+      "function": "industrial brass and copper marine aeration and filtration unit with a curved sight glass pipe a five spoke valve wheel and a bubbling glass chamber",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-aqua-filter-sump.svg",
+      "png": "sprites/prop-aqua-filter-sump.png",
+      "sha256_svg": "33fcbe9247c3b34d8a72e5c192bb08d825e91665593bfb6f4d5a7e59f93cc7c9",
+      "bytes_svg": 6491,
+      "sha256_png": "681b97f7525c3654057ad8f2166febee99528f68162cf3bc56d73c2845907991",
+      "bytes_png": 12878
+    },
+    {
+      "id": "prop-aqua-reef-display",
+      "kind": "sprite",
+      "function": "wide rectangular mahogany framed coral reef aquarium on a stand housing branching coral a purple sea fan and a clownfish",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-aqua-reef-display.svg",
+      "png": "sprites/prop-aqua-reef-display.png",
+      "sha256_svg": "9a265ad571340c8160531f718f51386e45b938ac361aa0b686795313f195b3d0",
+      "bytes_svg": 7320,
+      "sha256_png": "45d7447b5e559e38fb4cf257a90edba2a9188668ce474374351bea4e1e70e802",
+      "bytes_png": 10724
+    },
+    {
+      "id": "prop-aqua-sea-turtle-statue",
+      "kind": "sprite",
+      "function": "verdigris bronze sea turtle sculpture with a scuted shell and four flippers on a stepped basalt plinth with a plain brass plate",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-aqua-sea-turtle-statue.svg",
+      "png": "sprites/prop-aqua-sea-turtle-statue.png",
+      "sha256_svg": "391793d9cb7c18d1127d3639a27c4d6dfdf96d513d9cf6a12cf6f94cc0cb2575",
+      "bytes_svg": 3383,
+      "sha256_png": "64a450fb6b669e0a00b72307f9c3a8d324da3ced1dfcf4c64f5c9c080b5a6869",
+      "bytes_png": 14289
+    },
+    {
+      "id": "prop-aqua-bathysphere-pod",
+      "kind": "sprite",
+      "function": "riveted steel spherical deep sea observation bathysphere on a timber cradle with a thick circular brass ringed glass porthole and a top hatch with a lifting ring",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-aqua-bathysphere-pod.svg",
+      "png": "sprites/prop-aqua-bathysphere-pod.png",
+      "sha256_svg": "1cbe05eb87900be6c07127b96c90124d9cf42eca46d9cee896dec79b4f22b31f",
+      "bytes_svg": 4528,
+      "sha256_png": "26a71bfa12550e7ae1d6970132954adb23a26e5640f15ddcfc793b8c8bad218c",
+      "bytes_png": 19711
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "f63e5dc9e07dfec0c3eb4ff9a371d39bb8c8d39ae8c2665150630be44e72dc67",
+      "bytes": 2760
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "ab9f4e57d8a16057f398274752eef19fb09bf3844869beee23f2c1777b7f65b3",
+      "bytes": 986
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "2aeab3292f5e956424e1548859a5eec1ba843221b12c12586d2121fda9f16e5c",
+      "bytes": 3882
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "60ef2c1b7838f94196148b3be665fff65261954731f6d0285c4024cc8aa5de37",
+      "bytes": 117683
+    },
+    {
+      "path": "sprites/prop-aqua-bathysphere-pod.png",
+      "sha256": "26a71bfa12550e7ae1d6970132954adb23a26e5640f15ddcfc793b8c8bad218c",
+      "bytes": 19711
+    },
+    {
+      "path": "sprites/prop-aqua-bathysphere-pod.svg",
+      "sha256": "1cbe05eb87900be6c07127b96c90124d9cf42eca46d9cee896dec79b4f22b31f",
+      "bytes": 4528
+    },
+    {
+      "path": "sprites/prop-aqua-diving-suit.png",
+      "sha256": "3803b55c07e17a976a46b7fb89839a5bedde3b37212a880d48fcae91ac52b658",
+      "bytes": 16109
+    },
+    {
+      "path": "sprites/prop-aqua-diving-suit.svg",
+      "sha256": "38c7ea9d35823394302807f5d3e23fbf1a0abd41e49f4dd12c3d912f6740ad14",
+      "bytes": 5213
+    },
+    {
+      "path": "sprites/prop-aqua-filter-sump.png",
+      "sha256": "681b97f7525c3654057ad8f2166febee99528f68162cf3bc56d73c2845907991",
+      "bytes": 12878
+    },
+    {
+      "path": "sprites/prop-aqua-filter-sump.svg",
+      "sha256": "33fcbe9247c3b34d8a72e5c192bb08d825e91665593bfb6f4d5a7e59f93cc7c9",
+      "bytes": 6491
+    },
+    {
+      "path": "sprites/prop-aqua-jellyfish-cylinder.png",
+      "sha256": "c55eadc694649087b00527579c53046007a9fef6cfdcd0d2aede1f2e36c244ac",
+      "bytes": 14834
+    },
+    {
+      "path": "sprites/prop-aqua-jellyfish-cylinder.svg",
+      "sha256": "f90442cbccda745f566119cf6e5b21bde864db202ee8758f48b324795b5fe472",
+      "bytes": 5788
+    },
+    {
+      "path": "sprites/prop-aqua-kelp-tank.png",
+      "sha256": "0256a5787b71e1ce06dc85fddc9794ef0317965d9dc538ff83f9b2709611493e",
+      "bytes": 19176
+    },
+    {
+      "path": "sprites/prop-aqua-kelp-tank.svg",
+      "sha256": "a8932cff4eff018ff18cb565479d1646f56ad696cd25ce8586f4a670d6fe298d",
+      "bytes": 6095
+    },
+    {
+      "path": "sprites/prop-aqua-reef-display.png",
+      "sha256": "45d7447b5e559e38fb4cf257a90edba2a9188668ce474374351bea4e1e70e802",
+      "bytes": 10724
+    },
+    {
+      "path": "sprites/prop-aqua-reef-display.svg",
+      "sha256": "9a265ad571340c8160531f718f51386e45b938ac361aa0b686795313f195b3d0",
+      "bytes": 7320
+    },
+    {
+      "path": "sprites/prop-aqua-sea-turtle-statue.png",
+      "sha256": "64a450fb6b669e0a00b72307f9c3a8d324da3ced1dfcf4c64f5c9c080b5a6869",
+      "bytes": 14289
+    },
+    {
+      "path": "sprites/prop-aqua-sea-turtle-statue.svg",
+      "sha256": "391793d9cb7c18d1127d3639a27c4d6dfdf96d513d9cf6a12cf6f94cc0cb2575",
+      "bytes": 3383
+    },
+    {
+      "path": "sprites/prop-aqua-tide-pool.png",
+      "sha256": "70f7486ac66b3a0406a89baa0a69377902f55abca5bef25492242d46cf846e6f",
+      "bytes": 17972
+    },
+    {
+      "path": "sprites/prop-aqua-tide-pool.svg",
+      "sha256": "766c6d0be22ea3febc6601d85b88a620650190743e02015bec8c19b81d70cca1",
+      "bytes": 7943
+    }
+  ]
+}

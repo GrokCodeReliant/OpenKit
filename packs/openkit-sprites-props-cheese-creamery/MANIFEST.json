@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-sprites-props-cheese-creamery",
+  "family": "cheese-creamery-props",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "world-prop footing: floor-contact centre near x=128, y=216 on the untrimmed 256x256 canvas; pivot (128, 216); the soft contact shadow sits under the footing",
+  "layout": "sprites/<name>.svg + sprites/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and are listed in the checksum file",
+  "items": [
+    {
+      "id": "prop-creamery-curd-shredder",
+      "kind": "sprite",
+      "function": "beech curd shredder with a spruce hopper of ivory curds a toothed tin roller a side crank and a tin pail catching shredded curds below",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-creamery-curd-shredder.svg",
+      "png": "sprites/prop-creamery-curd-shredder.png",
+      "sha256_svg": "76ee89a8339343e60d46cb80f243a0c5374c6ff9305fa13464ade3720055e27f",
+      "bytes_svg": 3428,
+      "sha256_png": "3a842c964fcd03fe50a7c9656212e2b481a4a228634a0cb8242593c7928bdb9b",
+      "bytes_png": 8694
+    },
+    {
+      "id": "prop-creamery-ripening-boards",
+      "kind": "sprite",
+      "function": "tall pale spruce ripening boards with four level shelves of golden pale rind and crimson waxed cheese wheels on straight uprights",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-creamery-ripening-boards.svg",
+      "png": "sprites/prop-creamery-ripening-boards.png",
+      "sha256_svg": "dc9be0b7a249ff5b26268f6ad851e3494f0268a63bd53e5ab46d7c61b5f6935e",
+      "bytes_svg": 6463,
+      "sha256_png": "7499770a073d236407d6fa9430b866e5e4a4cf9c9ec8e779903f655ae0755d05",
+      "bytes_png": 10810
+    },
+    {
+      "id": "prop-creamery-curd-drainer",
+      "kind": "sprite",
+      "function": "sloped beechwood curd draining table with three perforated tin cheese hoops of ivory curds and a spout dripping whey into a tin pail",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-creamery-curd-drainer.svg",
+      "png": "sprites/prop-creamery-curd-drainer.png",
+      "sha256_svg": "5de78cf60e1e33a10a6c94e69f564c1c26c57e4ca11f31771007fe220302d6e7",
+      "bytes_svg": 5465,
+      "sha256_png": "d556214fdedf8dd5cabf294f4c91a6d99458bcc0de0f151f3c39d124b4040951",
+      "bytes_png": 9768
+    },
+    {
+      "id": "prop-creamery-butterprint-wallboard",
+      "kind": "sprite",
+      "function": "freestanding beech wallboard with two ledges holding carved wooden butter print stamps and golden butter pats pressed with five petal flowers",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-creamery-butterprint-wallboard.svg",
+      "png": "sprites/prop-creamery-butterprint-wallboard.png",
+      "sha256_svg": "6b0484fe9a9679b1289447f81c166586a8d309de6e1970dd16aeb0dd6c17a0a5",
+      "bytes_svg": 5637,
+      "sha256_png": "e10158e2bf984d37c67d31ba0f1dd36c611e936c31cf3200996b9e1fd65b82fb",
+      "bytes_png": 7909
+    },
+    {
+      "id": "prop-creamery-brining-saltpan",
+      "kind": "sprite",
+      "function": "heavy slate brining saltpan on stone feet filled with pale brine and two floating ivory and pale rind cheese rounds with salt crystals on the rim",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-creamery-brining-saltpan.svg",
+      "png": "sprites/prop-creamery-brining-saltpan.png",
+      "sha256_svg": "11e44bcbf38f1ac6a0023989c9acf7a2ae2b1ed211c282318b404913e6de37ce",
+      "bytes_svg": 2940,
+      "sha256_png": "8a5cea6bfec64ca8c35c21f29766bc8379745febafe4cca8e7c87dd3052db21d",
+      "bytes_png": 4657
+    },
+    {
+      "id": "prop-creamery-smoke-larder",
+      "kind": "sprite",
+      "function": "tall open beech smoke larder with a rail of smoked amber cheese gourds hanging on linen cords at staggered heights over a glowing ember tray with smoke rising from the vent",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-creamery-smoke-larder.svg",
+      "png": "sprites/prop-creamery-smoke-larder.png",
+      "sha256_svg": "1a30d6723f16279803f37adb5d40a45591c4457e11e2f49ad114df92649bf353",
+      "bytes_svg": 4653,
+      "sha256_png": "138d7cb5835bc6097a988a803394373b18115d495353bb1375e955abd38a535f",
+      "bytes_png": 6152
+    },
+    {
+      "id": "prop-creamery-whey-skimmer",
+      "kind": "sprite",
+      "function": "tall pale spruce utensil post on a block foot with staggered side pegs hanging a perforated copper skimmer and a tin curd harp of parallel wires beside a resting butter paddle",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-creamery-whey-skimmer.svg",
+      "png": "sprites/prop-creamery-whey-skimmer.png",
+      "sha256_svg": "e600854b588012179501f8faec6503e41a36bf457c4a0957eabd411a94fb04e5",
+      "bytes_svg": 3424,
+      "sha256_png": "5b15002dbbe2eb048d4cc81e653f98eb35177ef0061f6b41b4e559eb5adad268",
+      "bytes_png": 6022
+    },
+    {
+      "id": "prop-creamery-tasting-butcherblock",
+      "kind": "sprite",
+      "function": "stout beech butcherblock tasting counter with a half cut golden cheese wheel showing eyes a crimson wax dipped round and a curved bow wire slicer",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-creamery-tasting-butcherblock.svg",
+      "png": "sprites/prop-creamery-tasting-butcherblock.png",
+      "sha256_svg": "a9b062ac17173ca8b3d8658f62d53a216afb5c25465d2239aa896a8e8b596574",
+      "bytes_svg": 3202,
+      "sha256_png": "db6c65778303482a0b5ba4e23a6fa551bacf64b1f865cb456cc1a6d3b7e4ceca",
+      "bytes_png": 7933
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "3adde3c198f95dc2f6a6e06564521017a931e7b8c972dd88787c4dd14bd47301",
+      "bytes": 2548
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "cfb677e344e065ca592309a6be7bdb126dec5cee94b84e69a25a8ef02c32493f",
+      "bytes": 1032
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "c7020e6af8c3bff01a32619fd8f846e036a86ede2d223249e93f9b0f447e7572",
+      "bytes": 3903
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "dd893e5b1c10c48d06c9b061198750253a34d9359ebaaa49eab8421e603ed123",
+      "bytes": 64851
+    },
+    {
+      "path": "sprites/prop-creamery-brining-saltpan.png",
+      "sha256": "8a5cea6bfec64ca8c35c21f29766bc8379745febafe4cca8e7c87dd3052db21d",
+      "bytes": 4657
+    },
+    {
+      "path": "sprites/prop-creamery-brining-saltpan.svg",
+      "sha256": "11e44bcbf38f1ac6a0023989c9acf7a2ae2b1ed211c282318b404913e6de37ce",
+      "bytes": 2940
+    },
+    {
+      "path": "sprites/prop-creamery-butterprint-wallboard.png",
+      "sha256": "e10158e2bf984d37c67d31ba0f1dd36c611e936c31cf3200996b9e1fd65b82fb",
+      "bytes": 7909
+    },
+    {
+      "path": "sprites/prop-creamery-butterprint-wallboard.svg",
+      "sha256": "6b0484fe9a9679b1289447f81c166586a8d309de6e1970dd16aeb0dd6c17a0a5",
+      "bytes": 5637
+    },
+    {
+      "path": "sprites/prop-creamery-curd-drainer.png",
+      "sha256": "d556214fdedf8dd5cabf294f4c91a6d99458bcc0de0f151f3c39d124b4040951",
+      "bytes": 9768
+    },
+    {
+      "path": "sprites/prop-creamery-curd-drainer.svg",
+      "sha256": "5de78cf60e1e33a10a6c94e69f564c1c26c57e4ca11f31771007fe220302d6e7",
+      "bytes": 5465
+    },
+    {
+      "path": "sprites/prop-creamery-curd-shredder.png",
+      "sha256": "3a842c964fcd03fe50a7c9656212e2b481a4a228634a0cb8242593c7928bdb9b",
+      "bytes": 8694
+    },
+    {
+      "path": "sprites/prop-creamery-curd-shredder.svg",
+      "sha256": "76ee89a8339343e60d46cb80f243a0c5374c6ff9305fa13464ade3720055e27f",
+      "bytes": 3428
+    },
+    {
+      "path": "sprites/prop-creamery-ripening-boards.png",
+      "sha256": "7499770a073d236407d6fa9430b866e5e4a4cf9c9ec8e779903f655ae0755d05",
+      "bytes": 10810
+    },
+    {
+      "path": "sprites/prop-creamery-ripening-boards.svg",
+      "sha256": "dc9be0b7a249ff5b26268f6ad851e3494f0268a63bd53e5ab46d7c61b5f6935e",
+      "bytes": 6463
+    },
+    {
+      "path": "sprites/prop-creamery-smoke-larder.png",
+      "sha256": "138d7cb5835bc6097a988a803394373b18115d495353bb1375e955abd38a535f",
+      "bytes": 6152
+    },
+    {
+      "path": "sprites/prop-creamery-smoke-larder.svg",
+      "sha256": "1a30d6723f16279803f37adb5d40a45591c4457e11e2f49ad114df92649bf353",
+      "bytes": 4653
+    },
+    {
+      "path": "sprites/prop-creamery-tasting-butcherblock.png",
+      "sha256": "db6c65778303482a0b5ba4e23a6fa551bacf64b1f865cb456cc1a6d3b7e4ceca",
+      "bytes": 7933
+    },
+    {
+      "path": "sprites/prop-creamery-tasting-butcherblock.svg",
+      "sha256": "a9b062ac17173ca8b3d8658f62d53a216afb5c25465d2239aa896a8e8b596574",
+      "bytes": 3202
+    },
+    {
+      "path": "sprites/prop-creamery-whey-skimmer.png",
+      "sha256": "5b15002dbbe2eb048d4cc81e653f98eb35177ef0061f6b41b4e559eb5adad268",
+      "bytes": 6022
+    },
+    {
+      "path": "sprites/prop-creamery-whey-skimmer.svg",
+      "sha256": "e600854b588012179501f8faec6503e41a36bf457c4a0957eabd411a94fb04e5",
+      "bytes": 3424
+    }
+  ]
+}

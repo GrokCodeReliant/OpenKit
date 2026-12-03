@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-alch-apothecary-scale">
+  <!-- Open Kit CC0 original geometry: brass balance scale with an arched beam, suspended curved pans and a turned base. Inventory icon; visual center alignment on 256 canvas (not an engine ground pivot). No fonts/scripts/external refs. -->
+  <title>icon-alch-apothecary-scale</title>
+  <g transform="translate(-8 8) translate(128 128) scale(0.8) translate(-128 -128)">
+  <ellipse cx="128" cy="226" rx="66" ry="14" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <ellipse cx="128" cy="222" rx="56" ry="9" fill="#d4aa58" />
+  <path d="M96 218 Q128 230 160 218 Q150 200 144 196 H112 Q106 200 96 218 Z" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M112 198 H144 L140 186 H116 Z" fill="#d4aa58" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M118 188 Q112 140 120 108 Q124 86 128 70 Q132 86 136 108 Q144 140 138 188 Z" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M122 180 Q118 140 124 112 Q126 100 128 92 Q126 120 128 180 Z" fill="#f0d890" />
+  <ellipse cx="128" cy="140" rx="12" ry="7" fill="#d4aa58" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <g transform="rotate(-7 128 66)">
+  <path d="M46 96 Q128 0 210 96" fill="none" stroke="#1c161e" stroke-width="22" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M46 96 Q128 0 210 96" fill="none" stroke="#d4aa58" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M58 88 Q128 18 198 88" fill="none" stroke="#f0d890" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <circle cx="46" cy="98" r="9" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <circle cx="210" cy="98" r="9" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <circle cx="128" cy="52" r="12" fill="#d4aa58" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <circle cx="128" cy="32" r="6" fill="#f0d890" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <path d="M46 106 L20 164" fill="none" stroke="#1c161e" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M46 106 L72 164" fill="none" stroke="#1c161e" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M46 106 L20 164" fill="none" stroke="#a88040" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M46 106 L72 164" fill="none" stroke="#a88040" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M6 162 Q46 202 86 162 Z" fill="#d4aa58" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <ellipse cx="46" cy="162" rx="40" ry="8" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <ellipse cx="42" cy="161" rx="30" ry="4" fill="#6a4a24" />
+  <path d="M210 106 L184 164" fill="none" stroke="#1c161e" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M210 106 L236 164" fill="none" stroke="#1c161e" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M210 106 L184 164" fill="none" stroke="#a88040" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M210 106 L236 164" fill="none" stroke="#a88040" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M170 162 Q210 202 250 162 Z" fill="#d4aa58" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <ellipse cx="210" cy="162" rx="40" ry="8" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <ellipse cx="206" cy="161" rx="30" ry="4" fill="#6a4a24" />
+  <circle cx="38" cy="150" r="8" fill="#5ea05a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <circle cx="54" cy="152" r="7" fill="#b4cdb0" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <ellipse cx="206" cy="156" rx="10" ry="6" fill="#f0d890" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  </g>
+  </g>
+</svg>

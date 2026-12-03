@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-baggage-cosmetic">
+  <!-- Open Kit CC0 original geometry: compact upright cream and caramel leather cosmetic train case with rounded corners, a brass key clasp and a top handle. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-baggage-cosmetic</title>
+  <g transform="translate(0 -4) translate(128 128) scale(1.06) translate(-128 -128)">
+  <path d="M101.0 72 C101.0 38 155.0 38 155.0 72" fill="none" stroke="#000" stroke-width="16" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M101.0 72 C101.0 38 155.0 38 155.0 72" fill="none" stroke="#b8742e" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M95.0 68 L107.0 68 Q110.0 68 110.0 71 L110.0 75 Q110.0 78 107.0 78 L95.0 78 Q92.0 78 92.0 75 L92.0 71 Q92.0 68 95.0 68 Z" fill="#e0b040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  <path d="M149.0 68 L161.0 68 Q164.0 68 164.0 71 L164.0 75 Q164.0 78 161.0 78 L149.0 78 Q146.0 78 146.0 75 L146.0 71 Q146.0 68 149.0 68 Z" fill="#e0b040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  <path d="M78 70 L178 70 Q200 70 200 92 L200 202 Q200 224 178 224 L78 224 Q56 224 56 202 L56 92 Q56 70 78 70 Z" fill="#f2e6c8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M78 70 L178 70 Q200 70 200 92 L200 202 Q200 224 178 224 L78 224 Q56 224 56 202 L56 92 Q56 70 78 70 Z" fill="none" stroke="#b8742e" stroke-width="7"/>
+  <path d="M60 112 L196 112 L196 124 L60 124 Z" fill="#b8742e" />
+  <path d="M78 132 L98 132 Q108 132 108 142 L108 204 Q108 214 98 214 L78 214 Q68 214 68 204 L68 142 Q68 132 78 132 Z" fill="#fffaec" opacity="0.6"/>
+  <path d="M118 108 L138 108 Q144 108 144 114 L144 132 Q144 138 138 138 L118 138 Q112 138 112 132 L112 114 Q112 108 118 108 Z" fill="#e0b040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <circle cx="128" cy="120" r="4" fill="#a8781e" />
+  <path d="M126 122 L130 122 L131 132 L125 132 Z" fill="#a8781e" />
+  <circle cx="80" cy="216" r="4" fill="#e0b040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="2" />
+  <circle cx="176" cy="216" r="4" fill="#e0b040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="2" />
+  </g>
+</svg>

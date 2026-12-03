@@ -1,0 +1,311 @@
+{
+  "pack": "openkit-tiles-andalusian-patio",
+  "family": "tiles-andalusian-patio",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "tiling_convention": "courtyard tiles on a 256x256 map cell; seamless-xy courtyard tiles repeat on both axes, the acequia margin and honeystone archway repeat left to right, the alberca and alcorque overlays keep alpha for any courtyard floor",
+  "layout": "tiles/<name>.svg + tiles/<name>.png; sheet/CONTACT_SHEET.png; sheet/SEAM_PREVIEW.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and sit outside in files[]",
+  "items": [
+    {
+      "id": "tile-clayyard-kiln-quarries",
+      "kind": "tile",
+      "function": "seamless kiln-baked sienna and apricot terracotta floor quarries of varied length in staggered running bond, each with a fired flash, set in sandy lime mortar",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-clayyard-kiln-quarries.svg",
+      "png": "tiles/tile-clayyard-kiln-quarries.png",
+      "sha256_svg": "16c791dd70bee7bdfb7ad8057c0b065ef45a5d727ebea19d1d8c9a4e19d9fbb1",
+      "bytes_svg": 32997,
+      "sha256_png": "f5ee32c39dc9277f02933f8a7d39233236cd90e0f2148032953797c0f4b9301b",
+      "bytes_png": 15902
+    },
+    {
+      "id": "tile-clayyard-empedrado-apron",
+      "kind": "tile",
+      "function": "seamless courtyard apron of sun-warmed cream and ochre river pebbles set on edge in flowing bands over a warm sand bed",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-clayyard-empedrado-apron.svg",
+      "png": "tiles/tile-clayyard-empedrado-apron.png",
+      "sha256_svg": "30785b25b5623459a3064b7500e4b66eb1b82dd8276d8165667953fce0426415",
+      "bytes_svg": 161874,
+      "sha256_png": "844b635ade90b6c36d48e6a5e49b451e0eba75485e19fac49986adbc77427376",
+      "bytes_png": 64143
+    },
+    {
+      "id": "tile-clayyard-barrel-eaves",
+      "kind": "tile",
+      "function": "seamless curved terracotta barrel roof tiles in staggered lapping courses, each with a sunlit highlight stripe and a scalloped rounded tail",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-clayyard-barrel-eaves.svg",
+      "png": "tiles/tile-clayyard-barrel-eaves.png",
+      "sha256_svg": "26cc4a3d67e951becbd20b3990f55b5bcb9cdc2c797f3ee3f9305091ca5b4bae",
+      "bytes_svg": 86590,
+      "sha256_png": "67fc9e8aa48b14851f779dae74cbd18619985fce3395fbef605e9d3a068eb59f",
+      "bytes_png": 35706
+    },
+    {
+      "id": "tile-clayyard-honeystone-paseo",
+      "kind": "tile",
+      "function": "seamless honey-ochre dressed sandstone paseo blocks in staggered running bond with fine bedding striations",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-clayyard-honeystone-paseo.svg",
+      "png": "tiles/tile-clayyard-honeystone-paseo.png",
+      "sha256_svg": "cb2eee689ceff44178aeac5614459751f3090baeb9e0dc7a4decd458b2c8e972",
+      "bytes_svg": 38775,
+      "sha256_png": "273ec9f32e32bf94c9bbb976e3032e05c037a7328ebf9dc5b20a7fb6a2fd776e",
+      "bytes_png": 12843
+    },
+    {
+      "id": "tile-clayyard-limewash-revetment",
+      "kind": "tile",
+      "function": "seamless warm chalk-white and ochre limewash plaster with flaked windows that reveal staggered clay brick courses",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-clayyard-limewash-revetment.svg",
+      "png": "tiles/tile-clayyard-limewash-revetment.png",
+      "sha256_svg": "7ff83322902f2d018aed67a1e2f32a2f22674f0e311aa0e3d44d56538bbea8d8",
+      "bytes_svg": 32966,
+      "sha256_png": "f56d765e0f9b342b7e3d840ad2ecbc58693d6a447cc4dd9a6a15e507286e87a6",
+      "bytes_png": 29394
+    },
+    {
+      "id": "tile-clayyard-acequia-margin",
+      "kind": "tile",
+      "function": "terracotta quarries and a dusty rose sandstone coping above a cobalt-glazed curb and clear turquoise water, with rosemary sprigs leaning over the curb, meeting the cobalt-acequia colour at the bottom edge; transparent top edge; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-clayyard-acequia-margin.svg",
+      "png": "tiles/tile-clayyard-acequia-margin.png",
+      "sha256_svg": "1411f6340802dde33c00fe37cd3a0a9ffeaa18f1a6abdb78d161cec0d3cd1dad",
+      "bytes_svg": 37237,
+      "sha256_png": "508ff72e4aab95682e84bcd20277bd28ffa839a140a0ea93a0d5a84140c3dc3a",
+      "bytes_png": 15480
+    },
+    {
+      "id": "tile-clayyard-escalinata-landings",
+      "kind": "tile",
+      "function": "seamless two-tier sunlit honey sandstone steps with shaded riser faces between square terracotta landings",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-clayyard-escalinata-landings.svg",
+      "png": "tiles/tile-clayyard-escalinata-landings.png",
+      "sha256_svg": "161258d40093eb7da540859e1ff008e2afb331913176d720f7d5f8ecebd12860",
+      "bytes_svg": 24544,
+      "sha256_png": "2c3ecd7d6134d2d4fbbbd9defbcfecf94cd24a6053a7a3a49b9511ebc9fe16be",
+      "bytes_png": 11728
+    },
+    {
+      "id": "tile-clayyard-cobalt-acequia",
+      "kind": "tile",
+      "function": "seamless clear turquoise water over a cobalt-glazed channel floor, with gentle sunlit surface ripples and sparkling sun glints",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-clayyard-cobalt-acequia.svg",
+      "png": "tiles/tile-clayyard-cobalt-acequia.png",
+      "sha256_svg": "6070c27e45151691416c3bc0e02f41c6cb9115e619123021017c69fbd4fc4876",
+      "bytes_svg": 34049,
+      "sha256_png": "55caf28fa25d26c8f702341a2f8eb0f62f90aa884a1d22761f31ab4be288fcaa",
+      "bytes_png": 27647
+    },
+    {
+      "id": "tile-clayyard-kiln-corner",
+      "kind": "tile",
+      "function": "rounded transparent top-left kiln-quarries corner with a dusty rose sandstone border and a chalk-white bead; the right and bottom edges carry the kiln-quarries pattern",
+      "tiling": "edge-piece",
+      "svg": "tiles/tile-clayyard-kiln-corner.svg",
+      "png": "tiles/tile-clayyard-kiln-corner.png",
+      "sha256_svg": "ff81345fae28dea3b23d948eefe5d382b0528082092d7b160bc05fd96f88821f",
+      "bytes_svg": 39201,
+      "sha256_png": "432d1975c86a7c601002f894e3710906a5ccd6af1a3f70af1a78becf166ceb55",
+      "bytes_png": 19900
+    },
+    {
+      "id": "tile-clayyard-alberca-octagon",
+      "kind": "tile",
+      "function": "top-down octagonal dipping basin with a dusty rose sandstone rim, cobalt-glazed walls, and shimmering turquoise water, set in an octagon of terracotta quarries on a transparent ground; a floor overlay",
+      "tiling": "overlay",
+      "svg": "tiles/tile-clayyard-alberca-octagon.svg",
+      "png": "tiles/tile-clayyard-alberca-octagon.png",
+      "sha256_svg": "e8f6c506cb88aa247865e70491f9b9d39687d383cf663b6fe2f92263237077cd",
+      "bytes_svg": 11946,
+      "sha256_png": "7cb1652753d22de965e7e81029269efbe1ec79f7f3234a7ef1dfcee95f0a4a07",
+      "bytes_png": 16552
+    },
+    {
+      "id": "tile-clayyard-alcorque-surround",
+      "kind": "tile",
+      "function": "top-down low round whitewashed tree-well of varied blocks filled with dark loam, a gnarled olive trunk, and curved olive sprays, on a transparent ground; a floor overlay",
+      "tiling": "overlay",
+      "svg": "tiles/tile-clayyard-alcorque-surround.svg",
+      "png": "tiles/tile-clayyard-alcorque-surround.png",
+      "sha256_svg": "8766815435b04d0272884bc7180d5f989bad3504a2fd4215fecad9e80adba6a3",
+      "bytes_svg": 32009,
+      "sha256_png": "58df67310279b67e3e74244bf05d16022901421413c70b4328cb47a5c72a5ad6",
+      "bytes_png": 34060
+    },
+    {
+      "id": "tile-clayyard-honeystone-archway",
+      "kind": "tile",
+      "function": "paired honey sandstone archway slabs between rose sandstone parapet copings above the cobalt-glazed acequia, with arch shadows, cutwater piers, and terracotta apron banks; transparent top and bottom margins; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-clayyard-honeystone-archway.svg",
+      "png": "tiles/tile-clayyard-honeystone-archway.png",
+      "sha256_svg": "c18eefdfd8bb03c1acb14c36c290ccd5b74729a935a21f3f33de1c4d6eed1e87",
+      "bytes_svg": 60823,
+      "sha256_png": "fc2de7295b98f16f944f95c011576c56d4f2281476368e148a02821d23fc7eb5",
+      "bytes_png": 24943
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "2c76c62a254fef29d1bb51cfca8a0b3b5c4d6989025f4cab19ace27229511d82",
+      "bytes": 77
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "9e10e83c18f4f90516be180792acc1991799ab100c3ad9c9ce989e6ee5ff77d2",
+      "bytes": 2687
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "1ed4f335795515c3d6fd0ace80db32c2edcdb2c598a9e94365ff663c5bec48fe",
+      "bytes": 1346
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "108ec3a9471ab96e59319f7d5484d2e7c472ca5af7127a5b4ad88f51e78b0d12",
+      "bytes": 5883
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "6b0c776e9d5e889f2276d1eb80fad1a60a1666dddd4a7b5bcaa3f8c9a052558e",
+      "bytes": 316450
+    },
+    {
+      "path": "sheet/SEAM_PREVIEW.png",
+      "sha256": "e9063d90cecc177f4260c95846c884040fa528b0cf4ef592d396769900cde356",
+      "bytes": 479661
+    },
+    {
+      "path": "tiles/tile-clayyard-acequia-margin.png",
+      "sha256": "508ff72e4aab95682e84bcd20277bd28ffa839a140a0ea93a0d5a84140c3dc3a",
+      "bytes": 15480
+    },
+    {
+      "path": "tiles/tile-clayyard-acequia-margin.svg",
+      "sha256": "1411f6340802dde33c00fe37cd3a0a9ffeaa18f1a6abdb78d161cec0d3cd1dad",
+      "bytes": 37237
+    },
+    {
+      "path": "tiles/tile-clayyard-alberca-octagon.png",
+      "sha256": "7cb1652753d22de965e7e81029269efbe1ec79f7f3234a7ef1dfcee95f0a4a07",
+      "bytes": 16552
+    },
+    {
+      "path": "tiles/tile-clayyard-alberca-octagon.svg",
+      "sha256": "e8f6c506cb88aa247865e70491f9b9d39687d383cf663b6fe2f92263237077cd",
+      "bytes": 11946
+    },
+    {
+      "path": "tiles/tile-clayyard-alcorque-surround.png",
+      "sha256": "58df67310279b67e3e74244bf05d16022901421413c70b4328cb47a5c72a5ad6",
+      "bytes": 34060
+    },
+    {
+      "path": "tiles/tile-clayyard-alcorque-surround.svg",
+      "sha256": "8766815435b04d0272884bc7180d5f989bad3504a2fd4215fecad9e80adba6a3",
+      "bytes": 32009
+    },
+    {
+      "path": "tiles/tile-clayyard-barrel-eaves.png",
+      "sha256": "67fc9e8aa48b14851f779dae74cbd18619985fce3395fbef605e9d3a068eb59f",
+      "bytes": 35706
+    },
+    {
+      "path": "tiles/tile-clayyard-barrel-eaves.svg",
+      "sha256": "26cc4a3d67e951becbd20b3990f55b5bcb9cdc2c797f3ee3f9305091ca5b4bae",
+      "bytes": 86590
+    },
+    {
+      "path": "tiles/tile-clayyard-cobalt-acequia.png",
+      "sha256": "55caf28fa25d26c8f702341a2f8eb0f62f90aa884a1d22761f31ab4be288fcaa",
+      "bytes": 27647
+    },
+    {
+      "path": "tiles/tile-clayyard-cobalt-acequia.svg",
+      "sha256": "6070c27e45151691416c3bc0e02f41c6cb9115e619123021017c69fbd4fc4876",
+      "bytes": 34049
+    },
+    {
+      "path": "tiles/tile-clayyard-empedrado-apron.png",
+      "sha256": "844b635ade90b6c36d48e6a5e49b451e0eba75485e19fac49986adbc77427376",
+      "bytes": 64143
+    },
+    {
+      "path": "tiles/tile-clayyard-empedrado-apron.svg",
+      "sha256": "30785b25b5623459a3064b7500e4b66eb1b82dd8276d8165667953fce0426415",
+      "bytes": 161874
+    },
+    {
+      "path": "tiles/tile-clayyard-escalinata-landings.png",
+      "sha256": "2c3ecd7d6134d2d4fbbbd9defbcfecf94cd24a6053a7a3a49b9511ebc9fe16be",
+      "bytes": 11728
+    },
+    {
+      "path": "tiles/tile-clayyard-escalinata-landings.svg",
+      "sha256": "161258d40093eb7da540859e1ff008e2afb331913176d720f7d5f8ecebd12860",
+      "bytes": 24544
+    },
+    {
+      "path": "tiles/tile-clayyard-honeystone-archway.png",
+      "sha256": "fc2de7295b98f16f944f95c011576c56d4f2281476368e148a02821d23fc7eb5",
+      "bytes": 24943
+    },
+    {
+      "path": "tiles/tile-clayyard-honeystone-archway.svg",
+      "sha256": "c18eefdfd8bb03c1acb14c36c290ccd5b74729a935a21f3f33de1c4d6eed1e87",
+      "bytes": 60823
+    },
+    {
+      "path": "tiles/tile-clayyard-honeystone-paseo.png",
+      "sha256": "273ec9f32e32bf94c9bbb976e3032e05c037a7328ebf9dc5b20a7fb6a2fd776e",
+      "bytes": 12843
+    },
+    {
+      "path": "tiles/tile-clayyard-honeystone-paseo.svg",
+      "sha256": "cb2eee689ceff44178aeac5614459751f3090baeb9e0dc7a4decd458b2c8e972",
+      "bytes": 38775
+    },
+    {
+      "path": "tiles/tile-clayyard-kiln-corner.png",
+      "sha256": "432d1975c86a7c601002f894e3710906a5ccd6af1a3f70af1a78becf166ceb55",
+      "bytes": 19900
+    },
+    {
+      "path": "tiles/tile-clayyard-kiln-corner.svg",
+      "sha256": "ff81345fae28dea3b23d948eefe5d382b0528082092d7b160bc05fd96f88821f",
+      "bytes": 39201
+    },
+    {
+      "path": "tiles/tile-clayyard-kiln-quarries.png",
+      "sha256": "f5ee32c39dc9277f02933f8a7d39233236cd90e0f2148032953797c0f4b9301b",
+      "bytes": 15902
+    },
+    {
+      "path": "tiles/tile-clayyard-kiln-quarries.svg",
+      "sha256": "16c791dd70bee7bdfb7ad8057c0b065ef45a5d727ebea19d1d8c9a4e19d9fbb1",
+      "bytes": 32997
+    },
+    {
+      "path": "tiles/tile-clayyard-limewash-revetment.png",
+      "sha256": "f56d765e0f9b342b7e3d840ad2ecbc58693d6a447cc4dd9a6a15e507286e87a6",
+      "bytes": 29394
+    },
+    {
+      "path": "tiles/tile-clayyard-limewash-revetment.svg",
+      "sha256": "7ff83322902f2d018aed67a1e2f32a2f22674f0e311aa0e3d44d56538bbea8d8",
+      "bytes": 32966
+    }
+  ]
+}

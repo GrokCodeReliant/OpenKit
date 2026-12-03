@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-pastry-canele">
+  <!-- Open Kit CC0 original geometry: tall fluted Bordeaux canele with a deep caramelized amber crust, ribbed vertical sides and a dark crater top. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-pastry-canele</title>
+  <g transform="translate(0 -8) translate(128 128) scale(1.1) translate(-128 -128)">
+  <path d="M64 206 C60 170 72 120 82 82 L174 82 C184 120 196 170 192 206 C170 216 86 216 64 206 Z" fill="#9a4416" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M92 88 C88 130 73.56521739130434 170 75.56521739130434 204" fill="none" stroke="#5e220c" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M98 90 C95 130 81.56521739130434 170 83.56521739130434 202" fill="none" stroke="#d27a32" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity="0.7"/>
+  <path d="M110 88 C106 130 98.6086956521739 170 100.6086956521739 204" fill="none" stroke="#5e220c" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M116 90 C113 130 106.6086956521739 170 108.6086956521739 202" fill="none" stroke="#d27a32" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity="0.7"/>
+  <path d="M128 88 C124 130 123.65217391304347 170 125.65217391304347 204" fill="none" stroke="#5e220c" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M134 90 C131 130 131.65217391304347 170 133.65217391304347 202" fill="none" stroke="#d27a32" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity="0.7"/>
+  <path d="M146 88 C142 130 148.69565217391306 170 150.69565217391306 204" fill="none" stroke="#5e220c" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M152 90 C149 130 156.69565217391306 170 158.69565217391306 202" fill="none" stroke="#d27a32" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity="0.7"/>
+  <path d="M164 88 C160 130 173.73913043478262 170 175.73913043478262 204" fill="none" stroke="#5e220c" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M170 90 C167 130 181.73913043478262 170 183.73913043478262 202" fill="none" stroke="#d27a32" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity="0.7"/>
+  <path d="M180 80 L181.1 81.2 L181.8 82.4 L182 83.7 L181.6 85 L180.7 86.2 L179.1 87.3 L177.1 88.4 L174.6 89.3 L171.8 90.1 L169.6 91.1 L168.3 92.2 L166.6 93.4 L164.4 94.4 L161.9 95.3 L158.9 96 L155.6 96.5 L152.1 96.9 L148.4 97.1 L144.8 97.1 L141.7 97.7 L138.5 98.3 L135.2 98.8 L131.6 99.2 L128 99.3 L124.4 99.2 L120.8 98.8 L117.5 98.3 L114.3 97.7 L111.2 97.1 L107.6 97.1 L103.9 96.9 L100.4 96.5 L97.1 96 L94.1 95.3 L91.6 94.4 L89.4 93.4 L87.7 92.2 L86.4 91.1 L84.2 90.1 L81.4 89.3 L78.9 88.4 L76.9 87.3 L75.3 86.2 L74.4 85 L74 83.7 L74.2 82.4 L74.9 81.2 L76 80 L74.9 78.8 L74.2 77.6 L74 76.3 L74.4 75 L75.3 73.8 L76.9 72.7 L78.9 71.6 L81.4 70.7 L84.2 69.9 L86.4 68.9 L87.7 67.8 L89.4 66.6 L91.6 65.6 L94.1 64.7 L97.1 64 L100.4 63.5 L103.9 63.1 L107.6 62.9 L111.2 62.9 L114.3 62.3 L117.5 61.7 L120.8 61.2 L124.4 60.8 L128 60.7 L131.6 60.8 L135.2 61.2 L138.5 61.7 L141.7 62.3 L144.8 62.9 L148.4 62.9 L152.1 63.1 L155.6 63.5 L158.9 64 L161.9 64.7 L164.4 65.6 L166.6 66.6 L168.3 67.8 L169.6 68.9 L171.8 69.9 L174.6 70.7 L177.1 71.6 L179.1 72.7 L180.7 73.8 L181.6 75 L182 76.3 L181.8 77.6 L181.1 78.8 Z" fill="#9a4416" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <ellipse cx="128" cy="80" rx="34" ry="10" fill="#5e220c" />
+  <ellipse cx="128" cy="78" rx="22" ry="5" fill="#3a1408" />
+  <ellipse cx="114" cy="75" rx="10" ry="2.6" fill="#d27a32" opacity="0.8"/>
+  <path d="M78 120 C76 150 74 176 74 200 C70 176 70 148 78 120 Z" fill="#f0a060" opacity="0.6"/>
+  </g>
+</svg>

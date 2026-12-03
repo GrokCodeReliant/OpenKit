@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-tavern-stool-wood">
+  <!-- Open Kit CC0 original geometry: compact three-legged turned timber bar stool with a rounded seat and two horizontal stretcher rings. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. No fonts/scripts/external refs. -->
+  <title>prop-tavern-stool-wood</title>
+  <ellipse cx="128" cy="219" rx="62" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <path d="M85 162 A43 9 0 0 1 171 162" fill="none" stroke="#1c161e" stroke-width="10" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M85 162 A43 9 0 0 1 171 162" fill="none" stroke="#48291a" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M78.7 188 A49.3 10 0 0 1 177.3 188" fill="none" stroke="#1c161e" stroke-width="10" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M78.7 188 A49.3 10 0 0 1 177.3 188" fill="none" stroke="#48291a" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 118 L128 200" fill="none" stroke="#1c161e" stroke-width="16" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 118 L128 200" fill="none" stroke="#33201a" stroke-width="11" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="128" cy="150.8" rx="7.7" ry="3.4" fill="#48291a" stroke="#1c161e" stroke-width="2.5" />
+  <ellipse cx="128" cy="177" rx="7.7" ry="3.4" fill="#48291a" stroke="#1c161e" stroke-width="2.5" />
+  <path d="M96 116 L73.4 210" fill="none" stroke="#1c161e" stroke-width="17" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M96 116 L73.4 210" fill="none" stroke="#6a4328" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="87" cy="153.6" rx="8.2" ry="3.4" fill="#8a5a38" stroke="#1c161e" stroke-width="2.5" />
+  <ellipse cx="79.8" cy="183.7" rx="8.2" ry="3.4" fill="#8a5a38" stroke="#1c161e" stroke-width="2.5" />
+  <path d="M160 116 L182.6 210" fill="none" stroke="#1c161e" stroke-width="17" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M160 116 L182.6 210" fill="none" stroke="#6a4328" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="169" cy="153.6" rx="8.2" ry="3.4" fill="#8a5a38" stroke="#1c161e" stroke-width="2.5" />
+  <ellipse cx="176.2" cy="183.7" rx="8.2" ry="3.4" fill="#8a5a38" stroke="#1c161e" stroke-width="2.5" />
+  <path d="M85 162 A43 9 0 0 0 171 162" fill="none" stroke="#1c161e" stroke-width="10" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M85 162 A43 9 0 0 0 171 162" fill="none" stroke="#6a4328" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M78.7 188 A49.3 10 0 0 0 177.3 188" fill="none" stroke="#1c161e" stroke-width="10" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M78.7 188 A49.3 10 0 0 0 177.3 188" fill="none" stroke="#6a4328" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M80 96 L80 106 A48 16 0 0 0 176 106 L176 96 Z" fill="#48291a" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="128" cy="96" rx="48" ry="16" fill="#8a5a38" stroke="#1c161e" stroke-width="5" />
+  <ellipse cx="128" cy="96" rx="39" ry="11" fill="none" stroke="#b07848" stroke-width="1.8"/>
+</svg>

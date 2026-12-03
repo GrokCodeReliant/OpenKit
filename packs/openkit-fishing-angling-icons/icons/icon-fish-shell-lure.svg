@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-fish-shell-lure">
+  <!-- Open Kit CC0 original geometry: pearlescent teal and mother-of-pearl spoon fishing lure with a bright red glass bead, a curved metal shimmer plate, and a single trailing silver hook. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-fish-shell-lure</title>
+  <g transform="translate(-2 2) rotate(-26 128 128) translate(128 128) scale(0.84) translate(-128 -128)">
+  <ellipse cx="212" cy="128" rx="9" ry="9" fill="none" stroke="#1c161e" stroke-width="10"/>
+  <ellipse cx="212" cy="128" rx="9" ry="9" fill="none" stroke="#c4ccd6" stroke-width="4"/>
+  <path d="M222 128 C252 130 256 176 228 186 C214 190 208 178 214 170" fill="none" stroke="#1c161e" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M222 128 C252 130 256 176 228 186 C214 190 208 178 214 170" fill="none" stroke="#c4ccd6" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M214 170 L206 164 L218 162 Z" fill="#c4ccd6" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" />
+  <ellipse cx="112" cy="128" rx="92" ry="46" fill="#2a9aa0" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <path d="M20 128 A92 46 0 0 1 204 128 Q112 150 20 128 Z" fill="#f4eef8" />
+  <path d="M30 134 A90 44 0 0 0 196 138 Q112 160 30 134 Z" fill="#1c7a80" opacity="0.7"/>
+  <ellipse cx="114" cy="126" rx="62" ry="26" fill="#8e98a4" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <ellipse cx="114" cy="124" rx="56" ry="21" fill="#c4ccd6" />
+  <ellipse cx="114" cy="125" rx="46" ry="15" fill="none" stroke="#5a626c" stroke-width="2.2" opacity="0.6"/>
+  <ellipse cx="114" cy="125" rx="34" ry="9" fill="none" stroke="#5a626c" stroke-width="2.2" opacity="0.6"/>
+  <ellipse cx="92" cy="114" rx="22" ry="6" fill="#ffffff" transform="rotate(-8 92 114)" opacity="0.95"/>
+  <ellipse cx="60" cy="108" rx="18" ry="5" fill="#ffffff" transform="rotate(-16 60 108)" opacity="0.9"/>
+  <ellipse cx="150" cy="142" rx="14" ry="4" fill="#bff0f0" transform="rotate(10 150 142)" opacity="0.9"/>
+  <ellipse cx="112" cy="128" rx="92" ry="46" fill="none" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <ellipse cx="18" cy="128" rx="9" ry="9" fill="none" stroke="#1c161e" stroke-width="10"/>
+  <ellipse cx="18" cy="128" rx="9" ry="9" fill="none" stroke="#c4ccd6" stroke-width="4"/>
+  <circle cx="34" cy="128" r="15" fill="#c42438" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <circle cx="30" cy="123" r="5" fill="#ffffff" opacity="0.9"/>
+  <circle cx="38" cy="134" r="5" fill="#7a1020" opacity="0.6"/>
+  </g>
+</svg>

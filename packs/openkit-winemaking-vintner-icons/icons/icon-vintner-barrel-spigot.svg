@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-vintner-barrel-spigot">
+  <!-- Open Kit CC0 original geometry: turned brass-and-oak cask tap spigot with a curved pouring nozzle, a small red wine droplet, and a side thumb-lever handle set at a slant. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-vintner-barrel-spigot</title>
+  <g transform="translate(8 -8) translate(128 128) scale(0.92) translate(-128 -128)">
+  <path d="M22 68 Q22 58 32 58 H62 Q72 58 72 68 V188 Q72 198 62 198 H32 Q22 198 22 188 Z" fill="#b07a38" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <path d="M28 66 H40 V190 H28 Z" fill="#dcaa5e" opacity="0.8"/>
+  <path d="M30 90 H64" fill="none" stroke="#7a4a1c" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.6"/>
+  <path d="M30 128 H64" fill="none" stroke="#7a4a1c" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.6"/>
+  <path d="M30 166 H64" fill="none" stroke="#7a4a1c" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.6"/>
+  <circle cx="47" cy="128" r="15" fill="#c8963a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <circle cx="47" cy="128" r="7" fill="#7a5218" />
+  <path d="M104 134 C154 134 190 142 190 184" fill="none" stroke="#1c161e" stroke-width="40" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M104 134 C154 134 190 142 190 184" fill="none" stroke="#c8963a" stroke-width="28" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M104 126 C150 126 180 134 182 176" fill="none" stroke="#fff0b0" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" opacity="0.85"/>
+  <path d="M174 182 H206 L204 200 H176 Z" fill="#f0c864" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <ellipse cx="190" cy="200" rx="15" ry="5" fill="#7a5218" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <path d="M64 112 H150 V156 H64 Z" fill="#c8963a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M70 118 H146 V126 H70 Z" fill="#fff0b0" opacity="0.9"/>
+  <path d="M70 146 H146 V152 H70 Z" fill="#7a5218" opacity="0.5"/>
+  <path d="M84 106 H96 V162 H84 Z" fill="#f0c864" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M124 106 H136 V162 H124 Z" fill="#f0c864" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <ellipse cx="112" cy="108" rx="14" ry="7" fill="#7a5218" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M112 106 L162 50" fill="none" stroke="#1c161e" stroke-width="22" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M112 106 L162 50" fill="none" stroke="#b07a38" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M112 106 L162 50" fill="none" stroke="#dcaa5e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" transform="translate(-2 0)" opacity="0.85"/>
+  <ellipse cx="168" cy="44" rx="17" ry="11" fill="#dcaa5e" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" transform="rotate(-50 168 44)" />
+  <ellipse cx="165" cy="41" rx="7" ry="3.6" fill="#fbe8c0" transform="rotate(-50 165 41)" opacity="0.9"/>
+  </g>
+  <path d="M196 212.8 C198.4 220.0 203.2 223.6 203.2 229.6 C203.2 235.6 188.8 235.6 188.8 229.6 C188.8 223.6 193.6 220.0 196 212.8 Z" fill="#a80f2c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M192.4 226 C191.8 229.6 194.2 232.0 196 232.0 C193.6 229.6 193.6 227.2 192.4 226 Z" fill="#e04058" />
+</svg>

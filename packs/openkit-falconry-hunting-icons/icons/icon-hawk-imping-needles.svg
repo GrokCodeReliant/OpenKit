@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-hawk-imping-needles">
+  <!-- Open Kit CC0 original geometry: golden bamboo imping needle case with a brass mouth collar and a fan of three straight steel imping needles rising from the opening. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-hawk-imping-needles</title>
+  <g transform="translate(0 8) translate(128 128) scale(0.86) translate(-128 -128)">
+  <path d="M112 122 L81.1 8.3" fill="none" stroke="#1c161e" stroke-width="11" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 122 L128.0 4.0" fill="none" stroke="#1c161e" stroke-width="11" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M144 122 L174.9 8.3" fill="none" stroke="#1c161e" stroke-width="11" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M112 122 L81.1 8.3" fill="none" stroke="#d6dfe9" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M112 122 L81.1 8.3" fill="none" stroke="#f4f8fc" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" transform="translate(-1 -1)" opacity="0.9"/>
+  <path d="M128 122 L128.0 4.0" fill="none" stroke="#d6dfe9" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 122 L128.0 4.0" fill="none" stroke="#f4f8fc" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" transform="translate(-1 -1)" opacity="0.9"/>
+  <path d="M144 122 L174.9 8.3" fill="none" stroke="#d6dfe9" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M144 122 L174.9 8.3" fill="none" stroke="#f4f8fc" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" transform="translate(-1 -1)" opacity="0.9"/>
+  <path d="M96 112 H160 V222 Q160 232 150 232 H106 Q96 232 96 222 Z" fill="#e0b448" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M102 118 H112 V224 H102 Z" fill="#fff0b0" opacity="0.9"/>
+  <path d="M148 118 H156 V224 H148 Z" fill="#b88a28" opacity="0.55"/>
+  <path d="M94 164 H162 V174 H94 Z" fill="#8a6418" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M98 166 H158 V169 H98 Z" fill="#f6d880" opacity="0.7"/>
+  <path d="M92 106 H164 V128 H92 Z" fill="#c8963a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M96 110 H104 V124 H96 Z" fill="#fff0b0" opacity="0.9"/>
+  <path d="M150 110 H160 V124 H150 Z" fill="#7a5218" opacity="0.5"/>
+  <ellipse cx="128" cy="110" rx="36" ry="6" fill="#241a14" />
+  </g>
+</svg>

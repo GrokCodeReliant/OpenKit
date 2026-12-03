@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-milliner-feltcone-bushel">
+  <!-- Open Kit CC0 original geometry: banded beech bushel holding upright raw felt hood cones in navy burgundy plum emerald and cream. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-milliner-feltcone-bushel</title>
+  <ellipse cx="128" cy="222" rx="92" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <path d="M74 134 Q75.6 94 82 64 Q99.6 94 106 134 Z" fill="#2a3460" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M81 128 Q81.6 100 84.4 74" fill="none" stroke="#5a6490" stroke-width="2"/>
+  <path d="M98 134 Q101.1 82 111 52 Q125.1 82 130 134 Z" fill="#7a1e30" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M105 128 Q107.1 88 111.9 62" fill="none" stroke="#a84a5a" stroke-width="2"/>
+  <path d="M124 134 Q128.9 80 143 50 Q152.9 80 156 134 Z" fill="#7a3a7a" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M131 128 Q134.9 86 142.1 60" fill="none" stroke="#aa6aaa" stroke-width="2"/>
+  <path d="M150 134 Q156.4 92 174 62 Q180.4 92 182 134 Z" fill="#2e8a5a" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M157 128 Q162.4 98 171.6 72" fill="none" stroke="#6ac090" stroke-width="2"/>
+  <path d="M112 134 Q116.0 102 128 72 Q140.0 102 144 134 Z" fill="#f2e8d4" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M119 128 Q122.0 108 128.0 82" fill="none" stroke="#fffaf0" stroke-width="2"/>
+  <path d="M70 132 Q64 170 76 206 L180 206 Q192 170 186 132 Z" fill="#d8b07a" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M94 144 L94 162" stroke="#9e7a4a" stroke-width="1.6"/>
+  <path d="M94 174 L94 194" stroke="#9e7a4a" stroke-width="1.6"/>
+  <path d="M116 144 L116 162" stroke="#9e7a4a" stroke-width="1.6"/>
+  <path d="M116 174 L116 194" stroke="#9e7a4a" stroke-width="1.6"/>
+  <path d="M140 144 L140 162" stroke="#9e7a4a" stroke-width="1.6"/>
+  <path d="M140 174 L140 194" stroke="#9e7a4a" stroke-width="1.6"/>
+  <path d="M162 144 L162 162" stroke="#9e7a4a" stroke-width="1.6"/>
+  <path d="M162 174 L162 194" stroke="#9e7a4a" stroke-width="1.6"/>
+  <rect x="67" y="137" width="122" height="7" rx="2" fill="#8a3a26" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  <rect x="64" y="165" width="128" height="7" rx="2" fill="#8a3a26" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  <rect x="67" y="195" width="122" height="7" rx="2" fill="#8a3a26" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  <ellipse cx="128" cy="132" rx="58" ry="8" fill="#9e7a4a" stroke="#1c161e" stroke-width="4" />
+  </g>
+</svg>

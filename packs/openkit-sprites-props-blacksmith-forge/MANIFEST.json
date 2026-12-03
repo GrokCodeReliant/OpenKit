@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-sprites-props-blacksmith-forge",
+  "family": "blacksmith-forge-props",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "world-prop footing: floor-contact centre near x=128, y=216 on the untrimmed 256x256 canvas; pivot (128, 216); the soft contact shadow sits under the footing",
+  "layout": "sprites/<name>.svg + sprites/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and are listed in the checksum file",
+  "items": [
+    {
+      "id": "prop-forge-stone-hearth",
+      "kind": "sprite",
+      "function": "masonry stone smithy forge hearth with an elevated bed of glowing orange-gold coals, a tapered stone hood and chimney overhead, and iron tongs hanging vertically at the side",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-forge-stone-hearth.svg",
+      "png": "sprites/prop-forge-stone-hearth.png",
+      "sha256_svg": "4c8ad6c5c799870f1c9bd51cf89d179f6a800befa73c1102b3b98ba046d6f5db",
+      "bytes_svg": 16550,
+      "sha256_png": "02e0955137fea9fb856804c4c85e1c8dc3c4c1644e036050985f7765820025ed",
+      "bytes_png": 15472
+    },
+    {
+      "id": "prop-forge-anvil-stump",
+      "kind": "sprite",
+      "function": "heavy dark-steel horned blacksmith anvil bolted atop a stout iron-banded oak tree stump with a stubby smithing hammer resting flat in front",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-forge-anvil-stump.svg",
+      "png": "sprites/prop-forge-anvil-stump.png",
+      "sha256_svg": "5fc69a210d126b85483c44d6c2b3910975d749599a688b8dd5d483d26884d328",
+      "bytes_svg": 4173,
+      "sha256_png": "92675c11842e2a9d39e56f16df9bd87cb47ec3203d2e057086a4d9282954d9d8",
+      "bytes_png": 13180
+    },
+    {
+      "id": "prop-forge-quench-trough",
+      "kind": "sprite",
+      "function": "long rectangular dark-timber water quench trough reinforced with iron corner straps, filled with shimmering cool slate-blue water and rising pale steam wisps",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-forge-quench-trough.svg",
+      "png": "sprites/prop-forge-quench-trough.png",
+      "sha256_svg": "8b3ee92434d1fd22384dc31e922e70cd2d3fa06cd9ad45537c639ddf5a552931",
+      "bytes_svg": 3829,
+      "sha256_png": "821eeb8f0e64cac0172786f96133fc553bd4ffed785a477b30d0a6bb25e238f7",
+      "bytes_png": 6863
+    },
+    {
+      "id": "prop-forge-weapon-rack",
+      "kind": "sprite",
+      "function": "freestanding oak armory stand with vertical posts and a notched upper rail holding three upright steel blades and a mace standing side by side",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-forge-weapon-rack.svg",
+      "png": "sprites/prop-forge-weapon-rack.png",
+      "sha256_svg": "1b1e0770f6ce469d53e44dcbcedbd7eab7e040ff07f866f7be3e8c5cb24c491d",
+      "bytes_svg": 5434,
+      "sha256_png": "34877e24cfcbf1331a0e35f7311201a30525e6ff70b18c848c96349a84e7963f",
+      "bytes_png": 11032
+    },
+    {
+      "id": "prop-forge-grindstone",
+      "kind": "sprite",
+      "function": "round pale-sandstone sharpening wheel mounted in a sturdy rectangular timber frame over a box water basin with a small brass side crank",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-forge-grindstone.svg",
+      "png": "sprites/prop-forge-grindstone.png",
+      "sha256_svg": "ab05730ac26c1ee77768c06e89425f7642a38638f34fd268f73cbf993fe76d6c",
+      "bytes_svg": 5225,
+      "sha256_png": "5d9dfd6daf421cd749af49344a80acb53b09fe01e2116a4bc5a1c8b8ab3832fa",
+      "bytes_png": 17132
+    },
+    {
+      "id": "prop-forge-coal-bin",
+      "kind": "sprite",
+      "function": "stout slatted dark-wood charcoal bunker with a sloped open front heaped with matte black coal chunks and a short-handled iron coal shovel leaning upright against the corner",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-forge-coal-bin.svg",
+      "png": "sprites/prop-forge-coal-bin.png",
+      "sha256_svg": "d8b4a7bc03173a014859f19979ebda97afbd478b655fd60858a83da67cad4ceb",
+      "bytes_svg": 9089,
+      "sha256_png": "9423dab20cdefeea66c93a215f7ef9b636a7f9156451e4093c8b2e1a1daa47e4",
+      "bytes_png": 13302
+    },
+    {
+      "id": "prop-forge-bellows-stand",
+      "kind": "sprite",
+      "function": "large tear-drop leather-and-oak smithy bellows with brass studs, pleated crimson-brown leather sides, a tapered iron nozzle and a pull lever, mounted on a sturdy timber stand",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-forge-bellows-stand.svg",
+      "png": "sprites/prop-forge-bellows-stand.png",
+      "sha256_svg": "9cc0b457d654e15f024bf72b006a66afb09acb8554817bb6dad9c4fc83bdf2d2",
+      "bytes_svg": 4829,
+      "sha256_png": "983a0af92b5d901b72b98dfb4742873e68ef337435f7b744268d8e47d60c68c8",
+      "bytes_png": 22130
+    },
+    {
+      "id": "prop-forge-ingot-crate",
+      "kind": "sprite",
+      "function": "low heavy iron-bound timber crate neatly stacked with gleaming bronze, iron and silver metal ingots in staggered pyramid rows",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-forge-ingot-crate.svg",
+      "png": "sprites/prop-forge-ingot-crate.png",
+      "sha256_svg": "0d2f24e8430081d07c91c05dc0dc083e54842ba4461442affe784673a57e2575",
+      "bytes_svg": 6334,
+      "sha256_png": "8674deb8713d5981f76a3b818231134e4c53ba6a0b54c5cdb4d63963950d7c75",
+      "bytes_png": 7941
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "af758977b04bea3efe4f832724e514ea9a72c9f4b88dc0921d338a6d6ef3a972",
+      "bytes": 3743
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "d1ae8cb0fa9467b50a7730e4f41c0510f1afb051b8fa4408530b18cfeff73f1e",
+      "bytes": 981
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "dcb7808e2f659e39c8c83911834877ef0a9db9b872e842003d471a7f1a60b445",
+      "bytes": 3896
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "92352895fecb3b899b3348196ebc408929d26affbdcca2a81b9d656d4bdb9f9b",
+      "bytes": 105204
+    },
+    {
+      "path": "sprites/prop-forge-anvil-stump.png",
+      "sha256": "92675c11842e2a9d39e56f16df9bd87cb47ec3203d2e057086a4d9282954d9d8",
+      "bytes": 13180
+    },
+    {
+      "path": "sprites/prop-forge-anvil-stump.svg",
+      "sha256": "5fc69a210d126b85483c44d6c2b3910975d749599a688b8dd5d483d26884d328",
+      "bytes": 4173
+    },
+    {
+      "path": "sprites/prop-forge-bellows-stand.png",
+      "sha256": "983a0af92b5d901b72b98dfb4742873e68ef337435f7b744268d8e47d60c68c8",
+      "bytes": 22130
+    },
+    {
+      "path": "sprites/prop-forge-bellows-stand.svg",
+      "sha256": "9cc0b457d654e15f024bf72b006a66afb09acb8554817bb6dad9c4fc83bdf2d2",
+      "bytes": 4829
+    },
+    {
+      "path": "sprites/prop-forge-coal-bin.png",
+      "sha256": "9423dab20cdefeea66c93a215f7ef9b636a7f9156451e4093c8b2e1a1daa47e4",
+      "bytes": 13302
+    },
+    {
+      "path": "sprites/prop-forge-coal-bin.svg",
+      "sha256": "d8b4a7bc03173a014859f19979ebda97afbd478b655fd60858a83da67cad4ceb",
+      "bytes": 9089
+    },
+    {
+      "path": "sprites/prop-forge-grindstone.png",
+      "sha256": "5d9dfd6daf421cd749af49344a80acb53b09fe01e2116a4bc5a1c8b8ab3832fa",
+      "bytes": 17132
+    },
+    {
+      "path": "sprites/prop-forge-grindstone.svg",
+      "sha256": "ab05730ac26c1ee77768c06e89425f7642a38638f34fd268f73cbf993fe76d6c",
+      "bytes": 5225
+    },
+    {
+      "path": "sprites/prop-forge-ingot-crate.png",
+      "sha256": "8674deb8713d5981f76a3b818231134e4c53ba6a0b54c5cdb4d63963950d7c75",
+      "bytes": 7941
+    },
+    {
+      "path": "sprites/prop-forge-ingot-crate.svg",
+      "sha256": "0d2f24e8430081d07c91c05dc0dc083e54842ba4461442affe784673a57e2575",
+      "bytes": 6334
+    },
+    {
+      "path": "sprites/prop-forge-quench-trough.png",
+      "sha256": "821eeb8f0e64cac0172786f96133fc553bd4ffed785a477b30d0a6bb25e238f7",
+      "bytes": 6863
+    },
+    {
+      "path": "sprites/prop-forge-quench-trough.svg",
+      "sha256": "8b3ee92434d1fd22384dc31e922e70cd2d3fa06cd9ad45537c639ddf5a552931",
+      "bytes": 3829
+    },
+    {
+      "path": "sprites/prop-forge-stone-hearth.png",
+      "sha256": "02e0955137fea9fb856804c4c85e1c8dc3c4c1644e036050985f7765820025ed",
+      "bytes": 15472
+    },
+    {
+      "path": "sprites/prop-forge-stone-hearth.svg",
+      "sha256": "4c8ad6c5c799870f1c9bd51cf89d179f6a800befa73c1102b3b98ba046d6f5db",
+      "bytes": 16550
+    },
+    {
+      "path": "sprites/prop-forge-weapon-rack.png",
+      "sha256": "34877e24cfcbf1331a0e35f7311201a30525e6ff70b18c848c96349a84e7963f",
+      "bytes": 11032
+    },
+    {
+      "path": "sprites/prop-forge-weapon-rack.svg",
+      "sha256": "1b1e0770f6ce469d53e44dcbcedbd7eab7e040ff07f866f7be3e8c5cb24c491d",
+      "bytes": 5434
+    }
+  ]
+}

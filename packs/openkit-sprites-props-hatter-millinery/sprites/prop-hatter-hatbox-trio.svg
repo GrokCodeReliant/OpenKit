@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-hatter-hatbox-trio">
+  <!-- Open Kit CC0 original geometry: leaning stack of three round hatboxes in burgundy peacock teal and cream with rose vertical stripes tied with a dusty rose satin bow. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-hatter-hatbox-trio</title>
+  <ellipse cx="126" cy="222" rx="96" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4) translate(0 -15)">
+  <path d="M50 150 L50 194 A73 26.3 0 0 0 196 194 L196 150 Z" fill="#8a1e36" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M50 150 L50 194 A73 26.3 0 0 0 196 194 L196 150" fill="none" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="123" cy="150" rx="76" ry="27.8" fill="#b84a64" stroke="#1c161e" stroke-width="4.4" />
+  <ellipse cx="117" cy="149" rx="36.5" ry="8.8" fill="#ffffff" fill-opacity="0.35"/>
+  <rect x="118" y="150" width="10" height="54" rx="0" fill="#d89098" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  <g transform="rotate(-4 130 110)">
+  <path d="M64 100 L64 140 A62 22.3 0 0 0 188 140 L188 100 Z" fill="#1a8a8a" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M64 100 L64 140 A62 22.3 0 0 0 188 140 L188 100" fill="none" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="126" cy="100" rx="65" ry="23.8" fill="#50c0b8" stroke="#1c161e" stroke-width="4.4" />
+  <ellipse cx="120" cy="99" rx="31" ry="7.4" fill="#ffffff" fill-opacity="0.35"/>
+  <rect x="122" y="100" width="9" height="48" rx="0" fill="#f4ecd8" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round"/>
+  </g>
+  <g transform="rotate(5 124 64)">
+  <path d="M80 54 L80 90 A48 17.3 0 0 0 176 90 L176 54 Z" fill="#f4ecd8" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="81" y="56" width="11.7" height="39.9" rx="0" fill="#d89098"/>
+  <rect x="108.4" y="56" width="11.7" height="47.6" rx="0" fill="#d89098"/>
+  <rect x="135.9" y="56" width="11.7" height="47.6" rx="0" fill="#d89098"/>
+  <rect x="163.3" y="56" width="11.7" height="39.9" rx="0" fill="#d89098"/>
+  <path d="M80 54 L80 90 A48 17.3 0 0 0 176 90 L176 54" fill="none" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="128" cy="54" rx="51" ry="18.8" fill="#f4c0c4" stroke="#1c161e" stroke-width="4.4" />
+  <ellipse cx="122" cy="53" rx="24" ry="5.8" fill="#ffffff" fill-opacity="0.35"/>
+  </g>
+  <path d="M130 52 Q106.9 36.6 111.5 56.6 Z" fill="#d89098" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M130 52 Q153.1 36.6 148.5 56.6 Z" fill="#d89098" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 54 L121.2 67.4 L126.7 66.3 Z" fill="#d89098" stroke="#1c161e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M132 54 L138.8 67.4 L133.3 66.3 Z" fill="#d89098" stroke="#1c161e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="130" cy="52" rx="3.7" ry="3.3" fill="#a05a64" stroke="#1c161e" stroke-width="2.2" />
+  </g>
+</svg>

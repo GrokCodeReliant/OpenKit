@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-cook-cast-skillet">
+  <!-- Open Kit CC0 original geometry: angled dark cast-iron frying skillet with a curved handle holding a sunny fried egg with a bright golden yolk. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-cook-cast-skillet</title>
+  <g transform="translate(-4 -18) rotate(-18 128 128) translate(128 128) scale(0.94) translate(-128 -128)">
+  <path d="M158 120 C184 110 206 120 232 108 Q242 106 244 116 L244 132 Q242 142 232 140 C206 148 184 142 158 150 Z" fill="#403c48" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M170 122 C190 118 210 124 232 114 V120 C210 130 190 126 170 130 Z" fill="#6e6878" opacity="0.85"/>
+  <circle cx="230" cy="126" r="5" fill="#26222a" />
+  <ellipse cx="94" cy="140" rx="78" ry="68" fill="#403c48" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <ellipse cx="94" cy="130" rx="78" ry="66" fill="#6e6878" opacity="0.0"/>
+  <ellipse cx="94" cy="142" rx="64" ry="54" fill="#26222a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M32 120 C40 80 90 64 134 80 C100 70 56 86 40 124 Z" fill="#6e6878" opacity="0.7"/>
+  <path d="M56 140 C48 114 74 104 90 112 C108 98 138 112 134 138 C142 160 114 174 94 168 C72 176 50 162 56 140 Z" fill="#fffdf4" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M62 144 C58 128 70 118 82 120 C70 124 66 134 70 148 Z" fill="#ffffff" opacity="0.0"/>
+  <path d="M112 154 C128 150 132 138 130 128 C138 148 126 166 104 168 Z" fill="#e4dcc4" opacity="0.7"/>
+  <circle cx="94" cy="138" r="24" fill="#ffc010" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <circle cx="94" cy="142" r="18" fill="#e08a00" opacity="0.25"/>
+  <ellipse cx="85" cy="128" rx="9" ry="6" fill="#ffe66a" transform="rotate(-30 85 128)" />
+  </g>
+</svg>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-music-upright-bass">
+  <!-- Open Kit CC0 original geometry: tall varnished spruce and maple double bass resting upright in a wooden floor cradle with its curved bow resting parallel alongside. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-music-upright-bass</title>
+  <ellipse cx="126" cy="222" rx="100" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(128 206) scale(0.93) translate(-128 -206)">
+  <polygon points="194,194 212,186 212,200 194,208" fill="#6a4424" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="66,194 84,186 212,186 194,194" fill="#c89860" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="66" y="194" width="128" height="14" rx="0" fill="#a8743c" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M200 54 Q206 130 196 196" fill="none" stroke="#1c161e" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M200 54 Q206 130 196 196" fill="none" stroke="#8a3a26" stroke-width="4.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M193 58 Q199 130 190 192" fill="none" stroke="#1c161e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M193 58 Q199 130 190 192" fill="none" stroke="#f6efd8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="188" y="184" width="16" height="12" rx="3" fill="#2a2226" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <rect x="118" y="36" width="14" height="34" rx="2" fill="#2a2226" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round"/>
+  <rect x="108" y="30" width="8" height="5" rx="2" fill="#a8743c" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  <rect x="134" y="30" width="8" height="5" rx="2" fill="#a8743c" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  <rect x="108" y="40" width="8" height="5" rx="2" fill="#a8743c" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  <rect x="134" y="40" width="8" height="5" rx="2" fill="#a8743c" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  <rect x="114" y="24" width="22" height="16" rx="4" fill="#8a3a26" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round"/>
+  <ellipse cx="125" cy="22" rx="8" ry="8" fill="#8a3a26" stroke="#1c161e" stroke-width="4" />
+  <path d="M125 66 C149 66 155 90 143 110 C137 120 137 124 145 130 C173 140 175 180 151 196 C139 204 111 204 99 196 C75 180 77 140 105 130 C113 124 113 120 107 110 C95 90 101 66 125 66 Z" fill="#d8a868" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M125 66 C149 66 155 90 143 110 C137 120 137 124 145 130 C173 140 175 180 151 196 C139 204 111 204 99 196 C75 180 77 140 105 130 C113 124 113 120 107 110 C95 90 101 66 125 66 Z" fill="none" stroke="#8a3a26" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" transform="translate(125 135) scale(0.9) translate(-125 -135)"/>
+  <ellipse cx="100" cy="164" rx="8" ry="22" fill="#ffffff" fill-opacity="0.28" transform="rotate(8 100 164)"/>
+  <path d="M111 142 C107 150 115 156 111 166" fill="none" stroke="#2a2226" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M139 142 C143 150 135 156 139 166" fill="none" stroke="#2a2226" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M113 172 L137 172 L135 178 L115 178 Z" fill="#b0583a" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M118 184 L132 184 L125 200 Z" fill="#2a2226" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="122" y="198" width="6" height="10" rx="0" fill="#d8aa44" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  </g>
+</svg>

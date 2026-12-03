@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-luthier-rib-bender">
+  <!-- Open Kit CC0 original geometry: heavy beech base holding an upright teardrop brass rib bending iron on a steel post with a curved flamed maple rib strip standing beside it. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-luthier-rib-bender</title>
+  <ellipse cx="126" cy="222" rx="100" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <polygon points="198,178 210,172 210,200 198,206" fill="#8a6440" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="48,178 60,172 210,172 198,178" fill="#e4bc8c" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="48" y="178" width="150" height="28" rx="0" fill="#c89a6a" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="59" y="190" width="124" height="2" fill="#8a6440" fill-opacity="0.7"/>
+  <rect x="59" y="196" width="124" height="2" fill="#8a6440" fill-opacity="0.7"/>
+  <rect x="84" y="160" width="48" height="20" rx="3" fill="#7a5236" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="102" y="118" width="12" height="44" rx="1" fill="#6e7a8c" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <path d="M108 48 Q126 76 132 100 Q136 124 108 124 Q80 124 84 100 Q90 76 108 48 Z" fill="#d8aa44" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M98 104 Q96 84 106 64" fill="none" stroke="#f6dc88" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="108" cy="112" rx="12" ry="5" fill="#f89030" fill-opacity="0.55"/>
+  <path d="M148 178 Q144 150 160 128 Q176 108 196 112 Q212 116 210 132" fill="none" stroke="#1c161e" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M148 178 Q144 150 160 128 Q176 108 196 112 Q212 116 210 132" fill="none" stroke="#d89a48" stroke-width="4.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M152 166 Q150 148 162 132" fill="none" stroke="#f4c47c" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+</svg>

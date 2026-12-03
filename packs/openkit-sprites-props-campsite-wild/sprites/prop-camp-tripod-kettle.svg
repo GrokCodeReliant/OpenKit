@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-camp-tripod-kettle">
+  <!-- Open Kit CC0 original geometry: rounded dark cast-iron stew pot hanging from a simple curved iron hook on an arched wooden cooking frame of upright side posts and a horizontal beam over glowing red coals. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-camp-tripod-kettle</title>
+  <defs><radialGradient id="kg" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ff7030" stop-opacity="0.8"/><stop offset="1" stop-color="#ff5a1a" stop-opacity="0"/></radialGradient></defs>
+  <ellipse cx="128" cy="222" rx="100" ry="9" fill="#1c161e" fill-opacity="0.32"/>
+  <ellipse cx="128" cy="200" rx="56" ry="16" fill="#2a2428" stroke="#1c161e" stroke-width="3.4" />
+  <ellipse cx="128" cy="190" rx="66" ry="50" fill="url(#kg)"/>
+  <rect x="52" y="52" width="18" height="156" rx="0" fill="#7a5230" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M57.7 58.4 q-0.1 37.3 1.8 74.5" fill="none" stroke="#52341c" stroke-width="2" stroke-linecap="round" stroke-opacity="0.8"/>
+  <path d="M60.7 95.7 q2 25 -0.3 50.1" fill="none" stroke="#52341c" stroke-width="2" stroke-linecap="round" stroke-opacity="0.8"/>
+  <path d="M64.8 71 q-1.9 35.2 -0.5 70.5" fill="none" stroke="#52341c" stroke-width="2" stroke-linecap="round" stroke-opacity="0.8"/>
+  <rect x="42" y="204" width="38" height="10" rx="0" fill="#52341c" stroke="#1c161e" stroke-width="4.2" stroke-linejoin="round"/>
+  <rect x="186" y="52" width="18" height="156" rx="0" fill="#7a5230" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M189.9 73.9 q-0.2 33.4 -1.6 66.9" fill="none" stroke="#52341c" stroke-width="2" stroke-linecap="round" stroke-opacity="0.8"/>
+  <path d="M195.5 97.9 q-0.6 25.9 -1.5 51.7" fill="none" stroke="#52341c" stroke-width="2" stroke-linecap="round" stroke-opacity="0.8"/>
+  <path d="M199.2 75.5 q-0.2 31.8 1.1 63.5" fill="none" stroke="#52341c" stroke-width="2" stroke-linecap="round" stroke-opacity="0.8"/>
+  <rect x="176" y="204" width="38" height="10" rx="0" fill="#52341c" stroke="#1c161e" stroke-width="4.2" stroke-linejoin="round"/>
+  <path d="M44 62 Q128 28 212 62" fill="none" stroke="#1c161e" stroke-width="20" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M44 62 Q128 28 212 62" fill="none" stroke="#a07448" stroke-width="14" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M44 62 Q128 28 212 62" fill="none" stroke="#c89860" stroke-width="3.9200000000000004" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="44" cy="62" rx="7" ry="7" fill="#e6cc98" stroke="#1c161e" stroke-width="3.4" />
+  <ellipse cx="212" cy="62" rx="7" ry="7" fill="#e6cc98" stroke="#1c161e" stroke-width="3.4" />
+  <path d="M128 48 L128 84 C128 98 146 98 146 86" fill="none" stroke="#1c161e" stroke-width="11" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 48 L128 84 C128 98 146 98 146 86" fill="none" stroke="#3a3a44" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 48 L128 84 C128 98 146 98 146 86" fill="none" stroke="#6a6a78" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M92 120 C96 80 160 80 164 120" fill="none" stroke="#1c161e" stroke-width="10" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M92 120 C96 80 160 80 164 120" fill="none" stroke="#3a3a44" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="128" cy="154" rx="44" ry="38" fill="#3a3a44" stroke="#1c161e" stroke-width="5" />
+  <ellipse cx="128" cy="120" rx="36" ry="9" fill="#22222c" stroke="#1c161e" stroke-width="4.5" />
+  <ellipse cx="128" cy="121" rx="30" ry="6" fill="#14101c" />
+  <ellipse cx="106" cy="148" rx="6" ry="20" fill="#ffffff" fill-opacity="0.28" transform="rotate(20 106 148)"/>
+  <ellipse cx="128" cy="176" rx="30" ry="6" fill="#ff7030" fill-opacity="0.35"/>
+  <ellipse cx="98" cy="200" rx="5" ry="3.5" fill="#e0501a" stroke="#1c161e" stroke-width="1.8" />
+  <ellipse cx="116" cy="205" rx="5.5" ry="3.8" fill="#ff9a30" stroke="#1c161e" stroke-width="1.8" />
+  <ellipse cx="138" cy="206" rx="5" ry="3.5" fill="#e0501a" stroke="#1c161e" stroke-width="1.8" />
+  <ellipse cx="156" cy="200" rx="4.6" ry="3.2" fill="#ff9a30" stroke="#1c161e" stroke-width="1.8" />
+  <ellipse cx="127" cy="197" rx="4" ry="2.8" fill="#ffd060" stroke="#1c161e" stroke-width="1.8" />
+  <path d="M100 204 C99.2 193 105.6 190.4 104 182 C108 190.4 116.8 193 116 204 Z" fill="#e0501a" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M104 204 C103.6 197.9 106 196.5 104 191.9 C106.8 196.5 112.4 197.9 112 204 Z" fill="#ff9a30" stroke="#ff9a30" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M138 204 C137.2 192 147.2 189.1 151 180 C151.4 189.1 154.8 192 154 204 Z" fill="#e0501a" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M142 204 C141.6 197.4 147.6 195.8 151 190.8 C150.2 195.8 150.4 197.4 150 204 Z" fill="#ff9a30" stroke="#ff9a30" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+</svg>

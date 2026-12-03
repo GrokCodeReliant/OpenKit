@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-masonry-stonecraft-icons",
+  "family": "masonry-stonecraft-icons",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "inventory icon visual-center on an untrimmed 256x256 canvas",
+  "layout": "icons/<name>.svg + icons/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and carry their own listing",
+  "items": [
+    {
+      "id": "icon-mason-ashlar-block",
+      "kind": "icon",
+      "function": "corner-dressed grey granite ashlar stone block with crisp chiselled border margins and a rough pitched textured center panel",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-mason-ashlar-block.svg",
+      "png": "icons/icon-mason-ashlar-block.png",
+      "sha256_svg": "c3e6a010c1f3cc6cf1caae89687d1d53677cba6c8ab5dbe0877080371b6d8113",
+      "bytes_svg": 4036,
+      "sha256_png": "8d1bb84f337c039b5a0be87995dbd87c7afd649a0c50d06ec117b7038fa1c7f1",
+      "bytes_png": 11432
+    },
+    {
+      "id": "icon-mason-carving-caliper",
+      "kind": "icon",
+      "function": "curved twin-arc brass outside bow calipers joined by a brass pivot rivet at the top, with curved inward steel tips pointing down",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-mason-carving-caliper.svg",
+      "png": "icons/icon-mason-carving-caliper.png",
+      "sha256_svg": "06f3eaa7489020cae5f85feedab93192091ba11e17ff5d0622745c42f456704e",
+      "bytes_svg": 2280,
+      "sha256_png": "ae25f6721f452e8f1ed2dbd874bc3ac4fb91b58d9942d30b30c9e1a64e660083",
+      "bytes_png": 16194
+    },
+    {
+      "id": "icon-mason-hod-carrier",
+      "kind": "icon",
+      "function": "angled three-sided wooden V-trough bricklayer's hod resting on a sturdy ash pole, loaded with three warm terracotta bricks",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-mason-hod-carrier.svg",
+      "png": "icons/icon-mason-hod-carrier.png",
+      "sha256_svg": "344cfdbdc1853a2521a7339a2c91c572689ac31fa9d491f86d278d5c747b050e",
+      "bytes_svg": 3366,
+      "sha256_png": "133cb55f14b269c6e6a6ca4d79ece6ae24369829eb84dfbcf422f617f4cdb466",
+      "bytes_png": 9745
+    },
+    {
+      "id": "icon-mason-keystone-block",
+      "kind": "icon",
+      "function": "trapezoidal dressed cream-limestone arch keystone block with bevelled chamfer edges and a carved fluted front moulding",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-mason-keystone-block.svg",
+      "png": "icons/icon-mason-keystone-block.png",
+      "sha256_svg": "81528ba782652da0b7e58573c4c867908ce9a01ae96fd3c50a3429204e5f3d28",
+      "bytes_svg": 2671,
+      "sha256_png": "34ed9c93a2e53af6dc960a26997d5d0e09697dced1d1afd433219b5671609177",
+      "bytes_png": 12664
+    },
+    {
+      "id": "icon-mason-lewis-iron",
+      "kind": "icon",
+      "function": "forged dark-iron stone-lifting lewis with three dovetail plates, a through bolt with round heads and a shackle ring, seated in a dressed cream limestone block",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-mason-lewis-iron.svg",
+      "png": "icons/icon-mason-lewis-iron.png",
+      "sha256_svg": "9df4e2ff502387ef978720fb4c896151f3ad19ac02bbf0d116177828853769af",
+      "bytes_svg": 2708,
+      "sha256_png": "a566c9d5ca682b0f063e4def641f320447b06e4eff363774a9d6ac5015a38339",
+      "bytes_png": 10764
+    },
+    {
+      "id": "icon-mason-mortar-trowel",
+      "kind": "icon",
+      "function": "angled pointed-leaf forged steel bricklayer's mortar trowel with a cranked brass ferrule, a turned ash-wood grip and a fresh scoop of creamy lime mortar on the blade",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-mason-mortar-trowel.svg",
+      "png": "icons/icon-mason-mortar-trowel.png",
+      "sha256_svg": "03a699df6cf12317da7c5a01ae37b7a1846b1df399b794122a258f3dc42e237b",
+      "bytes_svg": 3578,
+      "sha256_png": "27ae500dadfb16292bffbfce371c71c958c988b40df1eec8ff9e2d68c5c196cc",
+      "bytes_png": 14393
+    },
+    {
+      "id": "icon-mason-spirit-level",
+      "kind": "icon",
+      "function": "stout horizontal mahogany-and-brass mason's block level with brass end caps and a glowing pale-green glass bubble vial inset at the center",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-mason-spirit-level.svg",
+      "png": "icons/icon-mason-spirit-level.png",
+      "sha256_svg": "447af1de60d5ecbf35a55ebc2aac3f9ef0e979f475efbe1b2250919eed5ac6a4",
+      "bytes_svg": 4071,
+      "sha256_png": "e8798f17fe7989711690c3ffb3ff583f67d00e3f106c4b2fb9495dde616e00b2",
+      "bytes_png": 7371
+    },
+    {
+      "id": "icon-mason-stone-mallet",
+      "kind": "icon",
+      "function": "traditional wooden carver's dummy mallet with a round beechwood bell head on a short turned shaft",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-mason-stone-mallet.svg",
+      "png": "icons/icon-mason-stone-mallet.png",
+      "sha256_svg": "6043a1f166971e887f911ed127e6fc86fdec9104bccfe85fe6460b3ab0df9931",
+      "bytes_svg": 2866,
+      "sha256_png": "c8e532c0054522678b7e8ba4c06896aa9c266241d795bc0e71a2329dd19f4ad9",
+      "bytes_png": 14465
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "0f7d1689fa9149f747971b6942d7d778fa28fd576354531e4fb3d85f24c33ca7",
+      "bytes": 2480
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "da81239afc3dd8aae22ab411cb528dcb26460122e69c41e98c289fdcf5f8ffe5",
+      "bytes": 992
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "13c77ebfb2224031998cd1d9820640af4d3a1c2add1c9a3ab8369ccd5e2ddbaf",
+      "bytes": 3813
+    },
+    {
+      "path": "icons/icon-mason-ashlar-block.png",
+      "sha256": "8d1bb84f337c039b5a0be87995dbd87c7afd649a0c50d06ec117b7038fa1c7f1",
+      "bytes": 11432
+    },
+    {
+      "path": "icons/icon-mason-ashlar-block.svg",
+      "sha256": "c3e6a010c1f3cc6cf1caae89687d1d53677cba6c8ab5dbe0877080371b6d8113",
+      "bytes": 4036
+    },
+    {
+      "path": "icons/icon-mason-carving-caliper.png",
+      "sha256": "ae25f6721f452e8f1ed2dbd874bc3ac4fb91b58d9942d30b30c9e1a64e660083",
+      "bytes": 16194
+    },
+    {
+      "path": "icons/icon-mason-carving-caliper.svg",
+      "sha256": "06f3eaa7489020cae5f85feedab93192091ba11e17ff5d0622745c42f456704e",
+      "bytes": 2280
+    },
+    {
+      "path": "icons/icon-mason-hod-carrier.png",
+      "sha256": "133cb55f14b269c6e6a6ca4d79ece6ae24369829eb84dfbcf422f617f4cdb466",
+      "bytes": 9745
+    },
+    {
+      "path": "icons/icon-mason-hod-carrier.svg",
+      "sha256": "344cfdbdc1853a2521a7339a2c91c572689ac31fa9d491f86d278d5c747b050e",
+      "bytes": 3366
+    },
+    {
+      "path": "icons/icon-mason-keystone-block.png",
+      "sha256": "34ed9c93a2e53af6dc960a26997d5d0e09697dced1d1afd433219b5671609177",
+      "bytes": 12664
+    },
+    {
+      "path": "icons/icon-mason-keystone-block.svg",
+      "sha256": "81528ba782652da0b7e58573c4c867908ce9a01ae96fd3c50a3429204e5f3d28",
+      "bytes": 2671
+    },
+    {
+      "path": "icons/icon-mason-lewis-iron.png",
+      "sha256": "a566c9d5ca682b0f063e4def641f320447b06e4eff363774a9d6ac5015a38339",
+      "bytes": 10764
+    },
+    {
+      "path": "icons/icon-mason-lewis-iron.svg",
+      "sha256": "9df4e2ff502387ef978720fb4c896151f3ad19ac02bbf0d116177828853769af",
+      "bytes": 2708
+    },
+    {
+      "path": "icons/icon-mason-mortar-trowel.png",
+      "sha256": "27ae500dadfb16292bffbfce371c71c958c988b40df1eec8ff9e2d68c5c196cc",
+      "bytes": 14393
+    },
+    {
+      "path": "icons/icon-mason-mortar-trowel.svg",
+      "sha256": "03a699df6cf12317da7c5a01ae37b7a1846b1df399b794122a258f3dc42e237b",
+      "bytes": 3578
+    },
+    {
+      "path": "icons/icon-mason-spirit-level.png",
+      "sha256": "e8798f17fe7989711690c3ffb3ff583f67d00e3f106c4b2fb9495dde616e00b2",
+      "bytes": 7371
+    },
+    {
+      "path": "icons/icon-mason-spirit-level.svg",
+      "sha256": "447af1de60d5ecbf35a55ebc2aac3f9ef0e979f475efbe1b2250919eed5ac6a4",
+      "bytes": 4071
+    },
+    {
+      "path": "icons/icon-mason-stone-mallet.png",
+      "sha256": "c8e532c0054522678b7e8ba4c06896aa9c266241d795bc0e71a2329dd19f4ad9",
+      "bytes": 14465
+    },
+    {
+      "path": "icons/icon-mason-stone-mallet.svg",
+      "sha256": "6043a1f166971e887f911ed127e6fc86fdec9104bccfe85fe6460b3ab0df9931",
+      "bytes": 2866
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "6732a261cec343a351cb72eb6179e50418af6255f1af0a69195dbf51442617ea",
+      "bytes": 163907
+    }
+  ]
+}

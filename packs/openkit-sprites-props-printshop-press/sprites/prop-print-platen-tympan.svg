@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-print-platen-tympan">
+  <!-- Open Kit CC0 original geometry: upright walnut and iron hand platen press with a threaded iron screw a flat iron platen a walnut pull lever and a proof sheet on the bed. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-print-platen-tympan</title>
+  <ellipse cx="126" cy="222" rx="104" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <polygon points="216,194 226,189 226,201 216,206" fill="#4a2a16" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round" />
+  <polygon points="36,194 46,189 226,189 216,194" fill="#a06c44" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round" />
+  <rect x="36" y="194" width="180" height="12" rx="0" fill="#4a2a16" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round"/>
+  <rect x="54" y="38" width="18" height="158" rx="1" fill="#7a4a2a" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="57" y="44" width="4" height="146" fill="#ffffff" fill-opacity="0.25"/>
+  <rect x="184" y="38" width="18" height="158" rx="1" fill="#7a4a2a" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="187" y="44" width="4" height="146" fill="#ffffff" fill-opacity="0.25"/>
+  <polygon points="212,24 222,19 222,35 212,40" fill="#4a2a16" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="44,24 54,19 222,19 212,24" fill="#a06c44" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="44" y="24" width="168" height="16" rx="0" fill="#7a4a2a" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="72" y="66" width="112" height="14" rx="1" fill="#4a2a16" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round"/>
+  <rect x="122" y="80" width="12" height="34" rx="1" fill="#3a3a46" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <path d="M123 88 L133 84" fill="none" stroke="#6a6a7a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M123 94 L133 90" fill="none" stroke="#6a6a7a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M123 100 L133 96" fill="none" stroke="#6a6a7a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M123 106 L133 102" fill="none" stroke="#6a6a7a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M123 112 L133 108" fill="none" stroke="#6a6a7a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M134 94 L168 106" fill="none" stroke="#1c161e" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M134 94 L168 106" fill="none" stroke="#a06c44" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="170" cy="107" rx="6" ry="6" fill="#d8aa44" stroke="#1c161e" stroke-width="3" />
+  <polygon points="162,112 170,108 170,118 162,122" fill="#22222c" stroke="#1c161e" stroke-width="4" stroke-linejoin="round" />
+  <polygon points="94,112 102,108 170,108 162,112" fill="#6a6a7a" stroke="#1c161e" stroke-width="4" stroke-linejoin="round" />
+  <rect x="94" y="112" width="68" height="10" rx="0" fill="#3a3a46" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <polygon points="184,146 184,146 184,158 184,158" fill="#4a2a16" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round" />
+  <polygon points="72,146 72,146 184,146 184,146" fill="#a06c44" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round" />
+  <rect x="72" y="146" width="112" height="12" rx="0" fill="#7a4a2a" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round"/>
+  <polygon points="88,146 164,146 168,138 92,138" fill="#f2e8d0" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" />
+  <polygon points="104,144 130,144 132,140 106,140" fill="#b84a30" stroke="#1c161e" stroke-width="0" stroke-linejoin="round" />
+  <polygon points="136,144 154,144 156,140 138,140" fill="#1c1a22" stroke="#1c161e" stroke-width="0" stroke-linejoin="round" />
+  <rect x="78" y="158" width="100" height="6" rx="1" fill="#3a3a46" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="63" cy="30" r="2.4" fill="#d8aa44" stroke="#1c161e" stroke-width="1.2"/>
+  <circle cx="193" cy="30" r="2.4" fill="#d8aa44" stroke="#1c161e" stroke-width="1.2"/>
+  </g>
+</svg>

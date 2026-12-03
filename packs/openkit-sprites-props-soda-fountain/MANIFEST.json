@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-sprites-props-soda-fountain",
+  "family": "soda-fountain-props",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "world-prop footing: floor-contact centre near x=128, y=216 on the untrimmed 256x256 canvas; pivot (128, 216); the soft contact shadow sits under the footing",
+  "layout": "sprites/<name>.svg + sprites/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and are listed in the checksum file",
+  "items": [
+    {
+      "id": "prop-soda-draft-fount",
+      "kind": "sprite",
+      "function": "cream marble and chrome soda fountain unit with three swan neck chrome draft spouts and cherry pistachio and lemon flavor knobs over a mint enamel panel",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-soda-draft-fount.svg",
+      "png": "sprites/prop-soda-draft-fount.png",
+      "sha256_svg": "b607cd65ea93845d185fc0df9645a5ab81beaa1bc54e7efd5735ddeee3adf40b",
+      "bytes_svg": 3844,
+      "sha256_png": "3d8612695524a5393ddda50266807841e0b2f3ab765fa5be73b05f378ddaceed",
+      "bytes_png": 6283
+    },
+    {
+      "id": "prop-soda-malt-mixer",
+      "kind": "sprite",
+      "function": "retro mint enamel twin spindle malt mixer with two gleaming steel cups resting on its base",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-soda-malt-mixer.svg",
+      "png": "sprites/prop-soda-malt-mixer.png",
+      "sha256_svg": "fd20278182fe0553aa96a390f235875d0e2f3b2dbe370091d6b0bb9077856ee7",
+      "bytes_svg": 2750,
+      "sha256_png": "d06b692596c932f9a9aa1415f8d09555c639f27db83c4a4b2c6fb72c35be1a9d",
+      "bytes_png": 6987
+    },
+    {
+      "id": "prop-soda-spinner-seat",
+      "kind": "sprite",
+      "function": "tall chrome pedestal parlor spinner seat with a round cherry red vinyl cushion and a circular footrest ring",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-soda-spinner-seat.svg",
+      "png": "sprites/prop-soda-spinner-seat.png",
+      "sha256_svg": "6fb0dd0391190f5beaed26f75e75b5100d1ceb43d7788d692627faeac6e41a66",
+      "bytes_svg": 1910,
+      "sha256_png": "15af8a3842730e5aa7036356a8d876ff8242595eeac77400683d36c099a0d11f",
+      "bytes_png": 9391
+    },
+    {
+      "id": "prop-soda-sundae-showcase",
+      "kind": "sprite",
+      "function": "glass domed marble and chrome parlor showcase with pastel scoops on waffle cones and a footed cherry sundae dish",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-soda-sundae-showcase.svg",
+      "png": "sprites/prop-soda-sundae-showcase.png",
+      "sha256_svg": "1848977a3680841b5eb004bf6ab8047e865c7774d9ed94f613439b4fb74d4bfb",
+      "bytes_svg": 3788,
+      "sha256_png": "ef5f8c032848722eb241f7dabf6de4f03b80d1ba2377f4d65ec772faf320e436",
+      "bytes_png": 13870
+    },
+    {
+      "id": "prop-soda-crank-freezer",
+      "kind": "sprite",
+      "function": "stout oak stave brass hooped crank ice cream freezer with a chrome lid canister and a curved cast iron side crank with a red grip",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-soda-crank-freezer.svg",
+      "png": "sprites/prop-soda-crank-freezer.png",
+      "sha256_svg": "16b8f2f92aeed79dd4c4129deaf49b90fb2b939f2986f14de5e4e899ef70519c",
+      "bytes_svg": 2790,
+      "sha256_png": "3d593801b0497dfe9034eb666e18c9d8d1cf8a4c7b8ba2c0912c8d6bde6ea3ba",
+      "bytes_png": 9625
+    },
+    {
+      "id": "prop-soda-syrup-riser",
+      "kind": "sprite",
+      "function": "gleaming chrome counter riser holding a level row of four glass syrup pump jars in cherry lime lemon and vanilla",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-soda-syrup-riser.svg",
+      "png": "sprites/prop-soda-syrup-riser.png",
+      "sha256_svg": "9f237d5012b83d227073065c3c3d9f14ebe4f283ceaea853b797e14637b693ec",
+      "bytes_svg": 4933,
+      "sha256_png": "1dffce017d4837176a8371f5c58034aef1076ddd9e2f182972bddf2430174d46",
+      "bytes_png": 4915
+    },
+    {
+      "id": "prop-soda-parlor-bistro",
+      "kind": "sprite",
+      "function": "round cream marble parlor bistro table on a flared iron pedestal base with two tall layered parfait glasses and a chrome napkin box",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-soda-parlor-bistro.svg",
+      "png": "sprites/prop-soda-parlor-bistro.png",
+      "sha256_svg": "cf46ed0a7743be4d29f24e78a5638f41f952a8565476c4f72c50654386f6d6c8",
+      "bytes_svg": 3788,
+      "sha256_png": "a724e2b8f11bf931038880605fef916c70161eb33dea3e948fb8e8bd3bd88c28",
+      "bytes_png": 9448
+    },
+    {
+      "id": "prop-soda-chalk-aframe",
+      "kind": "sprite",
+      "function": "upright oak A frame parlor chalkboard with pastel chalk drawings of a scooped cone and a cherry sundae",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-soda-chalk-aframe.svg",
+      "png": "sprites/prop-soda-chalk-aframe.png",
+      "sha256_svg": "797d0d1dc358a4403872544a8384ddce4aa587dc78858ef5e52c9f0c0ab14b7f",
+      "bytes_svg": 3192,
+      "sha256_png": "3281fd31aac2c641d7a481c77a61c797be8e7b43ce4d8470553eb1e192f6add3",
+      "bytes_png": 14400
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "a494455324414a9207d602fa87901b607bccd634fc8689b3668c18e5de8c7ee1",
+      "bytes": 2750
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "da83ebb7c9172b2e0a37004b56fd8468dde751517aab7517c89f9907052d2a1d",
+      "bytes": 969
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "eb040ca73b16f5c504e6474e4b418889f6c449ad4731fbf5c30cebbf3f11e85d",
+      "bytes": 3629
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "e35f60026dbdd6fafb64cd2dcad0b43bbebb4beb5210580dd4d82fcb496552da",
+      "bytes": 70009
+    },
+    {
+      "path": "sprites/prop-soda-chalk-aframe.png",
+      "sha256": "3281fd31aac2c641d7a481c77a61c797be8e7b43ce4d8470553eb1e192f6add3",
+      "bytes": 14400
+    },
+    {
+      "path": "sprites/prop-soda-chalk-aframe.svg",
+      "sha256": "797d0d1dc358a4403872544a8384ddce4aa587dc78858ef5e52c9f0c0ab14b7f",
+      "bytes": 3192
+    },
+    {
+      "path": "sprites/prop-soda-crank-freezer.png",
+      "sha256": "3d593801b0497dfe9034eb666e18c9d8d1cf8a4c7b8ba2c0912c8d6bde6ea3ba",
+      "bytes": 9625
+    },
+    {
+      "path": "sprites/prop-soda-crank-freezer.svg",
+      "sha256": "16b8f2f92aeed79dd4c4129deaf49b90fb2b939f2986f14de5e4e899ef70519c",
+      "bytes": 2790
+    },
+    {
+      "path": "sprites/prop-soda-draft-fount.png",
+      "sha256": "3d8612695524a5393ddda50266807841e0b2f3ab765fa5be73b05f378ddaceed",
+      "bytes": 6283
+    },
+    {
+      "path": "sprites/prop-soda-draft-fount.svg",
+      "sha256": "b607cd65ea93845d185fc0df9645a5ab81beaa1bc54e7efd5735ddeee3adf40b",
+      "bytes": 3844
+    },
+    {
+      "path": "sprites/prop-soda-malt-mixer.png",
+      "sha256": "d06b692596c932f9a9aa1415f8d09555c639f27db83c4a4b2c6fb72c35be1a9d",
+      "bytes": 6987
+    },
+    {
+      "path": "sprites/prop-soda-malt-mixer.svg",
+      "sha256": "fd20278182fe0553aa96a390f235875d0e2f3b2dbe370091d6b0bb9077856ee7",
+      "bytes": 2750
+    },
+    {
+      "path": "sprites/prop-soda-parlor-bistro.png",
+      "sha256": "a724e2b8f11bf931038880605fef916c70161eb33dea3e948fb8e8bd3bd88c28",
+      "bytes": 9448
+    },
+    {
+      "path": "sprites/prop-soda-parlor-bistro.svg",
+      "sha256": "cf46ed0a7743be4d29f24e78a5638f41f952a8565476c4f72c50654386f6d6c8",
+      "bytes": 3788
+    },
+    {
+      "path": "sprites/prop-soda-spinner-seat.png",
+      "sha256": "15af8a3842730e5aa7036356a8d876ff8242595eeac77400683d36c099a0d11f",
+      "bytes": 9391
+    },
+    {
+      "path": "sprites/prop-soda-spinner-seat.svg",
+      "sha256": "6fb0dd0391190f5beaed26f75e75b5100d1ceb43d7788d692627faeac6e41a66",
+      "bytes": 1910
+    },
+    {
+      "path": "sprites/prop-soda-sundae-showcase.png",
+      "sha256": "ef5f8c032848722eb241f7dabf6de4f03b80d1ba2377f4d65ec772faf320e436",
+      "bytes": 13870
+    },
+    {
+      "path": "sprites/prop-soda-sundae-showcase.svg",
+      "sha256": "1848977a3680841b5eb004bf6ab8047e865c7774d9ed94f613439b4fb74d4bfb",
+      "bytes": 3788
+    },
+    {
+      "path": "sprites/prop-soda-syrup-riser.png",
+      "sha256": "1dffce017d4837176a8371f5c58034aef1076ddd9e2f182972bddf2430174d46",
+      "bytes": 4915
+    },
+    {
+      "path": "sprites/prop-soda-syrup-riser.svg",
+      "sha256": "9f237d5012b83d227073065c3c3d9f14ebe4f283ceaea853b797e14637b693ec",
+      "bytes": 4933
+    }
+  ]
+}

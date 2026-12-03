@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-sprites-props-luthier-workshop",
+  "family": "luthier-workshop-props",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "world-prop footing: floor-contact centre near x=128, y=216 on the untrimmed 256x256 canvas; pivot (128, 216); the soft contact shadow sits under the footing",
+  "layout": "sprites/<name>.svg + sprites/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and are listed in the checksum file",
+  "items": [
+    {
+      "id": "prop-luthier-rib-bender",
+      "kind": "sprite",
+      "function": "heavy beech base holding an upright teardrop brass rib bending iron on a steel post with a curved flamed maple rib strip standing beside it",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-luthier-rib-bender.svg",
+      "png": "sprites/prop-luthier-rib-bender.png",
+      "sha256_svg": "7c61cb3639464e8d1611019223bec41589cfccae3467ee29a42fe03b45b32cae",
+      "bytes_svg": 2306,
+      "sha256_png": "4ea1b7a8e41bfd697c38b95d7dcb67b2b7d0e80303b1dea9ac0d7fcbf5070d59",
+      "bytes_png": 9923
+    },
+    {
+      "id": "prop-luthier-varnish-pegrail",
+      "kind": "sprite",
+      "function": "tall beech pegrail drying stand hanging three freshly varnished chestnut red violins in a parallel row from top pegs",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-luthier-varnish-pegrail.svg",
+      "png": "sprites/prop-luthier-varnish-pegrail.png",
+      "sha256_svg": "19bf8038617efd3609c37a9466366a45fce478d23ef746bf671438d78fc77be3",
+      "bytes_svg": 6600,
+      "sha256_png": "726cbbd522aeda48652d3cc8ecf156237a9200eb4191cfcac85a9ac6ea826a47",
+      "bytes_png": 7735
+    },
+    {
+      "id": "prop-luthier-tonewood-bunk",
+      "kind": "sprite",
+      "function": "open beech seasoning bunk with three level slats stacked with pale spruce and flamed maple tonewood wedge billets",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-luthier-tonewood-bunk.svg",
+      "png": "sprites/prop-luthier-tonewood-bunk.png",
+      "sha256_svg": "5af57cb5b60352804653672f8226a586e3af23cd97d32e4a50ff5250743547b9",
+      "bytes_svg": 5889,
+      "sha256_png": "f2848123fddb99110dfb7e59f552309e48387afa3ecc3656664bed8fa97a8809",
+      "bytes_png": 7265
+    },
+    {
+      "id": "prop-luthier-pegbox-vise",
+      "kind": "sprite",
+      "function": "stout beech carving bench with an upright walnut vise gripping a carved maple violin neck and spiral scroll and a small gouge resting flat beside it",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-luthier-pegbox-vise.svg",
+      "png": "sprites/prop-luthier-pegbox-vise.png",
+      "sha256_svg": "556e80118448a54d503eca7701dde1c280d86325e687195011226f2f986403d4",
+      "bytes_svg": 2719,
+      "sha256_png": "69d42d76802a174fcbb054fddf4a873d1fd6755191ab3b06b802e8beceb2b284",
+      "bytes_png": 6254
+    },
+    {
+      "id": "prop-luthier-gobar-bay",
+      "kind": "sprite",
+      "function": "beech gluing bay with a walnut ceiling board and posts pressing six parallel flexible go bars down onto a pale spruce violin top",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-luthier-gobar-bay.svg",
+      "png": "sprites/prop-luthier-gobar-bay.png",
+      "sha256_svg": "6c9ee0ee80a4d7ae7d6078cffffd06fae06e2d8c15f0b1405e909a9c48027afb",
+      "bytes_svg": 4004,
+      "sha256_png": "0a6d4d11310f84802a7bb9680f494436b689652973013a0cf6d7f492be3374ab",
+      "bytes_png": 9885
+    },
+    {
+      "id": "prop-luthier-lining-clamps",
+      "kind": "sprite",
+      "function": "oak workshop cabinet topped with an upright inside violin mould wrapped in maple ribs and ringed with parallel spool clamps",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-luthier-lining-clamps.svg",
+      "png": "sprites/prop-luthier-lining-clamps.png",
+      "sha256_svg": "3859643ef965c0734b9ce67481bf5dc081c41e980fad584af8c09a732beb27e7",
+      "bytes_svg": 4596,
+      "sha256_png": "993333543d4dfa04a36472ef885e0683fc09b4b6b504069c31bc52a006e75cf5",
+      "bytes_png": 10664
+    },
+    {
+      "id": "prop-luthier-rehair-jig",
+      "kind": "sprite",
+      "function": "long slim beech rehairing jig holding one level chestnut violin bow taut between twin walnut end clamps with a curled pale hank of horsehair below",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-luthier-rehair-jig.svg",
+      "png": "sprites/prop-luthier-rehair-jig.png",
+      "sha256_svg": "1a2025c49de2b86036d0d3132613bd6568ed8ad2a9714a19b8af92b5e37c0dc5",
+      "bytes_svg": 3226,
+      "sha256_png": "6f60be90209241da538a07e621d72cb58e56e267f471db463921a910bfd928ef",
+      "bytes_png": 6094
+    },
+    {
+      "id": "prop-luthier-arching-graduator",
+      "kind": "sprite",
+      "function": "beech bench holding a pale spruce violin plate beside a brass deep throat graduating caliper with an ivory dial on a walnut base",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-luthier-arching-graduator.svg",
+      "png": "sprites/prop-luthier-arching-graduator.png",
+      "sha256_svg": "0c897d0da69626f34f535f2d90eb269bdd350050540b78c2c13536565d9702b2",
+      "bytes_svg": 2852,
+      "sha256_png": "ceaa347f7cf93dd9c67bc851efc42663116db777f806c2afcbcd06b21970da3d",
+      "bytes_png": 7487
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "e51c9771d89f1c0f91bb15c02253c4fb3b2538bbe1e073373167c8a7bf395e53",
+      "bytes": 2476
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "d60cc1951186d8bd80f821d60417af58e0adc23ef586657d6eb853e279c9a0b3",
+      "bytes": 1006
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "ce0a6681ad57ee44962627a1662a7acb41720f4fe7ca6c19965a8e1780580c06",
+      "bytes": 3659
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "09ec57d800b3386759ba04a734a70998fc319fc6d7ee6f49f0eeab2ce4441b5c",
+      "bytes": 58176
+    },
+    {
+      "path": "sprites/prop-luthier-arching-graduator.png",
+      "sha256": "ceaa347f7cf93dd9c67bc851efc42663116db777f806c2afcbcd06b21970da3d",
+      "bytes": 7487
+    },
+    {
+      "path": "sprites/prop-luthier-arching-graduator.svg",
+      "sha256": "0c897d0da69626f34f535f2d90eb269bdd350050540b78c2c13536565d9702b2",
+      "bytes": 2852
+    },
+    {
+      "path": "sprites/prop-luthier-gobar-bay.png",
+      "sha256": "0a6d4d11310f84802a7bb9680f494436b689652973013a0cf6d7f492be3374ab",
+      "bytes": 9885
+    },
+    {
+      "path": "sprites/prop-luthier-gobar-bay.svg",
+      "sha256": "6c9ee0ee80a4d7ae7d6078cffffd06fae06e2d8c15f0b1405e909a9c48027afb",
+      "bytes": 4004
+    },
+    {
+      "path": "sprites/prop-luthier-lining-clamps.png",
+      "sha256": "993333543d4dfa04a36472ef885e0683fc09b4b6b504069c31bc52a006e75cf5",
+      "bytes": 10664
+    },
+    {
+      "path": "sprites/prop-luthier-lining-clamps.svg",
+      "sha256": "3859643ef965c0734b9ce67481bf5dc081c41e980fad584af8c09a732beb27e7",
+      "bytes": 4596
+    },
+    {
+      "path": "sprites/prop-luthier-pegbox-vise.png",
+      "sha256": "69d42d76802a174fcbb054fddf4a873d1fd6755191ab3b06b802e8beceb2b284",
+      "bytes": 6254
+    },
+    {
+      "path": "sprites/prop-luthier-pegbox-vise.svg",
+      "sha256": "556e80118448a54d503eca7701dde1c280d86325e687195011226f2f986403d4",
+      "bytes": 2719
+    },
+    {
+      "path": "sprites/prop-luthier-rehair-jig.png",
+      "sha256": "6f60be90209241da538a07e621d72cb58e56e267f471db463921a910bfd928ef",
+      "bytes": 6094
+    },
+    {
+      "path": "sprites/prop-luthier-rehair-jig.svg",
+      "sha256": "1a2025c49de2b86036d0d3132613bd6568ed8ad2a9714a19b8af92b5e37c0dc5",
+      "bytes": 3226
+    },
+    {
+      "path": "sprites/prop-luthier-rib-bender.png",
+      "sha256": "4ea1b7a8e41bfd697c38b95d7dcb67b2b7d0e80303b1dea9ac0d7fcbf5070d59",
+      "bytes": 9923
+    },
+    {
+      "path": "sprites/prop-luthier-rib-bender.svg",
+      "sha256": "7c61cb3639464e8d1611019223bec41589cfccae3467ee29a42fe03b45b32cae",
+      "bytes": 2306
+    },
+    {
+      "path": "sprites/prop-luthier-tonewood-bunk.png",
+      "sha256": "f2848123fddb99110dfb7e59f552309e48387afa3ecc3656664bed8fa97a8809",
+      "bytes": 7265
+    },
+    {
+      "path": "sprites/prop-luthier-tonewood-bunk.svg",
+      "sha256": "5af57cb5b60352804653672f8226a586e3af23cd97d32e4a50ff5250743547b9",
+      "bytes": 5889
+    },
+    {
+      "path": "sprites/prop-luthier-varnish-pegrail.png",
+      "sha256": "726cbbd522aeda48652d3cc8ecf156237a9200eb4191cfcac85a9ac6ea826a47",
+      "bytes": 7735
+    },
+    {
+      "path": "sprites/prop-luthier-varnish-pegrail.svg",
+      "sha256": "19bf8038617efd3609c37a9466366a45fce478d23ef746bf671438d78fc77be3",
+      "bytes": 6600
+    }
+  ]
+}

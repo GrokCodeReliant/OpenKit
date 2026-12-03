@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-sprites-props-stable-barn",
+  "family": "stable-barn-props",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "world-prop footing: floor-contact centre near x=128, y=216 on the untrimmed 256x256 canvas; pivot (128, 216); the soft contact shadow sits under the footing",
+  "layout": "sprites/<name>.svg + sprites/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and are listed in the checksum file",
+  "items": [
+    {
+      "id": "prop-stable-water-trough",
+      "kind": "sprite",
+      "function": "sturdy iron-banded hollowed timber horse water trough brimming with clear sky-blue water and a subtle sunlit surface ripple",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-stable-water-trough.svg",
+      "png": "sprites/prop-stable-water-trough.png",
+      "sha256_svg": "0ae5e8bb8d6c1bb336b04d572a5df0ca7aaf9045180bd2f0347f05af32889b9a",
+      "bytes_svg": 3592,
+      "sha256_png": "9aba7e573f41980edd67132674734719216bea94839b9297f765e129eb057eab",
+      "bytes_png": 6140
+    },
+    {
+      "id": "prop-stable-hay-manger",
+      "kind": "sprite",
+      "function": "low timber stable feeding rack and manger crib filled high with golden loose hay wisps and resting on solid plank legs, with vertical rack bars only",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-stable-hay-manger.svg",
+      "png": "sprites/prop-stable-hay-manger.png",
+      "sha256_svg": "ac2ea47706ea96a25ed15d3c5788c8d7eb2d29706e5798101c4bf9fa58db9c31",
+      "bytes_svg": 13957,
+      "sha256_png": "71aa5c445fb5898464dde1ed33595d5eea95725e083959867a80a1b44458f380",
+      "bytes_png": 14867
+    },
+    {
+      "id": "prop-stable-saddle-rack",
+      "kind": "sprite",
+      "function": "curved wooden saddle horse stand holding a stitched chestnut-leather riding saddle with brass stirrup rings hanging down neatly along one side",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-stable-saddle-rack.svg",
+      "png": "sprites/prop-stable-saddle-rack.png",
+      "sha256_svg": "1483e5e183e55677a3685c77681368d4ef88db6b0ee4bd5a886adc9f5df0057c",
+      "bytes_svg": 3837,
+      "sha256_png": "40e4a2694ba870ac77a429a66afdf8af540d16c393ad8994facfd21bb405f119",
+      "bytes_png": 14987
+    },
+    {
+      "id": "prop-stable-grain-bin",
+      "kind": "sprite",
+      "function": "stout hinged oak oat and grain storage chest with its lid propped partly open revealing a bright heap of golden oats and a small wooden grain scoop",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-stable-grain-bin.svg",
+      "png": "sprites/prop-stable-grain-bin.png",
+      "sha256_svg": "9c6d29f894481dd81fa06eb74291ef26062d7d0d7ce7ae0a0b541526cbda1ab5",
+      "bytes_svg": 9971,
+      "sha256_png": "36a282178e8f15abc13b6a1cde3a400e85c6f7e8de1588064e0484c05143dd33",
+      "bytes_png": 16142
+    },
+    {
+      "id": "prop-stable-hitching-post",
+      "kind": "sprite",
+      "function": "heavy weathered timber hitching rail of two sturdy upright posts connected by a single horizontal top rail with two iron tether rings hanging beneath",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-stable-hitching-post.svg",
+      "png": "sprites/prop-stable-hitching-post.png",
+      "sha256_svg": "50211e5d9538e0244f3c900b9a7899f92131480ee386f5a9ef705fbca26f470e",
+      "bytes_svg": 4358,
+      "sha256_png": "6aef75d0575b1c37d97fe7d005e277267c4b480f670062c8c97739c238d5ac37",
+      "bytes_png": 6403
+    },
+    {
+      "id": "prop-stable-wagon-wheel",
+      "kind": "sprite",
+      "function": "large iron-rimmed wooden five-spoke cart wheel leaning slightly against a low timber wheel chock block",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-stable-wagon-wheel.svg",
+      "png": "sprites/prop-stable-wagon-wheel.png",
+      "sha256_svg": "a4a025d0d18e59c897ede7103529b1f97a95f93dc8557e0baea4004a10bd980d",
+      "bytes_svg": 4084,
+      "sha256_png": "fbe80d1e31c65c27928f9102daa427568a21ab6737a5e1a7fd133cba88d8f117",
+      "bytes_png": 32604
+    },
+    {
+      "id": "prop-stable-milk-churns",
+      "kind": "sprite",
+      "function": "pair of classic tapered tin and pewter farm dairy milk churns, one taller and one medium, with domed lids, side loop handles, and a warm specular metal sheen",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-stable-milk-churns.svg",
+      "png": "sprites/prop-stable-milk-churns.png",
+      "sha256_svg": "e18e6c01580493b586e200e65b777122c036213c7f5da6c9f52ee219736bd74a",
+      "bytes_svg": 7589,
+      "sha256_png": "74aaa2c2833e72ee2ce2deebfb160a95a2d6ddfae8883a0e53c3ec05a16361e1",
+      "bytes_png": 18671
+    },
+    {
+      "id": "prop-stable-lantern-post",
+      "kind": "sprite",
+      "function": "stout barn stall wooden post with a curved wrought-iron wall hook holding a warm glowing brass storm lantern and a coiled leather lead rope draped over a side peg",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-stable-lantern-post.svg",
+      "png": "sprites/prop-stable-lantern-post.png",
+      "sha256_svg": "0f290d028926a56876452eb1ac28fafb6ca80c85ff5d7e80524e6749c04954f8",
+      "bytes_svg": 5441,
+      "sha256_png": "01839b66303b64c62757fd2c76825beac3495ae94e1b18c42cf974f4fa86a605",
+      "bytes_png": 28066
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "1cf48eec68a48835f781fbaad690a57c6e963cb63c0593a19ef78ce1b34f7084",
+      "bytes": 3585
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "ce770a4e7d906de69ce111b7e57747916cd575e185be5f1d153f17dfb8bb7eb7",
+      "bytes": 969
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "708755e3bcdfb9b8f5dbad9892b441c5daf68388aec6e3557a62877970e4086d",
+      "bytes": 4073
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "b09bc28be1583015743a0a582752bb7714576dfe95e7a7d335bf88171c8ea606",
+      "bytes": 125119
+    },
+    {
+      "path": "sprites/prop-stable-grain-bin.png",
+      "sha256": "36a282178e8f15abc13b6a1cde3a400e85c6f7e8de1588064e0484c05143dd33",
+      "bytes": 16142
+    },
+    {
+      "path": "sprites/prop-stable-grain-bin.svg",
+      "sha256": "9c6d29f894481dd81fa06eb74291ef26062d7d0d7ce7ae0a0b541526cbda1ab5",
+      "bytes": 9971
+    },
+    {
+      "path": "sprites/prop-stable-hay-manger.png",
+      "sha256": "71aa5c445fb5898464dde1ed33595d5eea95725e083959867a80a1b44458f380",
+      "bytes": 14867
+    },
+    {
+      "path": "sprites/prop-stable-hay-manger.svg",
+      "sha256": "ac2ea47706ea96a25ed15d3c5788c8d7eb2d29706e5798101c4bf9fa58db9c31",
+      "bytes": 13957
+    },
+    {
+      "path": "sprites/prop-stable-hitching-post.png",
+      "sha256": "6aef75d0575b1c37d97fe7d005e277267c4b480f670062c8c97739c238d5ac37",
+      "bytes": 6403
+    },
+    {
+      "path": "sprites/prop-stable-hitching-post.svg",
+      "sha256": "50211e5d9538e0244f3c900b9a7899f92131480ee386f5a9ef705fbca26f470e",
+      "bytes": 4358
+    },
+    {
+      "path": "sprites/prop-stable-lantern-post.png",
+      "sha256": "01839b66303b64c62757fd2c76825beac3495ae94e1b18c42cf974f4fa86a605",
+      "bytes": 28066
+    },
+    {
+      "path": "sprites/prop-stable-lantern-post.svg",
+      "sha256": "0f290d028926a56876452eb1ac28fafb6ca80c85ff5d7e80524e6749c04954f8",
+      "bytes": 5441
+    },
+    {
+      "path": "sprites/prop-stable-milk-churns.png",
+      "sha256": "74aaa2c2833e72ee2ce2deebfb160a95a2d6ddfae8883a0e53c3ec05a16361e1",
+      "bytes": 18671
+    },
+    {
+      "path": "sprites/prop-stable-milk-churns.svg",
+      "sha256": "e18e6c01580493b586e200e65b777122c036213c7f5da6c9f52ee219736bd74a",
+      "bytes": 7589
+    },
+    {
+      "path": "sprites/prop-stable-saddle-rack.png",
+      "sha256": "40e4a2694ba870ac77a429a66afdf8af540d16c393ad8994facfd21bb405f119",
+      "bytes": 14987
+    },
+    {
+      "path": "sprites/prop-stable-saddle-rack.svg",
+      "sha256": "1483e5e183e55677a3685c77681368d4ef88db6b0ee4bd5a886adc9f5df0057c",
+      "bytes": 3837
+    },
+    {
+      "path": "sprites/prop-stable-wagon-wheel.png",
+      "sha256": "fbe80d1e31c65c27928f9102daa427568a21ab6737a5e1a7fd133cba88d8f117",
+      "bytes": 32604
+    },
+    {
+      "path": "sprites/prop-stable-wagon-wheel.svg",
+      "sha256": "a4a025d0d18e59c897ede7103529b1f97a95f93dc8557e0baea4004a10bd980d",
+      "bytes": 4084
+    },
+    {
+      "path": "sprites/prop-stable-water-trough.png",
+      "sha256": "9aba7e573f41980edd67132674734719216bea94839b9297f765e129eb057eab",
+      "bytes": 6140
+    },
+    {
+      "path": "sprites/prop-stable-water-trough.svg",
+      "sha256": "0ae5e8bb8d6c1bb336b04d572a5df0ca7aaf9045180bd2f0347f05af32889b9a",
+      "bytes": 3592
+    }
+  ]
+}

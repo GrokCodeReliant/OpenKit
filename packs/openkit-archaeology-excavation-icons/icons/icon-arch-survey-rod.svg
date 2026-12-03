@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-arch-survey-rod">
+  <!-- Open Kit CC0 original geometry: red-and-white alternating banded stadia ranging rod with a brass top cap and a brass pointed foot. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-arch-survey-rod</title>
+  <g transform="rotate(32 128 128)">
+  <path d="M112 214 H144 L134 236 Q128 246 122 236 Z" fill="#c8963a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M116 218 H122 L124 238 Z" fill="#fff0b0" opacity="0.9"/>
+  <path d="M106 196 H150 V218 H106 Z" fill="#c8963a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M110 200 H118 V214 H110 Z" fill="#fff0b0" opacity="0.9"/>
+  <path d="M110 38 H146 V198 H110 Z" fill="#ffffff" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M110 38.0 H146 V58.0 H110 Z" fill="#d0302a" />
+  <path d="M110 78.0 H146 V98.0 H110 Z" fill="#d0302a" />
+  <path d="M110 118.0 H146 V138.0 H110 Z" fill="#d0302a" />
+  <path d="M110 158.0 H146 V178.0 H110 Z" fill="#d0302a" />
+  <path d="M110 58.0 H146" fill="none" stroke="#1c161e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M110 78.0 H146" fill="none" stroke="#1c161e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M110 98.0 H146" fill="none" stroke="#1c161e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M110 118.0 H146" fill="none" stroke="#1c161e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M110 138.0 H146" fill="none" stroke="#1c161e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M110 158.0 H146" fill="none" stroke="#1c161e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M110 178.0 H146" fill="none" stroke="#1c161e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M113 40 H120 V196 H113 Z" fill="#ffffff" opacity="0.55"/>
+  <path d="M140 40 H146 V196 H140 Z" fill="#1c161e" opacity="0.18"/>
+  <path d="M110 38 H146 V198 H110 Z" fill="none" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M106 24 H150 Q152 24 152 28 V40 H104 V28 Q104 24 106 24 Z" fill="#c8963a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M110 28 H118 V38 H110 Z" fill="#fff0b0" opacity="0.9"/>
+  </g>
+</svg>

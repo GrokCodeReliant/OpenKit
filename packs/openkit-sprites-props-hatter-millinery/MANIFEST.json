@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-sprites-props-hatter-millinery",
+  "family": "hatter-millinery-props",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "world-prop footing: floor-contact centre near x=128, y=216 on the untrimmed 256x256 canvas; pivot (128, 216); the soft contact shadow sits under the footing",
+  "layout": "sprites/<name>.svg + sprites/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and are listed in the checksum file",
+  "items": [
+    {
+      "id": "prop-hatter-bowler-blocker",
+      "kind": "sprite",
+      "function": "turned walnut millinery stand holding a carved limewood crown block on a walnut plinth with a burgundy felt bowler resting beside it",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-hatter-bowler-blocker.svg",
+      "png": "sprites/prop-hatter-bowler-blocker.png",
+      "sha256_svg": "a717ba43b49ba0a797246b3202abc88381195f3fe1b42c87a2bf700bebe4c5d7",
+      "bytes_svg": 2305,
+      "sha256_png": "bcc29cc9a9668b0846326003cf6954d55c147ca3e53ef565f3151a02bcb0e098",
+      "bytes_png": 9704
+    },
+    {
+      "id": "prop-hatter-hatbox-trio",
+      "kind": "sprite",
+      "function": "leaning stack of three round hatboxes in burgundy peacock teal and cream with rose vertical stripes tied with a dusty rose satin bow",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-hatter-hatbox-trio.svg",
+      "png": "sprites/prop-hatter-hatbox-trio.png",
+      "sha256_svg": "10bd5bf224410005ab2868b3f030f0e8eeb01010813beffcc5bb33a82cce85c5",
+      "bytes_svg": 3479,
+      "sha256_png": "1c0d1e5a52b6951d1373693dda81075e2278cd811be43d49585e8d820504385b",
+      "bytes_png": 17872
+    },
+    {
+      "id": "prop-hatter-plume-showglass",
+      "kind": "sprite",
+      "function": "low walnut shop case under a glass dome displaying a peacock teal plumed bonnet and a burgundy top hat",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-hatter-plume-showglass.svg",
+      "png": "sprites/prop-hatter-plume-showglass.png",
+      "sha256_svg": "eeefd71f569666acf0f4a9b79fedfef2766f5eaf0ac9af86f00dadad66f6ef28",
+      "bytes_svg": 3726,
+      "sha256_png": "2b2f2bcdf7746b992c79abb53525c24f545185415acc159b4886367cd8354b8d",
+      "bytes_png": 14363
+    },
+    {
+      "id": "prop-hatter-felt-steamer",
+      "kind": "sprite",
+      "function": "compact brass felt steamer with a spirit lamp and cone spout on a walnut counter sending a soft steam plume toward a charcoal felt hat on a shaping block",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-hatter-felt-steamer.svg",
+      "png": "sprites/prop-hatter-felt-steamer.png",
+      "sha256_svg": "57eebb27b9f14506327f8d4b24ef58372734e787c467413c64521c8b009cea9a",
+      "bytes_svg": 2957,
+      "sha256_png": "74fe6a02b5adabfb4ba1c87cc1e7fb69ef209f765ca9c76c6dbd7f4e32631781",
+      "bytes_png": 8931
+    },
+    {
+      "id": "prop-hatter-satin-bobbins",
+      "kind": "sprite",
+      "function": "upright walnut ribbon stand with brass finials holding three level rows of satin ribbon bobbins in burgundy rose teal cream and charcoal",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-hatter-satin-bobbins.svg",
+      "png": "sprites/prop-hatter-satin-bobbins.png",
+      "sha256_svg": "87b639aeccd973aea47cbdb98be9e6d6fc621c7d699206e011799bd8db9ae959",
+      "bytes_svg": 7107,
+      "sha256_png": "f9a61fb3ccd00dbedef927995a56ce2cfbb5a067ed83030e21fcb3e179e30ebd",
+      "bytes_png": 9076
+    },
+    {
+      "id": "prop-hatter-sizing-conformateur",
+      "kind": "sprite",
+      "function": "antique brass and mahogany head measuring conformateur with a ring of brass sizing keys resting on a round mahogany salon side table",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-hatter-sizing-conformateur.svg",
+      "png": "sprites/prop-hatter-sizing-conformateur.png",
+      "sha256_svg": "3ea6d6279e3165199a9df98b73554ecf3d00c726bcdbf0ee4ea4f1aef1ed5f65",
+      "bytes_svg": 3315,
+      "sha256_png": "20ac89065a1eefff47cd8e3702b723ea71e3b3a6021dea73fc66d705cfe27bf6",
+      "bytes_png": 9730
+    },
+    {
+      "id": "prop-hatter-brim-flanger",
+      "kind": "sprite",
+      "function": "heavy cast iron and walnut screw brim flanger with a capstan bar and a charcoal felt brim clamped on a limewood flange form",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-hatter-brim-flanger.svg",
+      "png": "sprites/prop-hatter-brim-flanger.png",
+      "sha256_svg": "c5cd8731d7611ca801f5c73c9a4f95043a6ff8f8229da427a54bcec131299db1",
+      "bytes_svg": 3840,
+      "sha256_png": "0b87a1a40f1179ec9492c08cd3d0572eca7babe2ba4f8e55de90427499450f95",
+      "bytes_png": 7979
+    },
+    {
+      "id": "prop-hatter-garnish-console",
+      "kind": "sprite",
+      "function": "slim walnut salon console topped with a burgundy velvet trim cushion silk five petal rosebuds ostrich plumes closed brass shears and a rose ribbon",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-hatter-garnish-console.svg",
+      "png": "sprites/prop-hatter-garnish-console.png",
+      "sha256_svg": "452e3ff0b7660bdfc3e3855dce5b1ef5ec135571e68d8f75f27690fa3b4114c1",
+      "bytes_svg": 4026,
+      "sha256_png": "33faaee830b890d675951741ba578e1acd44b0de3ee425c2d21e40c2f716a9aa",
+      "bytes_png": 12097
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "24ef998ba3a7742b209eb3b90ac125049af12b54a551ff67ed22342a1aa13ab8",
+      "bytes": 2798
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "bd5dbeb24f4af491003a17d9495770a7854be0c50a124eb22a3de79af7e87108",
+      "bytes": 1011
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "bb936c4640232caccbc455c0f7dfa6ce345632a2132d0838a703fbe57fcb953f",
+      "bytes": 3827
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "24839297f4dbe328162d76e326b7a955769e6b2de3f081d6a859e8b9912db79d",
+      "bytes": 84179
+    },
+    {
+      "path": "sprites/prop-hatter-bowler-blocker.png",
+      "sha256": "bcc29cc9a9668b0846326003cf6954d55c147ca3e53ef565f3151a02bcb0e098",
+      "bytes": 9704
+    },
+    {
+      "path": "sprites/prop-hatter-bowler-blocker.svg",
+      "sha256": "a717ba43b49ba0a797246b3202abc88381195f3fe1b42c87a2bf700bebe4c5d7",
+      "bytes": 2305
+    },
+    {
+      "path": "sprites/prop-hatter-brim-flanger.png",
+      "sha256": "0b87a1a40f1179ec9492c08cd3d0572eca7babe2ba4f8e55de90427499450f95",
+      "bytes": 7979
+    },
+    {
+      "path": "sprites/prop-hatter-brim-flanger.svg",
+      "sha256": "c5cd8731d7611ca801f5c73c9a4f95043a6ff8f8229da427a54bcec131299db1",
+      "bytes": 3840
+    },
+    {
+      "path": "sprites/prop-hatter-felt-steamer.png",
+      "sha256": "74fe6a02b5adabfb4ba1c87cc1e7fb69ef209f765ca9c76c6dbd7f4e32631781",
+      "bytes": 8931
+    },
+    {
+      "path": "sprites/prop-hatter-felt-steamer.svg",
+      "sha256": "57eebb27b9f14506327f8d4b24ef58372734e787c467413c64521c8b009cea9a",
+      "bytes": 2957
+    },
+    {
+      "path": "sprites/prop-hatter-garnish-console.png",
+      "sha256": "33faaee830b890d675951741ba578e1acd44b0de3ee425c2d21e40c2f716a9aa",
+      "bytes": 12097
+    },
+    {
+      "path": "sprites/prop-hatter-garnish-console.svg",
+      "sha256": "452e3ff0b7660bdfc3e3855dce5b1ef5ec135571e68d8f75f27690fa3b4114c1",
+      "bytes": 4026
+    },
+    {
+      "path": "sprites/prop-hatter-hatbox-trio.png",
+      "sha256": "1c0d1e5a52b6951d1373693dda81075e2278cd811be43d49585e8d820504385b",
+      "bytes": 17872
+    },
+    {
+      "path": "sprites/prop-hatter-hatbox-trio.svg",
+      "sha256": "10bd5bf224410005ab2868b3f030f0e8eeb01010813beffcc5bb33a82cce85c5",
+      "bytes": 3479
+    },
+    {
+      "path": "sprites/prop-hatter-plume-showglass.png",
+      "sha256": "2b2f2bcdf7746b992c79abb53525c24f545185415acc159b4886367cd8354b8d",
+      "bytes": 14363
+    },
+    {
+      "path": "sprites/prop-hatter-plume-showglass.svg",
+      "sha256": "eeefd71f569666acf0f4a9b79fedfef2766f5eaf0ac9af86f00dadad66f6ef28",
+      "bytes": 3726
+    },
+    {
+      "path": "sprites/prop-hatter-satin-bobbins.png",
+      "sha256": "f9a61fb3ccd00dbedef927995a56ce2cfbb5a067ed83030e21fcb3e179e30ebd",
+      "bytes": 9076
+    },
+    {
+      "path": "sprites/prop-hatter-satin-bobbins.svg",
+      "sha256": "87b639aeccd973aea47cbdb98be9e6d6fc621c7d699206e011799bd8db9ae959",
+      "bytes": 7107
+    },
+    {
+      "path": "sprites/prop-hatter-sizing-conformateur.png",
+      "sha256": "20ac89065a1eefff47cd8e3702b723ea71e3b3a6021dea73fc66d705cfe27bf6",
+      "bytes": 9730
+    },
+    {
+      "path": "sprites/prop-hatter-sizing-conformateur.svg",
+      "sha256": "3ea6d6279e3165199a9df98b73554ecf3d00c726bcdbf0ee4ea4f1aef1ed5f65",
+      "bytes": 3315
+    }
+  ]
+}

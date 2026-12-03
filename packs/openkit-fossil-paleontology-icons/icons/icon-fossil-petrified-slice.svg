@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-fossil-petrified-slice">
+  <!-- Open Kit CC0 original geometry: polished petrified tree slice with rose, amber and cream agate growth rings, a dark bark rim and three fine radial checks. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-fossil-petrified-slice</title>
+  <g transform="translate(0 -6) translate(128 128) scale(0.96) translate(-128 -128)">
+  <ellipse cx="128" cy="146" rx="100" ry="76" fill="#4a2e1a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <ellipse cx="128" cy="132" rx="100" ry="76" fill="#7a5232" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <ellipse cx="128" cy="130" rx="88" ry="66" fill="#d88a6a" />
+  <ellipse cx="128" cy="130" rx="88" ry="66" fill="none" stroke="#7a5232" stroke-width="1.6" stroke-opacity="0.6"/>
+  <ellipse cx="128.8" cy="130" rx="74" ry="55" fill="#de9420" />
+  <ellipse cx="128.8" cy="130" rx="74" ry="55" fill="none" stroke="#7a5232" stroke-width="1.6" stroke-opacity="0.6"/>
+  <ellipse cx="129.7" cy="130" rx="60" ry="44" fill="#e8b8a0" />
+  <ellipse cx="129.7" cy="130" rx="60" ry="44" fill="none" stroke="#7a5232" stroke-width="1.6" stroke-opacity="0.6"/>
+  <ellipse cx="130.5" cy="130" rx="46" ry="34" fill="#ffcc58" />
+  <ellipse cx="130.5" cy="130" rx="46" ry="34" fill="none" stroke="#7a5232" stroke-width="1.6" stroke-opacity="0.6"/>
+  <ellipse cx="131.4" cy="130" rx="32" ry="23" fill="#c8705a" />
+  <ellipse cx="131.4" cy="130" rx="32" ry="23" fill="none" stroke="#7a5232" stroke-width="1.6" stroke-opacity="0.6"/>
+  <ellipse cx="132.2" cy="130" rx="18" ry="13" fill="#f6eed6" />
+  <ellipse cx="132.2" cy="130" rx="18" ry="13" fill="none" stroke="#7a5232" stroke-width="1.6" stroke-opacity="0.6"/>
+  <circle cx="130" cy="130" r="5" fill="#4a2e1a" />
+  <path d="M129.2 124 L130.9 110.3 L124.6 90.7" fill="none" stroke="#4a2e1a" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M137.3 132.5 L166.9 144.1 L188.5 149.8" fill="none" stroke="#4a2e1a" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M123.1 133 L105.4 145.5 L79.8 152" fill="none" stroke="#4a2e1a" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M60 92 C80 74 110 66 136 66 C110 72 84 82 66 100 Z" fill="#fff4e0" opacity="0.6"/>
+  </g>
+</svg>

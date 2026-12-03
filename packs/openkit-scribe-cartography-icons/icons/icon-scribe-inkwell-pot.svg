@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-scribe-inkwell-pot">
+  <!-- Open Kit CC0 original geometry: faceted glass and brass scriptorium inkwell filled with deep midnight-blue ink, a hinged brass lid flipped open, and a subtle glass glint. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-scribe-inkwell-pot</title>
+  <g transform="translate(-6 0) translate(128 128) scale(0.94) translate(-128 -128)">
+  <path d="M176 100 L190 76" fill="none" stroke="#1c161e" stroke-width="14" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M176 100 L190 76" fill="none" stroke="#6a4a24" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="200" cy="58" rx="36" ry="20" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" transform="rotate(-52 200 58)" />
+  <ellipse cx="200" cy="58" rx="26" ry="12" fill="#d4aa58" transform="rotate(-52 200 58)" />
+  <ellipse cx="194" cy="54" rx="10" ry="4" fill="#f0d890" transform="rotate(-52 194 54)" opacity="0.9"/>
+  <path d="M54 112 H202 L214 214 Q214 226 202 226 H54 Q42 226 42 214 Z" fill="#8ec8d4" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <path d="M54 112 L96 112 L92 226 L52 226 L42 214 Z" fill="#6aa8bc" opacity="0.8"/>
+  <path d="M96 112 L160 112 L164 226 L92 226 Z" fill="#d6f0f4" opacity="0.55"/>
+  <path d="M160 112 L202 112 L214 214 L214 226 L164 226 Z" fill="#5a96aa" opacity="0.8"/>
+  <path d="M60 140 H196 L206 212 Q206 220 198 220 H58 Q50 220 50 212 Z" fill="#1c2a66" />
+  <path d="M60 140 H196 L198 156 H58 Z" fill="#0c1230" opacity="0.55"/>
+  <path d="M96 112 L92 226" fill="none" stroke="#fffcf0" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" opacity="0.6"/>
+  <path d="M160 112 L164 226" fill="none" stroke="#fffcf0" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" opacity="0.6"/>
+  <path d="M62 112 L96 112 L92 226 L52 226" fill="none" />
+  <path d="M54 112 H202 L214 214 Q214 226 202 226 H54 Q42 226 42 214 Z" fill="none" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <path d="M64 130 L78 130 L74 196 L62 192 Z" fill="#ffffff" opacity="0.75"/>
+  <ellipse cx="70" cy="208" rx="4" ry="6" fill="#ffffff" opacity="0.7"/>
+  <ellipse cx="128" cy="112" rx="60" ry="18" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <ellipse cx="128" cy="112" rx="46" ry="11" fill="#0c1230" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <ellipse cx="128" cy="110" rx="40" ry="7" fill="#1c2a66" />
+  <ellipse cx="114" cy="108" rx="14" ry="3" fill="#4a66b8" opacity="0.9"/>
+  <path d="M68 112 Q128 148 188 112 L188 126 Q128 160 68 126 Z" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M76 118 Q128 148 180 118 L180 124 Q128 152 76 124 Z" fill="#d4aa58" opacity="0.9"/>
+  <path d="M170 96 H186 V122 H170 Z" fill="#6a4a24" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  </g>
+</svg>

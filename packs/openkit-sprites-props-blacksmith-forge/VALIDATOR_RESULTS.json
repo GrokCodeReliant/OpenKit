@@ -1,0 +1,398 @@
+{
+ "item_counts": {
+  "PASS": 8,
+  "FAIL": 0,
+  "denominator_items": 8
+ },
+ "atomic_checks": {
+  "per_item": 16,
+  "total": 128,
+  "global": {
+   "unique_png_hashes": true,
+   "unique_svg_hashes": true,
+   "item_count_8": true,
+   "credits_exact_line": true,
+   "license_byte_identical_cc0": true,
+   "inventory_source_line": true,
+   "mark_word_grep_word_boundary_zero": true,
+   "no_wave_ids_in_docs_or_manifest": true,
+   "readme_line1_exact": true,
+   "honest_look_line3_exact": true,
+   "docs_positive_wording_only": true,
+   "manifest_lists_every_asset_and_doc_file": true,
+   "manifest_hashes_and_sizes_match": true,
+   "sheet_png_present": true
+  }
+ },
+ "results": [
+  {
+   "name": "prop-forge-anvil-stump",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    24,
+    74,
+    215,
+    229
+   ],
+   "margin_min": 24,
+   "footing_row": 215,
+   "coverage": {
+    "32": 0.299,
+    "48": 0.297,
+    "64": 0.298
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "5fc69a210d126b85483c44d6c2b3910975d749599a688b8dd5d483d26884d328",
+   "sha256_png": "92675c11842e2a9d39e56f16df9bd87cb47ec3203d2e057086a4d9282954d9d8"
+  },
+  {
+   "name": "prop-forge-bellows-stand",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    26,
+    16,
+    225,
+    229
+   ],
+   "margin_min": 16,
+   "footing_row": 219,
+   "coverage": {
+    "32": 0.365,
+    "48": 0.363,
+    "64": 0.36
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "9cc0b457d654e15f024bf72b006a66afb09acb8554817bb6dad9c4fc83bdf2d2",
+   "sha256_png": "983a0af92b5d901b72b98dfb4742873e68ef337435f7b744268d8e47d60c68c8"
+  },
+  {
+   "name": "prop-forge-coal-bin",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    22,
+    49,
+    229,
+    229
+   ],
+   "margin_min": 22,
+   "footing_row": 219,
+   "coverage": {
+    "32": 0.454,
+    "48": 0.444,
+    "64": 0.442
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "d8b4a7bc03173a014859f19979ebda97afbd478b655fd60858a83da67cad4ceb",
+   "sha256_png": "9423dab20cdefeea66c93a215f7ef9b636a7f9156451e4093c8b2e1a1daa47e4"
+  },
+  {
+   "name": "prop-forge-grindstone",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    26,
+    49,
+    225,
+    229
+   ],
+   "margin_min": 26,
+   "footing_row": 217,
+   "coverage": {
+    "32": 0.46,
+    "48": 0.441,
+    "64": 0.439
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "ab05730ac26c1ee77768c06e89425f7642a38638f34fd268f73cbf993fe76d6c",
+   "sha256_png": "5d9dfd6daf421cd749af49344a80acb53b09fe01e2116a4bc5a1c8b8ab3832fa"
+  },
+  {
+   "name": "prop-forge-ingot-crate",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    22,
+    89,
+    229,
+    230
+   ],
+   "margin_min": 22,
+   "footing_row": 218,
+   "coverage": {
+    "32": 0.329,
+    "48": 0.341,
+    "64": 0.333
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "0d2f24e8430081d07c91c05dc0dc083e54842ba4461442affe784673a57e2575",
+   "sha256_png": "8674deb8713d5981f76a3b818231134e4c53ba6a0b54c5cdb4d63963950d7c75"
+  },
+  {
+   "name": "prop-forge-quench-trough",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    20,
+    58,
+    230,
+    229
+   ],
+   "margin_min": 20,
+   "footing_row": 218,
+   "coverage": {
+    "32": 0.339,
+    "48": 0.332,
+    "64": 0.333
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "8b3ee92434d1fd22384dc31e922e70cd2d3fa06cd9ad45537c639ddf5a552931",
+   "sha256_png": "821eeb8f0e64cac0172786f96133fc553bd4ffed785a477b30d0a6bb25e238f7"
+  },
+  {
+   "name": "prop-forge-stone-hearth",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    20,
+    18,
+    231,
+    229
+   ],
+   "margin_min": 18,
+   "footing_row": 217,
+   "coverage": {
+    "32": 0.498,
+    "48": 0.508,
+    "64": 0.509
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "4c8ad6c5c799870f1c9bd51cf89d179f6a800befa73c1102b3b98ba046d6f5db",
+   "sha256_png": "02e0955137fea9fb856804c4c85e1c8dc3c4c1644e036050985f7765820025ed"
+  },
+  {
+   "name": "prop-forge-weapon-rack",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    30,
+    26,
+    221,
+    229
+   ],
+   "margin_min": 26,
+   "footing_row": 217,
+   "coverage": {
+    "32": 0.401,
+    "48": 0.384,
+    "64": 0.381
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "1b1e0770f6ce469d53e44dcbcedbd7eab7e040ff07f866f7be3e8c5cb24c491d",
+   "sha256_png": "34877e24cfcbf1331a0e35f7311201a30525e6ff70b18c848c96349a84e7963f"
+  }
+ ],
+ "manifest_sha256": "7d1bbb379e86e1f545e485ba298a40e998187a9db62b0e627f471087f84f7319"
+}

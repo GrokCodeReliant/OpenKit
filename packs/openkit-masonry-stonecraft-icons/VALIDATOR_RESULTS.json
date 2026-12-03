@@ -1,0 +1,392 @@
+{
+ "item_counts": {
+  "PASS": 8,
+  "FAIL": 0,
+  "denominator_items": 8
+ },
+ "atomic_checks": {
+  "per_item": 13,
+  "total": 104,
+  "global": {
+   "unique_png_hashes": true,
+   "unique_svg_hashes": true,
+   "item_count_8": true,
+   "credits_exact_line": true,
+   "readme_line1_exact": true,
+   "negation_words_zero": true,
+   "no_batch_ids_or_internal_names": true,
+   "manifest_lists_every_asset_and_doc_file": true,
+   "manifest_hashes_and_sizes_match": true
+  }
+ },
+ "results": [
+  {
+   "name": "icon-mason-ashlar-block",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    31,
+    44,
+    226,
+    209
+   ],
+   "margin_min": 29,
+   "bbox_centre": [
+    128.5,
+    126.5
+   ],
+   "coverage": {
+    "32": 0.477,
+    "48": 0.475,
+    "64": 0.467
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "c3e6a010c1f3cc6cf1caae89687d1d53677cba6c8ab5dbe0877080371b6d8113",
+   "sha256_png": "8d1bb84f337c039b5a0be87995dbd87c7afd649a0c50d06ec117b7038fa1c7f1"
+  },
+  {
+   "name": "icon-mason-carving-caliper",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    41,
+    30,
+    214,
+    226
+   ],
+   "margin_min": 29,
+   "bbox_centre": [
+    127.5,
+    128.0
+   ],
+   "coverage": {
+    "32": 0.248,
+    "48": 0.23,
+    "64": 0.228
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "06f3eaa7489020cae5f85feedab93192091ba11e17ff5d0622745c42f456704e",
+   "sha256_png": "ae25f6721f452e8f1ed2dbd874bc3ac4fb91b58d9942d30b30c9e1a64e660083"
+  },
+  {
+   "name": "icon-mason-hod-carrier",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    50,
+    21,
+    207,
+    232
+   ],
+   "margin_min": 21,
+   "bbox_centre": [
+    128.5,
+    126.5
+   ],
+   "coverage": {
+    "32": 0.239,
+    "48": 0.236,
+    "64": 0.231
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "344cfdbdc1853a2521a7339a2c91c572689ac31fa9d491f86d278d5c747b050e",
+   "sha256_png": "133cb55f14b269c6e6a6ca4d79ece6ae24369829eb84dfbcf422f617f4cdb466"
+  },
+  {
+   "name": "icon-mason-keystone-block",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    35,
+    48,
+    221,
+    211
+   ],
+   "margin_min": 34,
+   "bbox_centre": [
+    128.0,
+    129.5
+   ],
+   "coverage": {
+    "32": 0.408,
+    "48": 0.397,
+    "64": 0.393
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "81528ba782652da0b7e58573c4c867908ce9a01ae96fd3c50a3429204e5f3d28",
+   "sha256_png": "34ed9c93a2e53af6dc960a26997d5d0e09697dced1d1afd433219b5671609177"
+  },
+  {
+   "name": "icon-mason-lewis-iron",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    43,
+    28,
+    213,
+    231
+   ],
+   "margin_min": 24,
+   "bbox_centre": [
+    128.0,
+    129.5
+   ],
+   "coverage": {
+    "32": 0.299,
+    "48": 0.297,
+    "64": 0.285
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "9df4e2ff502387ef978720fb4c896151f3ad19ac02bbf0d116177828853769af",
+   "sha256_png": "a566c9d5ca682b0f063e4def641f320447b06e4eff363774a9d6ac5015a38339"
+  },
+  {
+   "name": "icon-mason-mortar-trowel",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    27,
+    48,
+    231,
+    200
+   ],
+   "margin_min": 24,
+   "bbox_centre": [
+    129.0,
+    124.0
+   ],
+   "coverage": {
+    "32": 0.201,
+    "48": 0.198,
+    "64": 0.193
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "03a699df6cf12317da7c5a01ae37b7a1846b1df399b794122a258f3dc42e237b",
+   "sha256_png": "27ae500dadfb16292bffbfce371c71c958c988b40df1eec8ff9e2d68c5c196cc"
+  },
+  {
+   "name": "icon-mason-spirit-level",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    22,
+    80,
+    233,
+    171
+   ],
+   "margin_min": 22,
+   "bbox_centre": [
+    127.5,
+    125.5
+   ],
+   "coverage": {
+    "32": 0.298,
+    "48": 0.286,
+    "64": 0.292
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "447af1de60d5ecbf35a55ebc2aac3f9ef0e979f475efbe1b2250919eed5ac6a4",
+   "sha256_png": "e8798f17fe7989711690c3ffb3ff583f67d00e3f106c4b2fb9495dde616e00b2"
+  },
+  {
+   "name": "icon-mason-stone-mallet",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    47,
+    27,
+    208,
+    219
+   ],
+   "margin_min": 27,
+   "bbox_centre": [
+    127.5,
+    123.0
+   ],
+   "coverage": {
+    "32": 0.321,
+    "48": 0.309,
+    "64": 0.306
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "6043a1f166971e887f911ed127e6fc86fdec9104bccfe85fe6460b3ab0df9931",
+   "sha256_png": "c8e532c0054522678b7e8ba4c06896aa9c266241d795bc0e71a2329dd19f4ad9"
+  }
+ ],
+ "manifest_sha256": "0a4c582731abc692e3674571ee63b7dbad544c0f4fe64ea057a9e3f81be02fbe"
+}

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-bonsai-crimson-maple">
+  <!-- Open Kit CC0 original geometry: crimson Japanese maple leaf with seven pointed lobes, a warm orange sheen, a single centre vein and a slender stem. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-bonsai-crimson-maple</title>
+  <g transform="translate(0 -10) translate(128 128) scale(0.96) translate(-128 -128)">
+  <path d="M128 160 C126 190 120 210 110 232" fill="none" stroke="#1c161e" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 160 C126 190 120 210 110 232" fill="none" stroke="#8a1a14" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M118.7 125.7 Q108.4 90.8 128 46 Q147.6 90.8 137.3 125.7 Q150.2 99.4 189.6 81.6 Q176 122.7 151.2 138.2 Q169.5 131.2 203.6 142.1 Q172.5 159.7 153 157.2 Q156.3 160.1 167.4 180.8 Q144.6 175 128 180 Q111.4 175 88.6 180.8 Q99.7 160.1 103 157.2 Q83.5 159.7 52.4 142.1 Q86.5 131.2 104.8 138.2 Q80 122.7 66.4 81.6 Q105.8 99.4 118.7 125.7 Z" fill="#d0321e" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M96 120 C100 92 116 70 128 58 C120 84 114 108 112 136 Z" fill="#f87a3e" opacity="0.85"/>
+  <path d="M128 150 V58" fill="none" stroke="#8a1a14" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+</svg>

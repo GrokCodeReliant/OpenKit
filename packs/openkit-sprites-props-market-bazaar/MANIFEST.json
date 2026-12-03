@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-sprites-props-market-bazaar",
+  "family": "market-bazaar-props",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "world-prop footing: floor-contact centre near x=128, y=216 on the untrimmed 256x256 canvas; pivot (128, 216); the soft contact shadow sits under the footing",
+  "layout": "sprites/<name>.svg + sprites/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and are not listed in files[]",
+  "items": [
+    {
+      "id": "prop-market-awning-stall",
+      "kind": "sprite",
+      "function": "wooden merchant booth with a striped crimson-and-cream canvas awning and a plank display counter holding fruit",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-market-awning-stall.svg",
+      "png": "sprites/prop-market-awning-stall.png",
+      "sha256_svg": "8bcbb877d029458e7791f224e7cc26920bcf7695d3a22d0ab6c687e31fd1e7ee",
+      "bytes_svg": 8158,
+      "sha256_png": "2e3741624009198611fc011db23533336590bc66beda02b16c6b6f2266ae9b3b",
+      "bytes_png": 10679
+    },
+    {
+      "id": "prop-market-produce-crates",
+      "kind": "sprite",
+      "function": "pair of open slatted oak crates overflowing with red apples, golden pears, and green cabbages",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-market-produce-crates.svg",
+      "png": "sprites/prop-market-produce-crates.png",
+      "sha256_svg": "832f9a344cb0f4817e501f22c5c91bc99a5831b7e5f1212a8d5fff878c503bee",
+      "bytes_svg": 9422,
+      "sha256_png": "53316c88491b8959d1fc9cefd209534cc74ee2aa8cb1c44b4fb8d3a43b983218",
+      "bytes_png": 10515
+    },
+    {
+      "id": "prop-market-spice-sacks",
+      "kind": "sprite",
+      "function": "three plump burlap market sacks rolled open at the top showing saffron-gold, paprika-red, and turmeric-amber spices",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-market-spice-sacks.svg",
+      "png": "sprites/prop-market-spice-sacks.png",
+      "sha256_svg": "176caa3397ab95952a67b84ce6fd0de959d8d8eba5a8edae216498f9d7efb1b8",
+      "bytes_svg": 5592,
+      "sha256_png": "9c97e4347085e5ac1f99c4a0563d58aebab5e286fecd114b1292069456557498",
+      "bytes_png": 16596
+    },
+    {
+      "id": "prop-market-bolt-rack",
+      "kind": "sprite",
+      "function": "freestanding timber post stand with three open shelf boards holding rolled bolts of indigo, emerald, and gold woven cloth",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-market-bolt-rack.svg",
+      "png": "sprites/prop-market-bolt-rack.png",
+      "sha256_svg": "a85056f44e2c1f673e61d0ccfd9483db7982cdce62ffdaf1944ad7e33074a5d7",
+      "bytes_svg": 7224,
+      "sha256_png": "aefecf98191af614b6220cce0ddb15a6cb2ca731cfdec1eaeae357ac191acd3f",
+      "bytes_png": 8052
+    },
+    {
+      "id": "prop-market-handcart",
+      "kind": "sprite",
+      "function": "two-wheeled oak merchant pushcart with long curved handles, a prop leg, a five-spoke wheel, and a canvas-covered cargo bundle",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-market-handcart.svg",
+      "png": "sprites/prop-market-handcart.png",
+      "sha256_svg": "b549e66051d8cfc2cd9c55a9498a7cd3a5124046f28cbab1ba53b2750162ea04",
+      "bytes_svg": 4762,
+      "sha256_png": "4f3601ef08e3d89e5f4d67a5e5e83e8342810049ed9a1c19b5137c4e6f3fcf6b",
+      "bytes_png": 16174
+    },
+    {
+      "id": "prop-market-pottery-table",
+      "kind": "sprite",
+      "function": "plank display table lined with glazed terracotta amphorae, stacked bowls, and ceramic pitchers",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-market-pottery-table.svg",
+      "png": "sprites/prop-market-pottery-table.png",
+      "sha256_svg": "5069ad07078ca6308c5449937fc7831b701a6f03d00aba9ccdbb355a3e5572c9",
+      "bytes_svg": 7761,
+      "sha256_png": "c0422717ecda72f66d6741d3e1bc290f300af174bccce48ddb83757925519659",
+      "bytes_png": 17339
+    },
+    {
+      "id": "prop-market-barrel-cluster",
+      "kind": "sprite",
+      "function": "trio of banded oak cargo barrels, two upright with sealed lids and one open and heaped with dried grain",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-market-barrel-cluster.svg",
+      "png": "sprites/prop-market-barrel-cluster.png",
+      "sha256_svg": "61d0277b079d7632193760c0c685870fd9858519eb349e0ebe67209c5996e519",
+      "bytes_svg": 8360,
+      "sha256_png": "8052555a64dda08b1e365fe275d55e68819193143ebd18f2d2806ec3eb50235b",
+      "bytes_png": 18770
+    },
+    {
+      "id": "prop-market-coin-chest",
+      "kind": "sprite",
+      "function": "iron-banded oak merchant strongbox with a domed lid slightly ajar revealing glinting gold coins",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-market-coin-chest.svg",
+      "png": "sprites/prop-market-coin-chest.png",
+      "sha256_svg": "f22e06f412e62175e7d3a77cac15785e3c4624e1f52e259cb7d255f616505aa2",
+      "bytes_svg": 8972,
+      "sha256_png": "d81ae437808c243e1b11e44185d1f64868698ab87b13e8b0f68f5ecae3fe5c88",
+      "bytes_png": 8501
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "249fb45776e12ea5c4340f760f766c9b4ea1d98706b069623385976b71528dc7",
+      "bytes": 3481
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "994de51242f0704196a0f126ca99b1c2ac108959011b8e1a050089e3607ffd59",
+      "bytes": 1020
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "c1e15aada4df534a1f2cdd6de2490f5a8c2a22cf36fa3ac2867c4141bc7647d2",
+      "bytes": 3565
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "41722fcece7c32d589babad11c6644ea47f3394375ce2fdbdd674782359bf70c",
+      "bytes": 101920
+    },
+    {
+      "path": "sprites/prop-market-awning-stall.png",
+      "sha256": "2e3741624009198611fc011db23533336590bc66beda02b16c6b6f2266ae9b3b",
+      "bytes": 10679
+    },
+    {
+      "path": "sprites/prop-market-awning-stall.svg",
+      "sha256": "8bcbb877d029458e7791f224e7cc26920bcf7695d3a22d0ab6c687e31fd1e7ee",
+      "bytes": 8158
+    },
+    {
+      "path": "sprites/prop-market-barrel-cluster.png",
+      "sha256": "8052555a64dda08b1e365fe275d55e68819193143ebd18f2d2806ec3eb50235b",
+      "bytes": 18770
+    },
+    {
+      "path": "sprites/prop-market-barrel-cluster.svg",
+      "sha256": "61d0277b079d7632193760c0c685870fd9858519eb349e0ebe67209c5996e519",
+      "bytes": 8360
+    },
+    {
+      "path": "sprites/prop-market-bolt-rack.png",
+      "sha256": "aefecf98191af614b6220cce0ddb15a6cb2ca731cfdec1eaeae357ac191acd3f",
+      "bytes": 8052
+    },
+    {
+      "path": "sprites/prop-market-bolt-rack.svg",
+      "sha256": "a85056f44e2c1f673e61d0ccfd9483db7982cdce62ffdaf1944ad7e33074a5d7",
+      "bytes": 7224
+    },
+    {
+      "path": "sprites/prop-market-coin-chest.png",
+      "sha256": "d81ae437808c243e1b11e44185d1f64868698ab87b13e8b0f68f5ecae3fe5c88",
+      "bytes": 8501
+    },
+    {
+      "path": "sprites/prop-market-coin-chest.svg",
+      "sha256": "f22e06f412e62175e7d3a77cac15785e3c4624e1f52e259cb7d255f616505aa2",
+      "bytes": 8972
+    },
+    {
+      "path": "sprites/prop-market-handcart.png",
+      "sha256": "4f3601ef08e3d89e5f4d67a5e5e83e8342810049ed9a1c19b5137c4e6f3fcf6b",
+      "bytes": 16174
+    },
+    {
+      "path": "sprites/prop-market-handcart.svg",
+      "sha256": "b549e66051d8cfc2cd9c55a9498a7cd3a5124046f28cbab1ba53b2750162ea04",
+      "bytes": 4762
+    },
+    {
+      "path": "sprites/prop-market-pottery-table.png",
+      "sha256": "c0422717ecda72f66d6741d3e1bc290f300af174bccce48ddb83757925519659",
+      "bytes": 17339
+    },
+    {
+      "path": "sprites/prop-market-pottery-table.svg",
+      "sha256": "5069ad07078ca6308c5449937fc7831b701a6f03d00aba9ccdbb355a3e5572c9",
+      "bytes": 7761
+    },
+    {
+      "path": "sprites/prop-market-produce-crates.png",
+      "sha256": "53316c88491b8959d1fc9cefd209534cc74ee2aa8cb1c44b4fb8d3a43b983218",
+      "bytes": 10515
+    },
+    {
+      "path": "sprites/prop-market-produce-crates.svg",
+      "sha256": "832f9a344cb0f4817e501f22c5c91bc99a5831b7e5f1212a8d5fff878c503bee",
+      "bytes": 9422
+    },
+    {
+      "path": "sprites/prop-market-spice-sacks.png",
+      "sha256": "9c97e4347085e5ac1f99c4a0563d58aebab5e286fecd114b1292069456557498",
+      "bytes": 16596
+    },
+    {
+      "path": "sprites/prop-market-spice-sacks.svg",
+      "sha256": "176caa3397ab95952a67b84ce6fd0de959d8d8eba5a8edae216498f9d7efb1b8",
+      "bytes": 5592
+    }
+  ]
+}

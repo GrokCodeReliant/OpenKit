@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-apiary-beeswax-crucible">
+  <!-- Open Kit CC0 original geometry: squat copper beeswax crucible full of bright yellow molten wax seated on a brick banded stone warming hearth with a glowing fire mouth. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-apiary-beeswax-crucible</title>
+  <ellipse cx="126" cy="222" rx="104" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <polygon points="198,146 210,140 210,200 198,206" fill="#6e685c" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="58,146 70,140 210,140 198,146" fill="#ccc4b4" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="58" y="146" width="140" height="60" rx="0" fill="#a8a090" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="61" y="160" width="134" height="26" rx="0" fill="#6a2a18"/>
+  <rect x="62" y="161" width="22" height="11" fill="#a84a30"/>
+  <rect x="86" y="161" width="22" height="11" fill="#a84a30"/>
+  <rect x="110" y="161" width="22" height="11" fill="#a84a30"/>
+  <rect x="134" y="161" width="22" height="11" fill="#a84a30"/>
+  <rect x="158" y="161" width="22" height="11" fill="#a84a30"/>
+  <rect x="182" y="161" width="12" height="11" fill="#a84a30"/>
+  <rect x="62" y="174" width="10" height="11" fill="#a84a30"/>
+  <rect x="74" y="174" width="22" height="11" fill="#a84a30"/>
+  <rect x="98" y="174" width="22" height="11" fill="#a84a30"/>
+  <rect x="122" y="174" width="22" height="11" fill="#a84a30"/>
+  <rect x="146" y="174" width="22" height="11" fill="#a84a30"/>
+  <rect x="170" y="174" width="22" height="11" fill="#a84a30"/>
+  <path d="M106 206 L106 186 A22 18 0 0 1 150 186 L150 206 Z" fill="#2a1408" stroke="#1c161e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M114 206 Q112 192 122 184 Q120 196 128 190 Q132 182 138 188 Q146 196 142 206 Z" fill="#f89030" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M122 206 Q122 198 128 194 Q134 198 134 206 Z" fill="#fff090" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M62 104 L194 104 Q194 150 128 154 Q62 150 62 104 Z" fill="#c87840" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M74 116 Q80 140 104 146" fill="none" stroke="#f0a870" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="54" cy="112" rx="8" ry="6" fill="#7a4220" stroke="#1c161e" stroke-width="3.4" />
+  <ellipse cx="202" cy="112" rx="8" ry="6" fill="#7a4220" stroke="#1c161e" stroke-width="3.4" />
+  <ellipse cx="128" cy="104" rx="66" ry="12" fill="#7a4220" stroke="#1c161e" stroke-width="4.6" />
+  <ellipse cx="128" cy="104" rx="58" ry="8.6" fill="#f8d840" />
+  <ellipse cx="112" cy="102" rx="20" ry="2.6" fill="#fff090"/>
+  <path d="M170 112 Q172 124 170 130 Q168 124 170 112 Z" fill="#f8d840" stroke="#1c161e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+</svg>

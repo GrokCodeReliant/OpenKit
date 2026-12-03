@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-origami-lotus-fold">
+  <!-- Open Kit CC0 original geometry: blooming six-petal folded sakura-pink origami lotus with layered pointed petals, a tiny gold centre and two jade base leaves. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-origami-lotus-fold</title>
+  <g transform="translate(0 14) translate(128 128) scale(0.96) translate(-128 -128)">
+  <path d="M128 176 L24 186 L80 206 L128 198 Z" fill="#34a070" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M128 176 L232 186 L176 206 L128 198 Z" fill="#1e6a48" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M128 176 L115.1 106.3 L58.1 64.1 L71 133.8 Z" fill="#f4a6be" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M128 176 L115.1 106.3 L58.1 64.1 Z" fill="#ffd6e2" opacity="0.85"/>
+  <path d="M128 176 L58.1 64.1 L71 133.8 Z" fill="#c86a88" opacity="0.4"/>
+  <path d="M128 176 L185 133.8 L197.9 64.1 L140.9 106.3 Z" fill="#f4a6be" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M128 176 L185 133.8 L197.9 64.1 Z" fill="#ffd6e2" opacity="0.85"/>
+  <path d="M128 176 L197.9 64.1 L140.9 106.3 Z" fill="#c86a88" opacity="0.4"/>
+  <path d="M128 176 L154 110 L128 44 L102 110 Z" fill="#f4a6be" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M128 176 L154 110 L128 44 Z" fill="#ffd6e2" opacity="0.85"/>
+  <path d="M128 176 L128 44 L102 110 Z" fill="#c86a88" opacity="0.4"/>
+  <path d="M128 176 L98.7 133.2 L46.8 132.8 L76.1 175.6 Z" fill="#f4a6be" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M128 176 L98.7 133.2 L46.8 132.8 Z" fill="#ffd6e2" opacity="0.85"/>
+  <path d="M128 176 L46.8 132.8 L76.1 175.6 Z" fill="#c86a88" opacity="0.4"/>
+  <path d="M128 176 L179.9 175.6 L209.2 132.8 L157.3 133.2 Z" fill="#f4a6be" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M128 176 L179.9 175.6 L209.2 132.8 Z" fill="#ffd6e2" opacity="0.85"/>
+  <path d="M128 176 L209.2 132.8 L157.3 133.2 Z" fill="#c86a88" opacity="0.4"/>
+  <path d="M128 176 L160 136 L128 96 L96 136 Z" fill="#f4a6be" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M128 176 L160 136 L128 96 Z" fill="#ffd6e2" opacity="0.85"/>
+  <path d="M128 176 L128 96 L96 136 Z" fill="#c86a88" opacity="0.4"/>
+  <path d="M128 120 L138 132 L128 144 L118 132 Z" fill="#e0b440" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <circle cx="126" cy="130" r="2.4" fill="#fff0a0" />
+  </g>
+</svg>

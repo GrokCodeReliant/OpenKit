@@ -1,0 +1,530 @@
+{
+ "item_counts": {
+  "PASS": 12,
+  "FAIL": 0,
+  "denominator_items": 12
+ },
+ "atomic_checks": {
+  "total": 170,
+  "global": {
+   "unique_png_hashes": true,
+   "unique_svg_hashes": true,
+   "item_count_12": true,
+   "credits_exact_line": true,
+   "inventory_source_line_exact": true,
+   "license_byte_identical_cc0": true,
+   "manifest_lists_every_asset_and_doc_file": true,
+   "manifest_hashes_and_sizes_match": true,
+   "mark_word_grep_word_boundary_zero": true,
+   "no_batch_ids_in_docs_manifest_svgs": true,
+   "readme_first_line_exact": true,
+   "docs_positive_wording_zero_negations": true,
+   "contact_sheet_present_4x3": true,
+   "seam_preview_present": true
+  }
+ },
+ "sheet_sizes_px": {
+  "CONTACT_SHEET": [
+   1158,
+   966
+  ],
+  "SEAM_PREVIEW": [
+   1652,
+   1720
+  ]
+ },
+ "max_seam_ratio_to_interior_p90": 0.65,
+ "results": [
+  {
+   "name": "tile-foundry-bronze-plating",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 2.69,
+     "interior_median": 2.43,
+     "interior_p90": 7.78,
+     "ratio_to_p90": 0.35
+    },
+    "y": {
+     "joint": 1.98,
+     "interior_median": 3.74,
+     "interior_p90": 11.89,
+     "ratio_to_p90": 0.17
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "84d948971236938e55943852217d723fe4d59b99da52f0e7eb3d62147c11cb05",
+   "sha256_png": "ed6da0e1a8ea28a37a6b6468040d880677f84811225006673a8cb454434a4508"
+  },
+  {
+   "name": "tile-foundry-cast-grating",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 0.05,
+     "interior_median": 1.29,
+     "interior_p90": 4.8,
+     "ratio_to_p90": 0.01
+    },
+    "y": {
+     "joint": 3.34,
+     "interior_median": 8.82,
+     "interior_p90": 39.78,
+     "ratio_to_p90": 0.08
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "3b984eb6e8e4b9dc32e34c62780e61a66f2772e64151a9dd5f17b1afc0632c36",
+   "sha256_png": "ad3cc618239702d3723fe3fb0c00737dfefa6af03a8c64daa197b3dd531b0eee"
+  },
+  {
+   "name": "tile-foundry-copper-strips",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 0.0,
+     "interior_median": 1.11,
+     "interior_p90": 5.08,
+     "ratio_to_p90": 0.0
+    },
+    "y": {
+     "joint": 2.54,
+     "interior_median": 5.36,
+     "interior_p90": 33.59,
+     "ratio_to_p90": 0.08
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "825629fb1b2e416dfb94ad2c1e158229ed76cf7f8c9edb71bdc23f36c6a29dd7",
+   "sha256_png": "503bd64df65f8254c4cbcc4f1ff8e8006184d4e38e3336ea8b10e2cc14d8b4e3"
+  },
+  {
+   "name": "tile-foundry-casting-grit",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 1.99,
+     "interior_median": 1.89,
+     "interior_p90": 3.05,
+     "ratio_to_p90": 0.65
+    },
+    "y": {
+     "joint": 2.56,
+     "interior_median": 2.75,
+     "interior_p90": 4.57,
+     "ratio_to_p90": 0.56
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "9b8bc07422342cf45fe3746d9006fbe2dd6df27b53f2d022cc6fd445c303e1dc",
+   "sha256_png": "c75295e6ea3a18948e4948311c0ede0c4b9b20c1903870d34df56de8a941048c"
+  },
+  {
+   "name": "tile-foundry-molten-trough",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 1.0,
+     "interior_median": 1.18,
+     "interior_p90": 2.07,
+     "ratio_to_p90": 0.48
+    },
+    "y": {
+     "joint": 0.9,
+     "interior_median": 3.23,
+     "interior_p90": 10.13,
+     "ratio_to_p90": 0.09
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "a454a111239b5766fa10131631fb6e6de40f5a148ae09d5f0b4f9a21029f7b9a",
+   "sha256_png": "a44ed98fbf813c7ec9ce7832201c97ec6b13e38e64692de496231c3c1547252a"
+  },
+  {
+   "name": "tile-foundry-trough-rim",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_corners": true,
+    "png_bottom_row_opaque": true,
+    "png_bottom_edge_near_molten_trough_colour": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "bbox": [
+    0,
+    57,
+    255,
+    255
+   ],
+   "transparent_fraction": 0.223,
+   "bottom_edge_mean_rgb": [
+    238.0,
+    165.0,
+    44.0
+   ],
+   "seam": {
+    "x": {
+     "joint": 0.06,
+     "interior_median": 0.16,
+     "interior_p90": 1.39,
+     "ratio_to_p90": 0.04
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "596e54f277f87f256c328f0c20d94eb127497056d5e6b7d3e6aa32873715d40e",
+   "sha256_png": "81cb6ceb4992b355b040c6a69169181b0729a06b67f5366a19ea5bbe502893aa"
+  },
+  {
+   "name": "tile-foundry-boiler-wall",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 2.81,
+     "interior_median": 1.1,
+     "interior_p90": 4.46,
+     "ratio_to_p90": 0.63
+    },
+    "y": {
+     "joint": 5.8,
+     "interior_median": 0.96,
+     "interior_p90": 19.92,
+     "ratio_to_p90": 0.29
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "69014534956ec2a6a8d6911ee97dff34f28656ff2bfea3c8bdddc17715cf0c73",
+   "sha256_png": "871c20ec69b4a836853d7aa48d0621bf1d2d353b64ebc3bf6ca1ea5dce14f6d4"
+  },
+  {
+   "name": "tile-foundry-gear-pit",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 0.94,
+     "interior_median": 2.76,
+     "interior_p90": 4.57,
+     "ratio_to_p90": 0.21
+    },
+    "y": {
+     "joint": 0.14,
+     "interior_median": 3.07,
+     "interior_p90": 5.8,
+     "ratio_to_p90": 0.02
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "f5218a390076a580755e5a443ec31574db266b96251b939f305687cb067067d7",
+   "sha256_png": "6c7ff8a2dc3b113554b9180625e480ec267eabddd92bd1da0bf2fee7541d2952"
+  },
+  {
+   "name": "tile-foundry-plate-corner",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_left_corner": true,
+    "png_right_and_bottom_edges_opaque": true,
+    "png_right_edge_matches_bronze_plating": true,
+    "png_bottom_edge_matches_bronze_plating": true
+   },
+   "bbox": [
+    0,
+    0,
+    255,
+    255
+   ],
+   "transparent_fraction": 0.062,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "f74f98a3b83acf0f1f1547dc32b003a6976dd0722c3f9a4940c275a768435909",
+   "sha256_png": "59394a1200dd9dcc0a8ca519ac6815221753d310c6cb0064fcfbcbd17c366b65"
+  },
+  {
+   "name": "tile-foundry-ingot-pyramid",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_8": true
+   },
+   "bbox": [
+    46,
+    69,
+    225,
+    212
+   ],
+   "transparent_fraction": 0.608,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "1d45192baec32c392c71b9172551d20df9c032258a86f411ac18ae309013d981",
+   "sha256_png": "63babba8fe6fcf55bc125074b8f1ca59c9154c7a5aac6d09b4c43f883beff01f"
+  },
+  {
+   "name": "tile-foundry-valve-dome",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_8": true
+   },
+   "bbox": [
+    22,
+    39,
+    240,
+    236
+   ],
+   "transparent_fraction": 0.494,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "9f7954e53b5366ae3269e11c1c9ad28ee7d2d730e09abc607928b2f9abbc9308",
+   "sha256_png": "f676d235e82dac0e1519cdbf4abedbd27a676f047bc3a9e9ff8a8ec04e0627a4"
+  },
+  {
+   "name": "tile-foundry-gantry-catwalk",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "bbox": [
+    0,
+    43,
+    255,
+    215
+   ],
+   "transparent_fraction": 0.371,
+   "seam": {
+    "x": {
+     "joint": 0.0,
+     "interior_median": 10.04,
+     "interior_p90": 27.6,
+     "ratio_to_p90": 0.0
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "b80378ff9e5c2865329f9dbbd8952f32d5e3725c9e95f85aaa708c8e87646a3f",
+   "sha256_png": "4c8ad54a2c44c08d0fbfd55a7cb2a0211e44931cea0e1fc144fcdf043eef7f5e"
+  }
+ ],
+ "manifest_sha256": "a05f71bebab27c258eac7c81fc412d3f9b6af4457722380ea8e5de2e6783d293"
+}

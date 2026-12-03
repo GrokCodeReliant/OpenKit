@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-potter-bat-caddie">
+  <!-- Open Kit CC0 original geometry: sturdy slatted pine caddie holding round wooden throwing bats upright in parallel slots beside a stacked pair of damp stoneware clay blocks. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-potter-bat-caddie</title>
+  <ellipse cx="126" cy="222" rx="104" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <ellipse cx="72" cy="108" rx="18" ry="34" fill="#e0c494" stroke="#1c161e" stroke-width="3.4" />
+  <ellipse cx="72" cy="108" rx="9" ry="18" fill="none" stroke="#a88c5c" stroke-width="1.6"/>
+  <ellipse cx="88" cy="108" rx="18" ry="34" fill="#f0dcbc" stroke="#1c161e" stroke-width="3.4" />
+  <ellipse cx="88" cy="108" rx="9" ry="18" fill="none" stroke="#a88c5c" stroke-width="1.6"/>
+  <ellipse cx="104" cy="108" rx="18" ry="34" fill="#e0c494" stroke="#1c161e" stroke-width="3.4" />
+  <ellipse cx="104" cy="108" rx="9" ry="18" fill="none" stroke="#a88c5c" stroke-width="1.6"/>
+  <ellipse cx="120" cy="108" rx="18" ry="34" fill="#f0dcbc" stroke="#1c161e" stroke-width="3.4" />
+  <ellipse cx="120" cy="108" rx="9" ry="18" fill="none" stroke="#a88c5c" stroke-width="1.6"/>
+  <ellipse cx="136" cy="108" rx="18" ry="34" fill="#e0c494" stroke="#1c161e" stroke-width="3.4" />
+  <ellipse cx="136" cy="108" rx="9" ry="18" fill="none" stroke="#a88c5c" stroke-width="1.6"/>
+  <rect x="44" y="128" width="108" height="78" rx="0" fill="#5a4228" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round"/>
+  <rect x="48" y="132" width="100" height="12" rx="1" fill="#e0c494" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="48" y="150" width="100" height="12" rx="1" fill="#e0c494" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="48" y="168" width="100" height="12" rx="1" fill="#e0c494" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="48" y="186" width="100" height="12" rx="1" fill="#e0c494" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="40" y="124" width="12" height="82" rx="1" fill="#a88c5c" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round"/>
+  <rect x="146" y="124" width="12" height="82" rx="1" fill="#a88c5c" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round"/>
+  <polygon points="212,176 218,172 218,202 212,206" fill="#a88c64" stroke="#1c161e" stroke-width="4" stroke-linejoin="round" />
+  <polygon points="162,176 168,172 218,172 212,176" fill="#f0dcbc" stroke="#1c161e" stroke-width="4" stroke-linejoin="round" />
+  <rect x="162" y="176" width="50" height="30" rx="0" fill="#d8c09a" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <polygon points="210,146 216,142 216,172 210,176" fill="#6c6c7a" stroke="#1c161e" stroke-width="4" stroke-linejoin="round" />
+  <polygon points="166,146 172,142 216,142 210,146" fill="#c2c2cc" stroke="#1c161e" stroke-width="4" stroke-linejoin="round" />
+  <rect x="166" y="146" width="44" height="30" rx="0" fill="#9c9ca8" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M172 156 Q180 150 190 156" fill="none" stroke="#c2c2cc" stroke-width="2.4"/>
+  </g>
+</svg>

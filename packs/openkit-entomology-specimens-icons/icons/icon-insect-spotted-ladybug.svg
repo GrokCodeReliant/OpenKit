@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-insect-spotted-ladybug">
+  <!-- Open Kit CC0 original geometry: bright crimson domed ladybug with bold black spots, a black head shield with cream patches, short bent legs and a glossy highlight. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-insect-spotted-ladybug</title>
+  <g transform="translate(0 -8) translate(128 128) scale(0.96) translate(-128 -128)">
+  <path d="M104 116 L80 108 L74 88" fill="none" stroke="#1c161e" stroke-width="11" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M104 116 L80 108 L74 88" fill="none" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M96 150 L68 156 L62 178" fill="none" stroke="#1c161e" stroke-width="11" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M96 150 L68 156 L62 178" fill="none" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M102 186 L80 204 L80 226" fill="none" stroke="#1c161e" stroke-width="11" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M102 186 L80 204 L80 226" fill="none" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M118 72 L106 52 L96 44" fill="none" stroke="#1c161e" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M118 72 L106 52 L96 44" fill="none" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <g transform="translate(256 0) scale(-1 1)">
+  <path d="M104 116 L80 108 L74 88" fill="none" stroke="#1c161e" stroke-width="11" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M104 116 L80 108 L74 88" fill="none" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M96 150 L68 156 L62 178" fill="none" stroke="#1c161e" stroke-width="11" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M96 150 L68 156 L62 178" fill="none" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M102 186 L80 204 L80 226" fill="none" stroke="#1c161e" stroke-width="11" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M102 186 L80 204 L80 226" fill="none" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M118 72 L106 52 L96 44" fill="none" stroke="#1c161e" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M118 72 L106 52 L96 44" fill="none" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <path d="M104 70 Q128 58 152 70 L150 92 H106 Z" fill="#1c161e" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <ellipse cx="112" cy="80" rx="5" ry="6" fill="#fff2d4" />
+  <ellipse cx="144" cy="80" rx="5" ry="6" fill="#fff2d4" />
+  <path d="M90 96 Q128 82 166 96 L168 112 H88 Z" fill="#1c161e" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <ellipse cx="102" cy="102" rx="7" ry="5" fill="#fff2d4" />
+  <ellipse cx="154" cy="102" rx="7" ry="5" fill="#fff2d4" />
+  <path d="M128 102 C176 102 196 140 192 172 C188 210 160 232 128 232 C96 232 68 210 64 172 C60 140 80 102 128 102 Z" fill="#d0202a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M88 128 C76 150 76 180 90 204 C86 178 88 152 100 132 Z" fill="#ff5a4e" opacity="0.85"/>
+  <path d="M128 122 L128 230" fill="none" stroke="#1c161e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <circle cx="128" cy="112" r="12" fill="#1c161e" />
+  <circle cx="98" cy="150" r="13" fill="#1c161e" />
+  <circle cx="98" cy="196" r="11" fill="#1c161e" />
+  <circle cx="154" cy="150" r="13" fill="#1c161e" />
+  <circle cx="154" cy="196" r="11" fill="#1c161e" />
+  <circle cx="172" cy="176" r="8" fill="#1c161e" />
+  <circle cx="84" cy="176" r="8" fill="#1c161e" />
+  <ellipse cx="96" cy="120" rx="12" ry="6" fill="#ffffff" transform="rotate(-25 96 120)" opacity="0.6"/>
+  </g>
+</svg>

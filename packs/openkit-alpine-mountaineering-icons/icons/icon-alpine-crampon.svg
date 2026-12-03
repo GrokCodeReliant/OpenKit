@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-alpine-crampon">
+  <!-- Open Kit CC0 original geometry: hinged steel boot crampon sole frame with downward-pointing ice teeth, a forward point and parallel blue ankle straps. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-alpine-crampon</title>
+  <g transform="translate(0 4) translate(128 128) scale(0.9) translate(-128 -128)">
+  <path d="M40 128 C40 56 88 56 88 128" fill="none" stroke="#1c161e" stroke-width="20" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M40 128 C40 56 88 56 88 128" fill="none" stroke="#2858d0" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M46 120 C46 72 62 66 64.0 66" fill="none" stroke="#7aa0f4" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" opacity="0.9"/>
+  <path d="M152 128 C152 56 208 56 208 128" fill="none" stroke="#1c161e" stroke-width="20" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M152 128 C152 56 208 56 208 128" fill="none" stroke="#2858d0" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M158 120 C158 72 174 66 180.0 66" fill="none" stroke="#7aa0f4" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" opacity="0.9"/>
+  <path d="M110 126 H146 V144 H110 Z" fill="#a0abba" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <circle cx="128" cy="135" r="8" fill="#d4dde8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <circle cx="128" cy="135" r="2.6" fill="#0c1016" />
+  <path d="M26 124 H112 V148 H34 Q26 148 26 140 Z" fill="#a0abba" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M144 124 H224 Q232 124 232 132 V140 Q232 148 224 148 H144 Z" fill="#a0abba" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M32 128 H108 V133 H32 Z" fill="#f6f9fc" opacity="0.9"/>
+  <path d="M148 128 H224 V133 H148 Z" fill="#f6f9fc" opacity="0.9"/>
+  <path d="M46 148 L56 196 L66 148 Z" fill="#d4dde8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M70 148 L80 196 L90 148 Z" fill="#d4dde8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M92 148 L102 196 L112 148 Z" fill="#d4dde8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M150 148 L160 192 L170 148 Z" fill="#d4dde8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M174 148 L184 192 L194 148 Z" fill="#d4dde8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M198 148 L208 192 L218 148 Z" fill="#d4dde8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M24 134 L10 170 L36 150 Z" fill="#d4dde8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M53 152 L56 184 L57 152 Z" fill="#f6f9fc" opacity="0.9"/>
+  <path d="M77 152 L80 184 L81 152 Z" fill="#f6f9fc" opacity="0.9"/>
+  <path d="M99 152 L102 184 L103 152 Z" fill="#f6f9fc" opacity="0.9"/>
+  <path d="M157 152 L160 184 L161 152 Z" fill="#f6f9fc" opacity="0.9"/>
+  <path d="M181 152 L184 184 L185 152 Z" fill="#f6f9fc" opacity="0.9"/>
+  <path d="M205 152 L208 184 L209 152 Z" fill="#f6f9fc" opacity="0.9"/>
+  </g>
+</svg>

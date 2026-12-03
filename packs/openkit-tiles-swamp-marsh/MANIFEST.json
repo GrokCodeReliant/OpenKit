@@ -1,0 +1,311 @@
+{
+  "pack": "openkit-tiles-swamp-marsh",
+  "family": "tiles-swamp-marsh",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "tiling_convention": "world-grid tiles on an untrimmed 256x256 canvas; seamless-xy tiles wrap on both axes, seamless-x tiles wrap on the horizontal axis, overlay tiles keep alpha for placement on any floor",
+  "layout": "tiles/<name>.svg + tiles/<name>.png; sheet/CONTACT_SHEET.png; sheet/SEAM_PREVIEW.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and sit outside in files[]",
+  "items": [
+    {
+      "id": "tile-swamp-mud-ground",
+      "kind": "tile",
+      "function": "seamless dark wet peat mud with boot-soft ripples, olive sheen puddles, and scattered damp pebbles",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-swamp-mud-ground.svg",
+      "png": "tiles/tile-swamp-mud-ground.png",
+      "sha256_svg": "9cc352e1a273038cca8d272cabfeddbf6b41d1f95ac6fe7e240e9c66ce4a19a8",
+      "bytes_svg": 126703,
+      "sha256_png": "dbe4d6d2d725b8228d03f81a5555230751ded82a4f65c9709f99e9b60ca1e386",
+      "bytes_png": 47600
+    },
+    {
+      "id": "tile-swamp-moss-turf",
+      "kind": "tile",
+      "function": "seamless lush olive-and-sage bog moss carpet dotted with small damp earth patches and pale marsh grass blades",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-swamp-moss-turf.svg",
+      "png": "tiles/tile-swamp-moss-turf.png",
+      "sha256_svg": "b1cd74990c9188be48a4dc7547a1a69076081f41e7085667d3aed9a5cd9197d8",
+      "bytes_svg": 220473,
+      "sha256_png": "66ebb2605cc69faf209d73568bebd85a49854440f4c0df92d1e833de1344ab6d",
+      "bytes_png": 65230
+    },
+    {
+      "id": "tile-swamp-flagstone-sunken",
+      "kind": "tile",
+      "function": "seamless sunken mossy grey stepping flagstones half-swallowed by dark mud, with emerald moss along the seams",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-swamp-flagstone-sunken.svg",
+      "png": "tiles/tile-swamp-flagstone-sunken.png",
+      "sha256_svg": "c60e1d4e647d192654034bfb9755b872e38165dfb6c1fd9e18b9ae082daec176",
+      "bytes_svg": 187661,
+      "sha256_png": "b84b03ee79fd9a01f18ad0bc4bace610d5096d15e76ddf91fb17b0b46975d262",
+      "bytes_png": 61676
+    },
+    {
+      "id": "tile-swamp-bog-water",
+      "kind": "tile",
+      "function": "seamless murky teal-olive marsh water with soft slow ripple rings, submerged pale-brown silt patches, and tiny floating bubbles",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-swamp-bog-water.svg",
+      "png": "tiles/tile-swamp-bog-water.png",
+      "sha256_svg": "d2a38def7cf24aaa150aaa396b14514bacfd0becb2327ccfd17378d88503f46b",
+      "bytes_svg": 140266,
+      "sha256_png": "d7acf27a90d4f00b9a98e8278896314f452f586b00f02b1d722d101b4c82a1d1",
+      "bytes_png": 67945
+    },
+    {
+      "id": "tile-swamp-water-bank",
+      "kind": "tile",
+      "function": "mossy mud bank with reed tufts on a transparent ground, meeting a dark wet-mud rim and settling to the bog-water base colour at the bottom edge; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-swamp-water-bank.svg",
+      "png": "tiles/tile-swamp-water-bank.png",
+      "sha256_svg": "7214ec3bf4f983811b9185451fb7daaf6d0fc099981c0bacc95a798bf776f4e6",
+      "bytes_svg": 72768,
+      "sha256_png": "993f744ff868a25eebf3f337a5b2bdd7267731daa0c33ebc7f6a0ed0a68cd084",
+      "bytes_png": 33854
+    },
+    {
+      "id": "tile-swamp-peat-mound-top",
+      "kind": "tile",
+      "function": "seamless raised dark-brown peat hummock plateau laced with moss cushions and gnarled surface rootlets",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-swamp-peat-mound-top.svg",
+      "png": "tiles/tile-swamp-peat-mound-top.png",
+      "sha256_svg": "0a474a9614721f7499433286c2f1b8bda8d0d9a7b3e62eb5e0d44d929254b8d9",
+      "bytes_svg": 105991,
+      "sha256_png": "8c0a8e9654220f753bc7d4a3dd3b7331b513ae3ca2e45843f99e822fcd396a89",
+      "bytes_png": 43994
+    },
+    {
+      "id": "tile-swamp-peat-bank-face",
+      "kind": "tile",
+      "function": "seamless vertical earthy peat cliff face with exposed tangled root overhangs, damp clay strata, and hanging moss curtains",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-swamp-peat-bank-face.svg",
+      "png": "tiles/tile-swamp-peat-bank-face.png",
+      "sha256_svg": "f657093f1bb3b1077046ec34fb6d8a9618c4cade8c567c472e77e446aa307dd4",
+      "bytes_svg": 117199,
+      "sha256_png": "195dc3edf45f4d08e4a3946685c998c3a0db84688ddf4f4195cfeb6a2aac8649",
+      "bytes_png": 42541
+    },
+    {
+      "id": "tile-swamp-peat-mound-corner",
+      "kind": "tile",
+      "function": "outer peat hummock corner with a rounded transparent top-left; the right and bottom edges carry the peat-mound-top surface",
+      "tiling": "edge-piece",
+      "svg": "tiles/tile-swamp-peat-mound-corner.svg",
+      "png": "tiles/tile-swamp-peat-mound-corner.png",
+      "sha256_svg": "393a3ad90df17dfc20d7f9683f541d260e73489ae660c151b43b54cc83382215",
+      "bytes_svg": 110793,
+      "sha256_png": "f8c42cb684200b881eabd987690e7f83adcddfcf07b9d0c83fe28c6f3341c595",
+      "bytes_png": 44281
+    },
+    {
+      "id": "tile-swamp-duckweed-pool",
+      "kind": "tile",
+      "function": "seamless bog water heavily carpeted with drifting clusters of bright lime-green duckweed flecks and open dark-teal water lanes",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-swamp-duckweed-pool.svg",
+      "png": "tiles/tile-swamp-duckweed-pool.png",
+      "sha256_svg": "5aecb40aed6fa271fa07349755617eb2697b1c87afea036931e37b3398b9b729",
+      "bytes_svg": 368887,
+      "sha256_png": "fba694c9e0f0253cb216345a1978f770118ada8b7754c81c77d1e79c2e91efb5",
+      "bytes_png": 64141
+    },
+    {
+      "id": "tile-swamp-lily-pads",
+      "kind": "tile",
+      "function": "cluster of five notched emerald water-lily pads with two pale cream-pink lotus blooms floating on a transparent ground; a water overlay",
+      "tiling": "overlay",
+      "svg": "tiles/tile-swamp-lily-pads.svg",
+      "png": "tiles/tile-swamp-lily-pads.png",
+      "sha256_svg": "d43bb06c032aa31a598c16ff39fe943e4448174f80f05e22bcda4e3272d9bda9",
+      "bytes_svg": 44459,
+      "sha256_png": "bdb1d9999d31f61bf94866b04d07e7d2d09769a4b5149655b96ed0971b20756a",
+      "bytes_png": 39013
+    },
+    {
+      "id": "tile-swamp-cypress-roots",
+      "kind": "tile",
+      "function": "gnarled moss-draped cypress stump and flaring knee-roots with tiny ochre shelf mushrooms on a transparent ground with a soft shadow disc; a floor overlay",
+      "tiling": "overlay",
+      "svg": "tiles/tile-swamp-cypress-roots.svg",
+      "png": "tiles/tile-swamp-cypress-roots.png",
+      "sha256_svg": "0c0fcab61907d2c477a6da598fd7368670f89aab09609f3f52669bab8a7eac21",
+      "bytes_svg": 22686,
+      "sha256_png": "e3ee685ef82355c93f8081f27839bb87d3f1ae58d478fd6747de5e985d5f4a8c",
+      "bytes_png": 23365
+    },
+    {
+      "id": "tile-swamp-plank-causeway",
+      "kind": "tile",
+      "function": "weathered moss-spotted marsh boardwalk planks lashed to two sunken timber runners over a transparent gap; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-swamp-plank-causeway.svg",
+      "png": "tiles/tile-swamp-plank-causeway.png",
+      "sha256_svg": "fb12ed5fdc914becc1eaa1fc4aa8af9fbf7208ca45cdd4097c7aed2b7a5cda96",
+      "bytes_svg": 53809,
+      "sha256_png": "86f39ecfd22005531ca3230e8805a35214853bb42b92352b637bf4d889cde408",
+      "bytes_png": 21119
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "2c76c62a254fef29d1bb51cfca8a0b3b5c4d6989025f4cab19ace27229511d82",
+      "bytes": 77
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "fe0249d61d4900561df26e54307d9356a4c2614dc7a72b3f6d32fbe054b295c3",
+      "bytes": 4489
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "6101310aa4894deda2fedc1e7a938c6794c747dc5d6ebd14731bcd68f2ccf88d",
+      "bytes": 1202
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "a4d6b3a5ae64ce17de6197a1ce32ac828fd40b4d6246911e66d4a67a9fcfac62",
+      "bytes": 4778
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "0adb167ebc685ef5c6e492a6dd0eceb99779654ce280413056db2e1a5df2cfef",
+      "bytes": 493656
+    },
+    {
+      "path": "sheet/SEAM_PREVIEW.png",
+      "sha256": "e4defc6acccc1971f2a923d79e71891ae37f52f4e6a070ba033cf5a4758f93f9",
+      "bytes": 695566
+    },
+    {
+      "path": "tiles/tile-swamp-bog-water.png",
+      "sha256": "d7acf27a90d4f00b9a98e8278896314f452f586b00f02b1d722d101b4c82a1d1",
+      "bytes": 67945
+    },
+    {
+      "path": "tiles/tile-swamp-bog-water.svg",
+      "sha256": "d2a38def7cf24aaa150aaa396b14514bacfd0becb2327ccfd17378d88503f46b",
+      "bytes": 140266
+    },
+    {
+      "path": "tiles/tile-swamp-cypress-roots.png",
+      "sha256": "e3ee685ef82355c93f8081f27839bb87d3f1ae58d478fd6747de5e985d5f4a8c",
+      "bytes": 23365
+    },
+    {
+      "path": "tiles/tile-swamp-cypress-roots.svg",
+      "sha256": "0c0fcab61907d2c477a6da598fd7368670f89aab09609f3f52669bab8a7eac21",
+      "bytes": 22686
+    },
+    {
+      "path": "tiles/tile-swamp-duckweed-pool.png",
+      "sha256": "fba694c9e0f0253cb216345a1978f770118ada8b7754c81c77d1e79c2e91efb5",
+      "bytes": 64141
+    },
+    {
+      "path": "tiles/tile-swamp-duckweed-pool.svg",
+      "sha256": "5aecb40aed6fa271fa07349755617eb2697b1c87afea036931e37b3398b9b729",
+      "bytes": 368887
+    },
+    {
+      "path": "tiles/tile-swamp-flagstone-sunken.png",
+      "sha256": "b84b03ee79fd9a01f18ad0bc4bace610d5096d15e76ddf91fb17b0b46975d262",
+      "bytes": 61676
+    },
+    {
+      "path": "tiles/tile-swamp-flagstone-sunken.svg",
+      "sha256": "c60e1d4e647d192654034bfb9755b872e38165dfb6c1fd9e18b9ae082daec176",
+      "bytes": 187661
+    },
+    {
+      "path": "tiles/tile-swamp-lily-pads.png",
+      "sha256": "bdb1d9999d31f61bf94866b04d07e7d2d09769a4b5149655b96ed0971b20756a",
+      "bytes": 39013
+    },
+    {
+      "path": "tiles/tile-swamp-lily-pads.svg",
+      "sha256": "d43bb06c032aa31a598c16ff39fe943e4448174f80f05e22bcda4e3272d9bda9",
+      "bytes": 44459
+    },
+    {
+      "path": "tiles/tile-swamp-moss-turf.png",
+      "sha256": "66ebb2605cc69faf209d73568bebd85a49854440f4c0df92d1e833de1344ab6d",
+      "bytes": 65230
+    },
+    {
+      "path": "tiles/tile-swamp-moss-turf.svg",
+      "sha256": "b1cd74990c9188be48a4dc7547a1a69076081f41e7085667d3aed9a5cd9197d8",
+      "bytes": 220473
+    },
+    {
+      "path": "tiles/tile-swamp-mud-ground.png",
+      "sha256": "dbe4d6d2d725b8228d03f81a5555230751ded82a4f65c9709f99e9b60ca1e386",
+      "bytes": 47600
+    },
+    {
+      "path": "tiles/tile-swamp-mud-ground.svg",
+      "sha256": "9cc352e1a273038cca8d272cabfeddbf6b41d1f95ac6fe7e240e9c66ce4a19a8",
+      "bytes": 126703
+    },
+    {
+      "path": "tiles/tile-swamp-peat-bank-face.png",
+      "sha256": "195dc3edf45f4d08e4a3946685c998c3a0db84688ddf4f4195cfeb6a2aac8649",
+      "bytes": 42541
+    },
+    {
+      "path": "tiles/tile-swamp-peat-bank-face.svg",
+      "sha256": "f657093f1bb3b1077046ec34fb6d8a9618c4cade8c567c472e77e446aa307dd4",
+      "bytes": 117199
+    },
+    {
+      "path": "tiles/tile-swamp-peat-mound-corner.png",
+      "sha256": "f8c42cb684200b881eabd987690e7f83adcddfcf07b9d0c83fe28c6f3341c595",
+      "bytes": 44281
+    },
+    {
+      "path": "tiles/tile-swamp-peat-mound-corner.svg",
+      "sha256": "393a3ad90df17dfc20d7f9683f541d260e73489ae660c151b43b54cc83382215",
+      "bytes": 110793
+    },
+    {
+      "path": "tiles/tile-swamp-peat-mound-top.png",
+      "sha256": "8c0a8e9654220f753bc7d4a3dd3b7331b513ae3ca2e45843f99e822fcd396a89",
+      "bytes": 43994
+    },
+    {
+      "path": "tiles/tile-swamp-peat-mound-top.svg",
+      "sha256": "0a474a9614721f7499433286c2f1b8bda8d0d9a7b3e62eb5e0d44d929254b8d9",
+      "bytes": 105991
+    },
+    {
+      "path": "tiles/tile-swamp-plank-causeway.png",
+      "sha256": "86f39ecfd22005531ca3230e8805a35214853bb42b92352b637bf4d889cde408",
+      "bytes": 21119
+    },
+    {
+      "path": "tiles/tile-swamp-plank-causeway.svg",
+      "sha256": "fb12ed5fdc914becc1eaa1fc4aa8af9fbf7208ca45cdd4097c7aed2b7a5cda96",
+      "bytes": 53809
+    },
+    {
+      "path": "tiles/tile-swamp-water-bank.png",
+      "sha256": "993f744ff868a25eebf3f337a5b2bdd7267731daa0c33ebc7f6a0ed0a68cd084",
+      "bytes": 33854
+    },
+    {
+      "path": "tiles/tile-swamp-water-bank.svg",
+      "sha256": "7214ec3bf4f983811b9185451fb7daaf6d0fc099981c0bacc95a798bf776f4e6",
+      "bytes": 72768
+    }
+  ]
+}

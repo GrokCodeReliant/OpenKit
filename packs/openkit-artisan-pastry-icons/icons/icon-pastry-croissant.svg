@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-pastry-croissant">
+  <!-- Open Kit CC0 original geometry: curved golden-brown butter croissant built from five layered crescent segments with a glossy baked sheen. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-pastry-croissant</title>
+  <g transform="translate(0 -8)">
+  <path d="M40 176 C30 160 40 140 58 136 C66 150 70 166 66 182 C56 186 46 184 40 176 Z" fill="#9a5a1a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M58 136 C66 112 86 98 106 100 C110 124 108 152 98 176 C86 180 74 182 66 182 C70 166 66 150 58 136 Z" fill="#d48a30" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M106 100 C118 74 140 74 152 100 C156 128 154 158 148 180 C132 186 114 184 98 176 C108 152 110 124 106 100 Z" fill="#f2b850" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M152 100 C172 98 192 112 198 136 C190 154 180 170 158 180 L148 180 C154 158 156 128 152 100 Z" fill="#d48a30" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M198 136 C216 140 226 160 216 176 C210 184 200 186 190 182 C186 166 190 150 198 136 Z" fill="#9a5a1a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M116 102 C124 88 136 88 144 102 C140 96 120 96 116 112 Z" fill="#ffe29e" opacity="0.9"/>
+  <path d="M70 128 C78 116 90 108 100 108 C88 116 80 126 76 140 Z" fill="#ffe29e" opacity="0.7"/>
+  <path d="M160 110 C174 112 186 120 190 132 C180 124 170 118 160 118 Z" fill="#ffe29e" opacity="0.7"/>
+  </g>
+</svg>

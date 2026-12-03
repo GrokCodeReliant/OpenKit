@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-mineral-geodes-icons",
+  "family": "mineral-geodes-icons",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "inventory icon visual-center on an untrimmed 256x256 canvas",
+  "layout": "icons/<name>.svg + icons/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and carry their own listing",
+  "items": [
+    {
+      "id": "icon-mineral-bismuth",
+      "kind": "icon",
+      "function": "stepped metallic bismuth hopper crystal with nested terraces shimmering in gold, magenta, cyan and violet",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-mineral-bismuth.svg",
+      "png": "icons/icon-mineral-bismuth.png",
+      "sha256_svg": "d228add81f282fabcdcbf246a69e9e5ff10d6e389811dd9e0d4a2a8892752834",
+      "bytes_svg": 2533,
+      "sha256_png": "a18d69e122134a935436b02b77ba6afcfe5a714463062b06c11f97f589d31684",
+      "bytes_png": 19459
+    },
+    {
+      "id": "icon-mineral-celestite",
+      "kind": "icon",
+      "function": "radiating fan of pale sky-blue tabular celestite crystals rising from a slate basalt matrix",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-mineral-celestite.svg",
+      "png": "icons/icon-mineral-celestite.png",
+      "sha256_svg": "23aa8a01324ae88048a33a8d94d59b4b43a06f9ee829f9c03dc67b7e052159e4",
+      "bytes_svg": 3351,
+      "sha256_png": "c96bd7e7b221099a47fdf3637041e3e52ddc734b69066a7b5cf96d19d3384d54",
+      "bytes_png": 19078
+    },
+    {
+      "id": "icon-mineral-labradorite",
+      "kind": "icon",
+      "function": "polished dark slate labradorite stone flashing parallel bands of electric-blue, teal and gold sheen",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-mineral-labradorite.svg",
+      "png": "icons/icon-mineral-labradorite.png",
+      "sha256_svg": "24ee43b31175fe9a2680f2a01ec602f247f31f56d672164c09e4d5bc95f6ee79",
+      "bytes_svg": 1938,
+      "sha256_png": "b0e1ac5f780331c9023c900a5419fc777fe3c6cd1bca566b16a7317714f9780e",
+      "bytes_png": 16060
+    },
+    {
+      "id": "icon-mineral-malachite",
+      "kind": "icon",
+      "function": "tumbled botryoidal malachite nodule of three rounded lobes ringed with concentric emerald and forest-green bands",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-mineral-malachite.svg",
+      "png": "icons/icon-mineral-malachite.png",
+      "sha256_svg": "a51a1680913b44bfa53eff969ea6ef1244b75272b0cc3316a444fe43eeba1e8f",
+      "bytes_svg": 2222,
+      "sha256_png": "e192b16203a9257db7dd406a6a1c37b08cf0cdb8c3ecebe17cfb403ec156dc4b",
+      "bytes_png": 23599
+    },
+    {
+      "id": "icon-mineral-pyrite",
+      "kind": "icon",
+      "function": "interlocking cluster of three glossy brass-gold pyrite cubes with striated faces and crisp beveled highlights",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-mineral-pyrite.svg",
+      "png": "icons/icon-mineral-pyrite.png",
+      "sha256_svg": "d249c3f3ac47ba58d53fb0205f2ea06cbfbf25745acbcbafe75dfbef2e9c1086",
+      "bytes_svg": 3400,
+      "sha256_png": "91fc3946d53a09cd0c0526064789136bed02addfe81dc56f3bbdf767c5180cea",
+      "bytes_png": 14659
+    },
+    {
+      "id": "icon-mineral-rhodochrosite",
+      "kind": "icon",
+      "function": "polished oval rhodochrosite slice with concentric rippled bands of rose pink, deep raspberry and cream",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-mineral-rhodochrosite.svg",
+      "png": "icons/icon-mineral-rhodochrosite.png",
+      "sha256_svg": "0522948a0166766fb48e9a383bd1018909820c6b1b48d97b77d94e990bd09dbb",
+      "bytes_svg": 3943,
+      "sha256_png": "5f062d181c7849fa2779ad6c8d6eba707b3d0b88b0a2ef373aba2f5742023a22",
+      "bytes_png": 21041
+    },
+    {
+      "id": "icon-mineral-sulfur",
+      "kind": "icon",
+      "function": "cluster of bright lemon-yellow dipyramid sulfur crystals rising in a fan from a warm slate rock matrix",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-mineral-sulfur.svg",
+      "png": "icons/icon-mineral-sulfur.png",
+      "sha256_svg": "2114a04b19b4c958e30770bb653fcd49997ae98a42ff40ab2ce537e79aa922c6",
+      "bytes_svg": 3060,
+      "sha256_png": "1ccc6caf840f2bcc074e4550ee7bd456598e456b81d69a8c48fc32b193f6ef45",
+      "bytes_png": 19835
+    },
+    {
+      "id": "icon-mineral-tourmaline",
+      "kind": "icon",
+      "function": "hexagonal transverse slice of watermelon tourmaline with a vivid rose-pink core, a thin white ring and an emerald rim",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-mineral-tourmaline.svg",
+      "png": "icons/icon-mineral-tourmaline.png",
+      "sha256_svg": "88f5ccb08ef04d17054fad7142994797d62501e5b9c52f24517cf99475633398",
+      "bytes_svg": 1263,
+      "sha256_png": "63de68eb3f62217dff9df935dc1212d6896483011c02c89f9bcc805dcf2ccbae",
+      "bytes_png": 12558
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "4a640befc239abe3d70dbaedbf793b90a886e515ec47b73b3707df5d063da07f",
+      "bytes": 1657
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "7a5eca616459ffc4975925cfce4f3fa497dd5132d200c9a23a4845dbb9236756",
+      "bytes": 964
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "d7526eb3bd8ffe3382e8be84e1aa9adc524a104199dff87a928f253178261bc7",
+      "bytes": 3189
+    },
+    {
+      "path": "icons/icon-mineral-bismuth.png",
+      "sha256": "a18d69e122134a935436b02b77ba6afcfe5a714463062b06c11f97f589d31684",
+      "bytes": 19459
+    },
+    {
+      "path": "icons/icon-mineral-bismuth.svg",
+      "sha256": "d228add81f282fabcdcbf246a69e9e5ff10d6e389811dd9e0d4a2a8892752834",
+      "bytes": 2533
+    },
+    {
+      "path": "icons/icon-mineral-celestite.png",
+      "sha256": "c96bd7e7b221099a47fdf3637041e3e52ddc734b69066a7b5cf96d19d3384d54",
+      "bytes": 19078
+    },
+    {
+      "path": "icons/icon-mineral-celestite.svg",
+      "sha256": "23aa8a01324ae88048a33a8d94d59b4b43a06f9ee829f9c03dc67b7e052159e4",
+      "bytes": 3351
+    },
+    {
+      "path": "icons/icon-mineral-labradorite.png",
+      "sha256": "b0e1ac5f780331c9023c900a5419fc777fe3c6cd1bca566b16a7317714f9780e",
+      "bytes": 16060
+    },
+    {
+      "path": "icons/icon-mineral-labradorite.svg",
+      "sha256": "24ee43b31175fe9a2680f2a01ec602f247f31f56d672164c09e4d5bc95f6ee79",
+      "bytes": 1938
+    },
+    {
+      "path": "icons/icon-mineral-malachite.png",
+      "sha256": "e192b16203a9257db7dd406a6a1c37b08cf0cdb8c3ecebe17cfb403ec156dc4b",
+      "bytes": 23599
+    },
+    {
+      "path": "icons/icon-mineral-malachite.svg",
+      "sha256": "a51a1680913b44bfa53eff969ea6ef1244b75272b0cc3316a444fe43eeba1e8f",
+      "bytes": 2222
+    },
+    {
+      "path": "icons/icon-mineral-pyrite.png",
+      "sha256": "91fc3946d53a09cd0c0526064789136bed02addfe81dc56f3bbdf767c5180cea",
+      "bytes": 14659
+    },
+    {
+      "path": "icons/icon-mineral-pyrite.svg",
+      "sha256": "d249c3f3ac47ba58d53fb0205f2ea06cbfbf25745acbcbafe75dfbef2e9c1086",
+      "bytes": 3400
+    },
+    {
+      "path": "icons/icon-mineral-rhodochrosite.png",
+      "sha256": "5f062d181c7849fa2779ad6c8d6eba707b3d0b88b0a2ef373aba2f5742023a22",
+      "bytes": 21041
+    },
+    {
+      "path": "icons/icon-mineral-rhodochrosite.svg",
+      "sha256": "0522948a0166766fb48e9a383bd1018909820c6b1b48d97b77d94e990bd09dbb",
+      "bytes": 3943
+    },
+    {
+      "path": "icons/icon-mineral-sulfur.png",
+      "sha256": "1ccc6caf840f2bcc074e4550ee7bd456598e456b81d69a8c48fc32b193f6ef45",
+      "bytes": 19835
+    },
+    {
+      "path": "icons/icon-mineral-sulfur.svg",
+      "sha256": "2114a04b19b4c958e30770bb653fcd49997ae98a42ff40ab2ce537e79aa922c6",
+      "bytes": 3060
+    },
+    {
+      "path": "icons/icon-mineral-tourmaline.png",
+      "sha256": "63de68eb3f62217dff9df935dc1212d6896483011c02c89f9bcc805dcf2ccbae",
+      "bytes": 12558
+    },
+    {
+      "path": "icons/icon-mineral-tourmaline.svg",
+      "sha256": "88f5ccb08ef04d17054fad7142994797d62501e5b9c52f24517cf99475633398",
+      "bytes": 1263
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "db4c54af1e2064bf46ff987f2137ccc9c0d60f52fca20a11982dde4f67c3511e",
+      "bytes": 246333
+    }
+  ]
+}

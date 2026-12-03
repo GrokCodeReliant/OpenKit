@@ -1,0 +1,394 @@
+{
+ "item_counts": {
+  "PASS": 8,
+  "FAIL": 0,
+  "denominator_items": 8
+ },
+ "atomic_checks": {
+  "per_item": 13,
+  "total": 104,
+  "global": {
+   "unique_png_hashes": true,
+   "unique_svg_hashes": true,
+   "item_count_8": true,
+   "credits_exact_line": true,
+   "readme_line1_exact": true,
+   "negation_words_zero": true,
+   "no_batch_ids_or_internal_names": true,
+   "manifest_lists_every_asset_and_doc_file": true,
+   "manifest_hashes_and_sizes_match": true
+  }
+ },
+ "results": [
+  {
+   "name": "icon-alpine-belay-eight",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    64,
+    27,
+    191,
+    221
+   ],
+   "margin_min": 27,
+   "bbox_centre": [
+    127.5,
+    124.0
+   ],
+   "coverage": {
+    "32": 0.266,
+    "48": 0.261,
+    "64": 0.255
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "88254cda7a641b137047c1d994fcf4a5cacc5ea9ba700e448801ad9f19caa4bf",
+   "sha256_png": "d582f49271097cb51fc1fb2c7d620711ec92696dbf6af659af655cbdb1adcd53"
+  },
+  {
+   "name": "icon-alpine-bivy-thermos",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    61,
+    41,
+    202,
+    229
+   ],
+   "margin_min": 26,
+   "bbox_centre": [
+    131.5,
+    135.0
+   ],
+   "coverage": {
+    "32": 0.355,
+    "48": 0.35,
+    "64": 0.352
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "349c1a8104b125c97f546a8b2252795a6e9f243befdc01e72151146d29b409e2",
+   "sha256_png": "37d707f0f42ed11b41625efc2c4dadf4463a34c4fe5358c0394434065c4a2c84"
+  },
+  {
+   "name": "icon-alpine-climbing-cam",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    41,
+    37,
+    214,
+    236
+   ],
+   "margin_min": 19,
+   "bbox_centre": [
+    127.5,
+    136.5
+   ],
+   "coverage": {
+    "32": 0.275,
+    "48": 0.267,
+    "64": 0.261
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "fc978e0c1b5ec19cf624cbb83eff191ff62053a6081220019d979f93841d6109",
+   "sha256_png": "fe0d60f41367db699206623f0928cb78797e0e9019e9ed9d79a4062b58642687"
+  },
+  {
+   "name": "icon-alpine-crampon",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    18,
+    74,
+    225,
+    196
+   ],
+   "margin_min": 18,
+   "bbox_centre": [
+    121.5,
+    135.0
+   ],
+   "coverage": {
+    "32": 0.236,
+    "48": 0.222,
+    "64": 0.219
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "0682ee21407a0cbb9cb156e655fd3e721ff221def16e2424894576d5bb9463b8",
+   "sha256_png": "714c1c691474ca5739ae5c66dea0e2a17240cbf93b61b6dbb09d46864c55876b"
+  },
+  {
+   "name": "icon-alpine-ice-axe",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    39,
+    45,
+    208,
+    237
+   ],
+   "margin_min": 18,
+   "bbox_centre": [
+    123.5,
+    141.0
+   ],
+   "coverage": {
+    "32": 0.167,
+    "48": 0.161,
+    "64": 0.158
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "1521033d8b8d1e2f182a4c68e91548e42f419817b0af75cc7a31ae40841f539f",
+   "sha256_png": "41904f09548f0d6392a3d6948053391471458f4bd5c0942296e461f04497cc8b"
+  },
+  {
+   "name": "icon-alpine-ice-screw",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    79,
+    24,
+    195,
+    226
+   ],
+   "margin_min": 24,
+   "bbox_centre": [
+    137.0,
+    125.0
+   ],
+   "coverage": {
+    "32": 0.182,
+    "48": 0.174,
+    "64": 0.172
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "7a45eda7f3e6caf548fa3c68d988ed0b2198e215048eea7225bee624dbf75dd4",
+   "sha256_png": "318038d61fe28391b040973a0ba9208ba189d29c04a729cc331e3d674af31bcb"
+  },
+  {
+   "name": "icon-alpine-snow-goggles",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    19,
+    93,
+    236,
+    171
+   ],
+   "margin_min": 19,
+   "bbox_centre": [
+    127.5,
+    132.0
+   ],
+   "coverage": {
+    "32": 0.223,
+    "48": 0.218,
+    "64": 0.214
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "c495e1877176f6f4957ff27344975feaba73ac5b904921164dfff4ddf2c65a1b",
+   "sha256_png": "290cf8205d5866365cacce655d7d17c3180ae37786a8f18a06d39e49eac3e1b4"
+  },
+  {
+   "name": "icon-alpine-snowshoe",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    65,
+    34,
+    204,
+    225
+   ],
+   "margin_min": 30,
+   "bbox_centre": [
+    134.5,
+    129.5
+   ],
+   "coverage": {
+    "32": 0.272,
+    "48": 0.267,
+    "64": 0.266
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "a3e3a54c48da4d47bf002ae3784f23468e4773b4530c049a299af9a068323ee6",
+   "sha256_png": "25cd1f66033f6f97a4c49adc1ff2908c5b2a127b15dc49b15985628485b5b6de"
+  }
+ ],
+ "manifest_sha256": "a837d8739756fc34c3cc1aa6c37ed496f00e11badecb6a2ad5e54f7b91917c05"
+}

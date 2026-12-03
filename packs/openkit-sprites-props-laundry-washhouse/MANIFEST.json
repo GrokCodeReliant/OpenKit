@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-sprites-props-laundry-washhouse",
+  "family": "laundry-washhouse-props",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "world-prop footing: floor-contact centre near x=128, y=216 on the untrimmed 256x256 canvas; pivot (128, 216); the soft contact shadow sits under the footing",
+  "layout": "sprites/<name>.svg + sprites/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and are listed in the checksum file",
+  "items": [
+    {
+      "id": "prop-laundry-steaming-washpot",
+      "kind": "sprite",
+      "function": "stout lidded hammered copper wash pot on a low stone hearth with a staggered brick band a glowing fire mouth and white steam curling from the lid rim",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-laundry-steaming-washpot.svg",
+      "png": "sprites/prop-laundry-steaming-washpot.png",
+      "sha256_svg": "d2e2c0065d4955f99ded03f50f6d44aae73e18a5f8796cdf15cca1929f08566d",
+      "bytes_svg": 4635,
+      "sha256_png": "c6b59bddec7569731f5b206213367e710c0d8f71d9da00da96d236889d25aa1e",
+      "bytes_png": 10945
+    },
+    {
+      "id": "prop-laundry-washboard-keeve",
+      "kind": "sprite",
+      "function": "round stave built ash wash keeve with iron hoops brimming with frothy pale aqua suds and a brass washboard leaning inside",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-laundry-washboard-keeve.svg",
+      "png": "sprites/prop-laundry-washboard-keeve.png",
+      "sha256_svg": "5f3c1b83e5113957493b96d71bede505eed7114cbf684b5e85e34f0b8f648c59",
+      "bytes_svg": 3641,
+      "sha256_png": "01744fde34302adf9c7b259285917061b64de2a65a55a32dde407af7628efd63",
+      "bytes_png": 14812
+    },
+    {
+      "id": "prop-laundry-mangle-wringer",
+      "kind": "sprite",
+      "function": "upright cast iron hand crank laundry mangle with twin ash squeeze rollers a five spoke side flywheel and a wooden catch box below",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-laundry-mangle-wringer.svg",
+      "png": "sprites/prop-laundry-mangle-wringer.png",
+      "sha256_svg": "f6a41a9a5a470ed9007021628b5d99e0bdf060f986c0a5797a9e84bae0da0893",
+      "bytes_svg": 4543,
+      "sha256_png": "ec998f4772482bc02a2aab0d866c9cc6b5bb9332d6b768566165674d8c23bab1",
+      "bytes_png": 11250
+    },
+    {
+      "id": "prop-laundry-linen-armoire",
+      "kind": "sprite",
+      "function": "tall weathered ash linen armoire with both doors swung open showing three level shelves of folded white and cornflower blue linens",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-laundry-linen-armoire.svg",
+      "png": "sprites/prop-laundry-linen-armoire.png",
+      "sha256_svg": "4f1611eef5550249ccc66815c9efddb53b7c689f8883b233053f0efc69d0fb71",
+      "bytes_svg": 7600,
+      "sha256_png": "a128c6a1ce834857a9c17da0ecb251549d4df5c9c24e7e7db38968ae08e643a6",
+      "bytes_png": 7220
+    },
+    {
+      "id": "prop-laundry-flatiron-worktop",
+      "kind": "sprite",
+      "function": "padded linen covered ironing worktop on straight upright legs with folded linens and a cast iron flatiron on a brass trivet",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-laundry-flatiron-worktop.svg",
+      "png": "sprites/prop-laundry-flatiron-worktop.png",
+      "sha256_svg": "3a80993bb19c6d0a5a801deb11271a0bdca55ca6c009b58592bb74df15edfa4b",
+      "bytes_svg": 2737,
+      "sha256_png": "cf9d4d6dddd916bb4c59b4087befcfa516402e66aac924b67ff821438bde8085",
+      "bytes_png": 5298
+    },
+    {
+      "id": "prop-laundry-willow-pannier",
+      "kind": "sprite",
+      "function": "wide oval woven willow laundry pannier with side handles heaped with folded white and cornflower blue sheets",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-laundry-willow-pannier.svg",
+      "png": "sprites/prop-laundry-willow-pannier.png",
+      "sha256_svg": "43384f984181f98fc17b922ed0e619e921d90c9d17249dcfb11ec5d0e1fcfd8f",
+      "bytes_svg": 4487,
+      "sha256_png": "5f5f8211f811a3b9c35eff0aca5c4b11e1ac75df08a03b11de8aecfd119754ab",
+      "bytes_png": 8031
+    },
+    {
+      "id": "prop-laundry-lye-grater",
+      "kind": "sprite",
+      "function": "low ash lye soap grating stand with a tin grater a catch tray pale cream soap blocks soap shavings and a copper dipper",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-laundry-lye-grater.svg",
+      "png": "sprites/prop-laundry-lye-grater.png",
+      "sha256_svg": "28d8996f4c9996a7b103b9c4a66d934278ff2dd69810b900be3cb5abbedd20f8",
+      "bytes_svg": 4182,
+      "sha256_png": "585f3ac7f6b972471153699299da6351559bd05ab738ee55c5750db4c3e04083",
+      "bytes_png": 6886
+    },
+    {
+      "id": "prop-laundry-starch-washbowl",
+      "kind": "sprite",
+      "function": "compact blue enamel starching basin on a four legged painted wooden stand with milky starch and a wooden stirring paddle",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-laundry-starch-washbowl.svg",
+      "png": "sprites/prop-laundry-starch-washbowl.png",
+      "sha256_svg": "109f7b3a14e0b37f130e3bf693dca4889c1510de125b2205eff31a10be4dd968",
+      "bytes_svg": 2244,
+      "sha256_png": "f66ed00e907181d4acb58bb824b75e900a1fe29ae5bd99716203020086161c51",
+      "bytes_png": 8396
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "176a0478d0149937c4e36e6fefc5d68891b899b4c0491b13afa0629b03e1cfeb",
+      "bytes": 2783
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "0d270afe29d3b6231062706c8c900ff62d1faa2a37830d12e7992b924f86b565",
+      "bytes": 1025
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "725b709341dc141b46233b35d2a43af55f65ceaf6f314749836f3d8f6e1285e3",
+      "bytes": 3750
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "0f54bbb6f85d7364b1b20a75881d67408909360be0fe04112c704335a2bdb158",
+      "bytes": 72799
+    },
+    {
+      "path": "sprites/prop-laundry-flatiron-worktop.png",
+      "sha256": "cf9d4d6dddd916bb4c59b4087befcfa516402e66aac924b67ff821438bde8085",
+      "bytes": 5298
+    },
+    {
+      "path": "sprites/prop-laundry-flatiron-worktop.svg",
+      "sha256": "3a80993bb19c6d0a5a801deb11271a0bdca55ca6c009b58592bb74df15edfa4b",
+      "bytes": 2737
+    },
+    {
+      "path": "sprites/prop-laundry-linen-armoire.png",
+      "sha256": "a128c6a1ce834857a9c17da0ecb251549d4df5c9c24e7e7db38968ae08e643a6",
+      "bytes": 7220
+    },
+    {
+      "path": "sprites/prop-laundry-linen-armoire.svg",
+      "sha256": "4f1611eef5550249ccc66815c9efddb53b7c689f8883b233053f0efc69d0fb71",
+      "bytes": 7600
+    },
+    {
+      "path": "sprites/prop-laundry-lye-grater.png",
+      "sha256": "585f3ac7f6b972471153699299da6351559bd05ab738ee55c5750db4c3e04083",
+      "bytes": 6886
+    },
+    {
+      "path": "sprites/prop-laundry-lye-grater.svg",
+      "sha256": "28d8996f4c9996a7b103b9c4a66d934278ff2dd69810b900be3cb5abbedd20f8",
+      "bytes": 4182
+    },
+    {
+      "path": "sprites/prop-laundry-mangle-wringer.png",
+      "sha256": "ec998f4772482bc02a2aab0d866c9cc6b5bb9332d6b768566165674d8c23bab1",
+      "bytes": 11250
+    },
+    {
+      "path": "sprites/prop-laundry-mangle-wringer.svg",
+      "sha256": "f6a41a9a5a470ed9007021628b5d99e0bdf060f986c0a5797a9e84bae0da0893",
+      "bytes": 4543
+    },
+    {
+      "path": "sprites/prop-laundry-starch-washbowl.png",
+      "sha256": "f66ed00e907181d4acb58bb824b75e900a1fe29ae5bd99716203020086161c51",
+      "bytes": 8396
+    },
+    {
+      "path": "sprites/prop-laundry-starch-washbowl.svg",
+      "sha256": "109f7b3a14e0b37f130e3bf693dca4889c1510de125b2205eff31a10be4dd968",
+      "bytes": 2244
+    },
+    {
+      "path": "sprites/prop-laundry-steaming-washpot.png",
+      "sha256": "c6b59bddec7569731f5b206213367e710c0d8f71d9da00da96d236889d25aa1e",
+      "bytes": 10945
+    },
+    {
+      "path": "sprites/prop-laundry-steaming-washpot.svg",
+      "sha256": "d2e2c0065d4955f99ded03f50f6d44aae73e18a5f8796cdf15cca1929f08566d",
+      "bytes": 4635
+    },
+    {
+      "path": "sprites/prop-laundry-washboard-keeve.png",
+      "sha256": "01744fde34302adf9c7b259285917061b64de2a65a55a32dde407af7628efd63",
+      "bytes": 14812
+    },
+    {
+      "path": "sprites/prop-laundry-washboard-keeve.svg",
+      "sha256": "5f3c1b83e5113957493b96d71bede505eed7114cbf684b5e85e34f0b8f648c59",
+      "bytes": 3641
+    },
+    {
+      "path": "sprites/prop-laundry-willow-pannier.png",
+      "sha256": "5f5f8211f811a3b9c35eff0aca5c4b11e1ac75df08a03b11de8aecfd119754ab",
+      "bytes": 8031
+    },
+    {
+      "path": "sprites/prop-laundry-willow-pannier.svg",
+      "sha256": "43384f984181f98fc17b922ed0e619e921d90c9d17249dcfb11ec5d0e1fcfd8f",
+      "bytes": 4487
+    }
+  ]
+}

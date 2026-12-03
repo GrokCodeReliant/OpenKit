@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-armory-armor-dummy">
+  <!-- Open Kit CC0 original geometry: turned oak armor stand wearing a polished steel breastplate cuirass, curved pauldrons and a rounded open-faced steel kettle helm. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-armory-armor-dummy</title>
+  <ellipse cx="128" cy="221" rx="82" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <ellipse cx="128" cy="208" rx="50" ry="12" fill="#3a2412" stroke="#1c161e" stroke-width="5" />
+  <ellipse cx="128" cy="204" rx="50" ry="12" fill="#5a3a20" stroke="#1c161e" stroke-width="5" />
+  <rect x="120" y="166" width="16" height="40" rx="0" fill="#8a6238" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round"/>
+  <rect x="123" y="170" width="2.4" height="32" fill="#ffffff" fill-opacity="0.3"/>
+  <ellipse cx="128" cy="196" rx="17" ry="6" fill="#5e3e22" stroke="#1c161e" stroke-width="4" />
+  <ellipse cx="128" cy="182" rx="14" ry="6" fill="#5e3e22" stroke="#1c161e" stroke-width="4" />
+  <rect x="120" y="80" width="16" height="20" rx="0" fill="#8a6238" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round"/>
+  <ellipse cx="128" cy="76" rx="12" ry="12" fill="#b08454" stroke="#1c161e" stroke-width="4.6" />
+  <path d="M102 154 L154 154 Q162 170 152 180 Q128 188 104 180 Q94 170 102 154 Z" fill="#6e7a8c" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M100 170 Q128 180 156 170" fill="none" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M92 98 C86 122 96 142 104 160 L152 160 C160 142 170 122 164 98 C150 88 106 88 92 98 Z" fill="#aeb8c6" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M98 102 C94 122 102 140 108 152 L116 152 C112 138 106 120 108 100 Z" fill="#ffffff" fill-opacity="0.5"/>
+  <path d="M98 138 Q128 148 158 138" fill="none" stroke="#6e7a8c" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M110 98 Q128 104 146 98" fill="none" stroke="#6e7a8c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="88" cy="110" rx="22" ry="16" fill="#aeb8c6" stroke="#1c161e" stroke-width="5" transform="rotate(22 88 110)"/>
+  <path d="M102 108 Q86 118 74 122" fill="none" stroke="#6e7a8c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="94" cy="103" rx="8" ry="4" fill="#ffffff" fill-opacity="0.45" transform="rotate(22 94 103)"/>
+  <ellipse cx="168" cy="110" rx="22" ry="16" fill="#aeb8c6" stroke="#1c161e" stroke-width="5" transform="rotate(-22 168 110)"/>
+  <path d="M154 108 Q170 118 182 122" fill="none" stroke="#6e7a8c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="162" cy="103" rx="8" ry="4" fill="#ffffff" fill-opacity="0.45" transform="rotate(-22 162 103)"/>
+  <ellipse cx="128" cy="66" rx="42" ry="11" fill="#6e7a8c" stroke="#1c161e" stroke-width="5" />
+  <path d="M100 66 C98 22 158 22 156 66 Q128 74 100 66 Z" fill="#aeb8c6" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M106 62 C106 38 120 28 130 28 C118 36 114 48 116 64 Z" fill="#ffffff" fill-opacity="0.55"/>
+  <ellipse cx="128" cy="69" rx="22" ry="5" fill="#2a1c26" />
+</svg>

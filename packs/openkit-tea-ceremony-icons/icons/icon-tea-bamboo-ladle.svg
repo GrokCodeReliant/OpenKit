@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-tea-bamboo-ladle">
+  <!-- Open Kit CC0 original geometry: traditional long-handled bamboo hishaku water dipper ladle with a cylindrical bamboo cup and a slender straight handle angled diagonally. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-tea-bamboo-ladle</title>
+  <g transform="translate(6 2) translate(128 128) scale(1.08) translate(-128 -128)">
+  <path d="M136 118 L36 38" fill="none" stroke="#1c161e" stroke-width="24" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M136 118 L36 38" fill="none" stroke="#e0b448" stroke-width="14" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="106" cy="94" rx="4.5" ry="11" fill="#8a6418" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" transform="rotate(38 106 94)" />
+  <ellipse cx="74" cy="68.4" rx="4.5" ry="11" fill="#8a6418" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" transform="rotate(38 74 68.4)" />
+  <circle cx="36" cy="38" r="7" fill="#b88a28" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <path d="M118 118 V194 Q118 214 156 214 Q194 214 194 194 V118 Z" fill="#e0b448" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M124 126 V196 Q124 206 132 208 L136 204 Q130 200 130 194 V126 Z" fill="#fff0b0" opacity="0.95"/>
+  <path d="M184 128 V196 Q184 206 172 210 Q190 204 190 194 V128 Z" fill="#b88a28" opacity="0.55"/>
+  <path d="M117 176 H195 V186 H117 Z" fill="#8a6418" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M121 178 H191 V181 H121 Z" fill="#f6d880" opacity="0.6"/>
+  <ellipse cx="156" cy="118" rx="38" ry="12" fill="#f6d880" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <ellipse cx="156" cy="119" rx="30" ry="8" fill="#4a3410" />
+  <ellipse cx="156" cy="121" rx="28" ry="6" fill="#8ad4d8" />
+  <ellipse cx="148" cy="120" rx="10" ry="2.4" fill="#d0f4f2" />
+  <path d="M104 196 Q98 208 104 214 Q110 208 104 196 Z" fill="#8ad4d8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <path d="M206 150 Q200 162 206 168 Q212 162 206 150 Z" fill="#8ad4d8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  </g>
+</svg>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-abyss-anglerfish">
+  <!-- Open Kit CC0 original geometry: round deep-indigo anglerfish with jagged pale teeth, a fan tail and an arched lure stalk holding a glowing gold bulb in a cyan halo. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-abyss-anglerfish</title>
+  <g transform="translate(-4 10) translate(128 128) scale(0.94) translate(-128 -128)">
+  <path d="M186 132 L232 92 C240 116 240 150 232 174 Z" fill="#2e2a72" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M192 133 L224.9 114" fill="none" stroke="#5450b0" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+  <path d="M192 133 L229.2 125.1" fill="none" stroke="#5450b0" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+  <path d="M192 133 L229.8 137" fill="none" stroke="#5450b0" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+  <path d="M192 133 L226.7 148.5" fill="none" stroke="#5450b0" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+  <path d="M40 120 C40 74 90 52 130 56 C176 60 200 96 196 134 C192 176 156 200 116 200 C76 200 40 172 40 120 Z" fill="#2e2a72" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M70 84 C90 66 116 62 140 66 C116 72 94 82 80 100 Z" fill="#5450b0" opacity="0.7"/>
+  <path d="M40 120 C60 130 90 132 120 126 C110 150 90 170 60 170 C46 160 40 140 40 120 Z" fill="#0e0a24" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M50 126.0 L55 142 L60 127.0 Z" fill="#e8f8ff" />
+  <path d="M64 126.6 L69 141 L74 127.6 Z" fill="#e8f8ff" />
+  <path d="M78 127.2 L83 140 L88 128.2 Z" fill="#e8f8ff" />
+  <path d="M92 127.8 L97 139 L102 128.8 Z" fill="#e8f8ff" />
+  <path d="M106 128.4 L111 138 L116 129.4 Z" fill="#e8f8ff" />
+  <path d="M56 166 L61 150 L66 165 Z" fill="#e8f8ff" />
+  <path d="M70 164 L75 148 L80 163 Z" fill="#e8f8ff" />
+  <path d="M84 162 L89 146 L94 161 Z" fill="#e8f8ff" />
+  <path d="M98 160 L103 144 L108 159 Z" fill="#e8f8ff" />
+  <circle cx="118" cy="94" r="8" fill="#e8f8ff" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <circle cx="116" cy="94" r="3.5" fill="#1c161e" />
+  <path d="M140 150 C156 146 168 154 170 168 C158 168 146 162 140 150 Z" fill="#5450b0" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M108 62 C100 28 64 16 44 36" fill="none" stroke="#1c161e" stroke-width="10" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M108 62 C100 28 64 16 44 36" fill="none" stroke="#5450b0" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <circle cx="40" cy="46" r="18" fill="#9af2ff" opacity="0.45"/>
+  <circle cx="40" cy="46" r="11" fill="#ffc83a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <circle cx="37" cy="43" r="4" fill="#fff2a8" />
+  </g>
+</svg>

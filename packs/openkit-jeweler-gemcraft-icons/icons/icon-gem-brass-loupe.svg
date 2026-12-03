@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-gem-brass-loupe">
+  <!-- Open Kit CC0 original geometry: fold-out brass jeweler's magnifying eye loupe with a swivel housing and a pale-blue glass lens. Inventory icon; visual center alignment on 256 canvas (not an engine ground pivot). No fonts/scripts/external refs. -->
+  <title>icon-gem-brass-loupe</title>
+  <g transform="translate(-2 -4) translate(128 128) scale(0.9) translate(-128 -128)">
+  <g transform="rotate(-42 86 178)">
+  <path d="M36 156 H136 Q154 156 154 178 Q154 200 136 200 H36 Q18 200 18 178 Q18 156 36 156 Z" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <path d="M34 162 H134 Q142 162 146 168 H30 Q30 164 34 162 Z" fill="#f0d890" opacity="0.9"/>
+  <path d="M34 192 H136 Q146 192 148 186 H28 Q30 192 34 192 Z" fill="#6a4a24" opacity="0.6"/>
+  <path d="M60 160 V196" fill="none" stroke="#6a4a24" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M112 160 V196" fill="none" stroke="#6a4a24" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <path d="M84 168 L112 128 L142 148 L112 188 Z" fill="#d4aa58" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <circle cx="162" cy="94" r="62" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="11" />
+  <circle cx="162" cy="94" r="50" fill="#6a4a24" />
+  <circle cx="162" cy="94" r="46" fill="#b4dcf0" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M124 120 A46 46 0 0 0 190 134 A52 52 0 0 1 124 120 Z" fill="#7ab4d8" opacity="0.7"/>
+  <path d="M132 78 A42 42 0 0 1 168 52 L160 62 A34 34 0 0 0 138 84 Z" fill="#ffffff" opacity="0.9"/>
+  <circle cx="190" cy="118" r="5" fill="#ffffff" opacity="0.9"/>
+  <circle cx="162" cy="94" r="56" fill="none" stroke="#f0d890" stroke-width="3" stroke-dasharray="70 300" transform="rotate(200 162 94)"/>
+  <circle cx="98" cy="166" r="17" fill="#d4aa58" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <circle cx="98" cy="166" r="7" fill="#6a4a24" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  </g>
+</svg>

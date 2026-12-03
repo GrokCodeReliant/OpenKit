@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-milliner-hood-stretcher">
+  <!-- Open Kit CC0 original geometry: cast iron hood stretcher with a brass collar curved iron fingers a side lever and a burgundy felt hood pulled over its dome. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-milliner-hood-stretcher</title>
+  <ellipse cx="128" cy="222" rx="96" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <polygon points="192,184 202,179 202,201 192,206" fill="#22222a" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="64,184 74,179 202,179 192,184" fill="#62626e" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="64" y="184" width="128" height="22" rx="0" fill="#3a3a42" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="118" y="110" width="20" height="76" rx="2" fill="#3a3a42" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M138 160 L176 136" fill="none" stroke="#1c161e" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M138 160 L176 136" fill="none" stroke="#62626e" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="180" cy="133" rx="7" ry="7" fill="#d8b07a" stroke="#1c161e" stroke-width="2.6" />
+  <ellipse cx="128" cy="112" rx="34" ry="7" fill="#d8aa44" stroke="#1c161e" stroke-width="3.4" />
+  <path d="M110.0 110 Q92.0 90 98 66" fill="none" stroke="#1c161e" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M110.0 110 Q92.0 90 98 66" fill="none" stroke="#62626e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128.0 110 Q128.0 90 128 66" fill="none" stroke="#1c161e" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128.0 110 Q128.0 90 128 66" fill="none" stroke="#62626e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M146.0 110 Q164.0 90 158 66" fill="none" stroke="#1c161e" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M146.0 110 Q164.0 90 158 66" fill="none" stroke="#62626e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M96 98 Q96 46 128 44 Q160 46 160 98 Z" fill="#7a1e30" stroke="#1c161e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M106 90 Q104 62 120 52" fill="none" stroke="#a84a5a" stroke-width="3"/>
+  </g>
+</svg>

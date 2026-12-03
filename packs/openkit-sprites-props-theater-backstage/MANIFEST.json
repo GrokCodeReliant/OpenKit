@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-sprites-props-theater-backstage",
+  "family": "theater-backstage-props",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "world-prop footing: floor-contact centre near x=128, y=216 on the untrimmed 256x256 canvas; pivot (128, 216); the soft contact shadow sits under the footing",
+  "layout": "sprites/<name>.svg + sprites/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and are listed in the checksum file",
+  "items": [
+    {
+      "id": "prop-stage-dressing-vanity",
+      "kind": "sprite",
+      "function": "backstage dressing table with a walnut frame velvet runner a mirror ringed with warm yellow marquee bulbs a lip rouge and a powder puff",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-stage-dressing-vanity.svg",
+      "png": "sprites/prop-stage-dressing-vanity.png",
+      "sha256_svg": "f613c8871b2e54864e50b843d479d64a37266c7e41e078bd3ed5b0ea8f0d3a2d",
+      "bytes_svg": 5855,
+      "sha256_png": "959dff5ce38da22cf2decfe5dc13d59536ee913c873727989312c025c57ef964",
+      "bytes_png": 9642
+    },
+    {
+      "id": "prop-stage-spotlight-rig",
+      "kind": "sprite",
+      "function": "freestanding cast iron theatre follow spotlight on a three legged tripod with a brass lens ring and a glowing amber beam cone",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-stage-spotlight-rig.svg",
+      "png": "sprites/prop-stage-spotlight-rig.png",
+      "sha256_svg": "9cedc03c360f4c64032f9e7e3f6062d632780cf7e4e9b1718108661441e0a09a",
+      "bytes_svg": 4091,
+      "sha256_png": "01225345ec3e60fbf9f9bcde69832875ff9d96b00431b2efdabc311d5dcfed8b",
+      "bytes_png": 18263
+    },
+    {
+      "id": "prop-stage-costume-gantry",
+      "kind": "sprite",
+      "function": "rolling brass costume gantry on casters hanging a crimson velvet cape a golden doublet with a plumed hat and a teal silk tunic",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-stage-costume-gantry.svg",
+      "png": "sprites/prop-stage-costume-gantry.png",
+      "sha256_svg": "37b93df02c57b14d7818ae77ebe15b469b568df368cfd724b09b2d293cffd192",
+      "bytes_svg": 5043,
+      "sha256_png": "f23fae48ad802b234e849b43596469d726daac64cc06426121793f6004fb108a",
+      "bytes_png": 11169
+    },
+    {
+      "id": "prop-stage-fly-sandbags",
+      "kind": "sprite",
+      "function": "upright timber backstage fly frame with five parallel vertical rigging ropes over brass sheaves tied canvas sandbags and a brass belaying pin rack",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-stage-fly-sandbags.svg",
+      "png": "sprites/prop-stage-fly-sandbags.png",
+      "sha256_svg": "c2faa7e116001eb28faa1f006ccbaad4b1a437a7cce02037bd8bf141bbb9db77",
+      "bytes_svg": 6704,
+      "sha256_png": "71a6aa0c0d1eebb8c549c54c1eee49f248d36ea73aba3d44dc43c93b8a6649c3",
+      "bytes_png": 7906
+    },
+    {
+      "id": "prop-stage-aeoliphone",
+      "kind": "sprite",
+      "function": "hand cranked wooden slatted foley wind machine drum with parallel slats on an A frame stand draped with a canvas friction cloth and a brass crank",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-stage-aeoliphone.svg",
+      "png": "sprites/prop-stage-aeoliphone.png",
+      "sha256_svg": "be3b8831aaa008d568b0d71d2127c798d9f270f1c3aa367c7d8d8e61c48bfae0",
+      "bytes_svg": 4455,
+      "sha256_png": "82326484d6e3097e506db5d6225750f5ae2bd7ea4b728a319ac68e1ba5784022",
+      "bytes_png": 14112
+    },
+    {
+      "id": "prop-stage-playbill-frame",
+      "kind": "sprite",
+      "function": "freestanding brass playbill frame with five marquee bulbs a velvet curtained poster showing a golden theatre mask and two brass posts on a base",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-stage-playbill-frame.svg",
+      "png": "sprites/prop-stage-playbill-frame.png",
+      "sha256_svg": "68adf23766f166c119cb822e4587d8d89ef5dc7c0ea8bb50ddc66a956038bf68",
+      "bytes_svg": 4214,
+      "sha256_png": "8293f3900e147359df090257f0a66de70c506edfef29c3cde4dddce679abe9f2",
+      "bytes_png": 9691
+    },
+    {
+      "id": "prop-stage-scenery-flat",
+      "kind": "sprite",
+      "function": "painted wooden theatrical scenery flat showing a golden crescent moon over a deep indigo night sky with rolling hills and a rear timber prop strut",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-stage-scenery-flat.svg",
+      "png": "sprites/prop-stage-scenery-flat.png",
+      "sha256_svg": "873407c0bac0e67b6e57b87ca9706cc1b181e3690147ef3b8e211a10c79dd49c",
+      "bytes_svg": 2447,
+      "sha256_png": "ba26f900a525297a9bddcf3c09641ec0fed44130d0cc9e1dd247b0547b07ae57",
+      "bytes_png": 9565
+    },
+    {
+      "id": "prop-stage-prompter-alcove",
+      "kind": "sprite",
+      "function": "arched timber and brass stage front prompter alcove opening toward the stage with a glowing brass reading lamp and an open script binder on a small desk",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-stage-prompter-alcove.svg",
+      "png": "sprites/prop-stage-prompter-alcove.png",
+      "sha256_svg": "e627b18fe8675ed6996785c9cfd3ea169947ca393cc7226f8264b1bffbdd807f",
+      "bytes_svg": 3684,
+      "sha256_png": "93e1f1e4e00ba7c72e6db8c9195d9a5020bbc70cace9ab8aa016e82c9a2ba80c",
+      "bytes_png": 14187
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "354a9884ec1da7a8c71fea2b68b9f222613fc788d17991beaf1d5285ad116064",
+      "bytes": 2818
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "f8247c966a9e68897685ad1cc687a5b34042306315a7f2d528f26c30e971a853",
+      "bytes": 1001
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "6350776f1ecb9f0b1d5f0d45e028a92c1058ad87ea9c3fb0bb72964cc6e51c1e",
+      "bytes": 3976
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "5c268677bef21b98de7b1023af80497668885da7a3ab20babea64024ca2f4943",
+      "bytes": 94139
+    },
+    {
+      "path": "sprites/prop-stage-aeoliphone.png",
+      "sha256": "82326484d6e3097e506db5d6225750f5ae2bd7ea4b728a319ac68e1ba5784022",
+      "bytes": 14112
+    },
+    {
+      "path": "sprites/prop-stage-aeoliphone.svg",
+      "sha256": "be3b8831aaa008d568b0d71d2127c798d9f270f1c3aa367c7d8d8e61c48bfae0",
+      "bytes": 4455
+    },
+    {
+      "path": "sprites/prop-stage-costume-gantry.png",
+      "sha256": "f23fae48ad802b234e849b43596469d726daac64cc06426121793f6004fb108a",
+      "bytes": 11169
+    },
+    {
+      "path": "sprites/prop-stage-costume-gantry.svg",
+      "sha256": "37b93df02c57b14d7818ae77ebe15b469b568df368cfd724b09b2d293cffd192",
+      "bytes": 5043
+    },
+    {
+      "path": "sprites/prop-stage-dressing-vanity.png",
+      "sha256": "959dff5ce38da22cf2decfe5dc13d59536ee913c873727989312c025c57ef964",
+      "bytes": 9642
+    },
+    {
+      "path": "sprites/prop-stage-dressing-vanity.svg",
+      "sha256": "f613c8871b2e54864e50b843d479d64a37266c7e41e078bd3ed5b0ea8f0d3a2d",
+      "bytes": 5855
+    },
+    {
+      "path": "sprites/prop-stage-fly-sandbags.png",
+      "sha256": "71a6aa0c0d1eebb8c549c54c1eee49f248d36ea73aba3d44dc43c93b8a6649c3",
+      "bytes": 7906
+    },
+    {
+      "path": "sprites/prop-stage-fly-sandbags.svg",
+      "sha256": "c2faa7e116001eb28faa1f006ccbaad4b1a437a7cce02037bd8bf141bbb9db77",
+      "bytes": 6704
+    },
+    {
+      "path": "sprites/prop-stage-playbill-frame.png",
+      "sha256": "8293f3900e147359df090257f0a66de70c506edfef29c3cde4dddce679abe9f2",
+      "bytes": 9691
+    },
+    {
+      "path": "sprites/prop-stage-playbill-frame.svg",
+      "sha256": "68adf23766f166c119cb822e4587d8d89ef5dc7c0ea8bb50ddc66a956038bf68",
+      "bytes": 4214
+    },
+    {
+      "path": "sprites/prop-stage-prompter-alcove.png",
+      "sha256": "93e1f1e4e00ba7c72e6db8c9195d9a5020bbc70cace9ab8aa016e82c9a2ba80c",
+      "bytes": 14187
+    },
+    {
+      "path": "sprites/prop-stage-prompter-alcove.svg",
+      "sha256": "e627b18fe8675ed6996785c9cfd3ea169947ca393cc7226f8264b1bffbdd807f",
+      "bytes": 3684
+    },
+    {
+      "path": "sprites/prop-stage-scenery-flat.png",
+      "sha256": "ba26f900a525297a9bddcf3c09641ec0fed44130d0cc9e1dd247b0547b07ae57",
+      "bytes": 9565
+    },
+    {
+      "path": "sprites/prop-stage-scenery-flat.svg",
+      "sha256": "873407c0bac0e67b6e57b87ca9706cc1b181e3690147ef3b8e211a10c79dd49c",
+      "bytes": 2447
+    },
+    {
+      "path": "sprites/prop-stage-spotlight-rig.png",
+      "sha256": "01225345ec3e60fbf9f9bcde69832875ff9d96b00431b2efdabc311d5dcfed8b",
+      "bytes": 18263
+    },
+    {
+      "path": "sprites/prop-stage-spotlight-rig.svg",
+      "sha256": "9cedc03c360f4c64032f9e7e3f6062d632780cf7e4e9b1718108661441e0a09a",
+      "bytes": 4091
+    }
+  ]
+}

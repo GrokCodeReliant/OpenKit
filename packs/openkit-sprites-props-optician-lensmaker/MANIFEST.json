@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-sprites-props-optician-lensmaker",
+  "family": "optician-lensmaker-props",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "world-prop footing: floor-contact centre near x=128, y=216 on the untrimmed 256x256 canvas; pivot (128, 216); the soft contact shadow sits under the footing",
+  "layout": "sprites/<name>.svg + sprites/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and are listed in the checksum file",
+  "items": [
+    {
+      "id": "prop-optician-focimeter-lowboy",
+      "kind": "sprite",
+      "function": "oiled walnut lowboy with two drawers carrying a brushed brass lens meter with an angled eyepiece a lens stage a slate foot and an amber lamp",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-optician-focimeter-lowboy.svg",
+      "png": "sprites/prop-optician-focimeter-lowboy.png",
+      "sha256_svg": "fc97f51c3661e831e1c5aaccc159d4a12218e06010b734eeb0eea01cd0a106af",
+      "bytes_svg": 3138,
+      "sha256_png": "26ea1cafd5df2c4b81d5c1628852b9ffd68c4e2a4a02adcf9c58bdd64bc67cf2",
+      "bytes_png": 6590
+    },
+    {
+      "id": "prop-optician-focus-railtable",
+      "kind": "sprite",
+      "function": "long oiled walnut table with a horizontal brass optical rail carrying a slate lamp housing a brass framed convex lens and an ivory viewing screen with a soft amber spot",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-optician-focus-railtable.svg",
+      "png": "sprites/prop-optician-focus-railtable.png",
+      "sha256_svg": "e6e16b99899038a013a47565d93ec195b0e284aca3c748a439f6c553ff2b4ff6",
+      "bytes_svg": 3578,
+      "sha256_png": "d0f146a31e95f1f9cc48d00498f798945b02bdb2737950eb6ec64f5d97d28636",
+      "bytes_png": 7663
+    },
+    {
+      "id": "prop-optician-triallens-case",
+      "kind": "sprite",
+      "function": "stepped oiled walnut trial lens case with a raised emerald velvet lid panel of brass rimmed clear cobalt and amber test lenses above a velvet lens rail and two drawers",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-optician-triallens-case.svg",
+      "png": "sprites/prop-optician-triallens-case.png",
+      "sha256_svg": "265951f02a6b757584d4f9e92e57af235324541d31f7af32dc136312aca8b07e",
+      "bytes_svg": 6552,
+      "sha256_png": "3ec7a2aa46ba6011ea04fbd3564ba5edb08966eb1171c5526615f8d4cdfecdbf",
+      "bytes_png": 7843
+    },
+    {
+      "id": "prop-optician-spectacle-velvetslope",
+      "kind": "sprite",
+      "function": "angled oiled walnut presentation slope lined in emerald velvet holding three pairs of round spectacles in brass tortoiseshell with amber glass and slate with cobalt glass",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-optician-spectacle-velvetslope.svg",
+      "png": "sprites/prop-optician-spectacle-velvetslope.png",
+      "sha256_svg": "07a93d2655f6ba7ef4802e2de554da9eeb2d0d1d891dc828630b307e2f0a7041",
+      "bytes_svg": 4501,
+      "sha256_png": "8b150459b4273f9df8016309f9dcd01dd51c7487b7c6ed04bc336f20a40e7c9c",
+      "bytes_png": 9261
+    },
+    {
+      "id": "prop-optician-glassblank-bookcase",
+      "kind": "sprite",
+      "function": "tall straight sided oiled walnut bookcase holding stacked and upright rounds of pale blue green and clear raw optical glass blanks on three level boards",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-optician-glassblank-bookcase.svg",
+      "png": "sprites/prop-optician-glassblank-bookcase.png",
+      "sha256_svg": "2b577222acd8e67c1c8eb904319db7a4776da731af59f1f0a20f1a9a7fe9975a",
+      "bytes_svg": 9128,
+      "sha256_png": "1d9183a36d7bdd61f7f73b130f6d96abbd2e0dc38eb51f52e061dec22334af5a",
+      "bytes_png": 15790
+    },
+    {
+      "id": "prop-optician-prism-spectrumstand",
+      "kind": "sprite",
+      "function": "slim oiled walnut table with a brass three foot base holding a clear glass prism that spreads a soft rainbow fan onto an upright ivory card",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-optician-prism-spectrumstand.svg",
+      "png": "sprites/prop-optician-prism-spectrumstand.png",
+      "sha256_svg": "c85a448ca6a5d86f438b45cf8c6bf447e7dde8d519fc8582d768c99eb753632d",
+      "bytes_svg": 3658,
+      "sha256_png": "28da9f60bc635422066e82f94d903f891030de9ea37d638d143c6c6fa943dcfa",
+      "bytes_png": 8002
+    },
+    {
+      "id": "prop-optician-shapechart-lightbox",
+      "kind": "sprite",
+      "function": "freestanding oiled walnut lightbox on two straight legs with a glowing ivory panel of solid circle square and triangle sight symbols in rows of decreasing size",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-optician-shapechart-lightbox.svg",
+      "png": "sprites/prop-optician-shapechart-lightbox.png",
+      "sha256_svg": "aaa71b7de3a855668978c95b57b1523bdb4ed8b90d1dd77e426ad15711ca6dd9",
+      "bytes_svg": 2697,
+      "sha256_png": "4b02dfc406bb49afb725c7b809cb4fce16f44b306e3faf183ba88b46d2c23bed",
+      "bytes_png": 5676
+    },
+    {
+      "id": "prop-optician-phoropter-refractor",
+      "kind": "sprite",
+      "function": "tall brushed brass refractor pillar on a slate foot with a rounded twin eyepiece head and a small dial wheel of cobalt and amber apertures beside a walnut stool with an emerald velvet seat",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-optician-phoropter-refractor.svg",
+      "png": "sprites/prop-optician-phoropter-refractor.png",
+      "sha256_svg": "31ae744279abfc488a0cf3b3f43f0a41b50ea2201789dbb2f15724ab511a5cb1",
+      "bytes_svg": 3069,
+      "sha256_png": "e3e504d3dd8495093687d810142c0f6bf32c5a4043e36cffc9c2c2e78545f969",
+      "bytes_png": 8963
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "24425935018f5abb64d3616d6f461de579d49a065ddcbdb571184adcb9eb64a8",
+      "bytes": 2508
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "83946057cc6033f568a51e204c5ed54cbf950fe1809efdb3d9f6e8da45976e54",
+      "bytes": 1066
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "8e1bf96a2b0708aa8ada7cb1376f45d2944d06d3ac1f3442ce8ecccd8df1cc27",
+      "bytes": 3936
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "4b917663a38ce99096b6dee42314a3fcae67e60c76baa0bdf51365f99d7aba48",
+      "bytes": 70032
+    },
+    {
+      "path": "sprites/prop-optician-focimeter-lowboy.png",
+      "sha256": "26ea1cafd5df2c4b81d5c1628852b9ffd68c4e2a4a02adcf9c58bdd64bc67cf2",
+      "bytes": 6590
+    },
+    {
+      "path": "sprites/prop-optician-focimeter-lowboy.svg",
+      "sha256": "fc97f51c3661e831e1c5aaccc159d4a12218e06010b734eeb0eea01cd0a106af",
+      "bytes": 3138
+    },
+    {
+      "path": "sprites/prop-optician-focus-railtable.png",
+      "sha256": "d0f146a31e95f1f9cc48d00498f798945b02bdb2737950eb6ec64f5d97d28636",
+      "bytes": 7663
+    },
+    {
+      "path": "sprites/prop-optician-focus-railtable.svg",
+      "sha256": "e6e16b99899038a013a47565d93ec195b0e284aca3c748a439f6c553ff2b4ff6",
+      "bytes": 3578
+    },
+    {
+      "path": "sprites/prop-optician-glassblank-bookcase.png",
+      "sha256": "1d9183a36d7bdd61f7f73b130f6d96abbd2e0dc38eb51f52e061dec22334af5a",
+      "bytes": 15790
+    },
+    {
+      "path": "sprites/prop-optician-glassblank-bookcase.svg",
+      "sha256": "2b577222acd8e67c1c8eb904319db7a4776da731af59f1f0a20f1a9a7fe9975a",
+      "bytes": 9128
+    },
+    {
+      "path": "sprites/prop-optician-phoropter-refractor.png",
+      "sha256": "e3e504d3dd8495093687d810142c0f6bf32c5a4043e36cffc9c2c2e78545f969",
+      "bytes": 8963
+    },
+    {
+      "path": "sprites/prop-optician-phoropter-refractor.svg",
+      "sha256": "31ae744279abfc488a0cf3b3f43f0a41b50ea2201789dbb2f15724ab511a5cb1",
+      "bytes": 3069
+    },
+    {
+      "path": "sprites/prop-optician-prism-spectrumstand.png",
+      "sha256": "28da9f60bc635422066e82f94d903f891030de9ea37d638d143c6c6fa943dcfa",
+      "bytes": 8002
+    },
+    {
+      "path": "sprites/prop-optician-prism-spectrumstand.svg",
+      "sha256": "c85a448ca6a5d86f438b45cf8c6bf447e7dde8d519fc8582d768c99eb753632d",
+      "bytes": 3658
+    },
+    {
+      "path": "sprites/prop-optician-shapechart-lightbox.png",
+      "sha256": "4b02dfc406bb49afb725c7b809cb4fce16f44b306e3faf183ba88b46d2c23bed",
+      "bytes": 5676
+    },
+    {
+      "path": "sprites/prop-optician-shapechart-lightbox.svg",
+      "sha256": "aaa71b7de3a855668978c95b57b1523bdb4ed8b90d1dd77e426ad15711ca6dd9",
+      "bytes": 2697
+    },
+    {
+      "path": "sprites/prop-optician-spectacle-velvetslope.png",
+      "sha256": "8b150459b4273f9df8016309f9dcd01dd51c7487b7c6ed04bc336f20a40e7c9c",
+      "bytes": 9261
+    },
+    {
+      "path": "sprites/prop-optician-spectacle-velvetslope.svg",
+      "sha256": "07a93d2655f6ba7ef4802e2de554da9eeb2d0d1d891dc828630b307e2f0a7041",
+      "bytes": 4501
+    },
+    {
+      "path": "sprites/prop-optician-triallens-case.png",
+      "sha256": "3ec7a2aa46ba6011ea04fbd3564ba5edb08966eb1171c5526615f8d4cdfecdbf",
+      "bytes": 7843
+    },
+    {
+      "path": "sprites/prop-optician-triallens-case.svg",
+      "sha256": "265951f02a6b757584d4f9e92e57af235324541d31f7af32dc136312aca8b07e",
+      "bytes": 6552
+    }
+  ]
+}

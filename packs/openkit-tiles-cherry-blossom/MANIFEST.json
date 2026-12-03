@@ -1,0 +1,311 @@
+{
+  "pack": "openkit-tiles-cherry-blossom",
+  "family": "tiles-cherry-blossom",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "tiling_convention": "world-grid tiles on an untrimmed 256x256 canvas; seamless-xy tiles wrap on both axes, seamless-x tiles wrap on the horizontal axis, overlay tiles keep alpha for placement on any floor",
+  "layout": "tiles/<name>.svg + tiles/<name>.png; sheet/CONTACT_SHEET.png; sheet/SEAM_PREVIEW.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and sit outside in files[]",
+  "items": [
+    {
+      "id": "tile-sakura-petal-moss",
+      "kind": "tile",
+      "function": "seamless lush velvet-emerald garden moss sprinkled with fallen blush-pink and pale-rose five-petal cherry blossoms",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-sakura-petal-moss.svg",
+      "png": "tiles/tile-sakura-petal-moss.png",
+      "sha256_svg": "814f8265a23eb434f869e063adb9ac262dd36048160e5804d151594db572c821",
+      "bytes_svg": 327381,
+      "sha256_png": "02d3e288dc828714550181407f6c2b12a4760f6afd958a8f64870ac5214b65f8",
+      "bytes_png": 70676
+    },
+    {
+      "id": "tile-sakura-zen-gravel",
+      "kind": "tile",
+      "function": "seamless pale silver-cream raked zen garden gravel in gentle flowing parallel horizontal grooves, speckled with fine mica grains",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-sakura-zen-gravel.svg",
+      "png": "tiles/tile-sakura-zen-gravel.png",
+      "sha256_svg": "05b096e3e2351909d50649d558684828fcc2e5a61dddb2804074a2e6b635bcd3",
+      "bytes_svg": 572917,
+      "sha256_png": "30550c8429a535e787f8e19de739f1d6f55b459ba7fd66b128d68cfbcc73504d",
+      "bytes_png": 92758
+    },
+    {
+      "id": "tile-sakura-stepping-stones",
+      "kind": "tile",
+      "function": "seamless irregular flat charcoal-slate garden stepping stones set into velvet moss with tiny drifted pink cherry petals",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-sakura-stepping-stones.svg",
+      "png": "tiles/tile-sakura-stepping-stones.png",
+      "sha256_svg": "54b207e9d3066dae8779538672c3f6b4296c0fca841cc7d90b6ddbd7c26a9d4a",
+      "bytes_svg": 406568,
+      "sha256_png": "0fbf72b66e91f5f826dfa57a445e00ad3c4353d59df77e7d521e81280621abf2",
+      "bytes_png": 89418
+    },
+    {
+      "id": "tile-sakura-cedar-deck",
+      "kind": "tile",
+      "function": "seamless warm honey-cedar garden veranda planks laid horizontally in staggered running-bond boards",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-sakura-cedar-deck.svg",
+      "png": "tiles/tile-sakura-cedar-deck.png",
+      "sha256_svg": "b05ab5b3f4257044a3cecf8f876be3b7fda051fb2ec21bbe9b6771add229b131",
+      "bytes_svg": 149303,
+      "sha256_png": "23ad56b528e7b385578377b914fe4ccee9148e4881cc215951d62b458634b555",
+      "bytes_png": 42305
+    },
+    {
+      "id": "tile-sakura-koi-pond",
+      "kind": "tile",
+      "function": "seamless tranquil deep jade-teal garden pond water with gentle silver ripples, floating pink sakura petals, and warm orange-gold and white koi shapes swimming beneath the surface",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-sakura-koi-pond.svg",
+      "png": "tiles/tile-sakura-koi-pond.png",
+      "sha256_svg": "17372510bccd0cda6df3c918bca66b7298902859d67579d7f00d34263594677b",
+      "bytes_svg": 153658,
+      "sha256_png": "ef518908d8a9b0d83ce628ad0caef73499b9a49d708e3b64056063c1307bd7ef",
+      "bytes_png": 55100
+    },
+    {
+      "id": "tile-sakura-pond-bank",
+      "kind": "tile",
+      "function": "mossy grey garden stones and scattered blush-pink petals along a velvet moss bank that meets the koi-pond water colour cleanly at the bottom edge; transparent top edge; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-sakura-pond-bank.svg",
+      "png": "tiles/tile-sakura-pond-bank.png",
+      "sha256_svg": "3759ffe1ae41e264c1c681b3c8c971c21fd0cac8523d305355a36313c4acf2b2",
+      "bytes_svg": 166193,
+      "sha256_png": "657cc50b493a8a8b243ce172ba0bf445291c7f3e902db876e89d455446606464",
+      "bytes_png": 34533
+    },
+    {
+      "id": "tile-sakura-slate-terrace",
+      "kind": "tile",
+      "function": "seamless dressed cool blue-grey slate courtyard flagstones in staggered running-bond rows with subtle mossy grout",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-sakura-slate-terrace.svg",
+      "png": "tiles/tile-sakura-slate-terrace.png",
+      "sha256_svg": "28635fa7a58451f2f7827ed6b7f85ef4b7de8dd0be9da6683bb3addb74306dd9",
+      "bytes_svg": 154315,
+      "sha256_png": "f23b05b4a2ab5c22d64c299ae4164f47dbd05c5c63b8fdf5fddb0e886f0e1245",
+      "bytes_png": 44636
+    },
+    {
+      "id": "tile-sakura-garden-wall",
+      "kind": "tile",
+      "function": "seamless horizontal cream-plaster courtyard garden wall courses capped by scalloped dark slate roof-tile bands along horizontal ribs",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-sakura-garden-wall.svg",
+      "png": "tiles/tile-sakura-garden-wall.png",
+      "sha256_svg": "99d71249cfe5fcc4447d9795297b527fc9444503f62b7e2ef1293c8a1dbb86bd",
+      "bytes_svg": 177191,
+      "sha256_png": "43055494d60598a2c03f35944d65cbc25b06d65d1263c5d9dc318b05f2eb8fdf",
+      "bytes_png": 18205
+    },
+    {
+      "id": "tile-sakura-terrace-corner",
+      "kind": "tile",
+      "function": "rounded transparent top-left outer slate courtyard corner; the right and bottom edges carry the slate-terrace flagstones",
+      "tiling": "edge-piece",
+      "svg": "tiles/tile-sakura-terrace-corner.svg",
+      "png": "tiles/tile-sakura-terrace-corner.png",
+      "sha256_svg": "e120ef036cd154cea23fae6c3486b894ce3cbab7a2e0aa34514ec607633b3ba3",
+      "bytes_svg": 464469,
+      "sha256_png": "8060b44fbfee4ba77962accb84d8e3e89c3b128caed62c6a9bed218ad3ef6a70",
+      "bytes_png": 46886
+    },
+    {
+      "id": "tile-sakura-blossom-tree",
+      "kind": "tile",
+      "function": "full top-down blooming spring sakura tree canopy bursting with layered soft blush-pink, rose, and cream blossom masses, casting a soft shadow on a transparent ground; a floor overlay",
+      "tiling": "overlay",
+      "svg": "tiles/tile-sakura-blossom-tree.svg",
+      "png": "tiles/tile-sakura-blossom-tree.png",
+      "sha256_svg": "2de03ce22220d6b9af56a7cf2980f8c69b8a5d26aba1fd10dbbce3cf4f79fd25",
+      "bytes_svg": 377617,
+      "sha256_png": "8288ce742307c7ff162c3e0aac03f8999515613daacf3617273e6b85ceb08a22",
+      "bytes_png": 55736
+    },
+    {
+      "id": "tile-sakura-azalea-bush",
+      "kind": "tile",
+      "function": "clipped rounded emerald garden shrub dotted with vivid magenta-pink five-petal azalea blooms on a transparent ground; a floor overlay",
+      "tiling": "overlay",
+      "svg": "tiles/tile-sakura-azalea-bush.svg",
+      "png": "tiles/tile-sakura-azalea-bush.png",
+      "sha256_svg": "58c7f7aa987f21188d5c2cb3f9d2fbee61216d18da679c657dd24762d24a4175",
+      "bytes_svg": 235199,
+      "sha256_png": "34aed68068e380b740f99666cee5ab6ee1a376f041db8d39ecabd548b99645a2",
+      "bytes_png": 57123
+    },
+    {
+      "id": "tile-sakura-vermilion-bridge",
+      "kind": "tile",
+      "function": "curved-feel parallel-plank warm cedar garden footbridge flanked by twin glossy vermilion-lacquered parapet rails with brass post caps along the top and bottom over a transparent gap; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-sakura-vermilion-bridge.svg",
+      "png": "tiles/tile-sakura-vermilion-bridge.png",
+      "sha256_svg": "e1d8ca6327c80478aea097d9ea5fc2afbd9a8c80a0567cf527dfcff994c3ba32",
+      "bytes_svg": 52006,
+      "sha256_png": "8368f523380f6cdedb1d92559157e087311f465d8e031c79c1e62d0aeb8dda30",
+      "bytes_png": 37202
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "2c76c62a254fef29d1bb51cfca8a0b3b5c4d6989025f4cab19ace27229511d82",
+      "bytes": 77
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "ad1499d87741e79ff8b3f700fc7952e4f9e8a7dea4011d20a976426506c623fb",
+      "bytes": 3248
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "78d2e25389a49ba7fa05cc6f0494e83179feb3fd21da499d02c4c28de2caca25",
+      "bytes": 1213
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "537f81443760b0e564b6e6c40a3d426970197f6ecb4a5696470fc47038da8213",
+      "bytes": 5293
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "ee3ec3c7aa94f847449f6e6f549205ff06027068bd86e4379fa0c0826acc6ea6",
+      "bytes": 635479
+    },
+    {
+      "path": "sheet/SEAM_PREVIEW.png",
+      "sha256": "c18a3262d9506be8553d766a8a0417f44a011baee425c7accd785b331d4844e4",
+      "bytes": 846496
+    },
+    {
+      "path": "tiles/tile-sakura-azalea-bush.png",
+      "sha256": "34aed68068e380b740f99666cee5ab6ee1a376f041db8d39ecabd548b99645a2",
+      "bytes": 57123
+    },
+    {
+      "path": "tiles/tile-sakura-azalea-bush.svg",
+      "sha256": "58c7f7aa987f21188d5c2cb3f9d2fbee61216d18da679c657dd24762d24a4175",
+      "bytes": 235199
+    },
+    {
+      "path": "tiles/tile-sakura-blossom-tree.png",
+      "sha256": "8288ce742307c7ff162c3e0aac03f8999515613daacf3617273e6b85ceb08a22",
+      "bytes": 55736
+    },
+    {
+      "path": "tiles/tile-sakura-blossom-tree.svg",
+      "sha256": "2de03ce22220d6b9af56a7cf2980f8c69b8a5d26aba1fd10dbbce3cf4f79fd25",
+      "bytes": 377617
+    },
+    {
+      "path": "tiles/tile-sakura-cedar-deck.png",
+      "sha256": "23ad56b528e7b385578377b914fe4ccee9148e4881cc215951d62b458634b555",
+      "bytes": 42305
+    },
+    {
+      "path": "tiles/tile-sakura-cedar-deck.svg",
+      "sha256": "b05ab5b3f4257044a3cecf8f876be3b7fda051fb2ec21bbe9b6771add229b131",
+      "bytes": 149303
+    },
+    {
+      "path": "tiles/tile-sakura-garden-wall.png",
+      "sha256": "43055494d60598a2c03f35944d65cbc25b06d65d1263c5d9dc318b05f2eb8fdf",
+      "bytes": 18205
+    },
+    {
+      "path": "tiles/tile-sakura-garden-wall.svg",
+      "sha256": "99d71249cfe5fcc4447d9795297b527fc9444503f62b7e2ef1293c8a1dbb86bd",
+      "bytes": 177191
+    },
+    {
+      "path": "tiles/tile-sakura-koi-pond.png",
+      "sha256": "ef518908d8a9b0d83ce628ad0caef73499b9a49d708e3b64056063c1307bd7ef",
+      "bytes": 55100
+    },
+    {
+      "path": "tiles/tile-sakura-koi-pond.svg",
+      "sha256": "17372510bccd0cda6df3c918bca66b7298902859d67579d7f00d34263594677b",
+      "bytes": 153658
+    },
+    {
+      "path": "tiles/tile-sakura-petal-moss.png",
+      "sha256": "02d3e288dc828714550181407f6c2b12a4760f6afd958a8f64870ac5214b65f8",
+      "bytes": 70676
+    },
+    {
+      "path": "tiles/tile-sakura-petal-moss.svg",
+      "sha256": "814f8265a23eb434f869e063adb9ac262dd36048160e5804d151594db572c821",
+      "bytes": 327381
+    },
+    {
+      "path": "tiles/tile-sakura-pond-bank.png",
+      "sha256": "657cc50b493a8a8b243ce172ba0bf445291c7f3e902db876e89d455446606464",
+      "bytes": 34533
+    },
+    {
+      "path": "tiles/tile-sakura-pond-bank.svg",
+      "sha256": "3759ffe1ae41e264c1c681b3c8c971c21fd0cac8523d305355a36313c4acf2b2",
+      "bytes": 166193
+    },
+    {
+      "path": "tiles/tile-sakura-slate-terrace.png",
+      "sha256": "f23b05b4a2ab5c22d64c299ae4164f47dbd05c5c63b8fdf5fddb0e886f0e1245",
+      "bytes": 44636
+    },
+    {
+      "path": "tiles/tile-sakura-slate-terrace.svg",
+      "sha256": "28635fa7a58451f2f7827ed6b7f85ef4b7de8dd0be9da6683bb3addb74306dd9",
+      "bytes": 154315
+    },
+    {
+      "path": "tiles/tile-sakura-stepping-stones.png",
+      "sha256": "0fbf72b66e91f5f826dfa57a445e00ad3c4353d59df77e7d521e81280621abf2",
+      "bytes": 89418
+    },
+    {
+      "path": "tiles/tile-sakura-stepping-stones.svg",
+      "sha256": "54b207e9d3066dae8779538672c3f6b4296c0fca841cc7d90b6ddbd7c26a9d4a",
+      "bytes": 406568
+    },
+    {
+      "path": "tiles/tile-sakura-terrace-corner.png",
+      "sha256": "8060b44fbfee4ba77962accb84d8e3e89c3b128caed62c6a9bed218ad3ef6a70",
+      "bytes": 46886
+    },
+    {
+      "path": "tiles/tile-sakura-terrace-corner.svg",
+      "sha256": "e120ef036cd154cea23fae6c3486b894ce3cbab7a2e0aa34514ec607633b3ba3",
+      "bytes": 464469
+    },
+    {
+      "path": "tiles/tile-sakura-vermilion-bridge.png",
+      "sha256": "8368f523380f6cdedb1d92559157e087311f465d8e031c79c1e62d0aeb8dda30",
+      "bytes": 37202
+    },
+    {
+      "path": "tiles/tile-sakura-vermilion-bridge.svg",
+      "sha256": "e1d8ca6327c80478aea097d9ea5fc2afbd9a8c80a0567cf527dfcff994c3ba32",
+      "bytes": 52006
+    },
+    {
+      "path": "tiles/tile-sakura-zen-gravel.png",
+      "sha256": "30550c8429a535e787f8e19de739f1d6f55b459ba7fd66b128d68cfbcc73504d",
+      "bytes": 92758
+    },
+    {
+      "path": "tiles/tile-sakura-zen-gravel.svg",
+      "sha256": "05b096e3e2351909d50649d558684828fcc2e5a61dddb2804074a2e6b635bcd3",
+      "bytes": 572917
+    }
+  ]
+}

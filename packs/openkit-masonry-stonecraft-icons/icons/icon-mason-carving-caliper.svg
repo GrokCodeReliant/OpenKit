@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-mason-carving-caliper">
+  <!-- Open Kit CC0 original geometry: curved twin-arc brass outside bow calipers joined by a brass pivot rivet at the top, with curved inward tips pointing down. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-mason-carving-caliper</title>
+  <g transform="translate(0 -10)">
+  <path d="M120 62 C70 58 44 120 58 172 C64 196 84 212 102 224" fill="none" stroke="#1c161e" stroke-width="26" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M136 62 C186 58 212 120 198 172 C192 196 172 212 154 224" fill="none" stroke="#1c161e" stroke-width="26" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M120 62 C70 58 44 120 58 172 C64 196 84 212 102 224" fill="none" stroke="#c8963a" stroke-width="15" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M136 62 C186 58 212 120 198 172 C192 196 172 212 154 224" fill="none" stroke="#c8963a" stroke-width="15" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M114 66 C74 66 52 120 64 164" fill="none" stroke="#fff0b0" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.85"/>
+  <path d="M142 66 C182 66 204 120 192 164" fill="none" stroke="#fff0b0" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.0"/>
+  <path d="M200 120 C202 140 198 156 192 170" fill="none" stroke="#7a5218" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.6"/>
+  <path d="M92 214 L108 206 L116 232 Z" fill="#a4afbd" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M164 214 L148 206 L140 232 Z" fill="#a4afbd" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M104 44 H152 V84 H104 Z" fill="#c8963a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M110 50 H118 V78 H110 Z" fill="#fff0b0" opacity="0.85"/>
+  <circle cx="128" cy="64" r="11" fill="#f0c864" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <circle cx="128" cy="64" r="4" fill="#7a5218" />
+  </g>
+</svg>

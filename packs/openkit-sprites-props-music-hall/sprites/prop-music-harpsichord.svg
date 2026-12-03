@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-music-harpsichord">
+  <!-- Open Kit CC0 original geometry: wing shaped painted mahogany harpsichord on turned legs with its crimson lined lid propped open and ivory and ebony keys. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-music-harpsichord</title>
+  <ellipse cx="126" cy="222" rx="106" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(128 206) scale(0.92) translate(-128 -206)">
+  <rect x="52" y="164" width="12" height="46" rx="3" fill="#8a3a26" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round"/>
+  <rect x="50" y="186" width="16" height="6" rx="2" fill="#d8aa44" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="50" y="202" width="16" height="6" rx="2" fill="#d8aa44" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="176" y="164" width="12" height="46" rx="3" fill="#8a3a26" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round"/>
+  <rect x="174" y="186" width="16" height="6" rx="2" fill="#d8aa44" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="174" y="202" width="16" height="6" rx="2" fill="#d8aa44" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="214" y="150" width="12" height="60" rx="3" fill="#8a3a26" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round"/>
+  <rect x="212" y="172" width="16" height="6" rx="2" fill="#d8aa44" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="212" y="196" width="16" height="6" rx="2" fill="#d8aa44" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <polygon points="96,94 220,84 240,26 110,38" fill="#b0583a" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="106,90 212,82 228,34 118,44" fill="#a81c34" stroke="#1c161e" stroke-width="3.2" stroke-linejoin="round" />
+  <polygon points="112,86 206,79 220,40 124,49" fill="none" stroke="#d8aa44" stroke-width="2.6"/>
+  <polygon points="46,130 206,130 238,100 222,86 160,80 96,94" fill="#d8a868" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <ellipse cx="150" cy="108" rx="8" ry="5" fill="#a8743c" stroke="#1c161e" stroke-width="2.6" />
+  <rect x="186" y="92" width="5" height="24" rx="0" fill="#a8743c" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  <rect x="46" y="130" width="160" height="28" rx="0" fill="#8a3a26" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <polygon points="206,130 238,100 238,128 206,158" fill="#5a2216" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="58" y="122" width="118" height="14" rx="0" fill="#f6efd8" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <rect x="58" y="122" width="1.8" height="14" fill="#d8cca8"/>
+  <rect x="71" y="122" width="1.8" height="14" fill="#d8cca8"/>
+  <rect x="84" y="122" width="1.8" height="14" fill="#d8cca8"/>
+  <rect x="97" y="122" width="1.8" height="14" fill="#d8cca8"/>
+  <rect x="110" y="122" width="1.8" height="14" fill="#d8cca8"/>
+  <rect x="123" y="122" width="1.8" height="14" fill="#d8cca8"/>
+  <rect x="136" y="122" width="1.8" height="14" fill="#d8cca8"/>
+  <rect x="149" y="122" width="1.8" height="14" fill="#d8cca8"/>
+  <rect x="162" y="122" width="1.8" height="14" fill="#d8cca8"/>
+  <rect x="66" y="122" width="7" height="8" rx="0" fill="#2a2226" stroke="#1c161e" stroke-width="1.6" stroke-linejoin="round"/>
+  <rect x="79" y="122" width="7" height="8" rx="0" fill="#2a2226" stroke="#1c161e" stroke-width="1.6" stroke-linejoin="round"/>
+  <rect x="105" y="122" width="7" height="8" rx="0" fill="#2a2226" stroke="#1c161e" stroke-width="1.6" stroke-linejoin="round"/>
+  <rect x="118" y="122" width="7" height="8" rx="0" fill="#2a2226" stroke="#1c161e" stroke-width="1.6" stroke-linejoin="round"/>
+  <rect x="131" y="122" width="7" height="8" rx="0" fill="#2a2226" stroke="#1c161e" stroke-width="1.6" stroke-linejoin="round"/>
+  <rect x="157" y="122" width="7" height="8" rx="0" fill="#2a2226" stroke="#1c161e" stroke-width="1.6" stroke-linejoin="round"/>
+  <rect x="46" y="122" width="12" height="14" rx="0" fill="#b0583a" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <rect x="176" y="122" width="12" height="14" rx="0" fill="#b0583a" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <rect x="46" y="156" width="160" height="8" rx="0" fill="#b0583a" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  </g>
+</svg>

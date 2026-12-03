@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-fossil-belemnite">
+  <!-- Open Kit CC0 original geometry: glossy amber cigar-shaped belemnite guard with faint growth bands and a darker conical chamber at its blunt end, lying on a pale grey limestone slab. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-fossil-belemnite</title>
+  <g transform="translate(128 128) scale(0.94) translate(-128 -128)">
+  <path d="M218.7 114 Q230.8 136 222.5 160.1 Q214.3 184.2 180.4 195.3 Q146.6 206.3 111.1 201.4 Q75.7 196.4 48.6 179.1 Q21.4 161.9 25.8 137.1 Q30.1 112.3 52.1 93 Q74.1 73.8 110.8 68.1 Q147.5 62.3 177.1 77.2 Q206.7 92 218.7 114 Z" fill="#8e8a7c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M218.7 102 Q230.8 124 222.5 148.1 Q214.3 172.2 180.4 183.3 Q146.6 194.3 111.1 189.4 Q75.7 184.4 48.6 167.1 Q21.4 149.9 25.8 125.1 Q30.1 100.3 52.1 81 Q74.1 61.8 110.8 56.1 Q147.5 50.3 177.1 65.2 Q206.7 80 218.7 102 Z" fill="#c8c4b4" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M169.8 97.1 Q178.6 108.2 172.4 120.4 Q166.1 132.6 143.2 137.1 Q120.3 141.7 96.2 140.8 Q72.2 139.9 55.9 130.4 Q39.6 120.8 42.6 108.7 Q45.5 96.6 58.3 86 Q71.2 75.5 96 74.2 Q120.9 72.9 140.9 79.4 Q161 85.9 169.8 97.1 Z" fill="#e8e4d6" opacity="0.6"/>
+  <g transform="translate(128 120) rotate(-24)">
+  <path d="M-86 -24 C-50 -34 0 -32 40 -22 C70 -14 92 -6 106 0 C92 6 70 14 40 22 C0 32 -50 34 -86 24 C-100 16 -100 -16 -86 -24 Z" fill="#de9420" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M-76 -16 C-40 -24 0 -22 40 -14 C64 -8 84 -3 94 0 C70 -4 40 -8 0 -10 C-30 -11 -60 -10 -76 -6 Z" fill="#ffcc58" opacity="0.9"/>
+  <path d="M-60 -26 C-54 -10 -54 10 -60 26" fill="none" stroke="#9a5810" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="0.45"/>
+  <path d="M-20 -26 C-14 -10 -14 10 -20 26" fill="none" stroke="#9a5810" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="0.45"/>
+  <path d="M20 -26 C26 -10 26 10 20 26" fill="none" stroke="#9a5810" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="0.45"/>
+  <path d="M-90 -14 L-44 0 L-90 14 C-94 6 -94 -6 -90 -14 Z" fill="#9a5810" />
+  </g>
+  <path d="M52 168 C64 164 76 168 88 162" fill="none" stroke="#8e8a7c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M176 76 C186 80 196 80 206 88" fill="none" stroke="#8e8a7c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+</svg>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-gem-cut-ruby">
+  <!-- Open Kit CC0 original geometry: emerald-cut faceted crimson ruby with crisp specular bevels and deep wine shadow facets. Inventory icon; visual center alignment on 256 canvas (not an engine ground pivot). No fonts/scripts/external refs. -->
+  <title>icon-gem-cut-ruby</title>
+  <g transform="rotate(-16 128 128) translate(128 128) scale(0.98) translate(-128 -128)">
+  <path d="M92 36 L164 36 L194 66 L194 190 L164 220 L92 220 L62 190 L62 66 Z" fill="#a8142c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="11" />
+  <path d="M92 36 L164 36 L156 52 L100 52 Z" fill="#e83a52" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  <path d="M164 36 L194 66 L178 74 L156 52 Z" fill="#a8142c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  <path d="M194 66 L194 190 L178 182 L178 74 Z" fill="#4a0a1c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  <path d="M194 190 L164 220 L156 204 L178 182 Z" fill="#4a0a1c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  <path d="M164 220 L92 220 L100 204 L156 204 Z" fill="#4a0a1c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  <path d="M92 220 L62 190 L78 182 L100 204 Z" fill="#a8142c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  <path d="M62 190 L62 66 L78 74 L78 182 Z" fill="#a8142c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  <path d="M62 66 L92 36 L100 52 L78 74 Z" fill="#e83a52" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  <path d="M100 52 L156 52 L148 72 L108 72 Z" fill="#ffb0b8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  <path d="M156 52 L178 74 L160 84 L148 72 Z" fill="#e83a52" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  <path d="M178 74 L178 182 L160 172 L160 84 Z" fill="#a8142c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  <path d="M178 182 L156 204 L148 184 L160 172 Z" fill="#4a0a1c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  <path d="M156 204 L100 204 L108 184 L148 184 Z" fill="#4a0a1c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  <path d="M100 204 L78 182 L96 172 L108 184 Z" fill="#a8142c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  <path d="M78 182 L78 74 L96 84 L96 172 Z" fill="#e83a52" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  <path d="M78 74 L100 52 L108 72 L96 84 Z" fill="#ffb0b8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  <path d="M108 72 L148 72 L160 84 L160 172 L148 184 L108 184 L96 172 L96 84 Z" fill="#c01c3c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <path d="M104 80 L132 80 L106 136 L104 136 Z" fill="#e83a52" opacity="0.8"/>
+  <path d="M148 142 L154 142 L154 172 L138 176 Z" fill="#4a0a1c" opacity="0.7"/>
+  <path d="M70 66 L98 46 L110 50 L82 70 Z" fill="#ffffff" opacity="0.85"/>
+  <ellipse cx="108" cy="100" rx="4" ry="12" fill="#ffffff" transform="rotate(12 108 100)" opacity="0.9"/>
+  <circle cx="84" cy="90" r="3" fill="#ffffff" />
+  <circle cx="166" cy="194" r="3" fill="#ffd0d6" opacity="0.9"/>
+  </g>
+</svg>

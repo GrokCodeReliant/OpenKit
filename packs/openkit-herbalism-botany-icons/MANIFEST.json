@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-herbalism-botany-icons",
+  "family": "herbalism-botany-icons",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "inventory icon visual-center on an untrimmed 256x256 canvas",
+  "layout": "icons/<name>.svg + icons/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and carry their own listing",
+  "items": [
+    {
+      "id": "icon-herb-acorn-cluster",
+      "kind": "icon",
+      "function": "pair of glossy chestnut acorns in textured cup caps hanging from a short curved oak twig with one lobed green oak leaf",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-herb-acorn-cluster.svg",
+      "png": "icons/icon-herb-acorn-cluster.png",
+      "sha256_svg": "9fa94b7eb2d1625d2780250a8aab845e2317cc122d74da5542b8520e0e0f49cd",
+      "bytes_svg": 10987,
+      "sha256_png": "5a55e55cbd00a0d7bcd98c30f3193effced8463513b429ca8d6464d366bdf2c8",
+      "bytes_png": 23172
+    },
+    {
+      "id": "icon-herb-chamomile-sprig",
+      "kind": "icon",
+      "function": "bright herbal sprig with two eight-petal white and gold chamomile blossoms and feathery sage leaves tied with a simple hemp loop",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-herb-chamomile-sprig.svg",
+      "png": "icons/icon-herb-chamomile-sprig.png",
+      "sha256_svg": "d421d0205f95cad426814aecac3f6c126ff110e1e8875bcd61ffebea5f4b4331",
+      "bytes_svg": 14715,
+      "sha256_png": "79f339e713b51abc55536d2fac2cda451c82f215a7e66817fec20b873ea867c4",
+      "bytes_png": 34130
+    },
+    {
+      "id": "icon-herb-foraging-basket",
+      "kind": "icon",
+      "function": "open woven willow foraging basket brimming with green leafy sprigs and two tiny berries under a tall arched carrying handle",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-herb-foraging-basket.svg",
+      "png": "icons/icon-herb-foraging-basket.png",
+      "sha256_svg": "08dca0b43d31f4cb2375e37cc7287bfe3c51625777745d7cf97af447e9edc19e",
+      "bytes_svg": 16996,
+      "sha256_png": "51bc30dfe5ae6343ffb5e050b93534fd622f3630924796239e674bc0c5f1c7d2",
+      "bytes_png": 35893
+    },
+    {
+      "id": "icon-herb-morel-mushroom",
+      "kind": "icon",
+      "function": "plump golden-brown honeycomb-capped wild morel mushroom with a pale cream stem and a tiny moss tuft at the base",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-herb-morel-mushroom.svg",
+      "png": "icons/icon-herb-morel-mushroom.png",
+      "sha256_svg": "c96e212dff406b84347432af211282cabd3e2c9a6f0363c63a8b0334a1285f57",
+      "bytes_svg": 7854,
+      "sha256_png": "8099f4c5b4c8418b46af015d9486f876573e189efc92dbe223e7918a644349d4",
+      "bytes_png": 20225
+    },
+    {
+      "id": "icon-herb-pressed-fern",
+      "kind": "icon",
+      "function": "curved emerald woodland fern frond pressed on a tilted cream botanical specimen sheet with a neat corner wax seal dot",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-herb-pressed-fern.svg",
+      "png": "icons/icon-herb-pressed-fern.png",
+      "sha256_svg": "d0497ce4c4ca0011fbed896c2dec7721ef0444e55294ba3a4fe619428b4123e2",
+      "bytes_svg": 10726,
+      "sha256_png": "bf32a8de48e6d27c8b5f360febaffc33393c442e0656ba7426e5c9f3ef275fba",
+      "bytes_png": 32257
+    },
+    {
+      "id": "icon-herb-pruning-shears",
+      "kind": "icon",
+      "function": "curved wooden-handled herbalist bypass pruning secateurs with gleaming curved steel jaws held nearly closed on a brass pivot pin",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-herb-pruning-shears.svg",
+      "png": "icons/icon-herb-pruning-shears.png",
+      "sha256_svg": "ed6f6af881f14ae1933bb48def55b6fe7eb6f090ba569223f90c8fe3cda257bd",
+      "bytes_svg": 7504,
+      "sha256_png": "6b66e248a8b177bdc948b2583a1994b863247ac3fe9a3252467dee2b49bf0c90",
+      "bytes_png": 13957
+    },
+    {
+      "id": "icon-herb-root-trowel",
+      "kind": "icon",
+      "function": "diagonal hand foraging trowel with a turned ash wood handle, a brass ferrule, and a curved scooped steel blade",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-herb-root-trowel.svg",
+      "png": "icons/icon-herb-root-trowel.png",
+      "sha256_svg": "fbccdbe3bfa1cdd6b3bdb3337a0faa2bbdde88ba3b9a3b2c98f5baa99192becb",
+      "bytes_svg": 4069,
+      "sha256_png": "016371a0cc7b98d1f5b5a60d1485f0cfcc8463231e1e371e68aba3b326ca8dd1",
+      "bytes_png": 15560
+    },
+    {
+      "id": "icon-herb-seed-pouch",
+      "kind": "icon",
+      "function": "plump tied linen herb seed drawstring pouch with a small stamped green leaf emblem and a few golden seeds spilling beside its base",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-herb-seed-pouch.svg",
+      "png": "icons/icon-herb-seed-pouch.png",
+      "sha256_svg": "d96d270cd9230bebd0d1debd8b8a3eed69cd5c4665f939f31ff77e29383c63e7",
+      "bytes_svg": 4752,
+      "sha256_png": "587b093afad296c224b3de07c7ec06a852e47956f63bcd75dfc2eef6259cd879",
+      "bytes_png": 20690
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "ac1c244d1cc53c9c04af92149126aff0c9fc9c2670e711a2ca98799cd5385509",
+      "bytes": 2558
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "12870d0645da51277bb73b6b76cd54e51e7f0d81ccedab15c325e276dd6de541",
+      "bytes": 981
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "b111c985549cf1df1da7b2469361c6b33d409a4fc6acf0dd942bc41808d8fa9d",
+      "bytes": 3681
+    },
+    {
+      "path": "icons/icon-herb-acorn-cluster.png",
+      "sha256": "5a55e55cbd00a0d7bcd98c30f3193effced8463513b429ca8d6464d366bdf2c8",
+      "bytes": 23172
+    },
+    {
+      "path": "icons/icon-herb-acorn-cluster.svg",
+      "sha256": "9fa94b7eb2d1625d2780250a8aab845e2317cc122d74da5542b8520e0e0f49cd",
+      "bytes": 10987
+    },
+    {
+      "path": "icons/icon-herb-chamomile-sprig.png",
+      "sha256": "79f339e713b51abc55536d2fac2cda451c82f215a7e66817fec20b873ea867c4",
+      "bytes": 34130
+    },
+    {
+      "path": "icons/icon-herb-chamomile-sprig.svg",
+      "sha256": "d421d0205f95cad426814aecac3f6c126ff110e1e8875bcd61ffebea5f4b4331",
+      "bytes": 14715
+    },
+    {
+      "path": "icons/icon-herb-foraging-basket.png",
+      "sha256": "51bc30dfe5ae6343ffb5e050b93534fd622f3630924796239e674bc0c5f1c7d2",
+      "bytes": 35893
+    },
+    {
+      "path": "icons/icon-herb-foraging-basket.svg",
+      "sha256": "08dca0b43d31f4cb2375e37cc7287bfe3c51625777745d7cf97af447e9edc19e",
+      "bytes": 16996
+    },
+    {
+      "path": "icons/icon-herb-morel-mushroom.png",
+      "sha256": "8099f4c5b4c8418b46af015d9486f876573e189efc92dbe223e7918a644349d4",
+      "bytes": 20225
+    },
+    {
+      "path": "icons/icon-herb-morel-mushroom.svg",
+      "sha256": "c96e212dff406b84347432af211282cabd3e2c9a6f0363c63a8b0334a1285f57",
+      "bytes": 7854
+    },
+    {
+      "path": "icons/icon-herb-pressed-fern.png",
+      "sha256": "bf32a8de48e6d27c8b5f360febaffc33393c442e0656ba7426e5c9f3ef275fba",
+      "bytes": 32257
+    },
+    {
+      "path": "icons/icon-herb-pressed-fern.svg",
+      "sha256": "d0497ce4c4ca0011fbed896c2dec7721ef0444e55294ba3a4fe619428b4123e2",
+      "bytes": 10726
+    },
+    {
+      "path": "icons/icon-herb-pruning-shears.png",
+      "sha256": "6b66e248a8b177bdc948b2583a1994b863247ac3fe9a3252467dee2b49bf0c90",
+      "bytes": 13957
+    },
+    {
+      "path": "icons/icon-herb-pruning-shears.svg",
+      "sha256": "ed6f6af881f14ae1933bb48def55b6fe7eb6f090ba569223f90c8fe3cda257bd",
+      "bytes": 7504
+    },
+    {
+      "path": "icons/icon-herb-root-trowel.png",
+      "sha256": "016371a0cc7b98d1f5b5a60d1485f0cfcc8463231e1e371e68aba3b326ca8dd1",
+      "bytes": 15560
+    },
+    {
+      "path": "icons/icon-herb-root-trowel.svg",
+      "sha256": "fbccdbe3bfa1cdd6b3bdb3337a0faa2bbdde88ba3b9a3b2c98f5baa99192becb",
+      "bytes": 4069
+    },
+    {
+      "path": "icons/icon-herb-seed-pouch.png",
+      "sha256": "587b093afad296c224b3de07c7ec06a852e47956f63bcd75dfc2eef6259cd879",
+      "bytes": 20690
+    },
+    {
+      "path": "icons/icon-herb-seed-pouch.svg",
+      "sha256": "d96d270cd9230bebd0d1debd8b8a3eed69cd5c4665f939f31ff77e29383c63e7",
+      "bytes": 4752
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "a78165c2f590de3e73584928b3998734ee4c9d3debb5fd1eea6756c44fd987dd",
+      "bytes": 270733
+    }
+  ]
+}

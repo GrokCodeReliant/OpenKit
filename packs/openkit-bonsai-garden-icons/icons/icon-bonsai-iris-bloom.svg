@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-bonsai-iris-bloom">
+  <!-- Open Kit CC0 original geometry: violet iris bloom with three upright standards, three drooping falls with golden blazes, a green stem and two sword leaves. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-bonsai-iris-bloom</title>
+  <g transform="translate(0 -2) translate(128 128) scale(0.96) translate(-128 -128)">
+  <path d="M118 236 C96 196 80 160 70 118 C92 150 108 186 126 230 Z" fill="#2e8a44" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M140 236 C160 200 176 170 192 136 C176 172 158 204 148 236 Z" fill="#1e5a2e" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M128 236 V130" fill="none" stroke="#1c161e" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 236 V130" fill="none" stroke="#2e8a44" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M114 104 C106 64 120 34 128 30 C136 34 150 64 142 104 Z" fill="#a882f0" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M128 98 C108 58 82 54 78 70 C74 88 98 104 120 108 Z" fill="#a882f0" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M128 98 C148 58 174 54 178 70 C182 88 158 104 136 108 Z" fill="#a882f0" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M128 104 C92 98 54 114 58 144 C62 164 88 154 120 122 Z" fill="#6e3ec8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M116 112 C98 112 82 120 78 132 C92 126 104 122 116 118 Z" fill="#ffd23a" />
+  <path d="M128 104 C164 98 202 114 198 144 C194 164 168 154 136 122 Z" fill="#6e3ec8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M140 112 C158 112 174 120 178 132 C164 126 152 122 140 118 Z" fill="#ffd23a" />
+  <path d="M112 108 C106 144 120 166 128 168 C136 166 150 144 144 108 Z" fill="#6e3ec8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M123 116 C122 134 126 146 128 148 C130 146 134 134 133 116 Z" fill="#ffd23a" />
+  <circle cx="128" cy="106" r="6" fill="#3e1e7a" />
+  </g>
+</svg>

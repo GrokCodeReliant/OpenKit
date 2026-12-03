@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-toyshop-zigzag-cascade">
+  <!-- Open Kit CC0 original geometry: tall maple zigzag ball cascade with five alternating painted ramps colored balls a red top funnel and a cream backboard. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-toyshop-zigzag-cascade</title>
+  <ellipse cx="126" cy="222" rx="96" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <polygon points="196,186 206,181 206,201 196,206" fill="#9a6a30" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="60,186 70,181 206,181 196,186" fill="#f0c890" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="60" y="186" width="136" height="20" rx="0" fill="#d8a060" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="72" y="36" width="112" height="152" rx="2" fill="#f4ecd8" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round"/>
+  <rect x="76" y="40" width="104" height="3" rx="0" fill="#fffaf0"/>
+  <polygon points="80,56 170,72 170,80 80,64" fill="#d8a060" stroke="#1c161e" stroke-width="3.8" stroke-linejoin="round" />
+  <polygon points="80,56 170,72 170,75 80,59" fill="#c8283a" stroke="#1c161e" stroke-width="0" stroke-linejoin="round" />
+  <circle cx="112" cy="55.7" r="5.6" fill="#2850b0" stroke="#1c161e" stroke-width="2.4"/>
+  <polygon points="176,82 86,98 86,106 176,90" fill="#d8a060" stroke="#1c161e" stroke-width="3.8" stroke-linejoin="round" />
+  <polygon points="176,82 86,98 86,101 176,85" fill="#f4c830" stroke="#1c161e" stroke-width="0" stroke-linejoin="round" />
+  <circle cx="144" cy="81.7" r="5.6" fill="#4aa050" stroke="#1c161e" stroke-width="2.4"/>
+  <polygon points="80,108 170,124 170,132 80,116" fill="#d8a060" stroke="#1c161e" stroke-width="3.8" stroke-linejoin="round" />
+  <polygon points="80,108 170,124 170,127 80,111" fill="#2850b0" stroke="#1c161e" stroke-width="0" stroke-linejoin="round" />
+  <circle cx="112" cy="107.7" r="5.6" fill="#f08030" stroke="#1c161e" stroke-width="2.4"/>
+  <polygon points="176,134 86,150 86,158 176,142" fill="#d8a060" stroke="#1c161e" stroke-width="3.8" stroke-linejoin="round" />
+  <polygon points="176,134 86,150 86,153 176,137" fill="#4aa050" stroke="#1c161e" stroke-width="0" stroke-linejoin="round" />
+  <circle cx="144" cy="133.7" r="5.6" fill="#c8283a" stroke="#1c161e" stroke-width="2.4"/>
+  <polygon points="80,160 170,176 170,184 80,168" fill="#d8a060" stroke="#1c161e" stroke-width="3.8" stroke-linejoin="round" />
+  <polygon points="80,160 170,176 170,179 80,163" fill="#f08030" stroke="#1c161e" stroke-width="0" stroke-linejoin="round" />
+  <circle cx="112" cy="159.7" r="5.6" fill="#f4c830" stroke="#1c161e" stroke-width="2.4"/>
+  <path d="M110 34 L146 34 L140 24 L116 24 Z" fill="#c8283a" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <circle cx="128" cy="20" r="5.6" fill="#f4c830" stroke="#1c161e" stroke-width="2.4"/>
+  <ellipse cx="128" cy="184" rx="10" ry="4" fill="#2850b0" stroke="#1c161e" stroke-width="2.4" />
+  </g>
+</svg>

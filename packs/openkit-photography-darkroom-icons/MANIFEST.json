@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-photography-darkroom-icons",
+  "family": "photography-darkroom-icons",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "inventory icon visual-center on an untrimmed 256x256 canvas",
+  "layout": "icons/<name>.svg + icons/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and carry their own listing",
+  "items": [
+    {
+      "id": "icon-photo-developer-bath",
+      "kind": "icon",
+      "function": "shallow white enamel developing tray of amber developer with a submerged silver-grey print and two bamboo print tongs lying parallel",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-photo-developer-bath.svg",
+      "png": "icons/icon-photo-developer-bath.png",
+      "sha256_svg": "9ff43554e7899dfd3413e44e32daa9893f5ff7ef4fd9bab564ff276a5695f8c5",
+      "bytes_svg": 2245,
+      "sha256_png": "f4a03e6d80dfd7bc432e99de1e6772a32acdc27f6180a2b0d1ca50cbd4daafd5",
+      "bytes_png": 9886
+    },
+    {
+      "id": "icon-photo-enlarger-head",
+      "kind": "icon",
+      "function": "upright darkroom enlarger with a chrome lamp housing, small pleated bellows and a brass lens on a carriage arm off a single straight column above a wooden baseboard and white easel",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-photo-enlarger-head.svg",
+      "png": "icons/icon-photo-enlarger-head.png",
+      "sha256_svg": "71df506698d44ec84f860c5e798490f9770a1d9f6fee77146dd6165af5eb3e30",
+      "bytes_svg": 3089,
+      "sha256_png": "7038330e993bb22845c2a9335f74768b02f4193ccb3d9e2739130abd0dded14e",
+      "bytes_png": 8670
+    },
+    {
+      "id": "icon-photo-field-camera",
+      "kind": "icon",
+      "function": "folding wooden field camera with a pleated black bellows, brass corner plates and a brass lens barrel on a wooden bed",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-photo-field-camera.svg",
+      "png": "icons/icon-photo-field-camera.png",
+      "sha256_svg": "695754225f9464c57906bb67ab1b388a57919ca193dc9e538c82406660b33d3d",
+      "bytes_svg": 3315,
+      "sha256_png": "c7b9dde9f3ae595caa62de0e08625c2dc0b08719438613723f56758b2275295d",
+      "bytes_png": 6745
+    },
+    {
+      "id": "icon-photo-film-canister",
+      "kind": "icon",
+      "function": "small chrome 35mm film cartridge with an amber and black label band, end caps, a spool stub and a flat amber film leader with the classic half-width tongue",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-photo-film-canister.svg",
+      "png": "icons/icon-photo-film-canister.png",
+      "sha256_svg": "549bba4840d2cf292fbb89cb76a7a10b9d30c144022b575d05b365bddef25290",
+      "bytes_svg": 2332,
+      "sha256_png": "f723c3dadaa48687636f5f775e29c85038f1eab20f48cd37ca216b19ffde24ec",
+      "bytes_png": 4325
+    },
+    {
+      "id": "icon-photo-flash-bulb",
+      "kind": "icon",
+      "function": "vintage silver dish flash reflector with a clear glass flash bulb on a brass socket, mounted on a black battery grip with chrome bands and a red button",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-photo-flash-bulb.svg",
+      "png": "icons/icon-photo-flash-bulb.png",
+      "sha256_svg": "dfacfb5bec34166df3308cf286f02360f69ab640f28a50937308d79490d8dfc1",
+      "bytes_svg": 2288,
+      "sha256_png": "edb959f6406a90198d58dcf0778c7d3d456658d9e529e1dd49b1cdd75d205a1a",
+      "bytes_png": 16873
+    },
+    {
+      "id": "icon-photo-negative-strip",
+      "kind": "icon",
+      "function": "short horizontal amber negative strip with rounded sprocket holes along both long edges and three frames of inverted hill scenes split by vertical gaps",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-photo-negative-strip.svg",
+      "png": "icons/icon-photo-negative-strip.png",
+      "sha256_svg": "9e51d817c8ee4fb8184b82352295ae62ac88ac137217438a2e459c6537155b54",
+      "bytes_svg": 3019,
+      "sha256_png": "164a14e8caf41b9abd85ba82541fe3a1458a6fe7fcc24bdb37f93ab500c09b4d",
+      "bytes_png": 12850
+    },
+    {
+      "id": "icon-photo-print-clip",
+      "kind": "icon",
+      "function": "wooden drying peg with a round chrome spring holding the corner of a small curled silver-grey print with a white border",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-photo-print-clip.svg",
+      "png": "icons/icon-photo-print-clip.png",
+      "sha256_svg": "cb668a91cd175100cb575397be0fec958ea364b0a10fb7748c0502dbe200c733",
+      "bytes_svg": 1720,
+      "sha256_png": "db36fe899aebd8b6d231be783a340b36059261ac35188f802364deaf03515858",
+      "bytes_png": 14164
+    },
+    {
+      "id": "icon-photo-safelight",
+      "kind": "icon",
+      "function": "boxy black darkroom safelight glowing ruby red behind its filter, with top vent slots, brass pivot knobs and a chrome tilting yoke on a round foot",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-photo-safelight.svg",
+      "png": "icons/icon-photo-safelight.png",
+      "sha256_svg": "f8a8b08f7367321c84c955535ff9b7d7649ccf8afca393c30eff85e22bb5b2c9",
+      "bytes_svg": 2774,
+      "sha256_png": "848d687cbfecff6419d343b235f8cab283dd420ffc39e26d175232b03c19e1ab",
+      "bytes_png": 9145
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "db766ecf0cf9b8c70fc0e15fb15482f137cd267b3d833b7fa8d501de9f9f8212",
+      "bytes": 2041
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "60eaa9c21e035c17a1735aa926730566588966b383eaf69c9b57cffc6975f475",
+      "bytes": 996
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "9d84de2d5d7cf4366aa37732fb82fec7fb87773435ed7b33531d79fd04326f9c",
+      "bytes": 3875
+    },
+    {
+      "path": "icons/icon-photo-developer-bath.png",
+      "sha256": "f4a03e6d80dfd7bc432e99de1e6772a32acdc27f6180a2b0d1ca50cbd4daafd5",
+      "bytes": 9886
+    },
+    {
+      "path": "icons/icon-photo-developer-bath.svg",
+      "sha256": "9ff43554e7899dfd3413e44e32daa9893f5ff7ef4fd9bab564ff276a5695f8c5",
+      "bytes": 2245
+    },
+    {
+      "path": "icons/icon-photo-enlarger-head.png",
+      "sha256": "7038330e993bb22845c2a9335f74768b02f4193ccb3d9e2739130abd0dded14e",
+      "bytes": 8670
+    },
+    {
+      "path": "icons/icon-photo-enlarger-head.svg",
+      "sha256": "71df506698d44ec84f860c5e798490f9770a1d9f6fee77146dd6165af5eb3e30",
+      "bytes": 3089
+    },
+    {
+      "path": "icons/icon-photo-field-camera.png",
+      "sha256": "c7b9dde9f3ae595caa62de0e08625c2dc0b08719438613723f56758b2275295d",
+      "bytes": 6745
+    },
+    {
+      "path": "icons/icon-photo-field-camera.svg",
+      "sha256": "695754225f9464c57906bb67ab1b388a57919ca193dc9e538c82406660b33d3d",
+      "bytes": 3315
+    },
+    {
+      "path": "icons/icon-photo-film-canister.png",
+      "sha256": "f723c3dadaa48687636f5f775e29c85038f1eab20f48cd37ca216b19ffde24ec",
+      "bytes": 4325
+    },
+    {
+      "path": "icons/icon-photo-film-canister.svg",
+      "sha256": "549bba4840d2cf292fbb89cb76a7a10b9d30c144022b575d05b365bddef25290",
+      "bytes": 2332
+    },
+    {
+      "path": "icons/icon-photo-flash-bulb.png",
+      "sha256": "edb959f6406a90198d58dcf0778c7d3d456658d9e529e1dd49b1cdd75d205a1a",
+      "bytes": 16873
+    },
+    {
+      "path": "icons/icon-photo-flash-bulb.svg",
+      "sha256": "dfacfb5bec34166df3308cf286f02360f69ab640f28a50937308d79490d8dfc1",
+      "bytes": 2288
+    },
+    {
+      "path": "icons/icon-photo-negative-strip.png",
+      "sha256": "164a14e8caf41b9abd85ba82541fe3a1458a6fe7fcc24bdb37f93ab500c09b4d",
+      "bytes": 12850
+    },
+    {
+      "path": "icons/icon-photo-negative-strip.svg",
+      "sha256": "9e51d817c8ee4fb8184b82352295ae62ac88ac137217438a2e459c6537155b54",
+      "bytes": 3019
+    },
+    {
+      "path": "icons/icon-photo-print-clip.png",
+      "sha256": "db36fe899aebd8b6d231be783a340b36059261ac35188f802364deaf03515858",
+      "bytes": 14164
+    },
+    {
+      "path": "icons/icon-photo-print-clip.svg",
+      "sha256": "cb668a91cd175100cb575397be0fec958ea364b0a10fb7748c0502dbe200c733",
+      "bytes": 1720
+    },
+    {
+      "path": "icons/icon-photo-safelight.png",
+      "sha256": "848d687cbfecff6419d343b235f8cab283dd420ffc39e26d175232b03c19e1ab",
+      "bytes": 9145
+    },
+    {
+      "path": "icons/icon-photo-safelight.svg",
+      "sha256": "f8a8b08f7367321c84c955535ff9b7d7649ccf8afca393c30eff85e22bb5b2c9",
+      "bytes": 2774
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "30e8d3c16949740ba5b580a83e12bc006ec6f13c9854c070c97b3746a1f44cf9",
+      "bytes": 144177
+    }
+  ]
+}

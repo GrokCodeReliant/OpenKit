@@ -1,0 +1,311 @@
+{
+  "pack": "openkit-tiles-sunlit-vineyard",
+  "family": "tiles-sunlit-vineyard",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "tiling_convention": "world-grid tiles on an untrimmed 256x256 canvas; seamless-xy tiles wrap on both axes, seamless-x tiles wrap on the horizontal axis, overlay tiles keep alpha for placement on any floor",
+  "layout": "tiles/<name>.svg + tiles/<name>.png; sheet/CONTACT_SHEET.png; sheet/SEAM_PREVIEW.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and sit outside in files[]",
+  "items": [
+    {
+      "id": "tile-vineyard-red-loam",
+      "kind": "tile",
+      "function": "seamless sun-warmed red-ochre furrowed vineyard earth with scattered pale pebbles and wild herb tufts",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-vineyard-red-loam.svg",
+      "png": "tiles/tile-vineyard-red-loam.png",
+      "sha256_svg": "cded7b9b804e741946efd9008fd98bc3ffd235c694dc72ec9d9ac46c5c1c5f99",
+      "bytes_svg": 262731,
+      "sha256_png": "765f7ed57aa8e4110ef8640f621a54895cae5141506b59363d7d98eed6c6f86a",
+      "bytes_png": 53802
+    },
+    {
+      "id": "tile-vineyard-travertine-flagstone",
+      "kind": "tile",
+      "function": "seamless warm honey-ochre travertine flagstones in staggered running bond with dusty mortar seams and T-joints",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-vineyard-travertine-flagstone.svg",
+      "png": "tiles/tile-vineyard-travertine-flagstone.png",
+      "sha256_svg": "d1ab80507efc371f4b20f99e6d47e4dad5957d0c0b3c1e979b003b8a41c41014",
+      "bytes_svg": 112198,
+      "sha256_png": "92df936b92edbdb7f94a90b92441c9b0291da92f6a187cad7aa5401b75bd4971",
+      "bytes_png": 14590
+    },
+    {
+      "id": "tile-vineyard-gravel-lane",
+      "kind": "tile",
+      "function": "seamless pale cream crushed-stone estate path with faint wheel-rut shading and fallen silver-green leaves",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-vineyard-gravel-lane.svg",
+      "png": "tiles/tile-vineyard-gravel-lane.png",
+      "sha256_svg": "3aba152ce31da45547a230c9445bee0570679f8098a4e7488a491333fae954ae",
+      "bytes_svg": 381772,
+      "sha256_png": "c933f8511f0153be7a08ca310a67cfce768783ac8fcaddc86fff7577f7f842b1",
+      "bytes_png": 84644
+    },
+    {
+      "id": "tile-vineyard-sienna-patio",
+      "kind": "tile",
+      "function": "seamless warm burnt-sienna clay paving tiles in staggered running bond with T-joints",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-vineyard-sienna-patio.svg",
+      "png": "tiles/tile-vineyard-sienna-patio.png",
+      "sha256_svg": "34627dff4a9b920598c8652d4fe671c357dd06404d5cfeee5b51b07f4c907d48",
+      "bytes_svg": 195354,
+      "sha256_png": "26d0abe79afdfd0eab1266d6e311138fe59726fb62ab066c9b2657885d7b52d6",
+      "bytes_png": 27570
+    },
+    {
+      "id": "tile-vineyard-canal-water",
+      "kind": "tile",
+      "function": "seamless clear turquoise stone-bedded irrigation water with sunlit ripples and floating vine leaves",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-vineyard-canal-water.svg",
+      "png": "tiles/tile-vineyard-canal-water.png",
+      "sha256_svg": "98a894027f4bc29d972be3b1de266ea3f37adf778b2d6b06972e2e23c7b492ef",
+      "bytes_svg": 186177,
+      "sha256_png": "e169234a3fa38cb10b150641a60ad5d27f7e74aaf177867654fdf7f225c422a2",
+      "bytes_png": 53281
+    },
+    {
+      "id": "tile-vineyard-canal-bank",
+      "kind": "tile",
+      "function": "warm ochre cut-stone canal lip with grass and herb tufts that meets the canal-water colour cleanly at the bottom edge; transparent top edge; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-vineyard-canal-bank.svg",
+      "png": "tiles/tile-vineyard-canal-bank.png",
+      "sha256_svg": "3e5af786f8dd522f485e7b5d6a61b918000f7ec3b1164674ebd41426dd5d2c28",
+      "bytes_svg": 116164,
+      "sha256_png": "d63ab533c2c35d26a00f8ab9d3e4c7d8d6b18b36a1cb5265e824b8c28ae37fd3",
+      "bytes_png": 24130
+    },
+    {
+      "id": "tile-vineyard-retaining-wall",
+      "kind": "tile",
+      "function": "seamless tiered warm stone terrace retaining wall with protruding shadow ledges and trailing ivy",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-vineyard-retaining-wall.svg",
+      "png": "tiles/tile-vineyard-retaining-wall.png",
+      "sha256_svg": "0fbe08bb86b771fcbdbbd90655d4788bb853d0dda3f2196e213d6218cca341cd",
+      "bytes_svg": 119443,
+      "sha256_png": "25f1c215450e0675ca3030aee244b22cb9e7ddd81353d487ff79fe14a2a18e90",
+      "bytes_png": 44455
+    },
+    {
+      "id": "tile-vineyard-trellis-canopy",
+      "kind": "tile",
+      "function": "seamless overhead parallel wooden pergola slats draped in lush grapevine leaves and indigo grape clusters",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-vineyard-trellis-canopy.svg",
+      "png": "tiles/tile-vineyard-trellis-canopy.png",
+      "sha256_svg": "b2b543bb9ef1560b0bee8c57ea09b1daace93d8129cef5ea93cb607770f081c9",
+      "bytes_svg": 476701,
+      "sha256_png": "7a50cc5aa3b10b1d1ec286937b135d269db96dddb76ee2dd8f374a8d001f7fff",
+      "bytes_png": 74085
+    },
+    {
+      "id": "tile-vineyard-patio-corner",
+      "kind": "tile",
+      "function": "rounded transparent top-left outer clay patio corner; the right and bottom edges carry the sienna-patio tiles",
+      "tiling": "edge-piece",
+      "svg": "tiles/tile-vineyard-patio-corner.svg",
+      "png": "tiles/tile-vineyard-patio-corner.png",
+      "sha256_svg": "ca34bd9392e181b9395bf508f3871be82ab7c74810297ec1257456684dcbd540",
+      "bytes_svg": 193007,
+      "sha256_png": "a578c02fd0e730ee1ccd975092ef635816260826b111d1f58d2a99940a78c4cb",
+      "bytes_png": 30506
+    },
+    {
+      "id": "tile-vineyard-grape-arbor",
+      "kind": "tile",
+      "function": "top-down grapevine bush cluster with broad lobed leaves and ripe purple grape bunches on a transparent ground; a floor overlay",
+      "tiling": "overlay",
+      "svg": "tiles/tile-vineyard-grape-arbor.svg",
+      "png": "tiles/tile-vineyard-grape-arbor.png",
+      "sha256_svg": "24364623393110a8852e0e7f80edd090c1f552707d0799b60e84514953f3e6d7",
+      "bytes_svg": 279827,
+      "sha256_png": "c86db7aa9ec2412ec53a81d1d73d25d04ce9bbab511a3a08c7f51dcdc283ea77",
+      "bytes_png": 47634
+    },
+    {
+      "id": "tile-vineyard-cypress-tree",
+      "kind": "tile",
+      "function": "top-down deep-emerald Mediterranean cypress canopy with a tight tufted foliage spiral and a long soft shadow on a transparent ground; a floor overlay",
+      "tiling": "overlay",
+      "svg": "tiles/tile-vineyard-cypress-tree.svg",
+      "png": "tiles/tile-vineyard-cypress-tree.png",
+      "sha256_svg": "b4587e68d6552f737969651da52721a73fdae3180fe5b39abc42511e9b28c69c",
+      "bytes_svg": 144388,
+      "sha256_png": "8a5627d54098acc02ec90b62fd0cbee55d90916c56e839593622eed0821b836b",
+      "bytes_png": 33605
+    },
+    {
+      "id": "tile-vineyard-arch-bridge",
+      "kind": "tile",
+      "function": "arched pale travertine footbridge with parallel paving blocks between two low stone parapets along the top and bottom over a transparent gap; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-vineyard-arch-bridge.svg",
+      "png": "tiles/tile-vineyard-arch-bridge.png",
+      "sha256_svg": "040db110c0bab161b997d24d1bc1de557a54781e37cca5cea8c33c2c6c287d99",
+      "bytes_svg": 24086,
+      "sha256_png": "1ab7056fd889315caf241fc3570fa879d5013a16ac76526a69321129f7f2d9e1",
+      "bytes_png": 8317
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "2c76c62a254fef29d1bb51cfca8a0b3b5c4d6989025f4cab19ace27229511d82",
+      "bytes": 77
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "b17d90e9387a2000d0f9287c8e51427199b7d07b4188fa82e231884dc5514abe",
+      "bytes": 3090
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "a7a9fbbb4811cb4a3a746c64c795a0c2708b061982b317cd256e0f89c08868d7",
+      "bytes": 1248
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "24698f956a8dfeebe3c60c4ad01a383941dabb97481cb374b4b46ff7e8971128",
+      "bytes": 5016
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "884cccdea5d35634d39ad9b8d03535c8727371cce64370b23a887e6e972cbfd8",
+      "bytes": 479045
+    },
+    {
+      "path": "sheet/SEAM_PREVIEW.png",
+      "sha256": "3ebf32d236fbfa3498dc53ae2c029e95b606503b74dcc343e8b9ff6e7e48687d",
+      "bytes": 489959
+    },
+    {
+      "path": "tiles/tile-vineyard-arch-bridge.png",
+      "sha256": "1ab7056fd889315caf241fc3570fa879d5013a16ac76526a69321129f7f2d9e1",
+      "bytes": 8317
+    },
+    {
+      "path": "tiles/tile-vineyard-arch-bridge.svg",
+      "sha256": "040db110c0bab161b997d24d1bc1de557a54781e37cca5cea8c33c2c6c287d99",
+      "bytes": 24086
+    },
+    {
+      "path": "tiles/tile-vineyard-canal-bank.png",
+      "sha256": "d63ab533c2c35d26a00f8ab9d3e4c7d8d6b18b36a1cb5265e824b8c28ae37fd3",
+      "bytes": 24130
+    },
+    {
+      "path": "tiles/tile-vineyard-canal-bank.svg",
+      "sha256": "3e5af786f8dd522f485e7b5d6a61b918000f7ec3b1164674ebd41426dd5d2c28",
+      "bytes": 116164
+    },
+    {
+      "path": "tiles/tile-vineyard-canal-water.png",
+      "sha256": "e169234a3fa38cb10b150641a60ad5d27f7e74aaf177867654fdf7f225c422a2",
+      "bytes": 53281
+    },
+    {
+      "path": "tiles/tile-vineyard-canal-water.svg",
+      "sha256": "98a894027f4bc29d972be3b1de266ea3f37adf778b2d6b06972e2e23c7b492ef",
+      "bytes": 186177
+    },
+    {
+      "path": "tiles/tile-vineyard-cypress-tree.png",
+      "sha256": "8a5627d54098acc02ec90b62fd0cbee55d90916c56e839593622eed0821b836b",
+      "bytes": 33605
+    },
+    {
+      "path": "tiles/tile-vineyard-cypress-tree.svg",
+      "sha256": "b4587e68d6552f737969651da52721a73fdae3180fe5b39abc42511e9b28c69c",
+      "bytes": 144388
+    },
+    {
+      "path": "tiles/tile-vineyard-grape-arbor.png",
+      "sha256": "c86db7aa9ec2412ec53a81d1d73d25d04ce9bbab511a3a08c7f51dcdc283ea77",
+      "bytes": 47634
+    },
+    {
+      "path": "tiles/tile-vineyard-grape-arbor.svg",
+      "sha256": "24364623393110a8852e0e7f80edd090c1f552707d0799b60e84514953f3e6d7",
+      "bytes": 279827
+    },
+    {
+      "path": "tiles/tile-vineyard-gravel-lane.png",
+      "sha256": "c933f8511f0153be7a08ca310a67cfce768783ac8fcaddc86fff7577f7f842b1",
+      "bytes": 84644
+    },
+    {
+      "path": "tiles/tile-vineyard-gravel-lane.svg",
+      "sha256": "3aba152ce31da45547a230c9445bee0570679f8098a4e7488a491333fae954ae",
+      "bytes": 381772
+    },
+    {
+      "path": "tiles/tile-vineyard-patio-corner.png",
+      "sha256": "a578c02fd0e730ee1ccd975092ef635816260826b111d1f58d2a99940a78c4cb",
+      "bytes": 30506
+    },
+    {
+      "path": "tiles/tile-vineyard-patio-corner.svg",
+      "sha256": "ca34bd9392e181b9395bf508f3871be82ab7c74810297ec1257456684dcbd540",
+      "bytes": 193007
+    },
+    {
+      "path": "tiles/tile-vineyard-red-loam.png",
+      "sha256": "765f7ed57aa8e4110ef8640f621a54895cae5141506b59363d7d98eed6c6f86a",
+      "bytes": 53802
+    },
+    {
+      "path": "tiles/tile-vineyard-red-loam.svg",
+      "sha256": "cded7b9b804e741946efd9008fd98bc3ffd235c694dc72ec9d9ac46c5c1c5f99",
+      "bytes": 262731
+    },
+    {
+      "path": "tiles/tile-vineyard-retaining-wall.png",
+      "sha256": "25f1c215450e0675ca3030aee244b22cb9e7ddd81353d487ff79fe14a2a18e90",
+      "bytes": 44455
+    },
+    {
+      "path": "tiles/tile-vineyard-retaining-wall.svg",
+      "sha256": "0fbe08bb86b771fcbdbbd90655d4788bb853d0dda3f2196e213d6218cca341cd",
+      "bytes": 119443
+    },
+    {
+      "path": "tiles/tile-vineyard-sienna-patio.png",
+      "sha256": "26d0abe79afdfd0eab1266d6e311138fe59726fb62ab066c9b2657885d7b52d6",
+      "bytes": 27570
+    },
+    {
+      "path": "tiles/tile-vineyard-sienna-patio.svg",
+      "sha256": "34627dff4a9b920598c8652d4fe671c357dd06404d5cfeee5b51b07f4c907d48",
+      "bytes": 195354
+    },
+    {
+      "path": "tiles/tile-vineyard-travertine-flagstone.png",
+      "sha256": "92df936b92edbdb7f94a90b92441c9b0291da92f6a187cad7aa5401b75bd4971",
+      "bytes": 14590
+    },
+    {
+      "path": "tiles/tile-vineyard-travertine-flagstone.svg",
+      "sha256": "d1ab80507efc371f4b20f99e6d47e4dad5957d0c0b3c1e979b003b8a41c41014",
+      "bytes": 112198
+    },
+    {
+      "path": "tiles/tile-vineyard-trellis-canopy.png",
+      "sha256": "7a50cc5aa3b10b1d1ec286937b135d269db96dddb76ee2dd8f374a8d001f7fff",
+      "bytes": 74085
+    },
+    {
+      "path": "tiles/tile-vineyard-trellis-canopy.svg",
+      "sha256": "b2b543bb9ef1560b0bee8c57ea09b1daace93d8129cef5ea93cb607770f081c9",
+      "bytes": 476701
+    }
+  ]
+}

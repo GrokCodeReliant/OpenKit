@@ -1,0 +1,311 @@
+{
+  "pack": "openkit-tiles-tropical-jungle",
+  "family": "tiles-tropical-jungle",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "tiling_convention": "world-grid tiles on an untrimmed 256x256 canvas; seamless-xy tiles wrap on both axes, seamless-x tiles wrap on the horizontal axis, overlay tiles keep alpha for placement on any floor",
+  "layout": "tiles/<name>.svg + tiles/<name>.png; sheet/CONTACT_SHEET.png; sheet/SEAM_PREVIEW.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and sit outside in files[]",
+  "items": [
+    {
+      "id": "tile-jungle-ferny-floor",
+      "kind": "tile",
+      "function": "seamless lush rainforest ground carpeted with layered tropical emerald fern fronds and dark humus soil peeks",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-jungle-ferny-floor.svg",
+      "png": "tiles/tile-jungle-ferny-floor.png",
+      "sha256_svg": "f66fad14ebb0a864f9f593f65b784852b5be5715fd2c3e96cefd3fe0a71f648c",
+      "bytes_svg": 437032,
+      "sha256_png": "f5c88113c70629069a22350cbbdc00ec88ea853f97bf767c7bceab39534f3eb2",
+      "bytes_png": 78699
+    },
+    {
+      "id": "tile-jungle-wet-mud",
+      "kind": "tile",
+      "function": "seamless rain-slicked dark terracotta-umber jungle trail mud with glossy shallow puddle reflections and tiny stray leaf bits",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-jungle-wet-mud.svg",
+      "png": "tiles/tile-jungle-wet-mud.png",
+      "sha256_svg": "323765a58a3ee44735baec9876eb392c63faa41aadeb7de85565022c24538048",
+      "bytes_svg": 123447,
+      "sha256_png": "52f51a4866b3c5fea81a972413e050de365dad4b078239572c452b80c123e586",
+      "bytes_png": 53775
+    },
+    {
+      "id": "tile-jungle-moss-pavers",
+      "kind": "tile",
+      "function": "seamless weathered mossy jungle temple stone pavers with deep emerald moss creeping through the mortar gaps",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-jungle-moss-pavers.svg",
+      "png": "tiles/tile-jungle-moss-pavers.png",
+      "sha256_svg": "a81ce91a5c3c8e85e6561bba81e4fac212b9b425a66e69617e6dadfbc6930b05",
+      "bytes_svg": 222343,
+      "sha256_png": "e623732a8b7148d9a3331ba6f955651a982d5bf625e1dcde9c1a544ecfa211ad",
+      "bytes_png": 23193
+    },
+    {
+      "id": "tile-jungle-fallen-fronds",
+      "kind": "tile",
+      "function": "seamless dark rainforest earth strewn with broad curved tropical palm leaves and scattered fallen magenta petals",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-jungle-fallen-fronds.svg",
+      "png": "tiles/tile-jungle-fallen-fronds.png",
+      "sha256_svg": "1990055528c826ae4308b63932b2003bd40c654b0171b333ae53604e7676dd9b",
+      "bytes_svg": 121820,
+      "sha256_png": "6096b7d68a4f8ca760f3c89bd05aa49279a123ecc4e7582b42b98a98c892cfd6",
+      "bytes_png": 52961
+    },
+    {
+      "id": "tile-jungle-lagoon-water",
+      "kind": "tile",
+      "function": "seamless translucent teal-emerald jungle lagoon water with gentle horizontal ripples and floating pale lotus leaves",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-jungle-lagoon-water.svg",
+      "png": "tiles/tile-jungle-lagoon-water.png",
+      "sha256_svg": "b52da59f75b72919bdc2edac9fc13e8decf4aaa9661000dfa9f1d42441ae5a82",
+      "bytes_svg": 106453,
+      "sha256_png": "029a077899d0a0f169de19ced30894c3e3e150336393e8fec8b86f88e298bc1e",
+      "bytes_png": 56958
+    },
+    {
+      "id": "tile-jungle-lagoon-bank",
+      "kind": "tile",
+      "function": "lush mossy earth bank edged with bright emerald fern tips and smooth wet stones that meets the teal-emerald lagoon-water colour cleanly at the bottom edge; transparent top edge; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-jungle-lagoon-bank.svg",
+      "png": "tiles/tile-jungle-lagoon-bank.png",
+      "sha256_svg": "873c388d52c1dcc0931779d3f3a5a04287b940e680af968327b9560945a4bcf8",
+      "bytes_svg": 197311,
+      "sha256_png": "05ada16140a8e159ff5a028f416a3bb5e177f1932667d01692a522744ee31db4",
+      "bytes_png": 33210
+    },
+    {
+      "id": "tile-jungle-temple-stone",
+      "kind": "tile",
+      "function": "seamless carved pale warm-grey limestone temple terrace blocks speckled with lichen and tiny moss tufts",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-jungle-temple-stone.svg",
+      "png": "tiles/tile-jungle-temple-stone.png",
+      "sha256_svg": "4fd1c33ea451856a7ed17be4a3edc44e433b279a20c52c8733cf16fd9651f447",
+      "bytes_svg": 203677,
+      "sha256_png": "a28afaed6aedcd995c7fd13a846dec57d9fc4918c9bca987041d71e93d9b3dd6",
+      "bytes_png": 24200
+    },
+    {
+      "id": "tile-jungle-vine-wall",
+      "kind": "tile",
+      "function": "seamless mossy stepped jungle rock cliff draped with parallel vertical hanging emerald liana vines and small pale blossoms",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-jungle-vine-wall.svg",
+      "png": "tiles/tile-jungle-vine-wall.png",
+      "sha256_svg": "1a2ad5a96b7ef9cd2a409ffbbb675670bc7b8a569253920b33740ff3d1978c6a",
+      "bytes_svg": 393627,
+      "sha256_png": "63df34a00539b0a47a242003cba1a1cb53ea113d713fc1060c9a6a11b4b2f65e",
+      "bytes_png": 68347
+    },
+    {
+      "id": "tile-jungle-temple-corner",
+      "kind": "tile",
+      "function": "rounded transparent top-left outer temple terrace corner; the right and bottom edges carry the temple-stone blocks",
+      "tiling": "edge-piece",
+      "svg": "tiles/tile-jungle-temple-corner.svg",
+      "png": "tiles/tile-jungle-temple-corner.png",
+      "sha256_svg": "72b06107188740e8c22a009121ae9fb45e0be58821c659a0b72aba848d552878",
+      "bytes_svg": 646606,
+      "sha256_png": "7a17abe628cd6cbc0badc743e38be399a4e33253202b8068bdac9c685dc4c84f",
+      "bytes_png": 27649
+    },
+    {
+      "id": "tile-jungle-hibiscus-bush",
+      "kind": "tile",
+      "function": "dense glossy dark-green tropical shrub studded with five-petal bright coral-magenta hibiscus flowers with golden stamens on a soft shadow over a transparent ground; a floor overlay",
+      "tiling": "overlay",
+      "svg": "tiles/tile-jungle-hibiscus-bush.svg",
+      "png": "tiles/tile-jungle-hibiscus-bush.png",
+      "sha256_svg": "1563dc0272e718d63af5d931f0ca40c628dff272f7eeb491c07c45c958691349",
+      "bytes_svg": 126383,
+      "sha256_png": "8ec9cc18e6e09da110deb914db5be42355fb81cde7c8e57da39ec2465db3f14b",
+      "bytes_png": 43866
+    },
+    {
+      "id": "tile-jungle-giant-monstera",
+      "kind": "tile",
+      "function": "radiating rosette of five large glossy split-leaf emerald monstera leaves casting a soft shadow on a transparent ground; a floor overlay",
+      "tiling": "overlay",
+      "svg": "tiles/tile-jungle-giant-monstera.svg",
+      "png": "tiles/tile-jungle-giant-monstera.png",
+      "sha256_svg": "e58e1eb31f2624cbc163184e69e8498231010d59cb1321dd73717d65a064131f",
+      "bytes_svg": 39628,
+      "sha256_png": "a715d983357675dec3a29ce46378793c5cc824b6c9cd6baf7d26d6a58c0c3a58",
+      "bytes_png": 43992
+    },
+    {
+      "id": "tile-jungle-log-bridge",
+      "kind": "tile",
+      "function": "jungle footbridge of parallel vertical mossy-barked mahogany round logs flanked by parallel woven green-vine side rails along the top and bottom over a transparent gap; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-jungle-log-bridge.svg",
+      "png": "tiles/tile-jungle-log-bridge.png",
+      "sha256_svg": "aeabc541b15fea9c595c2e03e0849d56c556ec31e0490102cb3e7d3c39324a86",
+      "bytes_svg": 197525,
+      "sha256_png": "200a43929c2d82d9ce20b67b4e6858b128db12ccb8c225e7da46c90cc0158134",
+      "bytes_png": 48445
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "2c76c62a254fef29d1bb51cfca8a0b3b5c4d6989025f4cab19ace27229511d82",
+      "bytes": 77
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "4079df72e04af72ad8373cf682ffe7019aa12b77ead7766243fc29846c83ca53",
+      "bytes": 3224
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "c27a8ad62e73a46f2270ac0e1967401e73661275fd2c76b54e9d989c365563a4",
+      "bytes": 1214
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "1e99545bbeb21f6fa1680f751938d0a0e91aa0a307b8cdf8edfd99ad95ace1db",
+      "bytes": 5150
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "62aabb6b9fe6c9b8d3c85fb36b853c532f1e31d27b5af67485fe5ccbaed79e18",
+      "bytes": 530856
+    },
+    {
+      "path": "sheet/SEAM_PREVIEW.png",
+      "sha256": "3beb1ad1b359aa38745c59c1c3e4760b89713dc25098e1606f8b9fc9a3c18fbb",
+      "bytes": 668459
+    },
+    {
+      "path": "tiles/tile-jungle-fallen-fronds.png",
+      "sha256": "6096b7d68a4f8ca760f3c89bd05aa49279a123ecc4e7582b42b98a98c892cfd6",
+      "bytes": 52961
+    },
+    {
+      "path": "tiles/tile-jungle-fallen-fronds.svg",
+      "sha256": "1990055528c826ae4308b63932b2003bd40c654b0171b333ae53604e7676dd9b",
+      "bytes": 121820
+    },
+    {
+      "path": "tiles/tile-jungle-ferny-floor.png",
+      "sha256": "f5c88113c70629069a22350cbbdc00ec88ea853f97bf767c7bceab39534f3eb2",
+      "bytes": 78699
+    },
+    {
+      "path": "tiles/tile-jungle-ferny-floor.svg",
+      "sha256": "f66fad14ebb0a864f9f593f65b784852b5be5715fd2c3e96cefd3fe0a71f648c",
+      "bytes": 437032
+    },
+    {
+      "path": "tiles/tile-jungle-giant-monstera.png",
+      "sha256": "a715d983357675dec3a29ce46378793c5cc824b6c9cd6baf7d26d6a58c0c3a58",
+      "bytes": 43992
+    },
+    {
+      "path": "tiles/tile-jungle-giant-monstera.svg",
+      "sha256": "e58e1eb31f2624cbc163184e69e8498231010d59cb1321dd73717d65a064131f",
+      "bytes": 39628
+    },
+    {
+      "path": "tiles/tile-jungle-hibiscus-bush.png",
+      "sha256": "8ec9cc18e6e09da110deb914db5be42355fb81cde7c8e57da39ec2465db3f14b",
+      "bytes": 43866
+    },
+    {
+      "path": "tiles/tile-jungle-hibiscus-bush.svg",
+      "sha256": "1563dc0272e718d63af5d931f0ca40c628dff272f7eeb491c07c45c958691349",
+      "bytes": 126383
+    },
+    {
+      "path": "tiles/tile-jungle-lagoon-bank.png",
+      "sha256": "05ada16140a8e159ff5a028f416a3bb5e177f1932667d01692a522744ee31db4",
+      "bytes": 33210
+    },
+    {
+      "path": "tiles/tile-jungle-lagoon-bank.svg",
+      "sha256": "873c388d52c1dcc0931779d3f3a5a04287b940e680af968327b9560945a4bcf8",
+      "bytes": 197311
+    },
+    {
+      "path": "tiles/tile-jungle-lagoon-water.png",
+      "sha256": "029a077899d0a0f169de19ced30894c3e3e150336393e8fec8b86f88e298bc1e",
+      "bytes": 56958
+    },
+    {
+      "path": "tiles/tile-jungle-lagoon-water.svg",
+      "sha256": "b52da59f75b72919bdc2edac9fc13e8decf4aaa9661000dfa9f1d42441ae5a82",
+      "bytes": 106453
+    },
+    {
+      "path": "tiles/tile-jungle-log-bridge.png",
+      "sha256": "200a43929c2d82d9ce20b67b4e6858b128db12ccb8c225e7da46c90cc0158134",
+      "bytes": 48445
+    },
+    {
+      "path": "tiles/tile-jungle-log-bridge.svg",
+      "sha256": "aeabc541b15fea9c595c2e03e0849d56c556ec31e0490102cb3e7d3c39324a86",
+      "bytes": 197525
+    },
+    {
+      "path": "tiles/tile-jungle-moss-pavers.png",
+      "sha256": "e623732a8b7148d9a3331ba6f955651a982d5bf625e1dcde9c1a544ecfa211ad",
+      "bytes": 23193
+    },
+    {
+      "path": "tiles/tile-jungle-moss-pavers.svg",
+      "sha256": "a81ce91a5c3c8e85e6561bba81e4fac212b9b425a66e69617e6dadfbc6930b05",
+      "bytes": 222343
+    },
+    {
+      "path": "tiles/tile-jungle-temple-corner.png",
+      "sha256": "7a17abe628cd6cbc0badc743e38be399a4e33253202b8068bdac9c685dc4c84f",
+      "bytes": 27649
+    },
+    {
+      "path": "tiles/tile-jungle-temple-corner.svg",
+      "sha256": "72b06107188740e8c22a009121ae9fb45e0be58821c659a0b72aba848d552878",
+      "bytes": 646606
+    },
+    {
+      "path": "tiles/tile-jungle-temple-stone.png",
+      "sha256": "a28afaed6aedcd995c7fd13a846dec57d9fc4918c9bca987041d71e93d9b3dd6",
+      "bytes": 24200
+    },
+    {
+      "path": "tiles/tile-jungle-temple-stone.svg",
+      "sha256": "4fd1c33ea451856a7ed17be4a3edc44e433b279a20c52c8733cf16fd9651f447",
+      "bytes": 203677
+    },
+    {
+      "path": "tiles/tile-jungle-vine-wall.png",
+      "sha256": "63df34a00539b0a47a242003cba1a1cb53ea113d713fc1060c9a6a11b4b2f65e",
+      "bytes": 68347
+    },
+    {
+      "path": "tiles/tile-jungle-vine-wall.svg",
+      "sha256": "1a2ad5a96b7ef9cd2a409ffbbb675670bc7b8a569253920b33740ff3d1978c6a",
+      "bytes": 393627
+    },
+    {
+      "path": "tiles/tile-jungle-wet-mud.png",
+      "sha256": "52f51a4866b3c5fea81a972413e050de365dad4b078239572c452b80c123e586",
+      "bytes": 53775
+    },
+    {
+      "path": "tiles/tile-jungle-wet-mud.svg",
+      "sha256": "323765a58a3ee44735baec9876eb392c63faa41aadeb7de85565022c24538048",
+      "bytes": 123447
+    }
+  ]
+}

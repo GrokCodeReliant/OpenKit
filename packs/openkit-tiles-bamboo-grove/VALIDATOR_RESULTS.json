@@ -1,0 +1,521 @@
+{
+ "item_counts": {
+  "PASS": 12,
+  "FAIL": 0,
+  "denominator_items": 12
+ },
+ "atomic_checks": {
+  "total": 158,
+  "global": {
+   "unique_png_hashes": true,
+   "unique_svg_hashes": true,
+   "item_count_12": true,
+   "credits_exact_line": true,
+   "inventory_source_line_exact": true,
+   "license_byte_identical_cc0": true,
+   "manifest_lists_every_asset_and_doc_file": true,
+   "manifest_hashes_and_sizes_match": true,
+   "mark_word_grep_word_boundary_zero": true,
+   "no_batch_ids_in_docs_manifest_svgs": true,
+   "readme_first_line_exact": true,
+   "docs_positive_wording_zero_negations": true,
+   "contact_sheet_present_4x3": true,
+   "seam_preview_present": true
+  }
+ },
+ "sheet_sizes_px": {
+  "CONTACT_SHEET": [
+   1158,
+   966
+  ],
+  "SEAM_PREVIEW": [
+   1652,
+   1720
+  ]
+ },
+ "max_seam_ratio_to_interior_p90": 0.99,
+ "results": [
+  {
+   "name": "tile-bamboo-moss-floor",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 3.11,
+     "interior_median": 3.58,
+     "interior_p90": 4.51,
+     "ratio_to_p90": 0.69
+    },
+    "y": {
+     "joint": 3.02,
+     "interior_median": 3.58,
+     "interior_p90": 4.85,
+     "ratio_to_p90": 0.62
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "85fc5aef8d89d47cf2c5f5006e820e077a675781d84412252fdd738ae04eff67",
+   "sha256_png": "6762ab72cfe5b7b77186027fe268ed68c9e23f27b8e16dc10553212b9da919e8"
+  },
+  {
+   "name": "tile-bamboo-raked-gravel",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 1.09,
+     "interior_median": 1.36,
+     "interior_p90": 2.15,
+     "ratio_to_p90": 0.51
+    },
+    "y": {
+     "joint": 6.59,
+     "interior_median": 9.48,
+     "interior_p90": 15.74,
+     "ratio_to_p90": 0.42
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "4276e9c38ccd3ab6dcc2e73e23f5f80c6b9c2f071faf9baf47c722f06a909069",
+   "sha256_png": "7a370f91992adbe033891f77009127e71ff60661eed2844011858206a7ae73c4"
+  },
+  {
+   "name": "tile-bamboo-fallen-leaves",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 3.25,
+     "interior_median": 3.33,
+     "interior_p90": 4.84,
+     "ratio_to_p90": 0.67
+    },
+    "y": {
+     "joint": 9.64,
+     "interior_median": 6.13,
+     "interior_p90": 9.69,
+     "ratio_to_p90": 0.99
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "263a23cfe0dd50426647c8871d871b48920f345fe80df8071c697d4067f29c1b",
+   "sha256_png": "ee96caa2d6176f7b5a1974a7144fed3b7bfd8010fc271754f4edf32db7b490ad"
+  },
+  {
+   "name": "tile-bamboo-stepping-stones",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 3.67,
+     "interior_median": 3.51,
+     "interior_p90": 5.75,
+     "ratio_to_p90": 0.64
+    },
+    "y": {
+     "joint": 6.24,
+     "interior_median": 4.01,
+     "interior_p90": 7.33,
+     "ratio_to_p90": 0.85
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "56699b304e9bf2845e8bdcfc02c08a62b784670ac634b7d6862f8cf005152294",
+   "sha256_png": "8e44e23eb5ce6a281ea7d0dc14ad22b9add3eab1bb313738d9f45f75639b8efe"
+  },
+  {
+   "name": "tile-bamboo-koi-pond",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 0.58,
+     "interior_median": 0.93,
+     "interior_p90": 1.98,
+     "ratio_to_p90": 0.29
+    },
+    "y": {
+     "joint": 0.47,
+     "interior_median": 2.2,
+     "interior_p90": 12.3,
+     "ratio_to_p90": 0.04
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "ff806ab856806430065f6cc01907df1f864b47a796a37513a7a3d430a7c29ce4",
+   "sha256_png": "6b487d77506e1c21e4d122b37241a5de591e8389d95d1e9e5870deb8b2651c41"
+  },
+  {
+   "name": "tile-bamboo-pond-edge",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_corners": true,
+    "png_bottom_row_opaque": true,
+    "png_bottom_edge_near_pond_water_colour": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "bbox": [
+    0,
+    63,
+    255,
+    255
+   ],
+   "transparent_fraction": 0.278,
+   "bottom_edge_mean_rgb": [
+    35.0,
+    77.0,
+    99.0
+   ],
+   "seam": {
+    "x": {
+     "joint": 1.57,
+     "interior_median": 1.67,
+     "interior_p90": 2.95,
+     "ratio_to_p90": 0.53
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "d8196f37e94da3a47fb8ee225e61a20d309e3f1bafd810d0f5171a3a6cf30d4b",
+   "sha256_png": "abdd21a04a9375c8acc8af7637f4dfef35594efc0d410e2940908f08ad4f25c9"
+  },
+  {
+   "name": "tile-bamboo-shingle-roof",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 5.02,
+     "interior_median": 7.11,
+     "interior_p90": 11.3,
+     "ratio_to_p90": 0.44
+    },
+    "y": {
+     "joint": 0.42,
+     "interior_median": 0.88,
+     "interior_p90": 16.4,
+     "ratio_to_p90": 0.03
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "68d3792812221576cb087ae0844d0bc6097de52d729f1bb8f3dcae87414a63ae",
+   "sha256_png": "9b9d5698a1f6b236965756ca4ded2b3914124e2bbed05eea131f19c6d065a9ae"
+  },
+  {
+   "name": "tile-bamboo-garden-wall",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 0.28,
+     "interior_median": 0.76,
+     "interior_p90": 4.7,
+     "ratio_to_p90": 0.06
+    },
+    "y": {
+     "joint": 2.22,
+     "interior_median": 0.92,
+     "interior_p90": 7.74,
+     "ratio_to_p90": 0.29
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "c24ca7ce74e3157cffef6986c36c448a3c6c071bea557afa052a9f8839de7cb6",
+   "sha256_png": "45917a60ae25f211b45503ecc15aa4ea404d5bf2389cd84a38fb49bc4dce964f"
+  },
+  {
+   "name": "tile-bamboo-roof-corner",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_left_corner": true,
+    "png_right_and_bottom_edges_opaque": true,
+    "png_right_edge_matches_shingle_roof": true,
+    "png_bottom_edge_matches_shingle_roof": true
+   },
+   "bbox": [
+    0,
+    0,
+    255,
+    255
+   ],
+   "transparent_fraction": 0.056,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "e147dc0a6a3e39125c22ce316a294398e74737a49d2f538dc8a8e2bca0e32fea",
+   "sha256_png": "f76daba09092cfec0eabb485fd26eb6905f05e02cfa4de0828f5e11b9d9ce09b"
+  },
+  {
+   "name": "tile-bamboo-stalk-clump",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_8": true
+   },
+   "bbox": [
+    26,
+    48,
+    239,
+    243
+   ],
+   "transparent_fraction": 0.648,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "47b414404c63117b4e228b25859817d54297232eb912e96b788ea80ba6e3250b",
+   "sha256_png": "9439a18f05ade2f144447aff95516066d76edde16b140206a0c33cd7b4159d69"
+  },
+  {
+   "name": "tile-bamboo-stone-lantern",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_8": true
+   },
+   "bbox": [
+    39,
+    17,
+    216,
+    245
+   ],
+   "transparent_fraction": 0.715,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "10d70504d839768ebe19781efcc2d6c67c928f6ba0329e5481e6ff44956ccfca",
+   "sha256_png": "b918c855bd1122f631737d303f93fbeb60246649c5b9d5ebaf483de839614c40"
+  },
+  {
+   "name": "tile-bamboo-footbridge",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "bbox": [
+    0,
+    37,
+    255,
+    222
+   ],
+   "transparent_fraction": 0.273,
+   "seam": {
+    "x": {
+     "joint": 0.0,
+     "interior_median": 1.92,
+     "interior_p90": 9.83,
+     "ratio_to_p90": 0.0
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "df5e7da4423ca0b256be7b7525a6ed6fd0f58308a4d0d03422101eac2e520952",
+   "sha256_png": "580702b89927ceb92769e7de89729250f8aed8f6f7f5d78134fa9a7e3045b7bb"
+  }
+ ],
+ "manifest_sha256": "b00558bc6cdc229647e769d9277c7806e48ec5a049327f91bf72a02d84d20e49"
+}

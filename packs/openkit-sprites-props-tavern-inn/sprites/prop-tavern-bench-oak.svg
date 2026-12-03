@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-tavern-bench-oak">
+  <!-- Open Kit CC0 original geometry: long planked oak tavern bench on two solid trestle ends joined by a single lengthwise beam. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. No fonts/scripts/external refs. -->
+  <title>prop-tavern-bench-oak</title>
+  <ellipse cx="122" cy="219" rx="98" ry="9" fill="#1c161e" fill-opacity="0.32"/>
+  <polygon points="58,152 65,148 65,202 58,206" fill="#48291a" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="36,152 43,148 65,148 58,152" fill="#8a5a38" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="36" y="152" width="22" height="54" rx="0" fill="#6a4328" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <polygon points="64,204 72,200 72,212 64,216" fill="#33201a" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="30,204 38,200 72,200 64,204" fill="#6a4328" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="30" y="204" width="34" height="12" rx="0" fill="#48291a" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <polygon points="196,152 203,148 203,202 196,206" fill="#48291a" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="174,152 181,148 203,148 196,152" fill="#8a5a38" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="174" y="152" width="22" height="54" rx="0" fill="#6a4328" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <polygon points="202,204 210,200 210,212 202,216" fill="#33201a" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="168,204 176,200 210,200 202,204" fill="#6a4328" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="168" y="204" width="34" height="12" rx="0" fill="#48291a" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="58" y="176" width="116" height="11" rx="0" fill="#48291a" stroke="#1c161e" stroke-width="4.5" stroke-linejoin="round"/>
+  <polygon points="204,138 215.2,110 215.2,122 204,150" fill="#8a5e34" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="28,138 204,138 215.2,110 39.2,110" fill="#dcae70" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="28" y="138" width="176" height="12" rx="0" fill="#b8854e" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <line x1="39.6" y1="124" x2="203.6" y2="124" stroke="#8a5e34" stroke-width="2" stroke-linecap="round"/>
+  <line x1="73.6" y1="134" x2="83.6" y2="134" stroke="#8a5e34" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="127.6" y1="134" x2="137.6" y2="134" stroke="#8a5e34" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="171.6" y1="134" x2="181.6" y2="134" stroke="#8a5e34" stroke-width="1.8" stroke-linecap="round"/>
+  <ellipse cx="42" cy="144" rx="2.6" ry="2.6" fill="#5a3a1e" stroke="#1c161e" stroke-width="1.5" />
+  <ellipse cx="190" cy="144" rx="2.6" ry="2.6" fill="#5a3a1e" stroke="#1c161e" stroke-width="1.5" />
+</svg>

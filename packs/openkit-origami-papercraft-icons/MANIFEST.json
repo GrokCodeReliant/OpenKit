@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-origami-papercraft-icons",
+  "family": "origami-papercraft-icons",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "inventory icon visual-center on an untrimmed 256x256 canvas",
+  "layout": "icons/<name>.svg + icons/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and carry their own listing",
+  "items": [
+    {
+      "id": "icon-origami-balloon-cube",
+      "kind": "icon",
+      "function": "folded paper balloon cube with a gold foil top, a vermilion side, an indigo side, single diagonal fold creases, and a small inflation hole",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-origami-balloon-cube.svg",
+      "png": "icons/icon-origami-balloon-cube.png",
+      "sha256_svg": "5f32aeeb78e5deced413b864577867d6b35f2c57798e01c1c73873a62458b700",
+      "bytes_svg": 1754,
+      "sha256_png": "e0d0795e8d92f9818593ca6cc796b1a357bbd9f9c0e346eb4982937ae2c8e04c",
+      "bytes_png": 10628
+    },
+    {
+      "id": "icon-origami-lotus-fold",
+      "kind": "icon",
+      "function": "blooming six-petal folded sakura-pink origami lotus with layered pointed petals, a tiny gold centre, and two jade base leaves",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-origami-lotus-fold.svg",
+      "png": "icons/icon-origami-lotus-fold.png",
+      "sha256_svg": "807bf84e409e37d416ea407b9a9429032a2e06a3d15c3be41082eaf8a382d750",
+      "bytes_svg": 2883,
+      "sha256_png": "34fa9d80f1c7944cb871efd17310ae3a0fa0c3c0cb203c1ad71b5b642ab7ad0e",
+      "bytes_png": 17127
+    },
+    {
+      "id": "icon-origami-paper-boat",
+      "kind": "icon",
+      "function": "crisp folded ivory and indigo origami sailboat with a peaked central sail triangle, two side peaks, an angled hull, and soft ripples",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-origami-paper-boat.svg",
+      "png": "icons/icon-origami-paper-boat.png",
+      "sha256_svg": "a2c39584489802f716c6dad953951dc795cc413a854dc4e5b22a613eac45a6dd",
+      "bytes_svg": 1897,
+      "sha256_png": "c97d7cf59171fb4a46aa342ee037473940b8895d8b38c458313811d40d4c65bc",
+      "bytes_png": 8573
+    },
+    {
+      "id": "icon-origami-paper-butterfly",
+      "kind": "icon",
+      "function": "folded origami butterfly with indigo upper wings carrying gold foil facets, sakura-pink lower wings, a gold body, and curled antennae",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-origami-paper-butterfly.svg",
+      "png": "icons/icon-origami-paper-butterfly.png",
+      "sha256_svg": "148476dc54f7c1c4244279d1f98b375f44c2a21121fef7604a2c5ff27e109d41",
+      "bytes_svg": 2383,
+      "sha256_png": "de5317d0c0cef54d99ff6ec3646a2e0c57a9a0f254a0823eabb9d07450d0a188",
+      "bytes_png": 16284
+    },
+    {
+      "id": "icon-origami-paper-crane",
+      "kind": "icon",
+      "function": "classic folded vermilion origami crane with swept-up wings, a pointed beak, a long tail point, and sharp faceted folds",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-origami-paper-crane.svg",
+      "png": "icons/icon-origami-paper-crane.png",
+      "sha256_svg": "7438a29b625800b93967f6f45bfee96055167962d4b29c2823f39dad1582b9ff",
+      "bytes_svg": 1991,
+      "sha256_png": "a850994aa6584a47af0849e0f799aaa618367a81c36186bc082d1eb793b199e4",
+      "bytes_png": 14828
+    },
+    {
+      "id": "icon-origami-paper-fox",
+      "kind": "icon",
+      "function": "folded vermilion origami fox face with pointed ears, cream cheek facets, an indigo nose tip, and slanted eyes",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-origami-paper-fox.svg",
+      "png": "icons/icon-origami-paper-fox.png",
+      "sha256_svg": "e7fc7700c35bd00f0a90a93d6b2183c790ecbd35588c99545775ba5eb9e61dea",
+      "bytes_svg": 1850,
+      "sha256_png": "578985e762033106223068ee9cf1ff85c374adae90779f61417fb7e2d00886b2",
+      "bytes_png": 11483
+    },
+    {
+      "id": "icon-origami-paper-frog",
+      "kind": "icon",
+      "function": "compact angular folded jade-green origami jumping frog with folded rear legs, pointed front legs, a faceted back, and two diamond eyes",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-origami-paper-frog.svg",
+      "png": "icons/icon-origami-paper-frog.png",
+      "sha256_svg": "30cc44819cb26438eeac8f2dec65e441c211849f1b5380d3daa7c75c357bce43",
+      "bytes_svg": 2270,
+      "sha256_png": "4b82b236b0ece849a0403067b116b0b546269fe9dfc4cf678325e34d814f7fa1",
+      "bytes_png": 13209
+    },
+    {
+      "id": "icon-origami-pinwheel",
+      "kind": "icon",
+      "function": "five-bladed multicolour paper pinwheel in vermilion, gold, jade, indigo, and sakura pink with a gold centre brad on a slim bamboo dowel",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-origami-pinwheel.svg",
+      "png": "icons/icon-origami-pinwheel.png",
+      "sha256_svg": "a884bad5ae57c37032fa2e58a7a6bbb2a37dee68aa5d1ddc5faccdd3ed3c0a36",
+      "bytes_svg": 2137,
+      "sha256_png": "48ca6f41467ccd1f68459f799a3b8136f3cb2926422479c44aba157502c7b420",
+      "bytes_png": 15482
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "4788a38ec8a2f0b17f8ac5de0366b3270133e0e5b7940d4a434c3ea12a8a096e",
+      "bytes": 1834
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "abda88a8df63f1ff891ba0d56dd2aabdaf7460941b7a82a086de704fc2bf6f94",
+      "bytes": 994
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "bb8334bdb99064c8a65359337fc0456e01df89c32c5d2a85f1cc67187d5351d9",
+      "bytes": 3589
+    },
+    {
+      "path": "icons/icon-origami-balloon-cube.png",
+      "sha256": "e0d0795e8d92f9818593ca6cc796b1a357bbd9f9c0e346eb4982937ae2c8e04c",
+      "bytes": 10628
+    },
+    {
+      "path": "icons/icon-origami-balloon-cube.svg",
+      "sha256": "5f32aeeb78e5deced413b864577867d6b35f2c57798e01c1c73873a62458b700",
+      "bytes": 1754
+    },
+    {
+      "path": "icons/icon-origami-lotus-fold.png",
+      "sha256": "34fa9d80f1c7944cb871efd17310ae3a0fa0c3c0cb203c1ad71b5b642ab7ad0e",
+      "bytes": 17127
+    },
+    {
+      "path": "icons/icon-origami-lotus-fold.svg",
+      "sha256": "807bf84e409e37d416ea407b9a9429032a2e06a3d15c3be41082eaf8a382d750",
+      "bytes": 2883
+    },
+    {
+      "path": "icons/icon-origami-paper-boat.png",
+      "sha256": "c97d7cf59171fb4a46aa342ee037473940b8895d8b38c458313811d40d4c65bc",
+      "bytes": 8573
+    },
+    {
+      "path": "icons/icon-origami-paper-boat.svg",
+      "sha256": "a2c39584489802f716c6dad953951dc795cc413a854dc4e5b22a613eac45a6dd",
+      "bytes": 1897
+    },
+    {
+      "path": "icons/icon-origami-paper-butterfly.png",
+      "sha256": "de5317d0c0cef54d99ff6ec3646a2e0c57a9a0f254a0823eabb9d07450d0a188",
+      "bytes": 16284
+    },
+    {
+      "path": "icons/icon-origami-paper-butterfly.svg",
+      "sha256": "148476dc54f7c1c4244279d1f98b375f44c2a21121fef7604a2c5ff27e109d41",
+      "bytes": 2383
+    },
+    {
+      "path": "icons/icon-origami-paper-crane.png",
+      "sha256": "a850994aa6584a47af0849e0f799aaa618367a81c36186bc082d1eb793b199e4",
+      "bytes": 14828
+    },
+    {
+      "path": "icons/icon-origami-paper-crane.svg",
+      "sha256": "7438a29b625800b93967f6f45bfee96055167962d4b29c2823f39dad1582b9ff",
+      "bytes": 1991
+    },
+    {
+      "path": "icons/icon-origami-paper-fox.png",
+      "sha256": "578985e762033106223068ee9cf1ff85c374adae90779f61417fb7e2d00886b2",
+      "bytes": 11483
+    },
+    {
+      "path": "icons/icon-origami-paper-fox.svg",
+      "sha256": "e7fc7700c35bd00f0a90a93d6b2183c790ecbd35588c99545775ba5eb9e61dea",
+      "bytes": 1850
+    },
+    {
+      "path": "icons/icon-origami-paper-frog.png",
+      "sha256": "4b82b236b0ece849a0403067b116b0b546269fe9dfc4cf678325e34d814f7fa1",
+      "bytes": 13209
+    },
+    {
+      "path": "icons/icon-origami-paper-frog.svg",
+      "sha256": "30cc44819cb26438eeac8f2dec65e441c211849f1b5380d3daa7c75c357bce43",
+      "bytes": 2270
+    },
+    {
+      "path": "icons/icon-origami-pinwheel.png",
+      "sha256": "48ca6f41467ccd1f68459f799a3b8136f3cb2926422479c44aba157502c7b420",
+      "bytes": 15482
+    },
+    {
+      "path": "icons/icon-origami-pinwheel.svg",
+      "sha256": "a884bad5ae57c37032fa2e58a7a6bbb2a37dee68aa5d1ddc5faccdd3ed3c0a36",
+      "bytes": 2137
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "996551c136cb7cb38fbb2e13e9050f3e3105dab3bbb2a3ed8c9dbe507667f1e3",
+      "bytes": 186821
+    }
+  ]
+}

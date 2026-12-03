@@ -1,0 +1,311 @@
+{
+  "pack": "openkit-tiles-terracotta-courtyard",
+  "family": "tiles-terracotta-courtyard",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "tiling_convention": "world-grid tiles on an untrimmed 256x256 canvas; seamless-xy tiles wrap on both axes, seamless-x tiles wrap on the horizontal axis, overlay tiles keep alpha for placement on any floor",
+  "layout": "tiles/<name>.svg + tiles/<name>.png; sheet/CONTACT_SHEET.png; sheet/SEAM_PREVIEW.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and sit outside in files[]",
+  "items": [
+    {
+      "id": "tile-plaza-cotto-bond",
+      "kind": "tile",
+      "function": "seamless warm russet cotto courtyard flags in strict staggered running bond with sandy lime grout and kiln mottling",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-plaza-cotto-bond.svg",
+      "png": "tiles/tile-plaza-cotto-bond.png",
+      "sha256_svg": "862e5501de35165bc21c4f7669127a636daf591f7000ab2969235f579a85cb18",
+      "bytes_svg": 174162,
+      "sha256_png": "784359a3a5a79e7f667edf9f30e24a4df278b90795ef8b527729ef1c9ee44330",
+      "bytes_png": 36121
+    },
+    {
+      "id": "tile-plaza-majolica-scales",
+      "kind": "tile",
+      "function": "seamless hand-glazed cobalt-blue, cream, and saffron-ochre majolica fish-scale paving built from curved scales with glazed roundel motifs",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-plaza-majolica-scales.svg",
+      "png": "tiles/tile-plaza-majolica-scales.png",
+      "sha256_svg": "19e76278eb9204248a0fb18cf1929a7fefb33f9d60611e4bd7f6700c588c5e6a",
+      "bytes_svg": 267592,
+      "sha256_png": "2d7b2f72a4163cb60f2d7f18a1730b16af8f1fa7565343ed1fafff195c40994f",
+      "bytes_png": 103724
+    },
+    {
+      "id": "tile-plaza-riverstone-walk",
+      "kind": "tile",
+      "function": "seamless Mediterranean courtyard walk of rounded cream, slate-grey, and ochre riverstones set in pale mortar in gently curving lines",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-plaza-riverstone-walk.svg",
+      "png": "tiles/tile-plaza-riverstone-walk.png",
+      "sha256_svg": "0fbd7158e5cbd0d9857ae977812c8063ea897347ee798595ab241ab50086ead0",
+      "bytes_svg": 449701,
+      "sha256_png": "dc017acfd7783c0995c2fa6c1f375a0e61a3866fb015ce3d83558c9d6daf8dab",
+      "bytes_png": 113832
+    },
+    {
+      "id": "tile-plaza-lime-stucco",
+      "kind": "tile",
+      "function": "seamless warm sun-baked whitewashed lime plaster ground with gentle trowel arcs and fine terracotta bloom",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-plaza-lime-stucco.svg",
+      "png": "tiles/tile-plaza-lime-stucco.png",
+      "sha256_svg": "a6a6b79fd5d602a12b1ffe7001133357159cb88c18857df946773ce7a36c0419",
+      "bytes_svg": 154731,
+      "sha256_png": "20a57ff15b79e6aa85c7778742eff71ab65436a1fb553e2608e0a232129e3d8a",
+      "bytes_png": 46614
+    },
+    {
+      "id": "tile-plaza-pantile-enclosure",
+      "kind": "tile",
+      "function": "staggered whitewashed plaster yard enclosure with limewash flakes showing the cotto beneath, crowned by scalloped ruddy cotto barrel eave tiles along the top edge; transparent top edge; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-plaza-pantile-enclosure.svg",
+      "png": "tiles/tile-plaza-pantile-enclosure.png",
+      "sha256_svg": "f1a31e7602c10782e43c19245578e299bdcf33a8d99f7eab80a30aa48b9c0bd2",
+      "bytes_svg": 78705,
+      "sha256_png": "1a70482a6bcec00ba74ecc7e988143a72630a5123cc07ed149e686b20fd41d4a",
+      "bytes_png": 18306
+    },
+    {
+      "id": "tile-plaza-cistern-kerb",
+      "kind": "tile",
+      "function": "warm terracotta bullnose kerb over a glazed cobalt front course, dropping into a cool turquoise cistern that meets the cistern-ripple colour cleanly at the bottom edge; transparent top edge; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-plaza-cistern-kerb.svg",
+      "png": "tiles/tile-plaza-cistern-kerb.png",
+      "sha256_svg": "b57cba5cb6c12e4c6daca27a61e1ea3eea33b6706213b51b656267cdb8af961a",
+      "bytes_svg": 44960,
+      "sha256_png": "6695dbf514aef3f39e13117f9cb212e845ba3b1e90b64f23bd78e831f78b3413",
+      "bytes_png": 11992
+    },
+    {
+      "id": "tile-plaza-stucco-flights",
+      "kind": "tile",
+      "function": "seamless two-level stepped courtyard flights with lime-plaster treads and rounded nosings over staggered terracotta risers",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-plaza-stucco-flights.svg",
+      "png": "tiles/tile-plaza-stucco-flights.png",
+      "sha256_svg": "5db8035a6005113d50866b88863787706af6d2e2b67e58125698a6e83138e45f",
+      "bytes_svg": 137137,
+      "sha256_png": "26e0005dc0a165c0abb8be14f752c6bd263394deb576c8ddf61603f3a4a4c576",
+      "bytes_png": 27736
+    },
+    {
+      "id": "tile-plaza-cistern-ripple",
+      "kind": "tile",
+      "function": "seamless clear turquoise cistern surface over a staggered glazed floor, with dancing caustic light, pale-aqua surface ripples, and bright glints",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-plaza-cistern-ripple.svg",
+      "png": "tiles/tile-plaza-cistern-ripple.png",
+      "sha256_svg": "db60f9e311f6f6b6fda154f72d0dfd85e9e2663c722e7e78b4d9b9fdcdb37539",
+      "bytes_svg": 113697,
+      "sha256_png": "cf0f1b35072cc43526e080c853571d8ede0674ef3d23d70bbdc55794d61e51fb",
+      "bytes_png": 53974
+    },
+    {
+      "id": "tile-plaza-cotto-corner",
+      "kind": "tile",
+      "function": "rounded transparent top-left outer cotto corner with a lime-white trim; the right and bottom edges carry the cotto-bond pattern",
+      "tiling": "edge-piece",
+      "svg": "tiles/tile-plaza-cotto-corner.svg",
+      "png": "tiles/tile-plaza-cotto-corner.png",
+      "sha256_svg": "b09b36b17f37335c03d5b282d6b15fb414da4fbd91db831c548e1cc1897dd039",
+      "bytes_svg": 178219,
+      "sha256_png": "639c788761b6fdc0f45ed88989711eb93924f6c21709c8de3bc5e18be4ef12b4",
+      "bytes_png": 38458
+    },
+    {
+      "id": "tile-plaza-majolica-medallion",
+      "kind": "tile",
+      "function": "top-down circular glazed ceramic medallion in a terracotta frame with a cobalt band, a saffron dot border, and a six-petalled saffron floral bloom on a cream centre, on a transparent ground; a floor overlay",
+      "tiling": "overlay",
+      "svg": "tiles/tile-plaza-majolica-medallion.svg",
+      "png": "tiles/tile-plaza-majolica-medallion.png",
+      "sha256_svg": "4ce2340eb7e4ee9d4a9ff645eb2157f746339ffb201c843dbdfe1afa3d99af40",
+      "bytes_svg": 33315,
+      "sha256_png": "943b1176a412bd8d77d04f1669db869aac87c5614dcdda9d27f0ea09f7670add",
+      "bytes_png": 55539
+    },
+    {
+      "id": "tile-plaza-planter-kerb",
+      "kind": "tile",
+      "function": "top-down octagonal terracotta planter kerb filled with rich dark humus, an oleaster stub, and five radial oleaster sprigs with small black olives, on a transparent ground; a floor overlay",
+      "tiling": "overlay",
+      "svg": "tiles/tile-plaza-planter-kerb.svg",
+      "png": "tiles/tile-plaza-planter-kerb.png",
+      "sha256_svg": "ccd2fac25a52397cd0ae5938fbbcbe4e9444183979d3643922bc066082f88424",
+      "bytes_svg": 65892,
+      "sha256_png": "ec397fc2cae9c68b3a053a3ec2784dbac059eb5bc3e51a7bf7a103ed28c5d192",
+      "bytes_png": 27690
+    },
+    {
+      "id": "tile-plaza-olivewood-footway",
+      "kind": "tile",
+      "function": "sun-weathered olivewood yard footway with parallel vertical slats between twin pegged side rails over a turquoise cistern runnel with lime-plaster rims; transparent top and bottom margins; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-plaza-olivewood-footway.svg",
+      "png": "tiles/tile-plaza-olivewood-footway.png",
+      "sha256_svg": "828cb4b39323abc779b89030e9f497d07e1571b2b16a61aa3d78a9212412c267",
+      "bytes_svg": 89556,
+      "sha256_png": "ee8f0f0f61af60626a7ee845a597d0fa4ff5db418aadb98a0bf85dcdd887210c",
+      "bytes_png": 26413
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "2c76c62a254fef29d1bb51cfca8a0b3b5c4d6989025f4cab19ace27229511d82",
+      "bytes": 77
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "8ddf7bfe7bb1827a92f23c14a51abb001d0f99b85bb0df1ac3329e4aafb6d21e",
+      "bytes": 2973
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "6b307d744d959b66d1a6b927361f7798513d6a07ab5665763567d3a2b97f7989",
+      "bytes": 1255
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "eb7e9552a47beef30a7412f9554ca244246c58a732b54c295bc6624832b709bd",
+      "bytes": 5538
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "f80486b281b881761f10088e6d51ba41e3866802f738f456ddaf007d0448f342",
+      "bytes": 549109
+    },
+    {
+      "path": "sheet/SEAM_PREVIEW.png",
+      "sha256": "874682f346325cfe1be69cf02149a8bd9b501089be17e8c782f94c8e7487a6b4",
+      "bytes": 944191
+    },
+    {
+      "path": "tiles/tile-plaza-cistern-kerb.png",
+      "sha256": "6695dbf514aef3f39e13117f9cb212e845ba3b1e90b64f23bd78e831f78b3413",
+      "bytes": 11992
+    },
+    {
+      "path": "tiles/tile-plaza-cistern-kerb.svg",
+      "sha256": "b57cba5cb6c12e4c6daca27a61e1ea3eea33b6706213b51b656267cdb8af961a",
+      "bytes": 44960
+    },
+    {
+      "path": "tiles/tile-plaza-cistern-ripple.png",
+      "sha256": "cf0f1b35072cc43526e080c853571d8ede0674ef3d23d70bbdc55794d61e51fb",
+      "bytes": 53974
+    },
+    {
+      "path": "tiles/tile-plaza-cistern-ripple.svg",
+      "sha256": "db60f9e311f6f6b6fda154f72d0dfd85e9e2663c722e7e78b4d9b9fdcdb37539",
+      "bytes": 113697
+    },
+    {
+      "path": "tiles/tile-plaza-cotto-bond.png",
+      "sha256": "784359a3a5a79e7f667edf9f30e24a4df278b90795ef8b527729ef1c9ee44330",
+      "bytes": 36121
+    },
+    {
+      "path": "tiles/tile-plaza-cotto-bond.svg",
+      "sha256": "862e5501de35165bc21c4f7669127a636daf591f7000ab2969235f579a85cb18",
+      "bytes": 174162
+    },
+    {
+      "path": "tiles/tile-plaza-cotto-corner.png",
+      "sha256": "639c788761b6fdc0f45ed88989711eb93924f6c21709c8de3bc5e18be4ef12b4",
+      "bytes": 38458
+    },
+    {
+      "path": "tiles/tile-plaza-cotto-corner.svg",
+      "sha256": "b09b36b17f37335c03d5b282d6b15fb414da4fbd91db831c548e1cc1897dd039",
+      "bytes": 178219
+    },
+    {
+      "path": "tiles/tile-plaza-lime-stucco.png",
+      "sha256": "20a57ff15b79e6aa85c7778742eff71ab65436a1fb553e2608e0a232129e3d8a",
+      "bytes": 46614
+    },
+    {
+      "path": "tiles/tile-plaza-lime-stucco.svg",
+      "sha256": "a6a6b79fd5d602a12b1ffe7001133357159cb88c18857df946773ce7a36c0419",
+      "bytes": 154731
+    },
+    {
+      "path": "tiles/tile-plaza-majolica-medallion.png",
+      "sha256": "943b1176a412bd8d77d04f1669db869aac87c5614dcdda9d27f0ea09f7670add",
+      "bytes": 55539
+    },
+    {
+      "path": "tiles/tile-plaza-majolica-medallion.svg",
+      "sha256": "4ce2340eb7e4ee9d4a9ff645eb2157f746339ffb201c843dbdfe1afa3d99af40",
+      "bytes": 33315
+    },
+    {
+      "path": "tiles/tile-plaza-majolica-scales.png",
+      "sha256": "2d7b2f72a4163cb60f2d7f18a1730b16af8f1fa7565343ed1fafff195c40994f",
+      "bytes": 103724
+    },
+    {
+      "path": "tiles/tile-plaza-majolica-scales.svg",
+      "sha256": "19e76278eb9204248a0fb18cf1929a7fefb33f9d60611e4bd7f6700c588c5e6a",
+      "bytes": 267592
+    },
+    {
+      "path": "tiles/tile-plaza-olivewood-footway.png",
+      "sha256": "ee8f0f0f61af60626a7ee845a597d0fa4ff5db418aadb98a0bf85dcdd887210c",
+      "bytes": 26413
+    },
+    {
+      "path": "tiles/tile-plaza-olivewood-footway.svg",
+      "sha256": "828cb4b39323abc779b89030e9f497d07e1571b2b16a61aa3d78a9212412c267",
+      "bytes": 89556
+    },
+    {
+      "path": "tiles/tile-plaza-pantile-enclosure.png",
+      "sha256": "1a70482a6bcec00ba74ecc7e988143a72630a5123cc07ed149e686b20fd41d4a",
+      "bytes": 18306
+    },
+    {
+      "path": "tiles/tile-plaza-pantile-enclosure.svg",
+      "sha256": "f1a31e7602c10782e43c19245578e299bdcf33a8d99f7eab80a30aa48b9c0bd2",
+      "bytes": 78705
+    },
+    {
+      "path": "tiles/tile-plaza-planter-kerb.png",
+      "sha256": "ec397fc2cae9c68b3a053a3ec2784dbac059eb5bc3e51a7bf7a103ed28c5d192",
+      "bytes": 27690
+    },
+    {
+      "path": "tiles/tile-plaza-planter-kerb.svg",
+      "sha256": "ccd2fac25a52397cd0ae5938fbbcbe4e9444183979d3643922bc066082f88424",
+      "bytes": 65892
+    },
+    {
+      "path": "tiles/tile-plaza-riverstone-walk.png",
+      "sha256": "dc017acfd7783c0995c2fa6c1f375a0e61a3866fb015ce3d83558c9d6daf8dab",
+      "bytes": 113832
+    },
+    {
+      "path": "tiles/tile-plaza-riverstone-walk.svg",
+      "sha256": "0fbd7158e5cbd0d9857ae977812c8063ea897347ee798595ab241ab50086ead0",
+      "bytes": 449701
+    },
+    {
+      "path": "tiles/tile-plaza-stucco-flights.png",
+      "sha256": "26e0005dc0a165c0abb8be14f752c6bd263394deb576c8ddf61603f3a4a4c576",
+      "bytes": 27736
+    },
+    {
+      "path": "tiles/tile-plaza-stucco-flights.svg",
+      "sha256": "5db8035a6005113d50866b88863787706af6d2e2b67e58125698a6e83138e45f",
+      "bytes": 137137
+    }
+  ]
+}

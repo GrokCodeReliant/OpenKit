@@ -1,0 +1,311 @@
+{
+  "pack": "openkit-tiles-salt-flats",
+  "family": "tiles-salt-flats",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "tiling_convention": "world-grid tiles on an untrimmed 256x256 canvas; seamless-xy tiles wrap on both axes, seamless-x tiles wrap on the horizontal axis, overlay tiles keep alpha for placement on any floor",
+  "layout": "tiles/<name>.svg + tiles/<name>.png; sheet/CONTACT_SHEET.png; sheet/SEAM_PREVIEW.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and sit outside in files[]",
+  "items": [
+    {
+      "id": "tile-salina-halite-coursing",
+      "kind": "tile",
+      "function": "seamless quarried white and pale-blue halite paving in strict staggered running bond with fine rose-tinted brine mortar and crystalline sparkle",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-salina-halite-coursing.svg",
+      "png": "tiles/tile-salina-halite-coursing.png",
+      "sha256_svg": "fd876efae66c36c20faddffa66a953fa6c177f2208559d06ef8ea7dacd63fea6",
+      "bytes_svg": 54784,
+      "sha256_png": "f8744ad995fc84f8616d2f30bb493e2e7970e0e708cb5ea7fbefd4fd14ad22aa",
+      "bytes_png": 12874
+    },
+    {
+      "id": "tile-salina-crust-polygons",
+      "kind": "tile",
+      "function": "seamless natural salt-pan floor of raised white evaporite crust seams around pale ivory polygons that meet only in three-way vertices",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-salina-crust-polygons.svg",
+      "png": "tiles/tile-salina-crust-polygons.png",
+      "sha256_svg": "e3867292349331b5edf5711574bd0c990152b9fa6e2d75eb80d449e415f1ff2d",
+      "bytes_svg": 108620,
+      "sha256_png": "a3bb27dd68c584cd14e19a86649491e09ba9c0314d010f3bbf3064f9a8e34f70",
+      "bytes_png": 50715
+    },
+    {
+      "id": "tile-salina-alkali-mudflat",
+      "kind": "tile",
+      "function": "seamless pale buff-and-cream alkali flat flecked with sparkling white salt grains and subtle breeze ripples",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-salina-alkali-mudflat.svg",
+      "png": "tiles/tile-salina-alkali-mudflat.png",
+      "sha256_svg": "89a1ff5946ed267f86a7961acbaea6eab58c2bcf1f7f63017a93278c19f9ca27",
+      "bytes_svg": 297120,
+      "sha256_png": "5140934114780a4b680195fe555ceaef15a126f0e7c449e143075abc3c697ce4",
+      "bytes_png": 53146
+    },
+    {
+      "id": "tile-salina-brine-mirror",
+      "kind": "tile",
+      "function": "seamless thin pale-aqua cloud-mirroring brine film with soft wavy shimmer bands and cloud wash",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-salina-brine-mirror.svg",
+      "png": "tiles/tile-salina-brine-mirror.png",
+      "sha256_svg": "2a8446b008a096d91020a6e714fcc3f192c0f208e141e8e688fcbe3c44c17b64",
+      "bytes_svg": 113445,
+      "sha256_png": "354d070ec2aaaed3e98ee0725389857820e2376b0292013364ca566832e9bcf4",
+      "bytes_png": 35194
+    },
+    {
+      "id": "tile-salina-dike-retainer",
+      "kind": "tile",
+      "function": "seamless staggered halite coursework of an evaporation dike under sun-bleached board capping with crusty salt bloom on each level",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-salina-dike-retainer.svg",
+      "png": "tiles/tile-salina-dike-retainer.png",
+      "sha256_svg": "0bece542a543da02998f994068012e1f75bfa344e6b221ad3f48ed919e0eba74",
+      "bytes_svg": 129345,
+      "sha256_png": "c2cd88b6c7753a37685dd6b6578a325f10e92a886bbdede2b19a3f867d308d3e",
+      "bytes_png": 29302
+    },
+    {
+      "id": "tile-salina-pan-brink",
+      "kind": "tile",
+      "function": "crusty white salt ledge with an jut front and small salt drips that meets the rose-brine colour cleanly at the bottom edge; transparent top edge; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-salina-pan-brink.svg",
+      "png": "tiles/tile-salina-pan-brink.png",
+      "sha256_svg": "7764fb0d1e670e67ea4acc70a64d874f8b90c92dcb753f58f63482296428ebbe",
+      "bytes_svg": 43331,
+      "sha256_png": "5c1123226fff50687ae49be87e5909339d21b7499175ac4c3a685f2d706e7fe5",
+      "bytes_png": 11744
+    },
+    {
+      "id": "tile-salina-evap-cascade",
+      "kind": "tile",
+      "function": "seamless two-level stepped salt-pan cascade with thin pink treads over staggered halite coursing and pale pink mineral drips",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-salina-evap-cascade.svg",
+      "png": "tiles/tile-salina-evap-cascade.png",
+      "sha256_svg": "252d756c72454ec1a5c37eb121461f3de31a5ab9f1b9c9dcbb4422e4c69ccf6e",
+      "bytes_svg": 120418,
+      "sha256_png": "429f76491b30006ff56cad90f0a44ff80b5ae6d52c42da0d37dd2ec67aef6907",
+      "bytes_png": 27522
+    },
+    {
+      "id": "tile-salina-rose-brine",
+      "kind": "tile",
+      "function": "seamless dusty rose-pink hypersaline evaporation brine with pale salmon foam rings and shimmering ripples",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-salina-rose-brine.svg",
+      "png": "tiles/tile-salina-rose-brine.png",
+      "sha256_svg": "5000a8df6a12f1657c3641939a0e052fe0f7bea89acbbbf618d9a5b04a55be1f",
+      "bytes_svg": 85406,
+      "sha256_png": "c4026e4c85bfd8d30517e5f3ea80e57612f5c78631636f695ede684c88e97622",
+      "bytes_png": 37418
+    },
+    {
+      "id": "tile-salina-halite-corner",
+      "kind": "tile",
+      "function": "rounded transparent top-left outer halite corner with a rose trim; the right and bottom edges carry the halite-coursing pattern",
+      "tiling": "edge-piece",
+      "svg": "tiles/tile-salina-halite-corner.svg",
+      "png": "tiles/tile-salina-halite-corner.png",
+      "sha256_svg": "017c53b468fda59e51085182df7b061d4919e5874d0efd69a7ebe94f747d5392",
+      "bytes_svg": 61179,
+      "sha256_png": "b0ef2462d38c6f4c176b522e395cf18fc104c65f320192389806508add6cb46c",
+      "bytes_png": 16836
+    },
+    {
+      "id": "tile-salina-halite-rosette",
+      "kind": "tile",
+      "function": "top-down salt-pan spread holding an evaporite rosette of six translucent halite blades set in a pinwheel around a hub on a transparent ground; a floor overlay",
+      "tiling": "overlay",
+      "svg": "tiles/tile-salina-halite-rosette.svg",
+      "png": "tiles/tile-salina-halite-rosette.png",
+      "sha256_svg": "4862cb086bf95ded626fbe9e8be9a71d53ee75b26dc5372a715feb4ffbf6a8fa",
+      "bytes_svg": 17793,
+      "sha256_png": "72fa12cb01671ec20770360388e417b1f68a916ccb3cfb8cc816a94e71bf3fbb",
+      "bytes_png": 24755
+    },
+    {
+      "id": "tile-salina-brine-sluice",
+      "kind": "tile",
+      "function": "top-down octagonal bleached-board gate surround framing a swirling rose-pink brine well with five wooden pegs on a transparent ground; a floor overlay",
+      "tiling": "overlay",
+      "svg": "tiles/tile-salina-brine-sluice.svg",
+      "png": "tiles/tile-salina-brine-sluice.png",
+      "sha256_svg": "a95ffd22ca0cf684555a2d9bea313365813dd186fd1446d21177d3f2cc09133b",
+      "bytes_svg": 16145,
+      "sha256_png": "3338911f3729a040898974db576d9defd2838e7c5b94378662c38baf108fa82e",
+      "bytes_png": 19798
+    },
+    {
+      "id": "tile-salina-dike-duckboards",
+      "kind": "tile",
+      "function": "sun-bleached salt-harvest duckboards with parallel vertical boards between twin pegged side stringers over a transparent gap; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-salina-dike-duckboards.svg",
+      "png": "tiles/tile-salina-dike-duckboards.png",
+      "sha256_svg": "6aa58ffe25bb278ed0fb8815460d39dbfb4a20c6595735385efb10acd345166c",
+      "bytes_svg": 43405,
+      "sha256_png": "a018493d877c89681cde90504f3427edcef7b4db57feb9be4333e5abbd0f72ea",
+      "bytes_png": 17466
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "2c76c62a254fef29d1bb51cfca8a0b3b5c4d6989025f4cab19ace27229511d82",
+      "bytes": 77
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "8dbd480866772d24d3475cbc14658e0d5d5af29fbf44f68b5f29d20ebb5e58e5",
+      "bytes": 2801
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "90ffd3a97d4afa9bdbc52c2451084de3a33e4befd66329946d65e33ce3f634f8",
+      "bytes": 1213
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "19c935e385653f0900a8c935d958de9fdd22b4ec0521fd7333cafb4b26ca697d",
+      "bytes": 5153
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "6202833593f5d332cb3789da241e8dd2d3291181e6587e6cad6719ac11170b91",
+      "bytes": 330802
+    },
+    {
+      "path": "sheet/SEAM_PREVIEW.png",
+      "sha256": "5bd2bd7380b6d45cd2752ecc348be05bd723eedac21f17d8a8b056e24e3acfd2",
+      "bytes": 455920
+    },
+    {
+      "path": "tiles/tile-salina-alkali-mudflat.png",
+      "sha256": "5140934114780a4b680195fe555ceaef15a126f0e7c449e143075abc3c697ce4",
+      "bytes": 53146
+    },
+    {
+      "path": "tiles/tile-salina-alkali-mudflat.svg",
+      "sha256": "89a1ff5946ed267f86a7961acbaea6eab58c2bcf1f7f63017a93278c19f9ca27",
+      "bytes": 297120
+    },
+    {
+      "path": "tiles/tile-salina-brine-mirror.png",
+      "sha256": "354d070ec2aaaed3e98ee0725389857820e2376b0292013364ca566832e9bcf4",
+      "bytes": 35194
+    },
+    {
+      "path": "tiles/tile-salina-brine-mirror.svg",
+      "sha256": "2a8446b008a096d91020a6e714fcc3f192c0f208e141e8e688fcbe3c44c17b64",
+      "bytes": 113445
+    },
+    {
+      "path": "tiles/tile-salina-brine-sluice.png",
+      "sha256": "3338911f3729a040898974db576d9defd2838e7c5b94378662c38baf108fa82e",
+      "bytes": 19798
+    },
+    {
+      "path": "tiles/tile-salina-brine-sluice.svg",
+      "sha256": "a95ffd22ca0cf684555a2d9bea313365813dd186fd1446d21177d3f2cc09133b",
+      "bytes": 16145
+    },
+    {
+      "path": "tiles/tile-salina-crust-polygons.png",
+      "sha256": "a3bb27dd68c584cd14e19a86649491e09ba9c0314d010f3bbf3064f9a8e34f70",
+      "bytes": 50715
+    },
+    {
+      "path": "tiles/tile-salina-crust-polygons.svg",
+      "sha256": "e3867292349331b5edf5711574bd0c990152b9fa6e2d75eb80d449e415f1ff2d",
+      "bytes": 108620
+    },
+    {
+      "path": "tiles/tile-salina-dike-duckboards.png",
+      "sha256": "a018493d877c89681cde90504f3427edcef7b4db57feb9be4333e5abbd0f72ea",
+      "bytes": 17466
+    },
+    {
+      "path": "tiles/tile-salina-dike-duckboards.svg",
+      "sha256": "6aa58ffe25bb278ed0fb8815460d39dbfb4a20c6595735385efb10acd345166c",
+      "bytes": 43405
+    },
+    {
+      "path": "tiles/tile-salina-dike-retainer.png",
+      "sha256": "c2cd88b6c7753a37685dd6b6578a325f10e92a886bbdede2b19a3f867d308d3e",
+      "bytes": 29302
+    },
+    {
+      "path": "tiles/tile-salina-dike-retainer.svg",
+      "sha256": "0bece542a543da02998f994068012e1f75bfa344e6b221ad3f48ed919e0eba74",
+      "bytes": 129345
+    },
+    {
+      "path": "tiles/tile-salina-evap-cascade.png",
+      "sha256": "429f76491b30006ff56cad90f0a44ff80b5ae6d52c42da0d37dd2ec67aef6907",
+      "bytes": 27522
+    },
+    {
+      "path": "tiles/tile-salina-evap-cascade.svg",
+      "sha256": "252d756c72454ec1a5c37eb121461f3de31a5ab9f1b9c9dcbb4422e4c69ccf6e",
+      "bytes": 120418
+    },
+    {
+      "path": "tiles/tile-salina-halite-corner.png",
+      "sha256": "b0ef2462d38c6f4c176b522e395cf18fc104c65f320192389806508add6cb46c",
+      "bytes": 16836
+    },
+    {
+      "path": "tiles/tile-salina-halite-corner.svg",
+      "sha256": "017c53b468fda59e51085182df7b061d4919e5874d0efd69a7ebe94f747d5392",
+      "bytes": 61179
+    },
+    {
+      "path": "tiles/tile-salina-halite-coursing.png",
+      "sha256": "f8744ad995fc84f8616d2f30bb493e2e7970e0e708cb5ea7fbefd4fd14ad22aa",
+      "bytes": 12874
+    },
+    {
+      "path": "tiles/tile-salina-halite-coursing.svg",
+      "sha256": "fd876efae66c36c20faddffa66a953fa6c177f2208559d06ef8ea7dacd63fea6",
+      "bytes": 54784
+    },
+    {
+      "path": "tiles/tile-salina-halite-rosette.png",
+      "sha256": "72fa12cb01671ec20770360388e417b1f68a916ccb3cfb8cc816a94e71bf3fbb",
+      "bytes": 24755
+    },
+    {
+      "path": "tiles/tile-salina-halite-rosette.svg",
+      "sha256": "4862cb086bf95ded626fbe9e8be9a71d53ee75b26dc5372a715feb4ffbf6a8fa",
+      "bytes": 17793
+    },
+    {
+      "path": "tiles/tile-salina-pan-brink.png",
+      "sha256": "5c1123226fff50687ae49be87e5909339d21b7499175ac4c3a685f2d706e7fe5",
+      "bytes": 11744
+    },
+    {
+      "path": "tiles/tile-salina-pan-brink.svg",
+      "sha256": "7764fb0d1e670e67ea4acc70a64d874f8b90c92dcb753f58f63482296428ebbe",
+      "bytes": 43331
+    },
+    {
+      "path": "tiles/tile-salina-rose-brine.png",
+      "sha256": "c4026e4c85bfd8d30517e5f3ea80e57612f5c78631636f695ede684c88e97622",
+      "bytes": 37418
+    },
+    {
+      "path": "tiles/tile-salina-rose-brine.svg",
+      "sha256": "5000a8df6a12f1657c3641939a0e052fe0f7bea89acbbbf618d9a5b04a55be1f",
+      "bytes": 85406
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-lumber-bucking-cradle">
+  <!-- Open Kit CC0 original geometry: stout weathered oak bucking cradle of two U notched saddles holding a rough cedar barked log. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-lumber-bucking-cradle</title>
+  <ellipse cx="126" cy="222" rx="104" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <path d="M150 206 L158 150 L162 150 Q162 166 176 166 Q190 166 190 150 L194 150 L202 206 Z" fill="#5a4e3c" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="146" y="198" width="60" height="8" rx="2" fill="#5a4e3c" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round"/>
+  <rect x="52" y="112" width="150" height="54" rx="4" fill="#a8502a" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M58 124 Q90 121 120 124 Q150 127 196 124" fill="none" stroke="#6a2a14" stroke-width="2.6"/>
+  <path d="M58 136 Q90 133 120 136 Q150 139 196 136" fill="none" stroke="#6a2a14" stroke-width="2.6"/>
+  <path d="M58 148 Q90 145 120 148 Q150 151 196 148" fill="none" stroke="#6a2a14" stroke-width="2.6"/>
+  <path d="M58 158 Q90 155 120 158 Q150 161 196 158" fill="none" stroke="#6a2a14" stroke-width="2.6"/>
+  <rect x="58" y="116" width="140" height="4" fill="#d07848" fill-opacity="0.6"/>
+  <ellipse cx="52" cy="139" rx="14" ry="27" fill="#e8c070" stroke="#1c161e" stroke-width="4.4" />
+  <ellipse cx="52" cy="139" rx="9.8" ry="18.9" fill="none" stroke="#b88a40" stroke-width="1.8"/>
+  <ellipse cx="52" cy="139" rx="6.3" ry="12.2" fill="none" stroke="#b88a40" stroke-width="1.8"/>
+  <ellipse cx="52" cy="139" rx="2.8" ry="5.4" fill="none" stroke="#b88a40" stroke-width="1.8"/>
+  <path d="M70 206 L78 150 L82 150 Q82 166 96 166 Q110 166 110 150 L114 150 L122 206 Z" fill="#8a7a62" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="66" y="198" width="60" height="8" rx="2" fill="#5a4e3c" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round"/>
+  <polygon points="180,202 190,199 192,203 182,205" fill="#d07848" stroke="#1c161e" stroke-width="2" stroke-linejoin="round" />
+  <polygon points="196,196 204,193 206,197 198,199" fill="#d07848" stroke="#1c161e" stroke-width="2" stroke-linejoin="round" />
+  </g>
+</svg>

@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-carpentry-woodcraft-icons",
+  "family": "carpentry-woodcraft-icons",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "inventory icon visual-center on an untrimmed 256x256 canvas",
+  "layout": "icons/<name>.svg + icons/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and carry their own listing",
+  "items": [
+    {
+      "id": "icon-wood-brace-drill",
+      "kind": "icon",
+      "function": "hand-crank brace and bit wood auger with a rounded wooden breast pad, a curved crank bow with a wooden grip, and a spiral steel drill bit",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-wood-brace-drill.svg",
+      "png": "icons/icon-wood-brace-drill.png",
+      "sha256_svg": "45840b137378bbe147ccd4a01621942c1a331d274faed72d83aeff9cb806913c",
+      "bytes_svg": 4524,
+      "sha256_png": "7d84d3af74a71fdbfaabfcbc0f03893f5d65f325e81069eff4f976ebfe0fa291",
+      "bytes_png": 16334
+    },
+    {
+      "id": "icon-wood-chisel",
+      "kind": "icon",
+      "function": "bold diagonal bevel-edge wood chisel with a turned ash handle, a brass ferrule ring, and a gleaming angled steel blade",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-wood-chisel.svg",
+      "png": "icons/icon-wood-chisel.png",
+      "sha256_svg": "9e9b8013b535277f759843834d695c62825c1666d4586bfe00c06f8d964ad147",
+      "bytes_svg": 3711,
+      "sha256_png": "6082f4f849d006046aff9f19e69644318bb8898f05ef73e41a79fa2bdd31fc59",
+      "bytes_png": 14583
+    },
+    {
+      "id": "icon-wood-glue-pot",
+      "kind": "icon",
+      "function": "round cast-iron double-boiler glue pot with warm amber hide glue brimming at the rim and a wooden bristle brush resting at a slant out of the pot",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-wood-glue-pot.svg",
+      "png": "icons/icon-wood-glue-pot.png",
+      "sha256_svg": "fa10bc976064c1106bd38a430e1f849910e95ef5db3c4bddb38f5053096912ac",
+      "bytes_svg": 4260,
+      "sha256_png": "7cfa8e0730b7ed52da130969cbc45b305b651dd167ba1dd54f917bdec901ea98",
+      "bytes_png": 18685
+    },
+    {
+      "id": "icon-wood-hand-plane",
+      "kind": "icon",
+      "function": "classic wooden hand plane with a curved rear tote handle, a round front knob, a slanted steel iron blade, and a golden wood shaving curling up from the mouth",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-wood-hand-plane.svg",
+      "png": "icons/icon-wood-hand-plane.png",
+      "sha256_svg": "86f1e2c090c54b76f097e774811419f98cfd6c0ca86231cee6ddc13e88ff8b0c",
+      "bytes_svg": 3166,
+      "sha256_png": "16526b8837ed52dd84a5cf083df6d211576f6c9d5049f9eef8cf7639bf4620df",
+      "bytes_png": 16702
+    },
+    {
+      "id": "icon-wood-lumber-stack",
+      "kind": "icon",
+      "function": "neat angled stack of cut golden oak timber planks in a staggered bond, tied with one slanted leather strap and showing pale end-grain rings on the front faces",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-wood-lumber-stack.svg",
+      "png": "icons/icon-wood-lumber-stack.png",
+      "sha256_svg": "1be22ed7775ab9e2c8194f9bb98f3cd3ee703f1814a617691088bfb2272af231",
+      "bytes_svg": 6333,
+      "sha256_png": "2e296f86b205fb719629504ea4addcc2ddc29646fc0ac17c1fe4040382f16e41",
+      "bytes_png": 19250
+    },
+    {
+      "id": "icon-wood-mallet",
+      "kind": "icon",
+      "function": "tilted joiner wooden mallet with a bevelled rectangular beechwood head and a turned hardwood handle",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-wood-mallet.svg",
+      "png": "icons/icon-wood-mallet.png",
+      "sha256_svg": "4a27697e8f671cd8f1f3bb09ef969438c30529ffcb1c5ef5f7fe22e1cf90b145",
+      "bytes_svg": 3946,
+      "sha256_png": "9100c0395c104693fc6e8ceb1bed67ee518ac7959a6d9ac4fedad70023344308",
+      "bytes_png": 15048
+    },
+    {
+      "id": "icon-wood-plumb-bob",
+      "kind": "icon",
+      "function": "hanging spun brass conical plumb bob suspended vertically from a coiled hemp cord loop with a crisp metallic highlight",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-wood-plumb-bob.svg",
+      "png": "icons/icon-wood-plumb-bob.png",
+      "sha256_svg": "8f7dc389e3640f347aa40a21f1b353d805f53015b90d753b5924900dd0486631",
+      "bytes_svg": 4513,
+      "sha256_png": "3c93b021237bbbe481a7cc436438cf67d82e67bac7330e3acaac636e707d1fab",
+      "bytes_png": 15884
+    },
+    {
+      "id": "icon-wood-rip-saw",
+      "kind": "icon",
+      "function": "diagonal carpenter hand saw with a carved walnut pistol-grip handle, brass rivets, and a tapered steel blade with bold serrated teeth",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-wood-rip-saw.svg",
+      "png": "icons/icon-wood-rip-saw.png",
+      "sha256_svg": "8d425d9d2e65cc3d9e1ca63f1cb81f12053f824086e63b139a56c9e58fbf5b0a",
+      "bytes_svg": 2066,
+      "sha256_png": "169f1c0468f3d89f17341153dcff3edd25822e1ebbea39353269526d8f80fb86",
+      "bytes_png": 15354
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "4e17472ab526a234b5c0b26a9c732801e48cfc646f110192cb26bfeb734433b6",
+      "bytes": 2491
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "3c881d1a1be28a6ad217ba5869dbdf0d33662e34da9886e0f87ab3acb67465ce",
+      "bytes": 958
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "3a9bcb18450b36401d7d1bd8aeb4f1fcfe4a9c38b4e69a0aec571c0b82f64c79",
+      "bytes": 3562
+    },
+    {
+      "path": "icons/icon-wood-brace-drill.png",
+      "sha256": "7d84d3af74a71fdbfaabfcbc0f03893f5d65f325e81069eff4f976ebfe0fa291",
+      "bytes": 16334
+    },
+    {
+      "path": "icons/icon-wood-brace-drill.svg",
+      "sha256": "45840b137378bbe147ccd4a01621942c1a331d274faed72d83aeff9cb806913c",
+      "bytes": 4524
+    },
+    {
+      "path": "icons/icon-wood-chisel.png",
+      "sha256": "6082f4f849d006046aff9f19e69644318bb8898f05ef73e41a79fa2bdd31fc59",
+      "bytes": 14583
+    },
+    {
+      "path": "icons/icon-wood-chisel.svg",
+      "sha256": "9e9b8013b535277f759843834d695c62825c1666d4586bfe00c06f8d964ad147",
+      "bytes": 3711
+    },
+    {
+      "path": "icons/icon-wood-glue-pot.png",
+      "sha256": "7cfa8e0730b7ed52da130969cbc45b305b651dd167ba1dd54f917bdec901ea98",
+      "bytes": 18685
+    },
+    {
+      "path": "icons/icon-wood-glue-pot.svg",
+      "sha256": "fa10bc976064c1106bd38a430e1f849910e95ef5db3c4bddb38f5053096912ac",
+      "bytes": 4260
+    },
+    {
+      "path": "icons/icon-wood-hand-plane.png",
+      "sha256": "16526b8837ed52dd84a5cf083df6d211576f6c9d5049f9eef8cf7639bf4620df",
+      "bytes": 16702
+    },
+    {
+      "path": "icons/icon-wood-hand-plane.svg",
+      "sha256": "86f1e2c090c54b76f097e774811419f98cfd6c0ca86231cee6ddc13e88ff8b0c",
+      "bytes": 3166
+    },
+    {
+      "path": "icons/icon-wood-lumber-stack.png",
+      "sha256": "2e296f86b205fb719629504ea4addcc2ddc29646fc0ac17c1fe4040382f16e41",
+      "bytes": 19250
+    },
+    {
+      "path": "icons/icon-wood-lumber-stack.svg",
+      "sha256": "1be22ed7775ab9e2c8194f9bb98f3cd3ee703f1814a617691088bfb2272af231",
+      "bytes": 6333
+    },
+    {
+      "path": "icons/icon-wood-mallet.png",
+      "sha256": "9100c0395c104693fc6e8ceb1bed67ee518ac7959a6d9ac4fedad70023344308",
+      "bytes": 15048
+    },
+    {
+      "path": "icons/icon-wood-mallet.svg",
+      "sha256": "4a27697e8f671cd8f1f3bb09ef969438c30529ffcb1c5ef5f7fe22e1cf90b145",
+      "bytes": 3946
+    },
+    {
+      "path": "icons/icon-wood-plumb-bob.png",
+      "sha256": "3c93b021237bbbe481a7cc436438cf67d82e67bac7330e3acaac636e707d1fab",
+      "bytes": 15884
+    },
+    {
+      "path": "icons/icon-wood-plumb-bob.svg",
+      "sha256": "8f7dc389e3640f347aa40a21f1b353d805f53015b90d753b5924900dd0486631",
+      "bytes": 4513
+    },
+    {
+      "path": "icons/icon-wood-rip-saw.png",
+      "sha256": "169f1c0468f3d89f17341153dcff3edd25822e1ebbea39353269526d8f80fb86",
+      "bytes": 15354
+    },
+    {
+      "path": "icons/icon-wood-rip-saw.svg",
+      "sha256": "8d425d9d2e65cc3d9e1ca63f1cb81f12053f824086e63b139a56c9e58fbf5b0a",
+      "bytes": 2066
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "cd3c68f9928e02bfc7f8ff674fbf9a7d16500d86dda314c86a36892f8b50b4bc",
+      "bytes": 197884
+    }
+  ]
+}

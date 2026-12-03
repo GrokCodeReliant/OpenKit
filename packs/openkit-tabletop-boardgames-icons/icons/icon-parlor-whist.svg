@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-parlor-whist">
+  <!-- Open Kit CC0 original geometry: fan of three cream playing cards showing a red heart, a black spade and a red diamond, each with a small corner pip. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-parlor-whist</title>
+  <g transform="translate(0 -22) translate(128 128) scale(0.96) translate(-128 -128)">
+  <g transform="translate(128 210) rotate(-28)">
+  <rect x="-44" y="-128" width="88" height="124" rx="10" fill="#fbf3e0" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <rect x="-36" y="-120" width="72" height="108" rx="6" fill="none" stroke="#b8a682" stroke-width="2"/>
+  <path d="M0 -41.8 C-33.0 -66 -28.6 -90.2 -13.200000000000001 -90.2 C-4.4 -90.2 0 -83.6 0 -79.2 C0 -83.6 4.4 -90.2 13.200000000000001 -90.2 C28.6 -90.2 33.0 -66 0 -41.8 Z" fill="#d02a34" />
+  <path d="M-26 -98.96 C-35.6 -106 -34.32 -113.04 -29.84 -113.04 C-27.28 -113.04 -26 -111.12 -26 -109.84 C-26 -111.12 -24.72 -113.04 -22.16 -113.04 C-17.68 -113.04 -16.4 -106 -26 -98.96 Z" fill="#d02a34" />
+  </g>
+  <g transform="translate(128 210) rotate(28)">
+  <rect x="-44" y="-128" width="88" height="124" rx="10" fill="#fbf3e0" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <rect x="-36" y="-120" width="72" height="108" rx="6" fill="none" stroke="#b8a682" stroke-width="2"/>
+  <path d="M0 -94.6 C8.8 -79.2 15.400000000000002 -72.6 22.0 -66 C15.400000000000002 -59.4 8.8 -52.8 0 -37.4 C-8.8 -52.8 -15.400000000000002 -59.4 -22.0 -66 C-15.400000000000002 -72.6 -8.8 -79.2 0 -94.6 Z" fill="#d02a34" />
+  <path d="M-26 -114.32 C-23.44 -109.84 -21.52 -107.92 -19.6 -106 C-21.52 -104.08 -23.44 -102.16 -26 -97.68 C-28.56 -102.16 -30.48 -104.08 -32.4 -106 C-30.48 -107.92 -28.56 -109.84 -26 -114.32 Z" fill="#d02a34" />
+  </g>
+  <g transform="translate(128 210) rotate(0)">
+  <rect x="-44" y="-128" width="88" height="124" rx="10" fill="#fbf3e0" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <rect x="-36" y="-120" width="72" height="108" rx="6" fill="none" stroke="#b8a682" stroke-width="2"/>
+  <path d="M0 -92.4 C4.4 -79.2 30.800000000000004 -68.2 26.400000000000002 -55.0 C22.0 -44.0 6.6000000000000005 -46.2 2.2 -55.0 C4.4 -46.2 8.8 -39.599999999999994 13.200000000000001 -35.199999999999996 L-13.200000000000001 -35.199999999999996 C-8.8 -39.599999999999994 -4.4 -46.2 -2.2 -55.0 C-6.6000000000000005 -46.2 -22.0 -44.0 -26.400000000000002 -55.0 C-30.800000000000004 -68.2 -4.4 -79.2 0 -92.4 Z" fill="#1e1a1e" />
+  <path d="M-26 -113.68 C-24.72 -109.84 -17.04 -106.64 -18.32 -102.8 C-19.6 -99.6 -24.08 -100.24 -25.36 -102.8 C-24.72 -100.24 -23.44 -98.32 -22.16 -97.03999999999999 L-29.84 -97.03999999999999 C-28.56 -98.32 -27.28 -100.24 -26.64 -102.8 C-27.92 -100.24 -32.4 -99.6 -33.68 -102.8 C-34.96 -106.64 -27.28 -109.84 -26 -113.68 Z" fill="#1e1a1e" />
+  </g>
+  </g>
+</svg>

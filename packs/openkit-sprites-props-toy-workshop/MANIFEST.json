@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-sprites-props-toy-workshop",
+  "family": "toy-workshop-props",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "world-prop footing: floor-contact centre near x=128, y=216 on the untrimmed 256x256 canvas; pivot (128, 216); the soft contact shadow sits under the footing",
+  "layout": "sprites/<name>.svg + sprites/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and are listed in the checksum file",
+  "items": [
+    {
+      "id": "prop-toyshop-rocking-steed",
+      "kind": "sprite",
+      "function": "carved painted wooden rocking steed on twin red bow rockers with a red saddle a blue bridle and a golden mane and tail",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-toyshop-rocking-steed.svg",
+      "png": "sprites/prop-toyshop-rocking-steed.png",
+      "sha256_svg": "d12382a542c12dd95f07a2d26849790bace711cb91ef1a736b15c41b8c43b95b",
+      "bytes_svg": 3338,
+      "sha256_png": "8196ae46333f643ee3c8accc82177e06bbfb4282d9a85af81dfe4dda03934013",
+      "bytes_png": 16341
+    },
+    {
+      "id": "prop-toyshop-zigzag-cascade",
+      "kind": "sprite",
+      "function": "tall maple zigzag ball cascade with five alternating painted ramps colored balls a red top funnel and a cream backboard",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-toyshop-zigzag-cascade.svg",
+      "png": "sprites/prop-toyshop-zigzag-cascade.png",
+      "sha256_svg": "5382af17396715658943ec93431a0a231547504790fe2755d44f1497d2a93113",
+      "bytes_svg": 3242,
+      "sha256_png": "3a3afa6764405260f54d489a6f013cce113f4fb4e9c66fb512fa0808c64f0ce0",
+      "bytes_png": 13120
+    },
+    {
+      "id": "prop-toyshop-dollhouse-facade",
+      "kind": "sprite",
+      "function": "two story painted wooden dollhouse facade with a pitched slate roof a red chimney an arched blue door and warm lit single pane windows",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-toyshop-dollhouse-facade.svg",
+      "png": "sprites/prop-toyshop-dollhouse-facade.png",
+      "sha256_svg": "95fabcafa73dbd78088f01da5a59e488f832b8aa20d40daae519e62c64f8fbde",
+      "bytes_svg": 3234,
+      "sha256_png": "977810afb98d54e38fd9b0a72312363e4fca4ee1f5d9550035f057c2805a9966",
+      "bytes_png": 9937
+    },
+    {
+      "id": "prop-toyshop-spintop-hamper",
+      "kind": "sprite",
+      "function": "flared maple floor hamper with red and blue bands overflowing with striped lathe turned spinning tops in red yellow and cobalt",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-toyshop-spintop-hamper.svg",
+      "png": "sprites/prop-toyshop-spintop-hamper.png",
+      "sha256_svg": "08c3f593278ee05af1ba967954b5a82bc21f7114804682d72ad9d8549c911c12",
+      "bytes_svg": 3985,
+      "sha256_png": "339d87ecbac241d155c036d858e1b0a1af2f2bac40116a5186c98aac170d89f3",
+      "bytes_png": 10732
+    },
+    {
+      "id": "prop-toyshop-train-viaduct",
+      "kind": "sprite",
+      "function": "low maple display table carrying an arched timber model train viaduct with a red and blue painted locomotive and a yellow caboose",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-toyshop-train-viaduct.svg",
+      "png": "sprites/prop-toyshop-train-viaduct.png",
+      "sha256_svg": "2193d8abbf7291a2b7042630db156a7074cd0e57a7e7e10243b7ca6804242139",
+      "bytes_svg": 5067,
+      "sha256_png": "b0aed9f0fb7f7bde5259921b3508380eeb876cb91c19f69f480886e510ebbc21",
+      "bytes_png": 8177
+    },
+    {
+      "id": "prop-toyshop-teddy-workbench",
+      "kind": "sprite",
+      "function": "sturdy maple workbench topped with a half sewn tan teddy bear a fluffy cotton batting heap and a wooden mallet",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-toyshop-teddy-workbench.svg",
+      "png": "sprites/prop-toyshop-teddy-workbench.png",
+      "sha256_svg": "8ebf6e948234d3cb06f88635146d1ade0f9fe7e9adc2ed761026cf8452cd065e",
+      "bytes_svg": 3478,
+      "sha256_png": "19833e110e8747102e6618ff2138069aeb763f9a369defd86694b9d600e51f98",
+      "bytes_png": 11510
+    },
+    {
+      "id": "prop-toyshop-tinplate-gallery",
+      "kind": "sprite",
+      "function": "maple two tier shop showcase with a red cornice holding three painted tin windup toys a blue robot a yellow duck and a red car each with a brass key",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-toyshop-tinplate-gallery.svg",
+      "png": "sprites/prop-toyshop-tinplate-gallery.png",
+      "sha256_svg": "60866100d47303481f50dd340832cd8ec20a22896b6282b2aab3010f0193f5a8",
+      "bytes_svg": 6669,
+      "sha256_png": "eabbbcd88c7957f5737ef8d597c87d9856d60766148aa825ca6e0cd5c1f66951",
+      "bytes_png": 10005
+    },
+    {
+      "id": "prop-toyshop-enamel-turntable",
+      "kind": "sprite",
+      "function": "tiered round maple turntable holding six bright enamel paint pots in red orange yellow green blue and violet with upright wooden brushes",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-toyshop-enamel-turntable.svg",
+      "png": "sprites/prop-toyshop-enamel-turntable.png",
+      "sha256_svg": "67eba0090c1c547b43df427b115b89f2d73ecf69dc962bbe4e73568c0cc86abc",
+      "bytes_svg": 3982,
+      "sha256_png": "95435f2fdf9d904d38266ec28db6850c7a99004478dce58adc26381b77cb95c9",
+      "bytes_png": 9617
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "b20412a89c8922d74db69285be8ea32ca0757b0e70988c83c8bbef0c2760ff06",
+      "bytes": 2716
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "d73a52064b468e9109beef32954e5bdf5c71a66bb6c1d7d83f41c74d83b87e34",
+      "bytes": 1009
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "299b197ed34d286bafcbd8a1735b70f8746043bb0f2d43c233a0f172d3b39877",
+      "bytes": 3780
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "2d277141faf9edafe3e90f666a11ff492fd5189443bf62b8380425aa0bbf8eae",
+      "bytes": 89830
+    },
+    {
+      "path": "sprites/prop-toyshop-dollhouse-facade.png",
+      "sha256": "977810afb98d54e38fd9b0a72312363e4fca4ee1f5d9550035f057c2805a9966",
+      "bytes": 9937
+    },
+    {
+      "path": "sprites/prop-toyshop-dollhouse-facade.svg",
+      "sha256": "95fabcafa73dbd78088f01da5a59e488f832b8aa20d40daae519e62c64f8fbde",
+      "bytes": 3234
+    },
+    {
+      "path": "sprites/prop-toyshop-enamel-turntable.png",
+      "sha256": "95435f2fdf9d904d38266ec28db6850c7a99004478dce58adc26381b77cb95c9",
+      "bytes": 9617
+    },
+    {
+      "path": "sprites/prop-toyshop-enamel-turntable.svg",
+      "sha256": "67eba0090c1c547b43df427b115b89f2d73ecf69dc962bbe4e73568c0cc86abc",
+      "bytes": 3982
+    },
+    {
+      "path": "sprites/prop-toyshop-rocking-steed.png",
+      "sha256": "8196ae46333f643ee3c8accc82177e06bbfb4282d9a85af81dfe4dda03934013",
+      "bytes": 16341
+    },
+    {
+      "path": "sprites/prop-toyshop-rocking-steed.svg",
+      "sha256": "d12382a542c12dd95f07a2d26849790bace711cb91ef1a736b15c41b8c43b95b",
+      "bytes": 3338
+    },
+    {
+      "path": "sprites/prop-toyshop-spintop-hamper.png",
+      "sha256": "339d87ecbac241d155c036d858e1b0a1af2f2bac40116a5186c98aac170d89f3",
+      "bytes": 10732
+    },
+    {
+      "path": "sprites/prop-toyshop-spintop-hamper.svg",
+      "sha256": "08c3f593278ee05af1ba967954b5a82bc21f7114804682d72ad9d8549c911c12",
+      "bytes": 3985
+    },
+    {
+      "path": "sprites/prop-toyshop-teddy-workbench.png",
+      "sha256": "19833e110e8747102e6618ff2138069aeb763f9a369defd86694b9d600e51f98",
+      "bytes": 11510
+    },
+    {
+      "path": "sprites/prop-toyshop-teddy-workbench.svg",
+      "sha256": "8ebf6e948234d3cb06f88635146d1ade0f9fe7e9adc2ed761026cf8452cd065e",
+      "bytes": 3478
+    },
+    {
+      "path": "sprites/prop-toyshop-tinplate-gallery.png",
+      "sha256": "eabbbcd88c7957f5737ef8d597c87d9856d60766148aa825ca6e0cd5c1f66951",
+      "bytes": 10005
+    },
+    {
+      "path": "sprites/prop-toyshop-tinplate-gallery.svg",
+      "sha256": "60866100d47303481f50dd340832cd8ec20a22896b6282b2aab3010f0193f5a8",
+      "bytes": 6669
+    },
+    {
+      "path": "sprites/prop-toyshop-train-viaduct.png",
+      "sha256": "b0aed9f0fb7f7bde5259921b3508380eeb876cb91c19f69f480886e510ebbc21",
+      "bytes": 8177
+    },
+    {
+      "path": "sprites/prop-toyshop-train-viaduct.svg",
+      "sha256": "2193d8abbf7291a2b7042630db156a7074cd0e57a7e7e10243b7ca6804242139",
+      "bytes": 5067
+    },
+    {
+      "path": "sprites/prop-toyshop-zigzag-cascade.png",
+      "sha256": "3a3afa6764405260f54d489a6f013cce113f4fb4e9c66fb512fa0808c64f0ce0",
+      "bytes": 13120
+    },
+    {
+      "path": "sprites/prop-toyshop-zigzag-cascade.svg",
+      "sha256": "5382af17396715658943ec93431a0a231547504790fe2755d44f1497d2a93113",
+      "bytes": 3242
+    }
+  ]
+}

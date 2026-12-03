@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-weather-station-icons",
+  "family": "weather-station-icons",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "inventory icon visual-center on an untrimmed 256x256 canvas",
+  "layout": "icons/<name>.svg + icons/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and carry their own listing",
+  "items": [
+    {
+      "id": "icon-weather-barograph",
+      "kind": "icon",
+      "function": "recording barograph with a stack of silver aneroid capsules driving a brass pen arm that draws a purple ink trace on a cream chart drum, on a mahogany base",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-weather-barograph.svg",
+      "png": "icons/icon-weather-barograph.png",
+      "sha256_svg": "cdde444ac49b8ed52bfec395ec19e6184ffe0ba9e025effd0f22b465a238584c",
+      "bytes_svg": 3143,
+      "sha256_png": "c8f3c7d7a1491f795bfd950e0d56d735ad42adb53b4988e84a8c00b278219b8d",
+      "bytes_png": 13430
+    },
+    {
+      "id": "icon-weather-ceilometer",
+      "kind": "icon",
+      "function": "chrome cloud-height searchlight on a slate yoke base shining a warm beam up to a pale blue cloud",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-weather-ceilometer.svg",
+      "png": "icons/icon-weather-ceilometer.png",
+      "sha256_svg": "640ef8537477128d4c5004a07825002480091b0e037a7cabb667d9c949b21ec8",
+      "bytes_svg": 2243,
+      "sha256_png": "c49257967d0a6d1a2299a2ffe32bc635e619bb07f28b9770e784367d161055f8",
+      "bytes_png": 13992
+    },
+    {
+      "id": "icon-weather-fir-cone",
+      "kind": "icon",
+      "function": "open brown fir cone folk humidity sign with offset rows of pointed scales on a small twig with two green needles",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-weather-fir-cone.svg",
+      "png": "icons/icon-weather-fir-cone.png",
+      "sha256_svg": "ff274985fcced77ad7e3066910fd4aab66c05ced66daab56a78c8a744bb18bf5",
+      "bytes_svg": 9082,
+      "sha256_png": "e5aa87ebf47fda3d4745aa4a99c88c64676a276bb6deed0a023d35b8937cca73",
+      "bytes_png": 23420
+    },
+    {
+      "id": "icon-weather-folk-chalet",
+      "kind": "icon",
+      "function": "carved wooden folk weather chalet with a red pitched roof, a round attic window, and two arched doorways holding a little blue umbrella and a golden sun",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-weather-folk-chalet.svg",
+      "png": "icons/icon-weather-folk-chalet.png",
+      "sha256_svg": "32c50b4a73e343d40ad693c06046c0c74f23851a335632444863dceebfd8f354",
+      "bytes_svg": 2113,
+      "sha256_png": "c6b918827d3523acf0cee688ea772da9908c6e9e1950c660229ed961a34fd114",
+      "bytes_png": 13487
+    },
+    {
+      "id": "icon-weather-forecast-wireless",
+      "kind": "icon",
+      "function": "arched wooden forecast wireless set with a cream speaker cloth behind vertical fretwork, a brass tuning window with a red needle, and two knobs",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-weather-forecast-wireless.svg",
+      "png": "icons/icon-weather-forecast-wireless.png",
+      "sha256_svg": "9ec006d97d4fb5c439c22c667cc38b996d742b2d1c37ec718b329571364e6eaf",
+      "bytes_svg": 2170,
+      "sha256_png": "f457a120501a1c48060707d0663ded86b36614617f64e27cf32569b0c10ee9d1",
+      "bytes_png": 10615
+    },
+    {
+      "id": "icon-weather-louvred-shelter",
+      "kind": "icon",
+      "function": "white wooden instrument shelter with a double roof, parallel louvred slats, a louvred front door with a brass knob, and four slender legs",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-weather-louvred-shelter.svg",
+      "png": "icons/icon-weather-louvred-shelter.png",
+      "sha256_svg": "1db4c311083ee34b55dee1393bc6695b31c8e651905a0f639a6da1388f718703",
+      "bytes_svg": 3053,
+      "sha256_png": "0902371330c317bc22b98aaa2233daec9c3c83a0e84e68e5f948947b4d93c46a",
+      "bytes_png": 7605
+    },
+    {
+      "id": "icon-weather-snowdrift-ruler",
+      "kind": "icon",
+      "function": "red and white banded snow depth pole with short scale marks and a slate cap standing in a soft blue-white snowdrift",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-weather-snowdrift-ruler.svg",
+      "png": "icons/icon-weather-snowdrift-ruler.png",
+      "sha256_svg": "e4767fc2e165a1e2603c4f7e698c95db54a9736b5e755dd6e478e3e932b2e657",
+      "bytes_svg": 2968,
+      "sha256_png": "de56666b9958f2b9ce2cd701b3d9e324e153b8188d24e7d4c6e202c917ee2673",
+      "bytes_png": 7643
+    },
+    {
+      "id": "icon-weather-umbrella",
+      "kind": "icon",
+      "function": "open slate-blue and cream panelled umbrella with a scalloped edge, a brass ferrule, and a curved wooden handle among falling raindrops",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-weather-umbrella.svg",
+      "png": "icons/icon-weather-umbrella.png",
+      "sha256_svg": "a2011ec25694c040084bfa10acb7723d180475a6466ee3f2e28f62a423c2727f",
+      "bytes_svg": 2905,
+      "sha256_png": "659e67f5f52ed3a14b8ac84a6a598a1d71125d1eadd8eb440cdfa7cdce67b26a",
+      "bytes_png": 16995
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "4aa2c349632f2c8246116ebad663934cf219524c820f9978a9f083adf520458c",
+      "bytes": 1928
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "c70c6c2d3ad6a7034c8b55bf800d09d9cd2a3a6628fa4a72ef1be863dd4c5e0f",
+      "bytes": 990
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "c82e83c714db41d8d5a4515f83534c5a26d945f1e28eded5bb12bdde6f3c7b78",
+      "bytes": 3652
+    },
+    {
+      "path": "icons/icon-weather-barograph.png",
+      "sha256": "c8f3c7d7a1491f795bfd950e0d56d735ad42adb53b4988e84a8c00b278219b8d",
+      "bytes": 13430
+    },
+    {
+      "path": "icons/icon-weather-barograph.svg",
+      "sha256": "cdde444ac49b8ed52bfec395ec19e6184ffe0ba9e025effd0f22b465a238584c",
+      "bytes": 3143
+    },
+    {
+      "path": "icons/icon-weather-ceilometer.png",
+      "sha256": "c49257967d0a6d1a2299a2ffe32bc635e619bb07f28b9770e784367d161055f8",
+      "bytes": 13992
+    },
+    {
+      "path": "icons/icon-weather-ceilometer.svg",
+      "sha256": "640ef8537477128d4c5004a07825002480091b0e037a7cabb667d9c949b21ec8",
+      "bytes": 2243
+    },
+    {
+      "path": "icons/icon-weather-fir-cone.png",
+      "sha256": "e5aa87ebf47fda3d4745aa4a99c88c64676a276bb6deed0a023d35b8937cca73",
+      "bytes": 23420
+    },
+    {
+      "path": "icons/icon-weather-fir-cone.svg",
+      "sha256": "ff274985fcced77ad7e3066910fd4aab66c05ced66daab56a78c8a744bb18bf5",
+      "bytes": 9082
+    },
+    {
+      "path": "icons/icon-weather-folk-chalet.png",
+      "sha256": "c6b918827d3523acf0cee688ea772da9908c6e9e1950c660229ed961a34fd114",
+      "bytes": 13487
+    },
+    {
+      "path": "icons/icon-weather-folk-chalet.svg",
+      "sha256": "32c50b4a73e343d40ad693c06046c0c74f23851a335632444863dceebfd8f354",
+      "bytes": 2113
+    },
+    {
+      "path": "icons/icon-weather-forecast-wireless.png",
+      "sha256": "f457a120501a1c48060707d0663ded86b36614617f64e27cf32569b0c10ee9d1",
+      "bytes": 10615
+    },
+    {
+      "path": "icons/icon-weather-forecast-wireless.svg",
+      "sha256": "9ec006d97d4fb5c439c22c667cc38b996d742b2d1c37ec718b329571364e6eaf",
+      "bytes": 2170
+    },
+    {
+      "path": "icons/icon-weather-louvred-shelter.png",
+      "sha256": "0902371330c317bc22b98aaa2233daec9c3c83a0e84e68e5f948947b4d93c46a",
+      "bytes": 7605
+    },
+    {
+      "path": "icons/icon-weather-louvred-shelter.svg",
+      "sha256": "1db4c311083ee34b55dee1393bc6695b31c8e651905a0f639a6da1388f718703",
+      "bytes": 3053
+    },
+    {
+      "path": "icons/icon-weather-snowdrift-ruler.png",
+      "sha256": "de56666b9958f2b9ce2cd701b3d9e324e153b8188d24e7d4c6e202c917ee2673",
+      "bytes": 7643
+    },
+    {
+      "path": "icons/icon-weather-snowdrift-ruler.svg",
+      "sha256": "e4767fc2e165a1e2603c4f7e698c95db54a9736b5e755dd6e478e3e932b2e657",
+      "bytes": 2968
+    },
+    {
+      "path": "icons/icon-weather-umbrella.png",
+      "sha256": "659e67f5f52ed3a14b8ac84a6a598a1d71125d1eadd8eb440cdfa7cdce67b26a",
+      "bytes": 16995
+    },
+    {
+      "path": "icons/icon-weather-umbrella.svg",
+      "sha256": "a2011ec25694c040084bfa10acb7723d180475a6466ee3f2e28f62a423c2727f",
+      "bytes": 2905
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "98ef6a650f94d09686d4ad773cfd8dd7e51e5b37ce49d524838b6e0fbb76f906",
+      "bytes": 172773
+    }
+  ]
+}

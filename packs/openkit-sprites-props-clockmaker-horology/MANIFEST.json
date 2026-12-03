@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-sprites-props-clockmaker-horology",
+  "family": "clockmaker-horology-props",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "world-prop footing: floor-contact centre near x=128, y=216 on the untrimmed 256x256 canvas; pivot (128, 216); the soft contact shadow sits under the footing",
+  "layout": "sprites/<name>.svg + sprites/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and are listed in the checksum file",
+  "items": [
+    {
+      "id": "prop-clockmaker-turret-movement",
+      "kind": "sprite",
+      "function": "cast iron turret clock movement cage on a walnut trestle bench with five spoke brass wheels a brass winding drum and a small cream setting dial",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-clockmaker-turret-movement.svg",
+      "png": "sprites/prop-clockmaker-turret-movement.png",
+      "sha256_svg": "b417f8efd2f69856fc0b292b6ef05c9f08f862bf8f4cf5c1bd838104388fac27",
+      "bytes_svg": 6658,
+      "sha256_png": "d87fe5aabdb42fb8eed9d911716e09d61e1bb452a9e34ddb386f011069c33e08",
+      "bytes_png": 12712
+    },
+    {
+      "id": "prop-clockmaker-baize-escritoire",
+      "kind": "sprite",
+      "function": "high rimmed walnut watchmaker escritoire with an olive baize mat a brass loupe a compartment tray of tiny brass wheels and three small drawers on straight legs",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-clockmaker-baize-escritoire.svg",
+      "png": "sprites/prop-clockmaker-baize-escritoire.png",
+      "sha256_svg": "9f84f62709f50451e51d3a3a112810c18016225a1a491a0ed8f55e3d9c6b188b",
+      "bytes_svg": 9598,
+      "sha256_png": "ffd4414ff485f64963149e9e62d25853d01d69120c424435a5e45c90fbb5a7f0",
+      "bytes_png": 5084
+    },
+    {
+      "id": "prop-clockmaker-beat-yoke",
+      "kind": "sprite",
+      "function": "freestanding walnut beat yoke hanging three brass pendulums of graduated lengths in a parallel row for beat calibration",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-clockmaker-beat-yoke.svg",
+      "png": "sprites/prop-clockmaker-beat-yoke.png",
+      "sha256_svg": "e5e8c947fbbfe4bd6a035187a691e0af1cae35a9aeecd66e3033337d5f41c80b",
+      "bytes_svg": 2944,
+      "sha256_png": "0c537c4b84ee21439f5789abfe39323ec010772b5d1c2bca2b2e3a3ac3c65996",
+      "bytes_png": 4932
+    },
+    {
+      "id": "prop-clockmaker-tooth-indexer",
+      "kind": "sprite",
+      "function": "cast iron and brass wheel cutting tooth indexer on a stout walnut plinth with a dotted brass index plate a blued steel cutter and a five spoke brass handwheel",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-clockmaker-tooth-indexer.svg",
+      "png": "sprites/prop-clockmaker-tooth-indexer.png",
+      "sha256_svg": "863d0b411b14515a21dead6836bdf69dd182944dd9b06d991ebc191982322ef6",
+      "bytes_svg": 6027,
+      "sha256_png": "fe1762661259f95026fd498cbdea156c93125bf830234ba403820fc65b925eab",
+      "bytes_png": 13450
+    },
+    {
+      "id": "prop-clockmaker-blued-carillon",
+      "kind": "sprite",
+      "function": "upright mahogany carillon frame with five graduated blued steel chime rods hanging parallel from a brass mounting block over a resonator base",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-clockmaker-blued-carillon.svg",
+      "png": "sprites/prop-clockmaker-blued-carillon.png",
+      "sha256_svg": "e2e43c25e27e01040daf0e53918976a6410da646adff2be1333315cf1111ae37",
+      "bytes_svg": 3397,
+      "sha256_png": "361131d809055f31613e8ca4878e1ae722912a8900a240c3b3aab5d20203585b",
+      "bytes_png": 4947
+    },
+    {
+      "id": "prop-clockmaker-belljar-mantels",
+      "kind": "sprite",
+      "function": "stepped walnut plinth holding two glass bell jars over brass skeleton mantel clocks with cream dials and open v hands",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-clockmaker-belljar-mantels.svg",
+      "png": "sprites/prop-clockmaker-belljar-mantels.png",
+      "sha256_svg": "9c1601a0095c1f79885fb66c93bd25a3148f16ac331b8aa3b6d80c77552870df",
+      "bytes_svg": 9264,
+      "sha256_png": "00cc495073d12a5299e0d0faeb9b8fd44a786016f2ff377fd96a34618635fac8",
+      "bytes_png": 15015
+    },
+    {
+      "id": "prop-clockmaker-weight-hangboard",
+      "kind": "sprite",
+      "function": "low walnut hangboard with three cylindrical brass clock weights standing on its base board and brass bead chain loops hanging from the top rail",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-clockmaker-weight-hangboard.svg",
+      "png": "sprites/prop-clockmaker-weight-hangboard.png",
+      "sha256_svg": "c16da1c11acd4cacd33cedb1f2f832e7133b970c8160ff4bd16d861af0a7e26b",
+      "bytes_svg": 8143,
+      "sha256_png": "5129e77483cf064f41976ef82a20daec993648f7317a71a1bec5d7ff063ef918",
+      "bytes_png": 9137
+    },
+    {
+      "id": "prop-clockmaker-findings-drawers",
+      "kind": "sprite",
+      "function": "walnut findings chest of staggered small drawers with brass knobs and a coiled blued steel mainspring resting on top",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-clockmaker-findings-drawers.svg",
+      "png": "sprites/prop-clockmaker-findings-drawers.png",
+      "sha256_svg": "c4d94e377af11cddada8032966bf1cae08cef71022bd8aa2d6449e64c4d090a6",
+      "bytes_svg": 8573,
+      "sha256_png": "3f5d0a32018bb9ff279d5e26169e1e4eba5f1a2bb6a5bfb4bc38f593388b79bf",
+      "bytes_png": 8187
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "25911e8651a68bddc5354c7c245b77de0e8520a26e137d792f604e5822a31d70",
+      "bytes": 2516
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "0c5a28b03bdce9e815caf3a2440a890d583f797eabe40ef41d8cd766b49acad0",
+      "bytes": 1058
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "6082cedd13a8fd2cd3e2a22652a98daffc322fe5651bcb05f2480bf76bca5428",
+      "bytes": 3850
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "81df7e0c432ebc735ea2f1fe23729884d2d52fe84e01e5a4eb7c1cb9a2de489b",
+      "bytes": 76804
+    },
+    {
+      "path": "sprites/prop-clockmaker-baize-escritoire.png",
+      "sha256": "ffd4414ff485f64963149e9e62d25853d01d69120c424435a5e45c90fbb5a7f0",
+      "bytes": 5084
+    },
+    {
+      "path": "sprites/prop-clockmaker-baize-escritoire.svg",
+      "sha256": "9f84f62709f50451e51d3a3a112810c18016225a1a491a0ed8f55e3d9c6b188b",
+      "bytes": 9598
+    },
+    {
+      "path": "sprites/prop-clockmaker-beat-yoke.png",
+      "sha256": "0c537c4b84ee21439f5789abfe39323ec010772b5d1c2bca2b2e3a3ac3c65996",
+      "bytes": 4932
+    },
+    {
+      "path": "sprites/prop-clockmaker-beat-yoke.svg",
+      "sha256": "e5e8c947fbbfe4bd6a035187a691e0af1cae35a9aeecd66e3033337d5f41c80b",
+      "bytes": 2944
+    },
+    {
+      "path": "sprites/prop-clockmaker-belljar-mantels.png",
+      "sha256": "00cc495073d12a5299e0d0faeb9b8fd44a786016f2ff377fd96a34618635fac8",
+      "bytes": 15015
+    },
+    {
+      "path": "sprites/prop-clockmaker-belljar-mantels.svg",
+      "sha256": "9c1601a0095c1f79885fb66c93bd25a3148f16ac331b8aa3b6d80c77552870df",
+      "bytes": 9264
+    },
+    {
+      "path": "sprites/prop-clockmaker-blued-carillon.png",
+      "sha256": "361131d809055f31613e8ca4878e1ae722912a8900a240c3b3aab5d20203585b",
+      "bytes": 4947
+    },
+    {
+      "path": "sprites/prop-clockmaker-blued-carillon.svg",
+      "sha256": "e2e43c25e27e01040daf0e53918976a6410da646adff2be1333315cf1111ae37",
+      "bytes": 3397
+    },
+    {
+      "path": "sprites/prop-clockmaker-findings-drawers.png",
+      "sha256": "3f5d0a32018bb9ff279d5e26169e1e4eba5f1a2bb6a5bfb4bc38f593388b79bf",
+      "bytes": 8187
+    },
+    {
+      "path": "sprites/prop-clockmaker-findings-drawers.svg",
+      "sha256": "c4d94e377af11cddada8032966bf1cae08cef71022bd8aa2d6449e64c4d090a6",
+      "bytes": 8573
+    },
+    {
+      "path": "sprites/prop-clockmaker-tooth-indexer.png",
+      "sha256": "fe1762661259f95026fd498cbdea156c93125bf830234ba403820fc65b925eab",
+      "bytes": 13450
+    },
+    {
+      "path": "sprites/prop-clockmaker-tooth-indexer.svg",
+      "sha256": "863d0b411b14515a21dead6836bdf69dd182944dd9b06d991ebc191982322ef6",
+      "bytes": 6027
+    },
+    {
+      "path": "sprites/prop-clockmaker-turret-movement.png",
+      "sha256": "d87fe5aabdb42fb8eed9d911716e09d61e1bb452a9e34ddb386f011069c33e08",
+      "bytes": 12712
+    },
+    {
+      "path": "sprites/prop-clockmaker-turret-movement.svg",
+      "sha256": "b417f8efd2f69856fc0b292b6ef05c9f08f862bf8f4cf5c1bd838104388fac27",
+      "bytes": 6658
+    },
+    {
+      "path": "sprites/prop-clockmaker-weight-hangboard.png",
+      "sha256": "5129e77483cf064f41976ef82a20daec993648f7317a71a1bec5d7ff063ef918",
+      "bytes": 9137
+    },
+    {
+      "path": "sprites/prop-clockmaker-weight-hangboard.svg",
+      "sha256": "c16da1c11acd4cacd33cedb1f2f832e7133b970c8160ff4bd16d861af0a7e26b",
+      "bytes": 8143
+    }
+  ]
+}

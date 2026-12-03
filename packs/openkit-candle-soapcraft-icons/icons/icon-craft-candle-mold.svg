@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-craft-candle-mold">
+  <!-- Open Kit CC0 original geometry: fluted tin cylindrical pillar candle mold with a conical tip, a brass side handle and a cotton wick threaded through the center. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-craft-candle-mold</title>
+  <g transform="translate(-16 16)">
+  <path d="M176 128 C220 124 220 176 176 172" fill="none" stroke="#1c161e" stroke-width="20" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M176 128 C220 124 220 176 176 172" fill="none" stroke="#c8963a" stroke-width="11" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M184 128 C208 130 212 148 206 158" fill="none" stroke="#fff0b0" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" opacity="0.85"/>
+  <path d="M76 104 V198 Q128 222 180 198 V104 Z" fill="#a6b2c0" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M84 106 H90 V204 H84 Z" fill="#d2dce8" opacity="0.85"/>
+  <path d="M96 106 H102 V204 H96 Z" fill="#6e7884" opacity="0.45"/>
+  <path d="M108 106 H114 V204 H108 Z" fill="#d2dce8" opacity="0.85"/>
+  <path d="M120 106 H126 V204 H120 Z" fill="#6e7884" opacity="0.45"/>
+  <path d="M132 106 H138 V204 H132 Z" fill="#d2dce8" opacity="0.85"/>
+  <path d="M144 106 H150 V204 H144 Z" fill="#6e7884" opacity="0.45"/>
+  <path d="M156 106 H162 V204 H156 Z" fill="#d2dce8" opacity="0.85"/>
+  <path d="M168 106 H174 V204 H168 Z" fill="#6e7884" opacity="0.45"/>
+  <path d="M82 108 V202" fill="none" stroke="#6e7884" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" opacity="0.7"/>
+  <path d="M94 108 V202" fill="none" stroke="#6e7884" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" opacity="0.7"/>
+  <path d="M106 108 V202" fill="none" stroke="#6e7884" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" opacity="0.7"/>
+  <path d="M118 108 V202" fill="none" stroke="#6e7884" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" opacity="0.7"/>
+  <path d="M130 108 V202" fill="none" stroke="#6e7884" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" opacity="0.7"/>
+  <path d="M142 108 V202" fill="none" stroke="#6e7884" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" opacity="0.7"/>
+  <path d="M154 108 V202" fill="none" stroke="#6e7884" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" opacity="0.7"/>
+  <path d="M166 108 V202" fill="none" stroke="#6e7884" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" opacity="0.7"/>
+  <path d="M178 108 V202" fill="none" stroke="#6e7884" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" opacity="0.7"/>
+  <path d="M80 108 H92 V200 H80 Z" fill="#f2f6fa" opacity="0.0"/>
+  <path d="M70 96 H186 V114 Q128 128 70 114 Z" fill="#d2dce8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M76 99 H182 V104 H76 Z" fill="#f2f6fa" opacity="0.85"/>
+  <path d="M76 98 L112 46 Q128 40 144 46 L180 98 Q128 112 76 98 Z" fill="#d2dce8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M92 90 L114 54 L122 52 L104 94 Z" fill="#f2f6fa" opacity="0.85"/>
+  <path d="M150 52 L176 94 Q160 100 146 102 Z" fill="#6e7884" opacity="0.45"/>
+  <ellipse cx="128" cy="44" rx="14" ry="7" fill="#c8963a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M128 42 C126 30 130 22 128 12" fill="none" stroke="#1c161e" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 42 C126 30 130 22 128 12" fill="none" stroke="#e8d8b0" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 40 C127 30 129 22 128 14" fill="none" stroke="#c4aa78" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 4" opacity="0.9"/>
+  </g>
+</svg>

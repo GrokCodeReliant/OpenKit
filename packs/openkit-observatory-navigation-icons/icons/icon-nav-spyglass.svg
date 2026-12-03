@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-nav-spyglass">
+  <!-- Open Kit CC0 original geometry: extended brass and leather handheld telescope angled diagonally with a glass lens glare. Inventory icon; visual center alignment on 256 canvas (not an engine ground pivot). No fonts/scripts/external refs. -->
+  <title>icon-nav-spyglass</title>
+  <g transform="rotate(-35 128 128)">
+  <path d="M14 116 H50 V140 H14 Z" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M18 120 H48 V126 H18 Z" fill="#f0d890" />
+  <path d="M10 113 H20 V143 H10 Z" fill="#6a4a24" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M50 112 H88 V144 H50 Z" fill="#d4aa58" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M54 116 H86 V123 H54 Z" fill="#f0d890" />
+  <path d="M88 107 H146 V149 H88 Z" fill="#4a2e26" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M92 112 H144 V120 H92 Z" fill="#7a4c3a" />
+  <path d="M98 110 V146" fill="none" stroke="#2a1a18" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M110 110 V146" fill="none" stroke="#2a1a18" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M122 110 V146" fill="none" stroke="#2a1a18" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M134 110 V146" fill="none" stroke="#2a1a18" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M84 105 H94 V151 H84 Z" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M140 105 H150 V151 H140 Z" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M150 102 H200 V154 H150 Z" fill="#d4aa58" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M154 107 H198 V117 H154 Z" fill="#f0d890" />
+  <path d="M154 142 H198 V149 H154 Z" fill="#6a4a24" />
+  <path d="M200 102 L222 92 V164 L200 154 Z" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M204 104 L220 96 V106 L204 111 Z" fill="#f0d890" />
+  <ellipse cx="226" cy="128" rx="11" ry="36" fill="#6a4a24" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <ellipse cx="226" cy="128" rx="7" ry="29" fill="#2c5a78" />
+  <ellipse cx="224" cy="120" rx="3" ry="15" fill="#d8eef0" />
+  <ellipse cx="228" cy="142" rx="2" ry="6" fill="#9cc4d0" />
+  </g>
+</svg>

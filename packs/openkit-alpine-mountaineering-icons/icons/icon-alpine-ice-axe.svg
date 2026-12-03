@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-alpine-ice-axe">
+  <!-- Open Kit CC0 original geometry: classic alpine mountaineering ice axe with a serrated curved steel pick, a flat adze, an ash shaft with a crimson grip wrap, a bottom spike and a blue wrist leash. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-alpine-ice-axe</title>
+  <g transform="translate(-2 4) rotate(12 128 128) translate(128 128) scale(0.88) translate(-128 -128)">
+  <path d="M120 70 C86 78 84 122 126 128" fill="none" stroke="#1c161e" stroke-width="11" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M120 70 C86 78 84 122 126 128" fill="none" stroke="#2858d0" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M120 66 H136 V206 H120 Z" fill="#dcb882" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M123 70 H127 V204 H123 Z" fill="#f4deb0" opacity="0.9"/>
+  <path d="M132 70 H135 V204 H132 Z" fill="#b48c58" opacity="0.5"/>
+  <path d="M118 150 H138 V176 H118 Z" fill="#c81e3c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M120 156 H136 M120 162 H136 M120 168 H136" fill="none" stroke="#7a0c1c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="0.6"/>
+  <path d="M118 206 H138 L132 244 Q128 248 124 244 Z" fill="#a0abba" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M121 210 H126 L127 240 Z" fill="#d4dde8" opacity="0.9"/>
+  <path d="M128 40 C96 30 54 48 28 108 L48 108 C64 76 94 68 128 76 Z" fill="#a0abba" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M49.0 97.0 L54.0 109.0 L60.0 95.0 Z" fill="#d4dde8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  <path d="M59.0 91.4 L64.0 103.4 L70.0 89.4 Z" fill="#d4dde8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  <path d="M69.0 85.8 L74.0 97.8 L80.0 83.8 Z" fill="#d4dde8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  <path d="M79.0 80.2 L84.0 92.2 L90.0 78.2 Z" fill="#d4dde8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  <path d="M89.0 74.6 L94.0 86.6 L100.0 72.6 Z" fill="#d4dde8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  <path d="M99.0 69.0 L104.0 81.0 L110.0 67.0 Z" fill="#d4dde8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  <path d="M128 42 C150 36 186 42 206 66 L196 80 C176 66 152 64 128 74 Z" fill="#a0abba" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M132 48 C152 44 178 48 196 62 L192 66 C174 56 152 54 132 58 Z" fill="#f6f9fc" opacity="0.95"/>
+  <path d="M112 38 H146 V76 H112 Z" fill="#d4dde8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M116 42 H123 V72 H116 Z" fill="#f6f9fc" opacity="0.9"/>
+  <circle cx="131" cy="57" r="5" fill="#0c1016" />
+  </g>
+</svg>

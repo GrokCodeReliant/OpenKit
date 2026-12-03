@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-coffee-french-press">
+  <!-- Open Kit CC0 original geometry: glass plunger press coffee pot with dark brewed coffee, steel base and rim bands, a spouted lid, a round plunger knob and a black side handle. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-coffee-french-press</title>
+  <g transform="translate(0 10) translate(128 128) scale(0.86) translate(-128 -128)">
+  <path d="M160 98 C206 96 206 190 160 188" fill="none" stroke="#1c161e" stroke-width="24" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M160 98 C206 96 206 190 160 188" fill="none" stroke="#202833" stroke-width="14" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M166 106 C192 108 196 140 190 158" fill="none" stroke="#8a98a8" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+  <path d="M70 64 H160 V212 H70 Z" fill="#cfe8ee" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M73 112 H157 V210 H73 Z" fill="#3a1c10" />
+  <path d="M73 112 H157 V120 H73 Z" fill="#9a4e24" />
+  <path d="M73 196 H157 V210 H73 Z" fill="#22100a" opacity="0.8"/>
+  <path d="M78 70 H90 V206 H78 Z" fill="#f2fcff" opacity="0.85"/>
+  <path d="M150 70 H157 V208 H150 Z" fill="#9cc4d0" opacity="0.55"/>
+  <path d="M70 64 H160 V212 H70 Z" fill="none" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M62 54 H168 V72 H62 Z" fill="#a0abba" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M66 58 H110 V66 H66 Z" fill="#f6f9fc" opacity="0.9"/>
+  <path d="M62 54 L50 62 V72 H62 Z" fill="#a0abba" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M62 204 H168 V228 Q168 236 160 236 H70 Q62 236 62 228 Z" fill="#a0abba" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M68 208 H100 V224 H68 Z" fill="#f6f9fc" opacity="0.9"/>
+  <path d="M70 40 H160 Q164 40 164 46 V54 H66 V46 Q66 40 70 40 Z" fill="#d4dde8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M74 43 H96 V51 H74 Z" fill="#f6f9fc" opacity="0.9"/>
+  <path d="M108 18 H122 V40 H108 Z" fill="#a0abba" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <circle cx="115" cy="16" r="15" fill="#6a2c12" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <ellipse cx="110" cy="10" rx="6" ry="3.6" fill="#e8b050" transform="rotate(-30 110 10)" />
+  </g>
+</svg>

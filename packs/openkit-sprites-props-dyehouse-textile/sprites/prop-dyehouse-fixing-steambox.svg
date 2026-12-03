@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-dyehouse-fixing-steambox">
+  <!-- Open Kit CC0 original geometry: stained oak fabric fixing steambox on straight legs with verdigris copper bands a brass pressure gauge a vent pipe and rising steam wisps. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-dyehouse-fixing-steambox</title>
+  <ellipse cx="128" cy="222" rx="100" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <rect x="54" y="170" width="12" height="36" rx="1" fill="#5a4228" stroke="#1c161e" stroke-width="4.2" stroke-linejoin="round"/>
+  <rect x="184" y="170" width="12" height="36" rx="1" fill="#5a4228" stroke="#1c161e" stroke-width="4.2" stroke-linejoin="round"/>
+  <polygon points="208,92 220,86 220,166 208,172" fill="#5a4228" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="42,92 54,86 220,86 208,92" fill="#ae8c66" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="42" y="92" width="166" height="80" rx="0" fill="#8a6a48" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="42" y="104" width="166" height="8" rx="1" fill="#4a9a88" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="42" y="154" width="166" height="8" rx="1" fill="#4a9a88" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="60" cy="108" r="1.8" fill="#86c8b4" stroke="#1c161e" stroke-width="1.2"/>
+  <circle cx="60" cy="158" r="1.8" fill="#86c8b4" stroke="#1c161e" stroke-width="1.2"/>
+  <circle cx="100" cy="108" r="1.8" fill="#86c8b4" stroke="#1c161e" stroke-width="1.2"/>
+  <circle cx="100" cy="158" r="1.8" fill="#86c8b4" stroke="#1c161e" stroke-width="1.2"/>
+  <circle cx="150" cy="108" r="1.8" fill="#86c8b4" stroke="#1c161e" stroke-width="1.2"/>
+  <circle cx="150" cy="158" r="1.8" fill="#86c8b4" stroke="#1c161e" stroke-width="1.2"/>
+  <circle cx="190" cy="108" r="1.8" fill="#86c8b4" stroke="#1c161e" stroke-width="1.2"/>
+  <circle cx="190" cy="158" r="1.8" fill="#86c8b4" stroke="#1c161e" stroke-width="1.2"/>
+  <polygon points="212,80 222,75 222,87 212,92" fill="#5a4228" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round" />
+  <polygon points="38,80 48,75 222,75 212,80" fill="#ae8c66" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round" />
+  <rect x="38" y="80" width="174" height="12" rx="0" fill="#ae8c66" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round"/>
+  <rect x="112" y="72" width="28" height="8" rx="3" fill="#d8aa44" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="178" y="52" width="10" height="30" rx="2" fill="#2a6a5a" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round"/>
+  <ellipse cx="84" cy="132" rx="15" ry="15" fill="#ece2cc" stroke="#1c161e" stroke-width="3.6" />
+  <circle cx="84" cy="132" r="15" fill="none" stroke="#d8aa44" stroke-width="3"/>
+  <ellipse cx="74.6" cy="128.6" rx="1" ry="1" fill="#3e3e46" />
+  <ellipse cx="76.7" cy="125.2" rx="1" ry="1" fill="#3e3e46" />
+  <ellipse cx="79.9" cy="122.9" rx="1" ry="1" fill="#3e3e46" />
+  <ellipse cx="83.8" cy="122" rx="1" ry="1" fill="#3e3e46" />
+  <ellipse cx="87.7" cy="122.7" rx="1" ry="1" fill="#3e3e46" />
+  <ellipse cx="91.1" cy="124.9" rx="1" ry="1" fill="#3e3e46" />
+  <ellipse cx="93.3" cy="128.3" rx="1" ry="1" fill="#3e3e46" />
+  <path d="M84 132 L92 124" stroke="#a82a2e" stroke-width="2" stroke-linecap="round"/>
+  <ellipse cx="84" cy="132" rx="2" ry="2" fill="#9a6e1a" />
+  <path d="M183 48 Q176 38 184 30 Q190 24 186 18" fill="none" stroke="#ffffff" stroke-opacity="0.8" stroke-width="5" stroke-linecap="round"/>
+  <path d="M168 50 Q162 42 168 34" fill="none" stroke="#ffffff" stroke-opacity="0.6" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>

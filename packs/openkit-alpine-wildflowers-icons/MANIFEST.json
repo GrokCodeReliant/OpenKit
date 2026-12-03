@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-alpine-wildflowers-icons",
+  "family": "alpine-wildflowers-icons",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "inventory icon visual-center on an untrimmed 256x256 canvas",
+  "layout": "icons/<name>.svg + icons/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and carry their own listing",
+  "items": [
+    {
+      "id": "icon-alpflower-arnica",
+      "kind": "icon",
+      "function": "sunny bright-yellow mountain arnica daisy head with eleven bold notched petals around a warm ochre disk",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-alpflower-arnica.svg",
+      "png": "icons/icon-alpflower-arnica.png",
+      "sha256_svg": "7dc196deb7846a553ce64ee46231941be2e12cf6b4125c29bd75958bd6ef06cd",
+      "bytes_svg": 5974,
+      "sha256_png": "e59970a86ca8b6911e477b0974a4089eeb108d1196f0a11ea6d901ff42b0f43b",
+      "bytes_png": 21120
+    },
+    {
+      "id": "icon-alpflower-castilleja",
+      "kind": "icon",
+      "function": "two vibrant scarlet-orange tufted castilleja bract plumes rising on fanning stems from narrow lance-shaped olive leaves",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-alpflower-castilleja.svg",
+      "png": "icons/icon-alpflower-castilleja.png",
+      "sha256_svg": "9f12ebfebf3095b0ea7baf2106b6a4c9a3e2c0ec615b5dc7baa1d394fcf31b8e",
+      "bytes_svg": 10338,
+      "sha256_png": "124498c7bc81e22e141e9c43fe0ee75dad8748cc61e699986e7213cafb53f27e",
+      "bytes_png": 21506
+    },
+    {
+      "id": "icon-alpflower-columbine",
+      "kind": "icon",
+      "function": "blue and ivory mountain columbine blossom with five pointed blue sepals, five cupped ivory petals and a golden stamen cluster",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-alpflower-columbine.svg",
+      "png": "icons/icon-alpflower-columbine.png",
+      "sha256_svg": "2a509b5cf71ef2eca25af531f1737699e6b5a9d08102102e7e19b1c585fdc392",
+      "bytes_svg": 5898,
+      "sha256_png": "fed3c0a98eb616a2dfc666c669bf283388d10a8c7ac49825c7ce6e9ba4841e52",
+      "bytes_png": 18515
+    },
+    {
+      "id": "icon-alpflower-erythronium",
+      "kind": "icon",
+      "function": "nodding golden-yellow glacier erythronium with six reflexed petals and dangling stamens on an arching slender stem over two broad leaves",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-alpflower-erythronium.svg",
+      "png": "icons/icon-alpflower-erythronium.png",
+      "sha256_svg": "ba6ecf694a834a22e556394709fd73102e39112ead2a80d4fc2fd4a5b00a8c37",
+      "bytes_svg": 5496,
+      "sha256_png": "313dc0a98c6ec6b7577e93ba4e834720eb73acb0c31030ec574c0c59da13f243",
+      "bytes_png": 17877
+    },
+    {
+      "id": "icon-alpflower-fireweed",
+      "kind": "icon",
+      "function": "tall magenta-pink fireweed raceme with staggered open five-petal blooms below and closed buds near its curving tip",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-alpflower-fireweed.svg",
+      "png": "icons/icon-alpflower-fireweed.png",
+      "sha256_svg": "93c0de0f60823f4c4ae8f1f9271826b30bbac5256c0a9f722547f901b9cc915c",
+      "bytes_svg": 9446,
+      "sha256_png": "4891f893e8c93e5b72bc93eb1c9e12561f3234b4727c652bdc4a92f4090e87cc",
+      "bytes_png": 21473
+    },
+    {
+      "id": "icon-alpflower-gentian",
+      "kind": "icon",
+      "function": "deep cobalt-blue alpine gentian trumpet opening into five flared pointed lobes above a fan of narrow olive basal leaves",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-alpflower-gentian.svg",
+      "png": "icons/icon-alpflower-gentian.png",
+      "sha256_svg": "65fedd21d33046d321f380c3e631401d6dc0109c8ae5ae5beb5935fe7b4cdd3f",
+      "bytes_svg": 4809,
+      "sha256_png": "967fcf47411e38690a57ade93d71b5cbb671bf1b5a699eb754cc9b93c6206b30",
+      "bytes_png": 20825
+    },
+    {
+      "id": "icon-alpflower-lupine",
+      "kind": "icon",
+      "function": "upright tapered purple and indigo alpine lupine spire of stacked pea-like blossom tiers over two palmate leaves of seven leaflets",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-alpflower-lupine.svg",
+      "png": "icons/icon-alpflower-lupine.png",
+      "sha256_svg": "b5f67d98553e003f9f98cccba8745f506e778eaae234553054479dae0cd6d71e",
+      "bytes_svg": 10836,
+      "sha256_png": "1b0f29314b80ee8cfeb5af45953f818c74295a9d29c77570063759a5d25a3e61",
+      "bytes_png": 21501
+    },
+    {
+      "id": "icon-alpflower-pulsatilla",
+      "kind": "icon",
+      "function": "silky lavender-violet pulsatilla cup of six petals around a fuzzy golden center, with a silvery-green feathery collar on a downy stem",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-alpflower-pulsatilla.svg",
+      "png": "icons/icon-alpflower-pulsatilla.png",
+      "sha256_svg": "287dd685e1f9836baaec4b8c97d66a5c291e598cfa06a9f657a1a664781f97d4",
+      "bytes_svg": 11680,
+      "sha256_png": "18111e1e56910d054766ca2f26d75808fd6be50681d5cc01705e0c3e19094ae1",
+      "bytes_png": 13645
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "4aa0a091f3ef6925d528ab557c7b17cec8fc5126f5195c219a0c7794a68da2bf",
+      "bytes": 1664
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "cfeb33cb2ab515064af9c2616e49c1a0bfdb98ff728339415acf2cccd2dee69f",
+      "bytes": 992
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "4f68d6004e0fe3b0ba9880ee7af8c28756b48492fbce3c118a86743352e6e31e",
+      "bytes": 3318
+    },
+    {
+      "path": "icons/icon-alpflower-arnica.png",
+      "sha256": "e59970a86ca8b6911e477b0974a4089eeb108d1196f0a11ea6d901ff42b0f43b",
+      "bytes": 21120
+    },
+    {
+      "path": "icons/icon-alpflower-arnica.svg",
+      "sha256": "7dc196deb7846a553ce64ee46231941be2e12cf6b4125c29bd75958bd6ef06cd",
+      "bytes": 5974
+    },
+    {
+      "path": "icons/icon-alpflower-castilleja.png",
+      "sha256": "124498c7bc81e22e141e9c43fe0ee75dad8748cc61e699986e7213cafb53f27e",
+      "bytes": 21506
+    },
+    {
+      "path": "icons/icon-alpflower-castilleja.svg",
+      "sha256": "9f12ebfebf3095b0ea7baf2106b6a4c9a3e2c0ec615b5dc7baa1d394fcf31b8e",
+      "bytes": 10338
+    },
+    {
+      "path": "icons/icon-alpflower-columbine.png",
+      "sha256": "fed3c0a98eb616a2dfc666c669bf283388d10a8c7ac49825c7ce6e9ba4841e52",
+      "bytes": 18515
+    },
+    {
+      "path": "icons/icon-alpflower-columbine.svg",
+      "sha256": "2a509b5cf71ef2eca25af531f1737699e6b5a9d08102102e7e19b1c585fdc392",
+      "bytes": 5898
+    },
+    {
+      "path": "icons/icon-alpflower-erythronium.png",
+      "sha256": "313dc0a98c6ec6b7577e93ba4e834720eb73acb0c31030ec574c0c59da13f243",
+      "bytes": 17877
+    },
+    {
+      "path": "icons/icon-alpflower-erythronium.svg",
+      "sha256": "ba6ecf694a834a22e556394709fd73102e39112ead2a80d4fc2fd4a5b00a8c37",
+      "bytes": 5496
+    },
+    {
+      "path": "icons/icon-alpflower-fireweed.png",
+      "sha256": "4891f893e8c93e5b72bc93eb1c9e12561f3234b4727c652bdc4a92f4090e87cc",
+      "bytes": 21473
+    },
+    {
+      "path": "icons/icon-alpflower-fireweed.svg",
+      "sha256": "93c0de0f60823f4c4ae8f1f9271826b30bbac5256c0a9f722547f901b9cc915c",
+      "bytes": 9446
+    },
+    {
+      "path": "icons/icon-alpflower-gentian.png",
+      "sha256": "967fcf47411e38690a57ade93d71b5cbb671bf1b5a699eb754cc9b93c6206b30",
+      "bytes": 20825
+    },
+    {
+      "path": "icons/icon-alpflower-gentian.svg",
+      "sha256": "65fedd21d33046d321f380c3e631401d6dc0109c8ae5ae5beb5935fe7b4cdd3f",
+      "bytes": 4809
+    },
+    {
+      "path": "icons/icon-alpflower-lupine.png",
+      "sha256": "1b0f29314b80ee8cfeb5af45953f818c74295a9d29c77570063759a5d25a3e61",
+      "bytes": 21501
+    },
+    {
+      "path": "icons/icon-alpflower-lupine.svg",
+      "sha256": "b5f67d98553e003f9f98cccba8745f506e778eaae234553054479dae0cd6d71e",
+      "bytes": 10836
+    },
+    {
+      "path": "icons/icon-alpflower-pulsatilla.png",
+      "sha256": "18111e1e56910d054766ca2f26d75808fd6be50681d5cc01705e0c3e19094ae1",
+      "bytes": 13645
+    },
+    {
+      "path": "icons/icon-alpflower-pulsatilla.svg",
+      "sha256": "287dd685e1f9836baaec4b8c97d66a5c291e598cfa06a9f657a1a664781f97d4",
+      "bytes": 11680
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "03fdd16b3fff8ff6c8a7331fc806ec4a555674a8b011f424e682b6cb9a8ee1c2",
+      "bytes": 221252
+    }
+  ]
+}

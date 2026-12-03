@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-crypt-iron-portcullis">
+  <!-- Open Kit CC0 original geometry: arched grey dungeon stone doorway frame enclosing parallel vertical iron bars over a deep charcoal archway opening. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-crypt-iron-portcullis</title>
+  <defs><clipPath id="op"><path d="M80 200 V104 Q80 66 128 66 Q176 66 176 104 V200 Z"/></clipPath></defs>
+  <ellipse cx="126" cy="222" rx="104" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <path d="M44 200 V100 Q44 32 128 32 Q212 32 212 100 V200 Z" fill="#a4a8b4" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M80 200 V104 Q80 66 128 66 Q176 66 176 104 V200 Z" fill="#22232c" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="128" cy="170" rx="38" ry="30" fill="#5a6a90" fill-opacity="0.18" clip-path="url(#op)"/>
+  <g clip-path="url(#op)"><rect x="90" y="60" width="8" height="142" fill="#6e6e80" stroke="#1c161e" stroke-width="2.4"/><rect x="91.8" y="60" width="2" height="142" fill="#c8c8d8" fill-opacity="0.8"/></g>
+  <g clip-path="url(#op)"><rect x="102" y="60" width="8" height="142" fill="#6e6e80" stroke="#1c161e" stroke-width="2.4"/><rect x="103.8" y="60" width="2" height="142" fill="#c8c8d8" fill-opacity="0.8"/></g>
+  <g clip-path="url(#op)"><rect x="114" y="60" width="8" height="142" fill="#6e6e80" stroke="#1c161e" stroke-width="2.4"/><rect x="115.8" y="60" width="2" height="142" fill="#c8c8d8" fill-opacity="0.8"/></g>
+  <g clip-path="url(#op)"><rect x="126" y="60" width="8" height="142" fill="#6e6e80" stroke="#1c161e" stroke-width="2.4"/><rect x="127.8" y="60" width="2" height="142" fill="#c8c8d8" fill-opacity="0.8"/></g>
+  <g clip-path="url(#op)"><rect x="138" y="60" width="8" height="142" fill="#6e6e80" stroke="#1c161e" stroke-width="2.4"/><rect x="139.8" y="60" width="2" height="142" fill="#c8c8d8" fill-opacity="0.8"/></g>
+  <g clip-path="url(#op)"><rect x="150" y="60" width="8" height="142" fill="#6e6e80" stroke="#1c161e" stroke-width="2.4"/><rect x="151.8" y="60" width="2" height="142" fill="#c8c8d8" fill-opacity="0.8"/></g>
+  <g clip-path="url(#op)"><rect x="162" y="60" width="8" height="142" fill="#6e6e80" stroke="#1c161e" stroke-width="2.4"/><rect x="163.8" y="60" width="2" height="142" fill="#c8c8d8" fill-opacity="0.8"/></g>
+  <path d="M80 200 V104 Q80 66 128 66 Q176 66 176 104 V200 Z" fill="none" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round" stroke-linecap="round" />
+  <polygon points="110,34 146,34 140,66 116,66" fill="#cdd0da" stroke="#1c161e" stroke-width="4" stroke-linejoin="round" />
+  <rect x="50" y="96" width="20" height="2.4" fill="#6e7280" fill-opacity="0.8"/><rect x="186" y="104" width="20" height="2.4" fill="#6e7280" fill-opacity="0.8"/>
+  <rect x="56" y="132" width="20" height="2.4" fill="#6e7280" fill-opacity="0.8"/><rect x="190" y="140" width="20" height="2.4" fill="#6e7280" fill-opacity="0.8"/>
+  <rect x="50" y="168" width="20" height="2.4" fill="#6e7280" fill-opacity="0.8"/><rect x="186" y="176" width="20" height="2.4" fill="#6e7280" fill-opacity="0.8"/>
+  <path d="M50 100 Q50 52 100 40" fill="none" stroke="#ffffff" stroke-opacity="0.4" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="222,198 222,198 222,212 222,212" fill="#4e525e" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="34,198 34,198 222,198 222,198" fill="#a0a4b2" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="34" y="198" width="188" height="14" rx="0" fill="#7a7e8c" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M36 198 Q43.2 192 52.2 195.0 Q61.2 191.4 72 198 Q61.2 201.0 54.0 199.8 Q43.2 201.6 36 198 Z" fill="#6a8a44" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M43.2 195.6 Q48.6 193.2 54.0 195.6" fill="none" stroke="#9ab868" stroke-width="2" stroke-linecap="round"/>
+  <path d="M180 198 Q187.6 192 197.1 195.0 Q206.6 191.4 218 198 Q206.6 201.0 199.0 199.8 Q187.6 201.6 180 198 Z" fill="#6a8a44" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M187.6 195.6 Q193.3 193.2 199.0 195.6" fill="none" stroke="#9ab868" stroke-width="2" stroke-linecap="round"/>
+  <path d="M204 120 L198 134 L204 146" fill="none" stroke="#6e7280" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+</svg>

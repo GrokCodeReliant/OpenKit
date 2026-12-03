@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-mine-pickaxe">
+  <!-- Open Kit CC0 original geometry: angled forged-steel miner's pickaxe with a curved pointed pick tip, a broad chisel back, a dark iron eye collar, and a sturdy ashwood handle. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-mine-pickaxe</title>
+  <g transform="translate(-22 4) rotate(38 128 128) translate(128 128) scale(0.86) translate(-128 -128)">
+  <path d="M118 80 H138 L142 226 Q128 244 114 226 Z" fill="#c28c48" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M121 90 H127 L126 226 H121 Z" fill="#fbe2a8" opacity="0.9"/>
+  <path d="M132 90 H137 L140 222 H134 Z" fill="#8a5a28" opacity="0.55"/>
+  <path d="M118 150 H138" fill="none" stroke="#8a5a28" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M118 190 H138" fill="none" stroke="#8a5a28" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M108 52 C74 44 36 62 14 112 C46 84 78 80 108 86 Z" fill="#767e88" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M104 54 C74 50 44 62 26 90 C56 70 84 68 106 70 Z" fill="#e4e8ee" opacity="0.8"/>
+  <path d="M148 50 C176 48 204 50 232 56 L238 98 C206 96 176 92 148 86 Z" fill="#767e88" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M152 54 C178 52 204 54 226 58 L228 70 C204 68 178 66 152 66 Z" fill="#a8b0ba" opacity="0.9"/>
+  <path d="M152 82 C178 88 206 92 234 94 L236 84 C206 82 178 78 152 74 Z" fill="#454c54" opacity="0.55"/>
+  <path d="M104 42 H152 V98 H104 Z" fill="#454c54" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M108 46 H118 V94 H108 Z" fill="#767e88" opacity="0.9"/>
+  <circle cx="128" cy="56" r="3.5" fill="#a8b0ba" />
+  <circle cx="128" cy="86" r="3.5" fill="#a8b0ba" />
+  </g>
+</svg>

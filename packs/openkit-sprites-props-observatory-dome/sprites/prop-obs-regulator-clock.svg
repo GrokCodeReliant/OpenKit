@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-obs-regulator-clock">
+  <!-- Open Kit CC0 original geometry: tall narrow mahogany astronomical regulator clock with a round ivory dial v shaped hands and a brass pendulum in the lower glass window. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-obs-regulator-clock</title>
+  <ellipse cx="126" cy="222" rx="84" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 13)">
+  <polygon points="158,60 170,54 170,196 158,206" fill="#5a2216" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="98" y="58" width="60" height="148" rx="0" fill="#8a3a26" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="90" y="190" width="76" height="18" rx="0" fill="#5a2216" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round"/>
+  <rect x="94" y="184" width="68" height="8" rx="0" fill="#b0583a" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M92 60 L92 44 Q92 22 128 22 Q164 22 164 44 L164 60 Z" fill="#8a3a26" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="128" cy="14" rx="5" ry="5" fill="#d8aa44" stroke="#1c161e" stroke-width="3.4" />
+  <rect x="88" y="56" width="80" height="8" rx="2" fill="#b0583a" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <ellipse cx="128" cy="46" rx="26" ry="26" fill="#d8aa44" stroke="#1c161e" stroke-width="4.8" />
+  <ellipse cx="128" cy="46" rx="22" ry="22" fill="#f6efd8" stroke="#1c161e" stroke-width="3.2" />
+  <circle cx="128.0" cy="29.0" r="1.7" fill="#10183a"/>
+  <circle cx="136.5" cy="31.3" r="1.7" fill="#10183a"/>
+  <circle cx="142.7" cy="37.5" r="1.7" fill="#10183a"/>
+  <circle cx="145.0" cy="46.0" r="1.7" fill="#10183a"/>
+  <circle cx="142.7" cy="54.5" r="1.7" fill="#10183a"/>
+  <circle cx="136.5" cy="60.7" r="1.7" fill="#10183a"/>
+  <circle cx="128.0" cy="63.0" r="1.7" fill="#10183a"/>
+  <circle cx="119.5" cy="60.7" r="1.7" fill="#10183a"/>
+  <circle cx="113.3" cy="54.5" r="1.7" fill="#10183a"/>
+  <circle cx="111.0" cy="46.0" r="1.7" fill="#10183a"/>
+  <circle cx="113.3" cy="37.5" r="1.7" fill="#10183a"/>
+  <circle cx="119.5" cy="31.3" r="1.7" fill="#10183a"/>
+  <path d="M128 46 L128 30" fill="none" stroke="#1c161e" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 46 L128 30" fill="none" stroke="#10183a" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 46 L116 33" fill="none" stroke="#1c161e" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 46 L116 33" fill="none" stroke="#10183a" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="128" cy="46" rx="3.4" ry="3.4" fill="#d8aa44" stroke="#1c161e" stroke-width="2.4" />
+  <rect x="108" y="92" width="40" height="82" rx="3" fill="#10183a" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round"/>
+  <rect x="112" y="96" width="32" height="74" rx="0" fill="#bfe8f0"/>
+  <rect x="112" y="96" width="32" height="74" fill="#1e2a5a" fill-opacity="0.7"/>
+  <rect x="115" y="98" width="4" height="68" fill="#ffffff" fill-opacity="0.35"/>
+  <path d="M128 96 L128 146" fill="none" stroke="#d8aa44" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="128" cy="152" rx="10" ry="10" fill="#d8aa44" stroke="#1c161e" stroke-width="3.6" />
+  <ellipse cx="125" cy="149" rx="3" ry="2.6" fill="#ffffff" fill-opacity="0.7"/>
+  <rect x="112" y="76" width="32" height="12" rx="2" fill="#b0583a" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  </g>
+</svg>

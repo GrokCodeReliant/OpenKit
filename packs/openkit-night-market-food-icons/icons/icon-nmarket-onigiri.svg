@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-nmarket-onigiri">
+  <!-- Open Kit CC0 original geometry: plump rounded ivory rice triangle with grain flecks, wrapped at its base in a crisp dark-emerald nori band. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-nmarket-onigiri</title>
+  <g transform="translate(0 4) translate(128 128) scale(0.96) translate(-128 -128)">
+  <path d="M128 34 C146 34 160 50 176 78 L214 150 C230 182 214 214 180 214 L76 214 C42 214 26 182 42 150 L80 78 C96 50 110 34 128 34 Z" fill="#f6eedc" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M118 52 C102 76 84 110 68 146 C64 156 64 168 70 176 C80 140 100 100 124 60 Z" fill="#fffcf4" opacity="0.95"/>
+  <ellipse cx="120" cy="90" rx="3.4" ry="2" fill="#d8ccb0" />
+  <ellipse cx="140" cy="104" rx="3.4" ry="2" fill="#d8ccb0" />
+  <ellipse cx="108" cy="120" rx="3.4" ry="2" fill="#d8ccb0" />
+  <ellipse cx="150" cy="132" rx="3.4" ry="2" fill="#d8ccb0" />
+  <ellipse cx="96" cy="146" rx="3.4" ry="2" fill="#d8ccb0" />
+  <ellipse cx="164" cy="154" rx="3.4" ry="2" fill="#d8ccb0" />
+  <ellipse cx="128" cy="72" rx="3.4" ry="2" fill="#d8ccb0" />
+  <ellipse cx="82" cy="170" rx="3.4" ry="2" fill="#d8ccb0" />
+  <path d="M92 150 L164 150 L170 214 L86 214 Z" fill="#24503a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M100 160 L102 206" fill="none" stroke="#122a1e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M156 160 L154 206" fill="none" stroke="#122a1e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+</svg>

@@ -1,0 +1,311 @@
+{
+  "pack": "openkit-tiles-alpine-highlands",
+  "family": "tiles-alpine-highlands",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "tiling_convention": "world-grid tiles on an untrimmed 256x256 canvas; seamless-xy tiles wrap on both axes, seamless-x tiles wrap on the horizontal axis, overlay tiles keep alpha for placement on any floor",
+  "layout": "tiles/<name>.svg + tiles/<name>.png; sheet/CONTACT_SHEET.png; sheet/SEAM_PREVIEW.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and sit outside in files[]",
+  "items": [
+    {
+      "id": "tile-alpine-heather-moss",
+      "kind": "tile",
+      "function": "seamless low mounded purple-mauve heather clumps on soft olive moss",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-alpine-heather-moss.svg",
+      "png": "tiles/tile-alpine-heather-moss.png",
+      "sha256_svg": "87a2c214412e757d6b87a2fbd534e7152c291b527fc2eb67992c6de9c01f2d0c",
+      "bytes_svg": 548871,
+      "sha256_png": "6cf4e572972feb65437863753b2eefc5d39c2d0a72e84db9c279308578864fa4",
+      "bytes_png": 81697
+    },
+    {
+      "id": "tile-alpine-granite-scree",
+      "kind": "tile",
+      "function": "seamless loose angular blue-grey granite scree shards and pebbles of mixed sizes",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-alpine-granite-scree.svg",
+      "png": "tiles/tile-alpine-granite-scree.png",
+      "sha256_svg": "30f038638fc4b6cabeed36eb145be76a8b794f2487f1b4e848262a581416aaa1",
+      "bytes_svg": 190800,
+      "sha256_png": "029eca3d72aed0c68190b5cca953c710d246878d5f7872c7182248bb509ed429",
+      "bytes_png": 91726
+    },
+    {
+      "id": "tile-alpine-meadow-grass",
+      "kind": "tile",
+      "function": "seamless sage-green alpine turf with small scattered pale-blue and white five- and six-petal wildflowers",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-alpine-meadow-grass.svg",
+      "png": "tiles/tile-alpine-meadow-grass.png",
+      "sha256_svg": "048de18d437af4b983d37692230a93250c7df206abad3a9757b7c727e4b13957",
+      "bytes_svg": 314664,
+      "sha256_png": "7f1df1ea9c5afd97a573cedd2a42e931e7fafd1eda5be96f18582c4cf1a71f3c",
+      "bytes_png": 75702
+    },
+    {
+      "id": "tile-alpine-lichen-boulders",
+      "kind": "tile",
+      "function": "seamless field of rounded granite boulders blotched with pale mint and ochre lichen, with turf in the gaps",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-alpine-lichen-boulders.svg",
+      "png": "tiles/tile-alpine-lichen-boulders.png",
+      "sha256_svg": "8dead259daee11209570052df738d91a12bbce1d1ec242c0ac477e539690c679",
+      "bytes_svg": 284657,
+      "sha256_png": "1c8c2982bc995990f0f904f58f20e6a703e2d7c760d6c4c8248a9d96734b8bac",
+      "bytes_png": 69424
+    },
+    {
+      "id": "tile-alpine-tarn-water",
+      "kind": "tile",
+      "function": "seamless clear glacial turquoise lake water with gentle horizontal ripples and soft sky-glint highlights",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-alpine-tarn-water.svg",
+      "png": "tiles/tile-alpine-tarn-water.png",
+      "sha256_svg": "3939dbf46a3a35316006ba204e7b10c6123474eadeb401d8022d1db3887a2005",
+      "bytes_svg": 88343,
+      "sha256_png": "d8157200cdea8d45fedf81129e986224d1b6cf70db5e7462cf91d687b45aa991",
+      "bytes_png": 41162
+    },
+    {
+      "id": "tile-alpine-tarn-shore",
+      "kind": "tile",
+      "function": "rounded grey shore pebbles and a mossy bank that meets the turquoise tarn-water colour cleanly at the bottom edge; transparent top edge; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-alpine-tarn-shore.svg",
+      "png": "tiles/tile-alpine-tarn-shore.png",
+      "sha256_svg": "676c12310d5c566bc0bd8626ce10a96228637b4d86ca2258bb1379693876c668",
+      "bytes_svg": 103396,
+      "sha256_png": "8c732a680a55184f17b8b91b03f438ddf1606231ecfbc61b3002cb65ced66c90",
+      "bytes_png": 30074
+    },
+    {
+      "id": "tile-alpine-cliff-top",
+      "kind": "tile",
+      "function": "seamless weathered slate-grey granite plateau slabs with lichen patches and crisp bevels",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-alpine-cliff-top.svg",
+      "png": "tiles/tile-alpine-cliff-top.png",
+      "sha256_svg": "122f3d165f6c7500a2c3e7c1725e228714621b127e15c9c6df57f0d8ef4486c3",
+      "bytes_svg": 89078,
+      "sha256_png": "4b775f0120ba24158606ec1e03927cec1e480582c49ecf158ef76b39e33ab485",
+      "bytes_png": 16510
+    },
+    {
+      "id": "tile-alpine-cliff-face",
+      "kind": "tile",
+      "function": "seamless layered granite cliff strata with horizontal ledges and tufts of grass on the ledges",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-alpine-cliff-face.svg",
+      "png": "tiles/tile-alpine-cliff-face.png",
+      "sha256_svg": "52e8f0c9a0d2ebdc02199c50d15a28f3cb358db0ebe4d48fd0b3829ac82a87ff",
+      "bytes_svg": 184562,
+      "sha256_png": "1fdf116446ef91e9da5475f09608114977ab42a5d1cbc9e47817b6d3f8057610",
+      "bytes_png": 51069
+    },
+    {
+      "id": "tile-alpine-cliff-corner",
+      "kind": "tile",
+      "function": "rounded transparent top-left outer plateau corner; the right and bottom edges carry the cliff-top granite",
+      "tiling": "edge-piece",
+      "svg": "tiles/tile-alpine-cliff-corner.svg",
+      "png": "tiles/tile-alpine-cliff-corner.png",
+      "sha256_svg": "0321b53d7d07d76d1e245d8cacda7635fc99291a6433653efdef4dc328a00c60",
+      "bytes_svg": 271998,
+      "sha256_png": "3d2cab66927902e064fc7f1ca6d7568939485dc2af13b34be5581e9d753a201f",
+      "bytes_png": 20481
+    },
+    {
+      "id": "tile-alpine-pine-sapling",
+      "kind": "tile",
+      "function": "top-down young spruce sapling as stacked tiered round needle layers with a soft contact shadow on a transparent ground; a floor overlay",
+      "tiling": "overlay",
+      "svg": "tiles/tile-alpine-pine-sapling.svg",
+      "png": "tiles/tile-alpine-pine-sapling.png",
+      "sha256_svg": "369c029635680c44b76fe20f6eb903e10d4908d908bcdd5c61cdb7f9e0e7b798",
+      "bytes_svg": 108646,
+      "sha256_png": "db1b5556cc1e558d162a6bed338e4ffa399b04e42fa477996ae47ce774f7699f",
+      "bytes_png": 35481
+    },
+    {
+      "id": "tile-alpine-cairn-stack",
+      "kind": "tile",
+      "function": "balanced stack of five smooth flat grey trail-marker stones with a little moss on a transparent ground; a floor overlay",
+      "tiling": "overlay",
+      "svg": "tiles/tile-alpine-cairn-stack.svg",
+      "png": "tiles/tile-alpine-cairn-stack.png",
+      "sha256_svg": "b288fe60bbe72c62743e0712730940f00dd4ba8b37c4832c198aa6c9b9831208",
+      "bytes_svg": 20212,
+      "sha256_png": "7b53e359fb25ccf7adaf78373897de7654c0d35f8d23b97f5c1ca65acccf7518",
+      "bytes_png": 17672
+    },
+    {
+      "id": "tile-alpine-trail-steps",
+      "kind": "tile",
+      "function": "weathered pale pine timber trail step boards laid in parallel, edged by low mossy stone curbs along the top and bottom over a transparent gap; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-alpine-trail-steps.svg",
+      "png": "tiles/tile-alpine-trail-steps.png",
+      "sha256_svg": "9b4c6c1d326c32732e7026f56544dd2686fd62bf4118435ce5fb894d5eb2d804",
+      "bytes_svg": 65946,
+      "sha256_png": "f5af395173e1bfed5772d0915213dc931f62e51a0ee2ed708979f7b215a34f13",
+      "bytes_png": 26970
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "2c76c62a254fef29d1bb51cfca8a0b3b5c4d6989025f4cab19ace27229511d82",
+      "bytes": 77
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "ece9a1f6ebe1cb98c60cb727b3620ed7c3f74098459283e22765847d5f569f84",
+      "bytes": 4379
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "16256e722606d1701558912ecf424c260e1411fd7abdb0a48c62ef2649320222",
+      "bytes": 1219
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "d2a9586b5c7e54e6e116df4cd1b31c24eac92df492641e5f84e124d347cacc3f",
+      "bytes": 4920
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "45161f54f59bea9c7b8acc2154b3ff2f372c347bb8cdf34acaf855f30a3057c0",
+      "bytes": 536468
+    },
+    {
+      "path": "sheet/SEAM_PREVIEW.png",
+      "sha256": "d189f3ad05c4704229d2134a7e3489cddb2ee57da330dd474741676da27e162f",
+      "bytes": 819559
+    },
+    {
+      "path": "tiles/tile-alpine-cairn-stack.png",
+      "sha256": "7b53e359fb25ccf7adaf78373897de7654c0d35f8d23b97f5c1ca65acccf7518",
+      "bytes": 17672
+    },
+    {
+      "path": "tiles/tile-alpine-cairn-stack.svg",
+      "sha256": "b288fe60bbe72c62743e0712730940f00dd4ba8b37c4832c198aa6c9b9831208",
+      "bytes": 20212
+    },
+    {
+      "path": "tiles/tile-alpine-cliff-corner.png",
+      "sha256": "3d2cab66927902e064fc7f1ca6d7568939485dc2af13b34be5581e9d753a201f",
+      "bytes": 20481
+    },
+    {
+      "path": "tiles/tile-alpine-cliff-corner.svg",
+      "sha256": "0321b53d7d07d76d1e245d8cacda7635fc99291a6433653efdef4dc328a00c60",
+      "bytes": 271998
+    },
+    {
+      "path": "tiles/tile-alpine-cliff-face.png",
+      "sha256": "1fdf116446ef91e9da5475f09608114977ab42a5d1cbc9e47817b6d3f8057610",
+      "bytes": 51069
+    },
+    {
+      "path": "tiles/tile-alpine-cliff-face.svg",
+      "sha256": "52e8f0c9a0d2ebdc02199c50d15a28f3cb358db0ebe4d48fd0b3829ac82a87ff",
+      "bytes": 184562
+    },
+    {
+      "path": "tiles/tile-alpine-cliff-top.png",
+      "sha256": "4b775f0120ba24158606ec1e03927cec1e480582c49ecf158ef76b39e33ab485",
+      "bytes": 16510
+    },
+    {
+      "path": "tiles/tile-alpine-cliff-top.svg",
+      "sha256": "122f3d165f6c7500a2c3e7c1725e228714621b127e15c9c6df57f0d8ef4486c3",
+      "bytes": 89078
+    },
+    {
+      "path": "tiles/tile-alpine-granite-scree.png",
+      "sha256": "029eca3d72aed0c68190b5cca953c710d246878d5f7872c7182248bb509ed429",
+      "bytes": 91726
+    },
+    {
+      "path": "tiles/tile-alpine-granite-scree.svg",
+      "sha256": "30f038638fc4b6cabeed36eb145be76a8b794f2487f1b4e848262a581416aaa1",
+      "bytes": 190800
+    },
+    {
+      "path": "tiles/tile-alpine-heather-moss.png",
+      "sha256": "6cf4e572972feb65437863753b2eefc5d39c2d0a72e84db9c279308578864fa4",
+      "bytes": 81697
+    },
+    {
+      "path": "tiles/tile-alpine-heather-moss.svg",
+      "sha256": "87a2c214412e757d6b87a2fbd534e7152c291b527fc2eb67992c6de9c01f2d0c",
+      "bytes": 548871
+    },
+    {
+      "path": "tiles/tile-alpine-lichen-boulders.png",
+      "sha256": "1c8c2982bc995990f0f904f58f20e6a703e2d7c760d6c4c8248a9d96734b8bac",
+      "bytes": 69424
+    },
+    {
+      "path": "tiles/tile-alpine-lichen-boulders.svg",
+      "sha256": "8dead259daee11209570052df738d91a12bbce1d1ec242c0ac477e539690c679",
+      "bytes": 284657
+    },
+    {
+      "path": "tiles/tile-alpine-meadow-grass.png",
+      "sha256": "7f1df1ea9c5afd97a573cedd2a42e931e7fafd1eda5be96f18582c4cf1a71f3c",
+      "bytes": 75702
+    },
+    {
+      "path": "tiles/tile-alpine-meadow-grass.svg",
+      "sha256": "048de18d437af4b983d37692230a93250c7df206abad3a9757b7c727e4b13957",
+      "bytes": 314664
+    },
+    {
+      "path": "tiles/tile-alpine-pine-sapling.png",
+      "sha256": "db1b5556cc1e558d162a6bed338e4ffa399b04e42fa477996ae47ce774f7699f",
+      "bytes": 35481
+    },
+    {
+      "path": "tiles/tile-alpine-pine-sapling.svg",
+      "sha256": "369c029635680c44b76fe20f6eb903e10d4908d908bcdd5c61cdb7f9e0e7b798",
+      "bytes": 108646
+    },
+    {
+      "path": "tiles/tile-alpine-tarn-shore.png",
+      "sha256": "8c732a680a55184f17b8b91b03f438ddf1606231ecfbc61b3002cb65ced66c90",
+      "bytes": 30074
+    },
+    {
+      "path": "tiles/tile-alpine-tarn-shore.svg",
+      "sha256": "676c12310d5c566bc0bd8626ce10a96228637b4d86ca2258bb1379693876c668",
+      "bytes": 103396
+    },
+    {
+      "path": "tiles/tile-alpine-tarn-water.png",
+      "sha256": "d8157200cdea8d45fedf81129e986224d1b6cf70db5e7462cf91d687b45aa991",
+      "bytes": 41162
+    },
+    {
+      "path": "tiles/tile-alpine-tarn-water.svg",
+      "sha256": "3939dbf46a3a35316006ba204e7b10c6123474eadeb401d8022d1db3887a2005",
+      "bytes": 88343
+    },
+    {
+      "path": "tiles/tile-alpine-trail-steps.png",
+      "sha256": "f5af395173e1bfed5772d0915213dc931f62e51a0ee2ed708979f7b215a34f13",
+      "bytes": 26970
+    },
+    {
+      "path": "tiles/tile-alpine-trail-steps.svg",
+      "sha256": "9b4c6c1d326c32732e7026f56544dd2686fd62bf4118435ce5fb894d5eb2d804",
+      "bytes": 65946
+    }
+  ]
+}

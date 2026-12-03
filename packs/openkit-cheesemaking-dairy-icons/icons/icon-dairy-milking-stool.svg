@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-dairy-milking-stool">
+  <!-- Open Kit CC0 original geometry: round beechwood three-legged milking stool with a thick grained seat and three splayed turned legs. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-dairy-milking-stool</title>
+  <g transform="translate(0 -26) translate(128 128) scale(0.98) translate(-128 -128)">
+  <path d="M84 120 L46 222" fill="none" stroke="#1c161e" stroke-width="26" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M172 120 L210 222" fill="none" stroke="#1c161e" stroke-width="26" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 128 L128 232" fill="none" stroke="#1c161e" stroke-width="28" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M84 120 L46 222" fill="none" stroke="#d9944f" stroke-width="15" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M172 120 L210 222" fill="none" stroke="#d9944f" stroke-width="15" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M80 124 L44 218" fill="none" stroke="#f2c284" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" transform="translate(-3 0)" opacity="0.9"/>
+  <path d="M176 124 L212 218" fill="none" stroke="#f2c284" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" transform="translate(-3 0)" opacity="0.0"/>
+  <path d="M128 128 L128 232" fill="none" stroke="#d9944f" stroke-width="17" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M122 134 V226" fill="none" stroke="#f2c284" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity="0.9"/>
+  <path d="M134 134 V226" fill="none" stroke="#b06a32" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity="0.5"/>
+  <path d="M54 94 V110 Q54 130 128 130 Q202 130 202 110 V94 Z" fill="#b06a32" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M60 100 V108 Q62 118 90 124 Q66 114 66 100 Z" fill="#f2c284" opacity="0.5"/>
+  <ellipse cx="128" cy="94" rx="74" ry="26" fill="#f2c284" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <ellipse cx="128" cy="94" rx="58" ry="18" fill="#d9944f" opacity="0.9"/>
+  <ellipse cx="128" cy="94" rx="40" ry="12" fill="none" stroke="#b06a32" stroke-width="2.4" opacity="0.6"/>
+  <ellipse cx="128" cy="94" rx="22" ry="6.5" fill="none" stroke="#b06a32" stroke-width="2.4" opacity="0.6"/>
+  <ellipse cx="100" cy="86" rx="18" ry="4" fill="#fff0d0" opacity="0.7"/>
+  <circle cx="82" cy="104" r="3" fill="#b06a32" opacity="0.8"/>
+  <circle cx="174" cy="104" r="3" fill="#b06a32" opacity="0.8"/>
+  </g>
+</svg>

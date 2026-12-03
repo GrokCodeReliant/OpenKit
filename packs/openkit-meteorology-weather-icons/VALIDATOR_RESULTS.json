@@ -1,0 +1,390 @@
+{
+ "item_counts": {
+  "PASS": 8,
+  "FAIL": 0,
+  "denominator_items": 8
+ },
+ "atomic_checks": {
+  "per_item": 13,
+  "total": 104,
+  "global": {
+   "unique_png_hashes": true,
+   "unique_svg_hashes": true,
+   "item_count_8": true,
+   "credits_exact_line": true,
+   "readme_line1_exact": true,
+   "negation_words_zero": true,
+   "no_batch_ids_or_internal_names": true,
+   "manifest_lists_every_asset_and_doc_file": true,
+   "manifest_hashes_and_sizes_match": true
+  }
+ },
+ "results": [
+  {
+   "name": "icon-weather-anemometer",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    43,
+    26,
+    214,
+    231
+   ],
+   "margin_min": 24,
+   "bbox_centre": [
+    128.5,
+    128.5
+   ],
+   "coverage": {
+    "32": 0.178,
+    "48": 0.168,
+    "64": 0.167
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "545502e3d46b9d418e4959daec222bc708239f3749b4dcff9e6fb0ae18692058",
+   "sha256_png": "f4a031708f423b34a86c71045a9c14f5323408758e3c4467b9e035bd4201a1ca"
+  },
+  {
+   "name": "icon-weather-lightning-rod",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    67,
+    19,
+    206,
+    235
+   ],
+   "margin_min": 19,
+   "bbox_centre": [
+    136.5,
+    127.0
+   ],
+   "coverage": {
+    "32": 0.211,
+    "48": 0.195,
+    "64": 0.194
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "23e629cfa805e3748694fa5fc401ef2b64e4c67d190d1a91abadb4aac0cbee0b",
+   "sha256_png": "79381eb96d91bcf0c00d694e6ebaf97e2997d4a09eb5972c9d84309f410f4964"
+  },
+  {
+   "name": "icon-weather-rain-gauge",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    66,
+    39,
+    189,
+    233
+   ],
+   "margin_min": 22,
+   "bbox_centre": [
+    127.5,
+    136.0
+   ],
+   "coverage": {
+    "32": 0.262,
+    "48": 0.254,
+    "64": 0.248
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "759af439cfc2beed46718725db69d863b9e0ed310b8d2c9526bb38ccd4ac79cb",
+   "sha256_png": "e419aef3b644e0ed7d3a9f9f9261931584d12542d6f5d4f5eac6f440835be751"
+  },
+  {
+   "name": "icon-weather-sounding-balloon",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    67,
+    24,
+    188,
+    232
+   ],
+   "margin_min": 23,
+   "bbox_centre": [
+    127.5,
+    128.0
+   ],
+   "coverage": {
+    "32": 0.229,
+    "48": 0.221,
+    "64": 0.217
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "c71913dac011c9f9178a72a445c29e77cd9df134e612bf313137df8d39e31b89",
+   "sha256_png": "e9c4210bbbc33f2128186948a6d3f89d11b7fe79e3bd43a60e9bc14f6d2d72e4"
+  },
+  {
+   "name": "icon-weather-storm-glass",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    69,
+    22,
+    186,
+    233
+   ],
+   "margin_min": 22,
+   "bbox_centre": [
+    127.5,
+    127.5
+   ],
+   "coverage": {
+    "32": 0.248,
+    "48": 0.249,
+    "64": 0.251
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "150fcbe482b755a978c3d8c0a3dd62ec10b73d1a04ba0f068d5e0b8017ac6cdc",
+   "sha256_png": "2a5c2ee23f2f9e5f461f1fcc1b87f4fcf4f25a781cb155b17086130164b0c53c"
+  },
+  {
+   "name": "icon-weather-thermometer",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    78,
+    24,
+    177,
+    231
+   ],
+   "margin_min": 24,
+   "bbox_centre": [
+    127.5,
+    127.5
+   ],
+   "coverage": {
+    "32": 0.305,
+    "48": 0.34,
+    "64": 0.326
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "f1431802572b7fbae8605f919772f5b675a3944282ef8cbd3c3fbdd9e2c51a58",
+   "sha256_png": "f7c3c1176740c14ced7ef089c54e83d5ad1e203c99bab704deb4c240161458b0"
+  },
+  {
+   "name": "icon-weather-weathervane",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    34,
+    39,
+    222,
+    219
+   ],
+   "margin_min": 33,
+   "bbox_centre": [
+    128.0,
+    129.0
+   ],
+   "coverage": {
+    "32": 0.262,
+    "48": 0.247,
+    "64": 0.246
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "1395d62aa9a4d0ba54b3e79dd6caf55b1cca3e723408f367dae9f2882d4f811f",
+   "sha256_png": "7d0e5ced188448a6fab3d404faaee8108449a4952a8728d911a446a1f0359b23"
+  },
+  {
+   "name": "icon-weather-windsock",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    53,
+    38,
+    210,
+    235
+   ],
+   "margin_min": 20,
+   "bbox_centre": [
+    131.5,
+    136.5
+   ],
+   "coverage": {
+    "32": 0.164,
+    "48": 0.168,
+    "64": 0.162
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "a0194e923ca4988972c42afcfc407a68ee54d0b814b01eeea5c594b0cdfe4655",
+   "sha256_png": "760be5766d733e8fa3391adb48529c2f8f749e3dac2a5fa8b526d3bf9ff5c4fd"
+  }
+ ],
+ "manifest_sha256": "f2d940020100b69e44ba61bced422452298c180cdc563a771f48812600cbe5ca"
+}

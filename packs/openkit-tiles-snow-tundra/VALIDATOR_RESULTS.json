@@ -1,0 +1,519 @@
+{
+ "item_counts": {
+  "PASS": 12,
+  "FAIL": 0,
+  "denominator_items": 12
+ },
+ "atomic_checks": {
+  "total": 157,
+  "global": {
+   "unique_png_hashes": true,
+   "unique_svg_hashes": true,
+   "item_count_12": true,
+   "credits_exact_line": true,
+   "inventory_source_line_exact": true,
+   "license_byte_identical_cc0": true,
+   "manifest_lists_every_asset_and_doc_file": true,
+   "manifest_hashes_and_sizes_match": true,
+   "mark_word_grep_word_boundary_zero": true,
+   "no_wave_ids_in_docs_manifest_svgs": true,
+   "contact_sheet_present_4x3": true,
+   "seam_preview_present": true
+  }
+ },
+ "sheet_sizes_px": {
+  "CONTACT_SHEET": [
+   1158,
+   966
+  ],
+  "SEAM_PREVIEW": [
+   1652,
+   1720
+  ]
+ },
+ "max_seam_ratio_to_interior_p90": 1.14,
+ "results": [
+  {
+   "name": "tile-tundra-snow-fresh",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 1.26,
+     "interior_median": 0.75,
+     "interior_p90": 1.1,
+     "ratio_to_p90": 1.14
+    },
+    "y": {
+     "joint": 3.32,
+     "interior_median": 3.02,
+     "interior_p90": 5.75,
+     "ratio_to_p90": 0.58
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "869fada257f9929582d25a3f5414cf7a7afd85243909e6ac5934648dc368a0ba",
+   "sha256_png": "05b646ebe972d546047b091d1e129cc1c71216ecfcfcac2b2fd0399049bf3aac"
+  },
+  {
+   "name": "tile-tundra-snow-packed",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 0.85,
+     "interior_median": 1.81,
+     "interior_p90": 3.17,
+     "ratio_to_p90": 0.27
+    },
+    "y": {
+     "joint": 2.03,
+     "interior_median": 2.43,
+     "interior_p90": 4.02,
+     "ratio_to_p90": 0.5
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "573351d7f933879be0da46cd72f5df6bc60c2db6be527ef69343e2f14a3857a1",
+   "sha256_png": "f4f22eee609004e33436dd8adf6b2a351ef59c8d620501eaf49f2fd06b73c225"
+  },
+  {
+   "name": "tile-tundra-permafrost",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 3.11,
+     "interior_median": 5.54,
+     "interior_p90": 10.75,
+     "ratio_to_p90": 0.29
+    },
+    "y": {
+     "joint": 3.13,
+     "interior_median": 6.52,
+     "interior_p90": 10.68,
+     "ratio_to_p90": 0.29
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "0e76f46aa526dd3e5e059fb2c8ce82904c7cb1f3afa6890f787f93d93d89e051",
+   "sha256_png": "0ea63c35df64fee7ddba1ef0409551d553de86c9ac4896576f7a23aca277fae2"
+  },
+  {
+   "name": "tile-tundra-ice-sheet",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 1.47,
+     "interior_median": 1.47,
+     "interior_p90": 2.48,
+     "ratio_to_p90": 0.59
+    },
+    "y": {
+     "joint": 1.1,
+     "interior_median": 1.33,
+     "interior_p90": 2.42,
+     "ratio_to_p90": 0.45
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "14eff7ecb48794a758a83537b66a74eb00dbddc32bc4df1d09c84f8659c10a37",
+   "sha256_png": "5827d317fa1eb059514ae5151c152df153450491f6e5aded75efb42522e323ce"
+  },
+  {
+   "name": "tile-tundra-water-icy",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 0.75,
+     "interior_median": 1.01,
+     "interior_p90": 2.09,
+     "ratio_to_p90": 0.36
+    },
+    "y": {
+     "joint": 3.31,
+     "interior_median": 3.8,
+     "interior_p90": 11.57,
+     "ratio_to_p90": 0.29
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "36b6b4cc7d01333158c5572e93c7384e8df48b02619dc848dd987a2bc32a090c",
+   "sha256_png": "ed5ff797910df4cb5bb11e3fdda8fdfe90194813675aaccd38b4b14eda3006ae"
+  },
+  {
+   "name": "tile-tundra-ice-shore",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_corners": true,
+    "png_bottom_row_opaque": true,
+    "png_bottom_edge_near_water_icy_colour": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "bbox": [
+    0,
+    4,
+    255,
+    255
+   ],
+   "transparent_fraction": 0.181,
+   "bottom_edge_mean_rgb": [
+    18.0,
+    40.0,
+    74.0
+   ],
+   "seam": {
+    "x": {
+     "joint": 2.02,
+     "interior_median": 1.04,
+     "interior_p90": 2.05,
+     "ratio_to_p90": 0.98
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "92adc3e88c261b9a6c088da42546dcda81f3cf7a43053553f1bbc1277f1dc4aa",
+   "sha256_png": "1947e2f32243ac76a463e5154cbc083f7da5d01f9b94b48d2c65c48e30127791"
+  },
+  {
+   "name": "tile-tundra-cliff-top",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 3.81,
+     "interior_median": 4.52,
+     "interior_p90": 9.49,
+     "ratio_to_p90": 0.4
+    },
+    "y": {
+     "joint": 3.73,
+     "interior_median": 5.27,
+     "interior_p90": 10.77,
+     "ratio_to_p90": 0.35
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "aa046ce72e9267b6bee59ae0c84a89d8a3cf155bdea9c28b8b400f90437e11af",
+   "sha256_png": "e29a62a19e8fcb2d14f74e9fbe235840dee3b85b3d00751f5ae51bf350822e3f"
+  },
+  {
+   "name": "tile-tundra-cliff-face",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 2.27,
+     "interior_median": 4.2,
+     "interior_p90": 7.48,
+     "ratio_to_p90": 0.3
+    },
+    "y": {
+     "joint": 15.38,
+     "interior_median": 6.62,
+     "interior_p90": 16.74,
+     "ratio_to_p90": 0.92
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "1e902d612e1126c034c6ec0bdb68d05b043c15a4b48b88cdfcc8707b7d9910ca",
+   "sha256_png": "9a04b6e55586353fa74a6eeb73baf85d064eb331955077969785f11ca49f8059"
+  },
+  {
+   "name": "tile-tundra-cliff-corner",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_left_corner": true,
+    "png_right_and_bottom_edges_opaque": true,
+    "png_right_edge_matches_cliff_top": true,
+    "png_bottom_edge_matches_cliff_top": true
+   },
+   "bbox": [
+    0,
+    0,
+    255,
+    255
+   ],
+   "transparent_fraction": 0.057,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "c24b95a342af7d038b36b4e2fef335756da715b81705d8e94277e440d196b257",
+   "sha256_png": "4ffbd7a7c1f653da38b31895578610f83bf797a5f7d71ca6095cb710c34ec786"
+  },
+  {
+   "name": "tile-tundra-pine-sapling",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_8": true
+   },
+   "bbox": [
+    18,
+    22,
+    242,
+    246
+   ],
+   "transparent_fraction": 0.579,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "fa5b9d25fe33a75874ecf6d7e3beb2efc386008901f8bb454958596d51c9fd56",
+   "sha256_png": "bb0e5f9417139bfb36a6f5dddc7d2bf8de4c6dfb374fdebdf5b59748b7ed4316"
+  },
+  {
+   "name": "tile-tundra-ice-spire",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_8": true
+   },
+   "bbox": [
+    18,
+    34,
+    240,
+    243
+   ],
+   "transparent_fraction": 0.467,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "e586fa272c641b63d8561191186d6d6e92edc85c85085e14ecb4bf327084efcc",
+   "sha256_png": "437e8cc53a8e250957362152e2444338749df7fb747ab636d6f9ebbd3eb99e73"
+  },
+  {
+   "name": "tile-tundra-timber-bridge",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_and_bottom_rows": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "bbox": [
+    0,
+    36,
+    255,
+    226
+   ],
+   "transparent_fraction": 0.264,
+   "seam": {
+    "x": {
+     "joint": 2.39,
+     "interior_median": 4.38,
+     "interior_p90": 21.13,
+     "ratio_to_p90": 0.11
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "1ee355f933122ce89415011c81aab5750f604588f52d00b2435b69d4e7a854ce",
+   "sha256_png": "19ef621be10960e21d2145ac2a76b8ad5186c5d1cda24583a012cdf1dc7916fb"
+  }
+ ],
+ "manifest_sha256": "4ebc2bbbf22b15a432b2092de9f6f2dddbc75ea38f316426d18df1369fb41eee"
+}

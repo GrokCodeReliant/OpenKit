@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-apiary-uncapping-station">
+  <!-- Open Kit CC0 original geometry: waist high wooden uncapping station with a golden hexagonal comb frame held over a honey drip basin and an uncapping knife on the rim. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-apiary-uncapping-station</title>
+  <ellipse cx="126" cy="222" rx="104" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <rect x="60" y="186" width="12" height="20" rx="1" fill="#7a4e22" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round"/>
+  <rect x="184" y="186" width="12" height="20" rx="1" fill="#7a4e22" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round"/>
+  <polygon points="204,122 216,116 216,182 204,188" fill="#7a4e22" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="48,122 60,116 216,116 204,122" fill="#d09a60" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="48" y="122" width="156" height="66" rx="0" fill="#b07a40" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="50" y="142" width="152" height="2" rx="0" fill="#7a4e22"/>
+  <rect x="50" y="164" width="152" height="2" rx="0" fill="#7a4e22"/>
+  <polygon points="56,120 198,120 208,114 66,114" fill="#e8a828" stroke="#1c161e" stroke-width="0" stroke-linejoin="round" />
+  <path d="M80 117 L140 117" stroke="#ffd870" stroke-width="2"/>
+  <rect x="72" y="42" width="8" height="76" rx="1" fill="#7a4e22" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <rect x="180" y="42" width="8" height="76" rx="1" fill="#7a4e22" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <rect x="68" y="36" width="120" height="8" rx="2" fill="#b07a40" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <rect x="88" y="44" width="80" height="62" rx="1" fill="#d09a60" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round"/>
+  <polygon points="102,56.8 97.5,59.4 93,56.8 93,51.6 97.5,49 102,51.6" fill="#e8a828" stroke="#a86a10" stroke-width="1.2"/>
+  <polygon points="111,56.8 106.5,59.4 102,56.8 102,51.6 106.5,49 111,51.6" fill="#e8a828" stroke="#a86a10" stroke-width="1.2"/>
+  <polygon points="120,56.8 115.5,59.4 111,56.8 111,51.6 115.5,49 120,51.6" fill="#e8a828" stroke="#a86a10" stroke-width="1.2"/>
+  <polygon points="129,56.8 124.5,59.4 120,56.8 120,51.6 124.5,49 129,51.6" fill="#e8a828" stroke="#a86a10" stroke-width="1.2"/>
+  <polygon points="138,56.8 133.5,59.4 129,56.8 129,51.6 133.5,49 138,51.6" fill="#e8a828" stroke="#a86a10" stroke-width="1.2"/>
+  <polygon points="147,56.8 142.5,59.4 138,56.8 138,51.6 142.5,49 147,51.6" fill="#e8a828" stroke="#a86a10" stroke-width="1.2"/>
+  <polygon points="156,56.8 151.5,59.4 147,56.8 147,51.6 151.5,49 156,51.6" fill="#e8a828" stroke="#a86a10" stroke-width="1.2"/>
+  <polygon points="106.5,64.6 102,67.2 97.5,64.6 97.5,59.4 102,56.8 106.5,59.4" fill="#e8a828" stroke="#a86a10" stroke-width="1.2"/>
+  <polygon points="115.5,64.6 111,67.2 106.5,64.6 106.5,59.4 111,56.8 115.5,59.4" fill="#e8a828" stroke="#a86a10" stroke-width="1.2"/>
+  <polygon points="124.5,64.6 120,67.2 115.5,64.6 115.5,59.4 120,56.8 124.5,59.4" fill="#e8a828" stroke="#a86a10" stroke-width="1.2"/>
+  <polygon points="133.5,64.6 129,67.2 124.5,64.6 124.5,59.4 129,56.8 133.5,59.4" fill="#e8a828" stroke="#a86a10" stroke-width="1.2"/>
+  <polygon points="142.5,64.6 138,67.2 133.5,64.6 133.5,59.4 138,56.8 142.5,59.4" fill="#e8a828" stroke="#a86a10" stroke-width="1.2"/>
+  <polygon points="151.5,64.6 147,67.2 142.5,64.6 142.5,59.4 147,56.8 151.5,59.4" fill="#e8a828" stroke="#a86a10" stroke-width="1.2"/>
+  <polygon points="160.5,64.6 156,67.2 151.5,64.6 151.5,59.4 156,56.8 160.5,59.4" fill="#e8a828" stroke="#a86a10" stroke-width="1.2"/>
+  <polygon points="102,72.4 97.5,75 93,72.4 93,67.2 97.5,64.6 102,67.2" fill="#e8a828" stroke="#a86a10" stroke-width="1.2"/>
+  <polygon points="111,72.4 106.5,75 102,72.4 102,67.2 106.5,64.6 111,67.2" fill="#e8a828" stroke="#a86a10" stroke-width="1.2"/>
+  <polygon points="120,72.4 115.5,75 111,72.4 111,67.2 115.5,64.6 120,67.2" fill="#e8a828" stroke="#a86a10" stroke-width="1.2"/>
+  <polygon points="129,72.4 124.5,75 120,72.4 120,67.2 124.5,64.6 129,67.2" fill="#e8a828" stroke="#a86a10" stroke-width="1.2"/>
+  <polygon points="138,72.4 133.5,75 129,72.4 129,67.2 133.5,64.6 138,67.2" fill="#e8a828" stroke="#a86a10" stroke-width="1.2"/>
+  <polygon points="147,72.4 142.5,75 138,72.4 138,67.2 142.5,64.6 147,67.2" fill="#e8a828" stroke="#a86a10" stroke-width="1.2"/>
+  <polygon points="156,72.4 151.5,75 147,72.4 147,67.2 151.5,64.6 156,67.2" fill="#e8a828" stroke="#a86a10" stroke-width="1.2"/>
+  <polygon points="106.5,80.2 102,82.8 97.5,80.2 97.5,75 102,72.4 106.5,75" fill="#e8a828" stroke="#a86a10" stroke-width="1.2"/>
+  <polygon points="115.5,80.2 111,82.8 106.5,80.2 106.5,75 111,72.4 115.5,75" fill="#e8a828" stroke="#a86a10" stroke-width="1.2"/>
+  <polygon points="124.5,80.2 120,82.8 115.5,80.2 115.5,75 120,72.4 124.5,75" fill="#e8a828" stroke="#a86a10" stroke-width="1.2"/>
+  <polygon points="133.5,80.2 129,82.8 124.5,80.2 124.5,75 129,72.4 133.5,75" fill="#e8a828" stroke="#a86a10" stroke-width="1.2"/>
+  <polygon points="142.5,80.2 138,82.8 133.5,80.2 133.5,75 138,72.4 142.5,75" fill="#e8a828" stroke="#a86a10" stroke-width="1.2"/>
+  <polygon points="151.5,80.2 147,82.8 142.5,80.2 142.5,75 147,72.4 151.5,75" fill="#e8a828" stroke="#a86a10" stroke-width="1.2"/>
+  <polygon points="160.5,80.2 156,82.8 151.5,80.2 151.5,75 156,72.4 160.5,75" fill="#e8a828" stroke="#a86a10" stroke-width="1.2"/>
+  <polygon points="102,88 97.5,90.6 93,88 93,82.8 97.5,80.2 102,82.8" fill="#e8a828" stroke="#a86a10" stroke-width="1.2"/>
+  <polygon points="111,88 106.5,90.6 102,88 102,82.8 106.5,80.2 111,82.8" fill="#e8a828" stroke="#a86a10" stroke-width="1.2"/>
+  <polygon points="120,88 115.5,90.6 111,88 111,82.8 115.5,80.2 120,82.8" fill="#e8a828" stroke="#a86a10" stroke-width="1.2"/>
+  <polygon points="129,88 124.5,90.6 120,88 120,82.8 124.5,80.2 129,82.8" fill="#e8a828" stroke="#a86a10" stroke-width="1.2"/>
+  <polygon points="138,88 133.5,90.6 129,88 129,82.8 133.5,80.2 138,82.8" fill="#e8a828" stroke="#a86a10" stroke-width="1.2"/>
+  <polygon points="147,88 142.5,90.6 138,88 138,82.8 142.5,80.2 147,82.8" fill="#e8a828" stroke="#a86a10" stroke-width="1.2"/>
+  <polygon points="156,88 151.5,90.6 147,88 147,82.8 151.5,80.2 156,82.8" fill="#e8a828" stroke="#a86a10" stroke-width="1.2"/>
+  <polygon points="106.5,95.8 102,98.4 97.5,95.8 97.5,90.6 102,88 106.5,90.6" fill="#e8a828" stroke="#a86a10" stroke-width="1.2"/>
+  <polygon points="115.5,95.8 111,98.4 106.5,95.8 106.5,90.6 111,88 115.5,90.6" fill="#e8a828" stroke="#a86a10" stroke-width="1.2"/>
+  <polygon points="124.5,95.8 120,98.4 115.5,95.8 115.5,90.6 120,88 124.5,90.6" fill="#e8a828" stroke="#a86a10" stroke-width="1.2"/>
+  <polygon points="133.5,95.8 129,98.4 124.5,95.8 124.5,90.6 129,88 133.5,90.6" fill="#e8a828" stroke="#a86a10" stroke-width="1.2"/>
+  <polygon points="142.5,95.8 138,98.4 133.5,95.8 133.5,90.6 138,88 142.5,90.6" fill="#e8a828" stroke="#a86a10" stroke-width="1.2"/>
+  <polygon points="151.5,95.8 147,98.4 142.5,95.8 142.5,90.6 147,88 151.5,90.6" fill="#e8a828" stroke="#a86a10" stroke-width="1.2"/>
+  <polygon points="160.5,95.8 156,98.4 151.5,95.8 151.5,90.6 156,88 160.5,90.6" fill="#e8a828" stroke="#a86a10" stroke-width="1.2"/>
+  <path d="M118 106 Q116 112 118 116 Q120 112 118 106 Z" fill="#e8a828" stroke="#1c161e" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M140 106 Q138 111 140 114 Q142 111 140 106 Z" fill="#e8a828" stroke="#1c161e" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+  <polygon points="150,116 196,112 198,116 152,120" fill="#b8c0c8" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" />
+  <rect x="196" y="110" width="16" height="7" rx="2" fill="#6a4428" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  </g>
+</svg>

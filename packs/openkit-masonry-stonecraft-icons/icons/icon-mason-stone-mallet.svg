@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-mason-stone-mallet">
+  <!-- Open Kit CC0 original geometry: traditional cylindrical bell-shaped wooden carver dummy mallet with a round beechwood bell head on a short turned shaft. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-mason-stone-mallet</title>
+  <g transform="translate(0 8)">
+  <path d="M114 100 V76 C108 72 108 64 114 60 V52 C106 48 104 34 112 28 C120 22 138 22 146 28 C154 34 152 48 144 52 V60 C150 64 150 72 144 76 V100 Z" fill="#dcb882" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M118 56 V98 H123 V56 Z" fill="#f4deb0" opacity="0.9"/>
+  <path d="M137 56 V98 H141 V56 Z" fill="#b48c58" opacity="0.55"/>
+  <path d="M114 76 H144" fill="none" stroke="#b48c58" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+  <path d="M114 60 H144" fill="none" stroke="#b48c58" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+  <path d="M64 108 C68 134 54 162 52 190 Q128 224 204 190 C202 162 188 134 192 108 Z" fill="#d9944f" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M72 114 C74 138 66 160 62 184 C58 176 58 170 60 164 C68 148 70 130 66 116 Z" fill="#f2c284" opacity="0.85"/>
+  <path d="M184 118 C184 142 196 164 196 184 C190 196 176 204 160 208 C176 184 176 150 178 122 Z" fill="#b06a32" opacity="0.55"/>
+  <path d="M60 134 Q128 156 196 134" fill="none" stroke="#b06a32" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" opacity="0.9"/>
+  <path d="M54 168 Q128 192 202 168" fill="none" stroke="#b06a32" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" opacity="0.9"/>
+  <path d="M52 190 Q128 224 204 190" fill="none" stroke="#b06a32" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" opacity="0.7"/>
+  <path d="M84 140 Q81 164 82 186" fill="none" stroke="#b06a32" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.45"/>
+  <path d="M104 140 Q101 164 102 186" fill="none" stroke="#b06a32" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.45"/>
+  <path d="M152 140 Q149 164 150 186" fill="none" stroke="#b06a32" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.45"/>
+  <path d="M172 140 Q169 164 170 186" fill="none" stroke="#b06a32" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.45"/>
+  <ellipse cx="128" cy="108" rx="64" ry="14" fill="#f2c284" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <ellipse cx="128" cy="108" rx="40" ry="7" fill="#d9944f" />
+  <circle cx="128" cy="108" r="5" fill="#b06a32" />
+  </g>
+</svg>

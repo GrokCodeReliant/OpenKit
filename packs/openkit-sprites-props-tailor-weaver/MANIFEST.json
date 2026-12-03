@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-sprites-props-tailor-weaver",
+  "family": "tailor-weaver-props",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "world-prop footing: floor-contact centre near x=128, y=216 on the untrimmed 256x256 canvas; pivot (128, 216); the soft contact shadow sits under the footing",
+  "layout": "sprites/<name>.svg + sprites/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and are not listed in files[]",
+  "items": [
+    {
+      "id": "prop-tailor-floor-loom",
+      "kind": "sprite",
+      "function": "upright timber weaving loom with a rolled cream warp beam and a half-woven crimson-and-gold tapestry cloth",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-tailor-floor-loom.svg",
+      "png": "sprites/prop-tailor-floor-loom.png",
+      "sha256_svg": "bb9e85ff3336452001a1c1e25dffbdbbd7903845a5102dde4c24fd0730de5ad2",
+      "bytes_svg": 11937,
+      "sha256_png": "944426ba1e687a27439cfe7702a9ad11c7e800354602eccede38e0390a90e161",
+      "bytes_png": 7101
+    },
+    {
+      "id": "prop-tailor-spinning-wheel",
+      "kind": "sprite",
+      "function": "traditional timber spinning wheel with a five-spoke flywheel on a sloped bench, a spindle with a bobbin, and a coil of wool roving",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-tailor-spinning-wheel.svg",
+      "png": "sprites/prop-tailor-spinning-wheel.png",
+      "sha256_svg": "63627ef9b2124fb296dd00c9c3014ca79fb359f0fce56a5ac3453318aca0bedf",
+      "bytes_svg": 5465,
+      "sha256_png": "0a04192fac976d91c73af7b12ad8aa9488ab18016d831b7559cb91f8ddc4001c",
+      "bytes_png": 18964
+    },
+    {
+      "id": "prop-tailor-cutting-table",
+      "kind": "sprite",
+      "function": "wide oak cutting table draped with a bolt of emerald wool cloth, with brass shears and a red pincushion on top",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-tailor-cutting-table.svg",
+      "png": "sprites/prop-tailor-cutting-table.png",
+      "sha256_svg": "b3b94d598e0ad02940782ede27511c76107956452fa0dd2999fd3e5e1bbc66b7",
+      "bytes_svg": 5721,
+      "sha256_png": "97227a950f3e16c53ad8d68d1646a8cdd3ffe9cdcc70ffa36bc5846d106f6935",
+      "bytes_png": 10051
+    },
+    {
+      "id": "prop-tailor-dress-form",
+      "kind": "sprite",
+      "function": "linen-covered tailor's mannequin torso on a turned walnut tripod stand, draped with a cobalt-blue capelet",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-tailor-dress-form.svg",
+      "png": "sprites/prop-tailor-dress-form.png",
+      "sha256_svg": "52978ef4aa38a3c589ab1c14e9d3e1ef61c35a670804620814d86ce39d29637b",
+      "bytes_svg": 4611,
+      "sha256_png": "5958146de7c79011ffd8fc722aadef7d1a05e4fa7d63b76652a865a9b1d647ba",
+      "bytes_png": 15087
+    },
+    {
+      "id": "prop-tailor-dye-vat",
+      "kind": "sprite",
+      "function": "wide iron-hooped oak dye tub filled with deep indigo dye and a wooden stirring paddle resting in the rim",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-tailor-dye-vat.svg",
+      "png": "sprites/prop-tailor-dye-vat.png",
+      "sha256_svg": "bd6e32892e820007e9b16051b48533c8bff6f45ed2782f2bbd5648cd670595c1",
+      "bytes_svg": 4017,
+      "sha256_png": "73398e10208c527521016f1d9d0f45ff48d2764a417321fc9fc50045f2fa7832",
+      "bytes_png": 20813
+    },
+    {
+      "id": "prop-tailor-yarn-baskets",
+      "kind": "sprite",
+      "function": "trio of woven willow baskets overflowing with skeins of ochre, berry-red, and forest-green wool yarn",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-tailor-yarn-baskets.svg",
+      "png": "sprites/prop-tailor-yarn-baskets.png",
+      "sha256_svg": "87c2d3b7d1fbae644899f49b492defa2514710238926edfb657b5e1c2d283d3d",
+      "bytes_svg": 12537,
+      "sha256_png": "75a0a8ac53441456660f9c5f3a828a1760cc01cd373447ddbb0c135bca534048",
+      "bytes_png": 23668
+    },
+    {
+      "id": "prop-tailor-drying-rack",
+      "kind": "sprite",
+      "function": "freestanding timber frame with two posts and a top bar hung with three freshly dyed cloth panels in saffron, teal, and plum",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-tailor-drying-rack.svg",
+      "png": "sprites/prop-tailor-drying-rack.png",
+      "sha256_svg": "ddb6c6cf29b5613e00c9b82f8074902fb34bd9fb5f4d88cc0519231debc1872a",
+      "bytes_svg": 6844,
+      "sha256_png": "be9b5135ccc995a016002f5a2316ccd2147c3ec16dd8aa84fed60774b29476da",
+      "bytes_png": 9803
+    },
+    {
+      "id": "prop-tailor-fabric-chest",
+      "kind": "sprite",
+      "function": "cedar blanket chest open at an angle with folded linens, ribbon spools, and embroidered trim spilling over the front edge",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-tailor-fabric-chest.svg",
+      "png": "sprites/prop-tailor-fabric-chest.png",
+      "sha256_svg": "e28690880a85dda6dc516b6120e3df2192bec77660abc17dbe82cb98b76d34e7",
+      "bytes_svg": 6176,
+      "sha256_png": "227a6046924a2f7e8ead9810ec9ccfb5302cb0f0a61bfe74bb33dc1e1d5dff44",
+      "bytes_png": 8706
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "18b3bce23c03779ad1df0985254205166842814dca11de2d74984393161dbb60",
+      "bytes": 3734
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "a24bb436ff236aa8ae8ba117970f7223a5d171506d16871848d662331eb83de8",
+      "bytes": 1018
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "f6fcb5b8bccea30efb888b97fc2aeca5d26b784714811d61a7314d61bd949791",
+      "bytes": 3759
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "2bb2a9a0c9351d07e1b814b3cfd17433a45bd5262a4f4926adc272eb7bae7705",
+      "bytes": 110125
+    },
+    {
+      "path": "sprites/prop-tailor-cutting-table.png",
+      "sha256": "97227a950f3e16c53ad8d68d1646a8cdd3ffe9cdcc70ffa36bc5846d106f6935",
+      "bytes": 10051
+    },
+    {
+      "path": "sprites/prop-tailor-cutting-table.svg",
+      "sha256": "b3b94d598e0ad02940782ede27511c76107956452fa0dd2999fd3e5e1bbc66b7",
+      "bytes": 5721
+    },
+    {
+      "path": "sprites/prop-tailor-dress-form.png",
+      "sha256": "5958146de7c79011ffd8fc722aadef7d1a05e4fa7d63b76652a865a9b1d647ba",
+      "bytes": 15087
+    },
+    {
+      "path": "sprites/prop-tailor-dress-form.svg",
+      "sha256": "52978ef4aa38a3c589ab1c14e9d3e1ef61c35a670804620814d86ce39d29637b",
+      "bytes": 4611
+    },
+    {
+      "path": "sprites/prop-tailor-drying-rack.png",
+      "sha256": "be9b5135ccc995a016002f5a2316ccd2147c3ec16dd8aa84fed60774b29476da",
+      "bytes": 9803
+    },
+    {
+      "path": "sprites/prop-tailor-drying-rack.svg",
+      "sha256": "ddb6c6cf29b5613e00c9b82f8074902fb34bd9fb5f4d88cc0519231debc1872a",
+      "bytes": 6844
+    },
+    {
+      "path": "sprites/prop-tailor-dye-vat.png",
+      "sha256": "73398e10208c527521016f1d9d0f45ff48d2764a417321fc9fc50045f2fa7832",
+      "bytes": 20813
+    },
+    {
+      "path": "sprites/prop-tailor-dye-vat.svg",
+      "sha256": "bd6e32892e820007e9b16051b48533c8bff6f45ed2782f2bbd5648cd670595c1",
+      "bytes": 4017
+    },
+    {
+      "path": "sprites/prop-tailor-fabric-chest.png",
+      "sha256": "227a6046924a2f7e8ead9810ec9ccfb5302cb0f0a61bfe74bb33dc1e1d5dff44",
+      "bytes": 8706
+    },
+    {
+      "path": "sprites/prop-tailor-fabric-chest.svg",
+      "sha256": "e28690880a85dda6dc516b6120e3df2192bec77660abc17dbe82cb98b76d34e7",
+      "bytes": 6176
+    },
+    {
+      "path": "sprites/prop-tailor-floor-loom.png",
+      "sha256": "944426ba1e687a27439cfe7702a9ad11c7e800354602eccede38e0390a90e161",
+      "bytes": 7101
+    },
+    {
+      "path": "sprites/prop-tailor-floor-loom.svg",
+      "sha256": "bb9e85ff3336452001a1c1e25dffbdbbd7903845a5102dde4c24fd0730de5ad2",
+      "bytes": 11937
+    },
+    {
+      "path": "sprites/prop-tailor-spinning-wheel.png",
+      "sha256": "0a04192fac976d91c73af7b12ad8aa9488ab18016d831b7559cb91f8ddc4001c",
+      "bytes": 18964
+    },
+    {
+      "path": "sprites/prop-tailor-spinning-wheel.svg",
+      "sha256": "63627ef9b2124fb296dd00c9c3014ca79fb359f0fce56a5ac3453318aca0bedf",
+      "bytes": 5465
+    },
+    {
+      "path": "sprites/prop-tailor-yarn-baskets.png",
+      "sha256": "75a0a8ac53441456660f9c5f3a828a1760cc01cd373447ddbb0c135bca534048",
+      "bytes": 23668
+    },
+    {
+      "path": "sprites/prop-tailor-yarn-baskets.svg",
+      "sha256": "87c2d3b7d1fbae644899f49b492defa2514710238926edfb657b5e1c2d283d3d",
+      "bytes": 12537
+    }
+  ]
+}

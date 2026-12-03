@@ -1,0 +1,531 @@
+{
+ "item_counts": {
+  "PASS": 12,
+  "FAIL": 0,
+  "denominator_items": 12
+ },
+ "atomic_checks": {
+  "total": 171,
+  "global": {
+   "unique_png_hashes": true,
+   "unique_svg_hashes": true,
+   "item_count_12": true,
+   "credits_exact_line": true,
+   "inventory_source_line_exact": true,
+   "license_byte_identical_cc0": true,
+   "running_bond_min_wrap_sep_ge_20px": true,
+   "manifest_lists_every_asset_and_doc_file": true,
+   "manifest_hashes_and_sizes_match": true,
+   "mark_word_grep_word_boundary_zero": true,
+   "no_batch_ids_in_docs_manifest_svgs": true,
+   "readme_first_line_exact": true,
+   "docs_positive_wording_zero_negations": true,
+   "contact_sheet_present_4x3": true,
+   "seam_preview_present": true
+  }
+ },
+ "sheet_sizes_px": {
+  "CONTACT_SHEET": [
+   1158,
+   966
+  ],
+  "SEAM_PREVIEW": [
+   1652,
+   1720
+  ]
+ },
+ "max_seam_ratio_to_interior_p90": 0.87,
+ "results": [
+  {
+   "name": "tile-amber-shale-courses",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 0.23,
+     "interior_median": 0.08,
+     "interior_p90": 8.83,
+     "ratio_to_p90": 0.03
+    },
+    "y": {
+     "joint": 0.03,
+     "interior_median": 0.52,
+     "interior_p90": 2.41,
+     "ratio_to_p90": 0.01
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "55e0ffcd37271d492247abc9e4f0029d173d670c91730fe1c30542f7f212d62a",
+   "sha256_png": "5774978e2b7ee1777df041fdf859d7d5a3ea86b2e6e17252e417ca1dab9df173"
+  },
+  {
+   "name": "tile-amber-resin-vein",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 1.67,
+     "interior_median": 1.7,
+     "interior_p90": 5.6,
+     "ratio_to_p90": 0.3
+    },
+    "y": {
+     "joint": 4.04,
+     "interior_median": 2.34,
+     "interior_p90": 4.66,
+     "ratio_to_p90": 0.87
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "394eba3bb59d3df4d00d05cd023f52a88d7ab24a388963ca604952b810dc9bfc",
+   "sha256_png": "97f6b84e9f932082b15b817c1b875b0267b40ed54fb132d3487b89bfe13e5f8c"
+  },
+  {
+   "name": "tile-amber-lignite-chippings",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 1.91,
+     "interior_median": 1.67,
+     "interior_p90": 2.6,
+     "ratio_to_p90": 0.74
+    },
+    "y": {
+     "joint": 2.17,
+     "interior_median": 1.65,
+     "interior_p90": 2.71,
+     "ratio_to_p90": 0.8
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "5d53b3d03140deec81dcd76f5c344204ada803e3961757d284bcf884d28af8fc",
+   "sha256_png": "18751d2c452e27754277999cc4fddf1801fc88e94144174a3901470ee55b33c3"
+  },
+  {
+   "name": "tile-amber-honey-banding",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 0.58,
+     "interior_median": 0.78,
+     "interior_p90": 1.16,
+     "ratio_to_p90": 0.5
+    },
+    "y": {
+     "joint": 6.22,
+     "interior_median": 2.32,
+     "interior_p90": 13.36,
+     "ratio_to_p90": 0.47
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "5decb9a3733f918f51b7191646d8c4a5991d86d8a5ed0b7b0511d041b1409f08",
+   "sha256_png": "ba380b3fa10f295660b124c023faf903504312fdb7e180717847a43f63ea3961"
+  },
+  {
+   "name": "tile-amber-gallery-shoring",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 0.16,
+     "interior_median": 1.09,
+     "interior_p90": 8.72,
+     "ratio_to_p90": 0.02
+    },
+    "y": {
+     "joint": 0.64,
+     "interior_median": 1.0,
+     "interior_p90": 16.67,
+     "ratio_to_p90": 0.04
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "b1287db07936186bb516e9f65c6d7e7d3d608d0cd21d5201da7749a3cab44621",
+   "sha256_png": "90a7e9fad3d8eac0d7c050956502bad315c5d5527da78042c5b6b93596aa201d"
+  },
+  {
+   "name": "tile-amber-seep-overhang",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_corners": true,
+    "png_bottom_row_opaque": true,
+    "png_bottom_edge_near_sap_mere_colour": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "bbox": [
+    0,
+    55,
+    255,
+    255
+   ],
+   "transparent_fraction": 0.222,
+   "bottom_edge_mean_rgb": [
+    216.0,
+    140.0,
+    39.0
+   ],
+   "seam": {
+    "x": {
+     "joint": 0.08,
+     "interior_median": 0.35,
+     "interior_p90": 1.33,
+     "ratio_to_p90": 0.06
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "df8874ad7c71b2de819f40f1674ed42846f75f3e1752de2f88e55a1a05832be6",
+   "sha256_png": "57f545676b9f6f85099bd2765a3e4b53befa0315e5c5a3a1622ded7cc7c8e7ba"
+  },
+  {
+   "name": "tile-amber-excavation-benches",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 2.19,
+     "interior_median": 0.5,
+     "interior_p90": 7.04,
+     "ratio_to_p90": 0.31
+    },
+    "y": {
+     "joint": 0.01,
+     "interior_median": 0.81,
+     "interior_p90": 5.38,
+     "ratio_to_p90": 0.0
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "a96866a1e20b2c3832e45bf72f75fe7d11af62baf344bbce92ebbfcc05a6ed71",
+   "sha256_png": "5ed9455b049fb601b3f5d74d6adacfad4f89b7776f764ad600c60c83ccb5d4d5"
+  },
+  {
+   "name": "tile-amber-sap-mere",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 0.04,
+     "interior_median": 0.83,
+     "interior_p90": 1.73,
+     "ratio_to_p90": 0.02
+    },
+    "y": {
+     "joint": 1.18,
+     "interior_median": 0.84,
+     "interior_p90": 2.0,
+     "ratio_to_p90": 0.59
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "0bab3831c24d35970b4a0348dfa045cf81526b820da9870adfdd9dc5e804c217",
+   "sha256_png": "3da1addbc55d8b51dd9113bbca7c1d56b65e670e9e351e2a85493b587714fa0d"
+  },
+  {
+   "name": "tile-amber-shale-corner",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_left_corner": true,
+    "png_right_and_bottom_edges_opaque": true,
+    "png_right_edge_matches_shale_courses": true,
+    "png_bottom_edge_matches_shale_courses": true
+   },
+   "bbox": [
+    0,
+    0,
+    255,
+    255
+   ],
+   "transparent_fraction": 0.062,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "c1130b82956901b44d14d0f5d9ede127d79b598405812cecb57e363c3b15cb35",
+   "sha256_png": "2b62b19a1550e039ad0c831a65fe678bdb08d23cf8871f4c0118cdbd366b5d71"
+  },
+  {
+   "name": "tile-amber-fossil-nodule",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_8": true
+   },
+   "bbox": [
+    27,
+    43,
+    242,
+    230
+   ],
+   "transparent_fraction": 0.545,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "64b7a14c1d3ce545dc71faa5d8b4bbe1f623260119d040b8b7d56112235a01d9",
+   "sha256_png": "0f9fd30ce1662c3735225928dfc7d41d8098a59a83e7eb0f0f83f4b09161fbeb"
+  },
+  {
+   "name": "tile-amber-geode-collar",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_8": true
+   },
+   "bbox": [
+    36,
+    34,
+    227,
+    227
+   ],
+   "transparent_fraction": 0.53,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "ae7760ee1ab7770d6e4ee3c7101fea5f2634adb55d6dc32b7498e41b18d34c9b",
+   "sha256_png": "12b2c0c8fd0e6de4992139f680d3f3979fb4fad136894d049efbd5cc4aaf75fa"
+  },
+  {
+   "name": "tile-amber-sap-trestle",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "bbox": [
+    0,
+    65,
+    255,
+    193
+   ],
+   "transparent_fraction": 0.496,
+   "seam": {
+    "x": {
+     "joint": 1.31,
+     "interior_median": 2.17,
+     "interior_p90": 19.25,
+     "ratio_to_p90": 0.07
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "ddacc6d674acb4fcca1c215a6c94fe7880af8ec03fe092c04050fc956dc1c46f",
+   "sha256_png": "8031b98058ea86c1716144bff38617f018e891eb8e4e36b9fc3cb440099049a5"
+  }
+ ],
+ "manifest_sha256": "5276fe43bbb9fd0340b7cfa179f738bf5a0c6c28a82947fa0044a7438f302ea6"
+}

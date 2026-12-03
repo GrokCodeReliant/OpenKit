@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-sprites-props-tinsmith-coppersmith",
+  "family": "tinsmith-coppersmith-props",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "world-prop footing: floor-contact centre near x=128, y=216 on the untrimmed 256x256 canvas; pivot (128, 216); the soft contact shadow sits under the footing",
+  "layout": "sprites/<name>.svg + sprites/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and are listed in the checksum file",
+  "items": [
+    {
+      "id": "prop-tinsmith-forming-stakeblock",
+      "kind": "sprite",
+      "function": "heavy oak block holding a single row of upright soot dark iron forming stakes with mushroom beak and half moon heads",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-tinsmith-forming-stakeblock.svg",
+      "png": "sprites/prop-tinsmith-forming-stakeblock.png",
+      "sha256_svg": "09a7d892148bf8c547ffc9d7c5a513a8f1a9068ed064ab50a360aff6d45161a2",
+      "bytes_svg": 2612,
+      "sha256_png": "77ccd97d58c7b3d0d1599975f93545129f1b5abb3167d48d00ddc33402d3e655",
+      "bytes_png": 5987
+    },
+    {
+      "id": "prop-tinsmith-sliproll-former",
+      "kind": "sprite",
+      "function": "cast iron slip roll former on straight side frames with three parallel tinplate rollers a side crank and a curved tin sheet emerging",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-tinsmith-sliproll-former.svg",
+      "png": "sprites/prop-tinsmith-sliproll-former.png",
+      "sha256_svg": "6ad66b00cfdd1d604c2e2dd5c3cf0a9151d64b2ecb65a881cd314c7a46cfb984",
+      "bytes_svg": 2871,
+      "sha256_png": "3fc43d3cb6c550a639f5b74a84b391db88077e955eb5d35cdae40a8f46bc6c0b",
+      "bytes_png": 9394
+    },
+    {
+      "id": "prop-tinsmith-dishing-hollowblock",
+      "kind": "sprite",
+      "function": "square oak dishing block with a carved hollow holding a half hammered rosy copper bowl and an ash mallet standing beside it",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-tinsmith-dishing-hollowblock.svg",
+      "png": "sprites/prop-tinsmith-dishing-hollowblock.png",
+      "sha256_svg": "03fe6341bbb3cd55542951126502ea73b0ebbc311935dbf507e79bddd7a2e0c5",
+      "bytes_svg": 2531,
+      "sha256_png": "81f6ccb57a0d255854683555803eaaeb7b67ce7d6acb1572d33179ae0f94f8b8",
+      "bytes_png": 7359
+    },
+    {
+      "id": "prop-tinsmith-tinware-hangscreen",
+      "kind": "sprite",
+      "function": "freestanding arched ash panel on two feet with staggered pegs holding a pierced tin lantern a tin funnel a long dipper and a pierced tin cup",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-tinsmith-tinware-hangscreen.svg",
+      "png": "sprites/prop-tinsmith-tinware-hangscreen.png",
+      "sha256_svg": "8494343ba159ff0fba8194a1a49fa41bf022e257d951d94e7e87b746a1fd3ed0",
+      "bytes_svg": 4218,
+      "sha256_png": "6460768ed5f244611692182fd9f2b6c026e3e03e1e12f5b1963ab22194c39937",
+      "bytes_png": 9255
+    },
+    {
+      "id": "prop-tinsmith-solder-firepot",
+      "kind": "sprite",
+      "function": "sheet iron charcoal firepot with a glowing ember door on a low ash stand holding two parallel soldering coppers in the embers beside a tin flux pot",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-tinsmith-solder-firepot.svg",
+      "png": "sprites/prop-tinsmith-solder-firepot.png",
+      "sha256_svg": "edeb68b73f4c55df8f0b243898767b78bc55ee108323ea419967fb521e6a31be",
+      "bytes_svg": 3640,
+      "sha256_png": "a53e0376260ff79b49b0887f69d59f6cb04653ba02892486d60610d695bbbff2",
+      "bytes_png": 8071
+    },
+    {
+      "id": "prop-tinsmith-platestock-slotframe",
+      "kind": "sprite",
+      "function": "low oak slot frame of parallel leaning tinplate and rosy copper sheets with a coiled roll of copper strip on its end post",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-tinsmith-platestock-slotframe.svg",
+      "png": "sprites/prop-tinsmith-platestock-slotframe.png",
+      "sha256_svg": "599570af8ad0b69506511f35fae08ac244e81d8d5e8412fd89ff35d13f1ea7e5",
+      "bytes_svg": 3627,
+      "sha256_png": "8fe5cddee4ba4841ab6de7607c48c7925cc915ac118628411b02bf867b2a39cb",
+      "bytes_png": 11484
+    },
+    {
+      "id": "prop-tinsmith-levershear-seamer",
+      "kind": "sprite",
+      "function": "oak workbench with a bench mounted lever shear opening from one brass pivot and a hand seamer and a cut tin strip laid parallel",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-tinsmith-levershear-seamer.svg",
+      "png": "sprites/prop-tinsmith-levershear-seamer.png",
+      "sha256_svg": "d78e1c95b248b3319913ef9ad61c586e07e1947142d72a36259739e40cf7c1c2",
+      "bytes_svg": 2847,
+      "sha256_png": "3f9517fc8df64f7784cdab4667a2af93d22d27cddab2f352aab60b7198629a70",
+      "bytes_png": 7507
+    },
+    {
+      "id": "prop-tinsmith-wares-shopboard",
+      "kind": "sprite",
+      "function": "oak shop counter showing a rosy hammered copper pitcher a tin coffee pot and three nested tin measures in a row",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-tinsmith-wares-shopboard.svg",
+      "png": "sprites/prop-tinsmith-wares-shopboard.png",
+      "sha256_svg": "60616747174afaf5b36fdc31aa59857e9d1f0170ff0633b84b51c3087064c7d4",
+      "bytes_svg": 3988,
+      "sha256_png": "11e0ea9ef0aa2870164618a4de0f4c0d809d55b4443073b00ae0c8aff66d9ea0",
+      "bytes_png": 9232
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "20e279cdb687ad3665017f13980fc500dd497b8fde839f011e8b8d621e42617c",
+      "bytes": 2568
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "86f9ac6c17d28df847db24ec853c283283dea5d7633b9f4738fc838c61012f87",
+      "bytes": 1068
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "62c29ac974426775317e565fbaa46e5511d8e93290cfeab552cc7090d5f3f71f",
+      "bytes": 3566
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "42cb2e94b22ad5a86e6dc67541e7a27d7c349abb267aaee4c74314e5dbf7035d",
+      "bytes": 71845
+    },
+    {
+      "path": "sprites/prop-tinsmith-dishing-hollowblock.png",
+      "sha256": "81f6ccb57a0d255854683555803eaaeb7b67ce7d6acb1572d33179ae0f94f8b8",
+      "bytes": 7359
+    },
+    {
+      "path": "sprites/prop-tinsmith-dishing-hollowblock.svg",
+      "sha256": "03fe6341bbb3cd55542951126502ea73b0ebbc311935dbf507e79bddd7a2e0c5",
+      "bytes": 2531
+    },
+    {
+      "path": "sprites/prop-tinsmith-forming-stakeblock.png",
+      "sha256": "77ccd97d58c7b3d0d1599975f93545129f1b5abb3167d48d00ddc33402d3e655",
+      "bytes": 5987
+    },
+    {
+      "path": "sprites/prop-tinsmith-forming-stakeblock.svg",
+      "sha256": "09a7d892148bf8c547ffc9d7c5a513a8f1a9068ed064ab50a360aff6d45161a2",
+      "bytes": 2612
+    },
+    {
+      "path": "sprites/prop-tinsmith-levershear-seamer.png",
+      "sha256": "3f9517fc8df64f7784cdab4667a2af93d22d27cddab2f352aab60b7198629a70",
+      "bytes": 7507
+    },
+    {
+      "path": "sprites/prop-tinsmith-levershear-seamer.svg",
+      "sha256": "d78e1c95b248b3319913ef9ad61c586e07e1947142d72a36259739e40cf7c1c2",
+      "bytes": 2847
+    },
+    {
+      "path": "sprites/prop-tinsmith-platestock-slotframe.png",
+      "sha256": "8fe5cddee4ba4841ab6de7607c48c7925cc915ac118628411b02bf867b2a39cb",
+      "bytes": 11484
+    },
+    {
+      "path": "sprites/prop-tinsmith-platestock-slotframe.svg",
+      "sha256": "599570af8ad0b69506511f35fae08ac244e81d8d5e8412fd89ff35d13f1ea7e5",
+      "bytes": 3627
+    },
+    {
+      "path": "sprites/prop-tinsmith-sliproll-former.png",
+      "sha256": "3fc43d3cb6c550a639f5b74a84b391db88077e955eb5d35cdae40a8f46bc6c0b",
+      "bytes": 9394
+    },
+    {
+      "path": "sprites/prop-tinsmith-sliproll-former.svg",
+      "sha256": "6ad66b00cfdd1d604c2e2dd5c3cf0a9151d64b2ecb65a881cd314c7a46cfb984",
+      "bytes": 2871
+    },
+    {
+      "path": "sprites/prop-tinsmith-solder-firepot.png",
+      "sha256": "a53e0376260ff79b49b0887f69d59f6cb04653ba02892486d60610d695bbbff2",
+      "bytes": 8071
+    },
+    {
+      "path": "sprites/prop-tinsmith-solder-firepot.svg",
+      "sha256": "edeb68b73f4c55df8f0b243898767b78bc55ee108323ea419967fb521e6a31be",
+      "bytes": 3640
+    },
+    {
+      "path": "sprites/prop-tinsmith-tinware-hangscreen.png",
+      "sha256": "6460768ed5f244611692182fd9f2b6c026e3e03e1e12f5b1963ab22194c39937",
+      "bytes": 9255
+    },
+    {
+      "path": "sprites/prop-tinsmith-tinware-hangscreen.svg",
+      "sha256": "8494343ba159ff0fba8194a1a49fa41bf022e257d951d94e7e87b746a1fd3ed0",
+      "bytes": 4218
+    },
+    {
+      "path": "sprites/prop-tinsmith-wares-shopboard.png",
+      "sha256": "11e0ea9ef0aa2870164618a4de0f4c0d809d55b4443073b00ae0c8aff66d9ea0",
+      "bytes": 9232
+    },
+    {
+      "path": "sprites/prop-tinsmith-wares-shopboard.svg",
+      "sha256": "60616747174afaf5b36fdc31aa59857e9d1f0170ff0633b84b51c3087064c7d4",
+      "bytes": 3988
+    }
+  ]
+}

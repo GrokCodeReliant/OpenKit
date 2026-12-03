@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-insect-luna-moth">
+  <!-- Open Kit CC0 original geometry: pale seafoam-green luna moth with long curved hindwing tails, indigo leading edges, golden eye-spots, curved wing veins and feathered gold antennae. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-insect-luna-moth</title>
+  <g transform="translate(0 -6) translate(128 128) scale(0.9) translate(-128 -128)">
+  <path d="M122 132 C96 126 70 140 66 166 C62 186 78 196 92 192 C96 208 100 224 112 240 C114 222 110 206 116 186 C122 168 124 150 122 132 Z" fill="#a4dcc0" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M110 144 C90 146 76 158 76 172 C88 164 100 158 116 156 Z" fill="#d4f4e2" opacity="0.8"/>
+  <circle cx="92" cy="168" r="9" fill="#ffe07a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  <circle cx="92" cy="168" r="4" fill="#262a5e" />
+  <path d="M122 104 C94 80 54 70 26 74 C22 96 34 128 60 140 C84 150 108 140 122 128 Z" fill="#d4f4e2" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M122 104 C94 80 54 70 26 74 C30 80 34 82 40 82 C70 80 98 92 122 110 Z" fill="#262a5e" />
+  <path d="M118 118 C96 112 70 106 44 104" fill="none" stroke="#5e9e86" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+  <path d="M118 124 C96 124 76 126 58 132" fill="none" stroke="#5e9e86" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+  <circle cx="76" cy="112" r="10" fill="#ffe07a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  <circle cx="76" cy="112" r="4.5" fill="#262a5e" />
+  <path d="M124 76 C114 60 104 46 92 38 C92 50 100 62 110 70 C104 62 102 56 104 50 C110 60 116 68 124 76 Z" fill="#d8a42a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <g transform="translate(256 0) scale(-1 1)">
+  <path d="M122 132 C96 126 70 140 66 166 C62 186 78 196 92 192 C96 208 100 224 112 240 C114 222 110 206 116 186 C122 168 124 150 122 132 Z" fill="#a4dcc0" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M110 144 C90 146 76 158 76 172 C88 164 100 158 116 156 Z" fill="#d4f4e2" opacity="0.8"/>
+  <circle cx="92" cy="168" r="9" fill="#ffe07a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  <circle cx="92" cy="168" r="4" fill="#262a5e" />
+  <path d="M122 104 C94 80 54 70 26 74 C22 96 34 128 60 140 C84 150 108 140 122 128 Z" fill="#d4f4e2" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M122 104 C94 80 54 70 26 74 C30 80 34 82 40 82 C70 80 98 92 122 110 Z" fill="#262a5e" />
+  <path d="M118 118 C96 112 70 106 44 104" fill="none" stroke="#5e9e86" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+  <path d="M118 124 C96 124 76 126 58 132" fill="none" stroke="#5e9e86" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+  <circle cx="76" cy="112" r="10" fill="#ffe07a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  <circle cx="76" cy="112" r="4.5" fill="#262a5e" />
+  <path d="M124 76 C114 60 104 46 92 38 C92 50 100 62 110 70 C104 62 102 56 104 50 C110 60 116 68 124 76 Z" fill="#d8a42a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  </g>
+  <ellipse cx="128" cy="120" rx="12" ry="40" fill="#fff2d4" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <ellipse cx="124" cy="108" rx="4" ry="14" fill="#ffffff" opacity="0.9"/>
+  <ellipse cx="128" cy="84" rx="10" ry="9" fill="#fff2d4" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  </g>
+</svg>

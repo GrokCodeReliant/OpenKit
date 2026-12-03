@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-tinker-pocket-watch">
+  <!-- Open Kit CC0 original geometry: open-face silver pocket watch with an ivory dial, twelve tick dots, a crown, a short curving chain stub, and two hands starting at the center pivot. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-tinker-pocket-watch</title>
+  <g transform="translate(-4 6) translate(128 128) scale(0.93) translate(-128 -128)">
+  <ellipse cx="166" cy="30" rx="14" ry="8" fill="none" transform="rotate(-30 166 30)" stroke="#1c161e" stroke-width="11"/>
+  <ellipse cx="166" cy="30" rx="14" ry="8" fill="none" transform="rotate(-30 166 30)" stroke="#b8c0cc" stroke-width="5"/>
+  <ellipse cx="186" cy="46" rx="14" ry="8" fill="none" transform="rotate(30 186 46)" stroke="#1c161e" stroke-width="11"/>
+  <ellipse cx="186" cy="46" rx="14" ry="8" fill="none" transform="rotate(30 186 46)" stroke="#b8c0cc" stroke-width="5"/>
+  <ellipse cx="210" cy="52" rx="12" ry="7" fill="none" stroke="#1c161e" stroke-width="11"/>
+  <ellipse cx="210" cy="52" rx="12" ry="7" fill="none" stroke="#b8c0cc" stroke-width="5"/>
+  <ellipse cx="128" cy="30" rx="22" ry="14" fill="none" stroke="#1c161e" stroke-width="14"/>
+  <ellipse cx="128" cy="30" rx="22" ry="14" fill="none" stroke="#b8c0cc" stroke-width="7"/>
+  <path d="M112 44 H144 V62 H112 Z" fill="#e0e6ee" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M120 47 V59" fill="none" stroke="#7c8490" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+  <path d="M128 47 V59" fill="none" stroke="#7c8490" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+  <path d="M136 47 V59" fill="none" stroke="#7c8490" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+  <circle cx="128" cy="142" r="80" fill="#b8c0cc" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <circle cx="128" cy="142" r="70" fill="#e0e6ee" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <circle cx="128" cy="142" r="62" fill="#f6efd8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <circle cx="128" cy="142" r="80" fill="none" stroke="#ffffff" stroke-width="4" stroke-dasharray="110 900" transform="rotate(195 128 142)" opacity="0.95"/>
+  <path d="M78 150 A50 50 0 0 0 168 172 A56 56 0 0 1 78 150 Z" fill="#d8cca6" opacity="0.6"/>
+  <circle cx="128" cy="91" r="5.4" fill="#d0182e" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.4" />
+  <circle cx="153.5" cy="97.8" r="3.6" fill="#18284a" />
+  <circle cx="172.2" cy="116.5" r="3.6" fill="#18284a" />
+  <circle cx="179" cy="142" r="3.6" fill="#18284a" />
+  <circle cx="172.2" cy="167.5" r="3.6" fill="#18284a" />
+  <circle cx="153.5" cy="186.2" r="3.6" fill="#18284a" />
+  <circle cx="128" cy="193" r="3.6" fill="#18284a" />
+  <circle cx="102.5" cy="186.2" r="3.6" fill="#18284a" />
+  <circle cx="83.8" cy="167.5" r="3.6" fill="#18284a" />
+  <circle cx="77" cy="142" r="3.6" fill="#18284a" />
+  <circle cx="83.8" cy="116.5" r="3.6" fill="#18284a" />
+  <circle cx="102.5" cy="97.8" r="3.6" fill="#18284a" />
+<g transform="rotate(0 128 142)">  <path d="M123 142 L128 98 L133 142 Z" fill="#2e4a86" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M127 136 L128 106 L129 136 Z" fill="#a8c4f0" opacity="0.8"/>
+</g><g transform="rotate(-58 128 142)">  <path d="M122.4 142 L128 110 L133.6 142 Z" fill="#2e4a86" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M127 136 L128 118 L129 136 Z" fill="#a8c4f0" opacity="0.8"/>
+</g>  <circle cx="128" cy="142" r="8" fill="#c8963a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <circle cx="126" cy="140" r="2.6" fill="#fff0b0" />
+  </g>
+</svg>

@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-tabletop-boardgames-icons",
+  "family": "tabletop-boardgames-icons",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "inventory icon visual-center on an untrimmed 256x256 canvas",
+  "layout": "icons/<name>.svg + icons/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and carry their own listing",
+  "items": [
+    {
+      "id": "icon-parlor-checkers",
+      "kind": "icon",
+      "function": "slightly offset stack of four draughts checkers in alternating card-red and card-black, each with a ridged rim and a top ring",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-parlor-checkers.svg",
+      "png": "icons/icon-parlor-checkers.png",
+      "sha256_svg": "f76b3caf1dbcdb5b783ce1d75097483994b7b2a5da77e4493393bbab5c380d13",
+      "bytes_svg": 8401,
+      "sha256_png": "05dfdd705f8fc462f841dcacb484620f598f42eba542ea80b3c8b61a8099d47a",
+      "bytes_png": 16462
+    },
+    {
+      "id": "icon-parlor-chess-charger",
+      "kind": "icon",
+      "function": "carved ebony chess horse head with a notched mane and a pale eye, standing on a round stepped base",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-parlor-chess-charger.svg",
+      "png": "icons/icon-parlor-chess-charger.png",
+      "sha256_svg": "af54fd1ef3d1097ee7f30af7967e25b367fc0ac3b03367e67f902e7288b939e1",
+      "bytes_svg": 2400,
+      "sha256_png": "481fd715da2a7942f9e926bb93e5f7f115a7cbe9847f4c5b6293f2c034b7702d",
+      "bytes_png": 10664
+    },
+    {
+      "id": "icon-parlor-cribbage",
+      "kind": "icon",
+      "function": "maple cribbage pegboard with four parallel tracks of holes in groups of five and two upright brass pegs",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-parlor-cribbage.svg",
+      "png": "icons/icon-parlor-cribbage.png",
+      "sha256_svg": "6cb772691c2c02623ee65806344bbea0e321082a26774866e24574eb2622ca1c",
+      "bytes_svg": 7755,
+      "sha256_png": "d206a678fb6174a179d0d9e7153e0cc0a416b409ae714480606b20a8a2640a96",
+      "bytes_png": 14532
+    },
+    {
+      "id": "icon-parlor-dice",
+      "kind": "icon",
+      "function": "two ivory dice in three-quarter view, one showing a red single pip with two and three, the other showing six with two and three",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-parlor-dice.svg",
+      "png": "icons/icon-parlor-dice.png",
+      "sha256_svg": "1814df8b413b1bb8e5af28a3c0a4a51928c283915cfdc664fc7c1f53fd4eb66d",
+      "bytes_svg": 5194,
+      "sha256_png": "757464a6fa89bfe6ccefcd588d0615791d9c699b9035c72975535345908388e9",
+      "bytes_png": 13535
+    },
+    {
+      "id": "icon-parlor-dominoes",
+      "kind": "icon",
+      "function": "row of three ebony dominoes with cream pips, leaning progressively as they topple, showing six and one, two and three, three and six",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-parlor-dominoes.svg",
+      "png": "icons/icon-parlor-dominoes.png",
+      "sha256_svg": "e0adfabfa7ae1be69447c7c9bea8d6b67a2f31f2d282b21bbc1dc5318da3284b",
+      "bytes_svg": 2915,
+      "sha256_png": "74fb78de8d6cf0bae5cfe415e13384dbab15d4d8d2dc19ef26f12ac90f917ab3",
+      "bytes_png": 13407
+    },
+    {
+      "id": "icon-parlor-mancala",
+      "kind": "icon",
+      "function": "polished walnut mancala board with two parallel rows of five cups and a store at each end, holding glossy glass stones in five colours",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-parlor-mancala.svg",
+      "png": "icons/icon-parlor-mancala.png",
+      "sha256_svg": "ae03f4654bac8dd7018f1e4ca310a280c9ec519c744d081c49bd3103ef451244",
+      "bytes_svg": 4121,
+      "sha256_png": "02636af7efa6c98ed460570abba00dff4600fa055cf2f973509d5b153a6b8277",
+      "bytes_png": 12877
+    },
+    {
+      "id": "icon-parlor-rook",
+      "kind": "icon",
+      "function": "turned ivory chess rook with a flared base, a gently tapered tower and a crenellated crown of three merlons",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-parlor-rook.svg",
+      "png": "icons/icon-parlor-rook.png",
+      "sha256_svg": "727ecdad20c6f91e9b48c645a3012bb35c91832cbf01badd6a4fb8a81e6aa18c",
+      "bytes_svg": 1681,
+      "sha256_png": "a4643f905d1b679ea8ad1d55f4f0c29e51704ee5f04e6cbc714886adad19d954",
+      "bytes_png": 6701
+    },
+    {
+      "id": "icon-parlor-whist",
+      "kind": "icon",
+      "function": "fan of three cream playing cards showing a red heart, a black spade and a red diamond, each with a small corner pip",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-parlor-whist.svg",
+      "png": "icons/icon-parlor-whist.png",
+      "sha256_svg": "cf493892021f33f288dcd3857640f43dfb70fc038443cca1470954ca10860557",
+      "bytes_svg": 3070,
+      "sha256_png": "164951a35fb5f1febef9f66ca3d4dc2fd921f65253f4a0a49ff6ead1aeff8455",
+      "bytes_png": 14715
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "6bdd82d3ca1b7e81bc46865d2e14060780df9b5fa78186e8074c881c7e35b488",
+      "bytes": 1936
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "e1449958191413a31f05620751f8c6dad12136974eba009bd8950a62b1290f6d",
+      "bytes": 962
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "9454606cc4f846cb5ac1ba45f74d26fa67ccb29359d9bda6bb5d13e89a083e4f",
+      "bytes": 3292
+    },
+    {
+      "path": "icons/icon-parlor-checkers.png",
+      "sha256": "05dfdd705f8fc462f841dcacb484620f598f42eba542ea80b3c8b61a8099d47a",
+      "bytes": 16462
+    },
+    {
+      "path": "icons/icon-parlor-checkers.svg",
+      "sha256": "f76b3caf1dbcdb5b783ce1d75097483994b7b2a5da77e4493393bbab5c380d13",
+      "bytes": 8401
+    },
+    {
+      "path": "icons/icon-parlor-chess-charger.png",
+      "sha256": "481fd715da2a7942f9e926bb93e5f7f115a7cbe9847f4c5b6293f2c034b7702d",
+      "bytes": 10664
+    },
+    {
+      "path": "icons/icon-parlor-chess-charger.svg",
+      "sha256": "af54fd1ef3d1097ee7f30af7967e25b367fc0ac3b03367e67f902e7288b939e1",
+      "bytes": 2400
+    },
+    {
+      "path": "icons/icon-parlor-cribbage.png",
+      "sha256": "d206a678fb6174a179d0d9e7153e0cc0a416b409ae714480606b20a8a2640a96",
+      "bytes": 14532
+    },
+    {
+      "path": "icons/icon-parlor-cribbage.svg",
+      "sha256": "6cb772691c2c02623ee65806344bbea0e321082a26774866e24574eb2622ca1c",
+      "bytes": 7755
+    },
+    {
+      "path": "icons/icon-parlor-dice.png",
+      "sha256": "757464a6fa89bfe6ccefcd588d0615791d9c699b9035c72975535345908388e9",
+      "bytes": 13535
+    },
+    {
+      "path": "icons/icon-parlor-dice.svg",
+      "sha256": "1814df8b413b1bb8e5af28a3c0a4a51928c283915cfdc664fc7c1f53fd4eb66d",
+      "bytes": 5194
+    },
+    {
+      "path": "icons/icon-parlor-dominoes.png",
+      "sha256": "74fb78de8d6cf0bae5cfe415e13384dbab15d4d8d2dc19ef26f12ac90f917ab3",
+      "bytes": 13407
+    },
+    {
+      "path": "icons/icon-parlor-dominoes.svg",
+      "sha256": "e0adfabfa7ae1be69447c7c9bea8d6b67a2f31f2d282b21bbc1dc5318da3284b",
+      "bytes": 2915
+    },
+    {
+      "path": "icons/icon-parlor-mancala.png",
+      "sha256": "02636af7efa6c98ed460570abba00dff4600fa055cf2f973509d5b153a6b8277",
+      "bytes": 12877
+    },
+    {
+      "path": "icons/icon-parlor-mancala.svg",
+      "sha256": "ae03f4654bac8dd7018f1e4ca310a280c9ec519c744d081c49bd3103ef451244",
+      "bytes": 4121
+    },
+    {
+      "path": "icons/icon-parlor-rook.png",
+      "sha256": "a4643f905d1b679ea8ad1d55f4f0c29e51704ee5f04e6cbc714886adad19d954",
+      "bytes": 6701
+    },
+    {
+      "path": "icons/icon-parlor-rook.svg",
+      "sha256": "727ecdad20c6f91e9b48c645a3012bb35c91832cbf01badd6a4fb8a81e6aa18c",
+      "bytes": 1681
+    },
+    {
+      "path": "icons/icon-parlor-whist.png",
+      "sha256": "164951a35fb5f1febef9f66ca3d4dc2fd921f65253f4a0a49ff6ead1aeff8455",
+      "bytes": 14715
+    },
+    {
+      "path": "icons/icon-parlor-whist.svg",
+      "sha256": "cf493892021f33f288dcd3857640f43dfb70fc038443cca1470954ca10860557",
+      "bytes": 3070
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "8a7f44375550ebff42a0c13002a5adc8c9a3d5a7704f44a349e9d24fab4d7b2a",
+      "bytes": 168417
+    }
+  ]
+}

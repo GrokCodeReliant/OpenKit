@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-clock-lathe-bench">
+  <!-- Open Kit CC0 original geometry: compact brass and steel watchmaker turning lathe on a sturdy walnut base with a stepped headstock pulley a tailstock barrel and a brass spindle held between centres. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-clock-lathe-bench</title>
+  <ellipse cx="126" cy="222" rx="106" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <rect x="50" y="168" width="16" height="38" rx="2" fill="#5a3a24" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="53" y="172" width="3" height="30" fill="#ffffff" fill-opacity="0.3"/>
+  <rect x="190" y="168" width="16" height="38" rx="2" fill="#5a3a24" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="193" y="172" width="3" height="30" fill="#ffffff" fill-opacity="0.3"/>
+  <polygon points="218,150 236,142 236,164 218,172" fill="#38220f" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="36,150 54,142 236,142 218,150" fill="#7a5636" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="36" y="150" width="182" height="22" rx="0" fill="#5a3a24" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="52" y="128" width="160" height="8" rx="2" fill="#3a5a8a" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round"/>
+  <rect x="52" y="138" width="160" height="8" rx="2" fill="#223a5c" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round"/>
+  <rect x="56" y="130" width="152" height="2.4" fill="#6a8ab8"/>
+  <rect x="56" y="82" width="50" height="48" rx="3" fill="#d8aa44" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="60" y="86" width="4" height="40" fill="#ffffff" fill-opacity="0.5"/>
+  <rect x="62" y="68" width="10" height="18" rx="2" fill="#d8aa44" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round"/>
+  <rect x="73.5" y="60" width="12" height="26" rx="2" fill="#9a6e1a" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round"/>
+  <rect x="87" y="52" width="14" height="34" rx="2" fill="#d8aa44" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round"/>
+  <rect x="104" y="108" width="10" height="8" rx="1" fill="#3a5a8a" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="160" y="90" width="38" height="40" rx="3" fill="#d8aa44" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="164" y="94" width="3" height="32" fill="#ffffff" fill-opacity="0.5"/>
+  <rect x="146" y="102" width="20" height="14" rx="6" fill="#3a5a8a" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <ellipse cx="206" cy="108" rx="8" ry="8" fill="#9a6e1a" stroke="#1c161e" stroke-width="3.6" />
+  <ellipse cx="206" cy="108" rx="3" ry="3" fill="#14100f" />
+  <rect x="112" y="106" width="36" height="10" rx="2" fill="#f6dc88" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <polygon points="110,104 120,100 120,122 110,118" fill="#3a5a8a" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" />
+  <polygon points="148,108 156,111 148,114" fill="#223a5c" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" />
+  <rect x="126" y="120" width="8" height="10" rx="1" fill="#9a6e1a" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="116" y="116" width="28" height="6" rx="2" fill="#d8aa44" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round"/>
+  <ellipse cx="70" cy="100" rx="5" ry="5" fill="#c8203c" stroke="#1c161e" stroke-width="2.8" />
+  </g>
+</svg>

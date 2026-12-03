@@ -1,0 +1,397 @@
+{
+ "item_counts": {
+  "PASS": 8,
+  "FAIL": 0,
+  "denominator_items": 8
+ },
+ "atomic_checks": {
+  "per_item": 16,
+  "total": 128,
+  "global": {
+   "unique_png_hashes": true,
+   "unique_svg_hashes": true,
+   "item_count_8": true,
+   "credits_exact_line": true,
+   "license_byte_identical_cc0": true,
+   "inventory_source_line": true,
+   "mark_word_grep_word_boundary_zero": true,
+   "no_wave_ids_in_docs_or_manifest": true,
+   "manifest_lists_every_asset_and_doc_file": true,
+   "manifest_hashes_and_sizes_match": true,
+   "sheet_png_present": true
+  }
+ },
+ "results": [
+  {
+   "name": "prop-market-awning-stall",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    32,
+    44,
+    227,
+    226
+   ],
+   "margin_min": 28,
+   "footing_row": 215,
+   "coverage": {
+    "32": 0.499,
+    "48": 0.483,
+    "64": 0.482
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "8bcbb877d029458e7791f224e7cc26920bcf7695d3a22d0ab6c687e31fd1e7ee",
+   "sha256_png": "2e3741624009198611fc011db23533336590bc66beda02b16c6b6f2266ae9b3b"
+  },
+  {
+   "name": "prop-market-barrel-cluster",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    34,
+    90,
+    218,
+    222
+   ],
+   "margin_min": 33,
+   "footing_row": 221,
+   "coverage": {
+    "32": 0.307,
+    "48": 0.298,
+    "64": 0.297
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "61d0277b079d7632193760c0c685870fd9858519eb349e0ebe67209c5996e519",
+   "sha256_png": "8052555a64dda08b1e365fe275d55e68819193143ebd18f2d2806ec3eb50235b"
+  },
+  {
+   "name": "prop-market-bolt-rack",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    32,
+    28,
+    224,
+    227
+   ],
+   "margin_min": 28,
+   "footing_row": 218,
+   "coverage": {
+    "32": 0.448,
+    "48": 0.424,
+    "64": 0.433
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "a85056f44e2c1f673e61d0ccfd9483db7982cdce62ffdaf1944ad7e33074a5d7",
+   "sha256_png": "aefecf98191af614b6220cce0ddb15a6cb2ca731cfdec1eaeae357ac191acd3f"
+  },
+  {
+   "name": "prop-market-coin-chest",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    34,
+    73,
+    229,
+    226
+   ],
+   "margin_min": 26,
+   "footing_row": 219,
+   "coverage": {
+    "32": 0.413,
+    "48": 0.403,
+    "64": 0.406
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "f22e06f412e62175e7d3a77cac15785e3c4624e1f52e259cb7d255f616505aa2",
+   "sha256_png": "d81ae437808c243e1b11e44185d1f64868698ab87b13e8b0f68f5ecae3fe5c88"
+  },
+  {
+   "name": "prop-market-handcart",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    18,
+    61,
+    217,
+    227
+   ],
+   "margin_min": 18,
+   "footing_row": 218,
+   "coverage": {
+    "32": 0.308,
+    "48": 0.306,
+    "64": 0.308
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "b549e66051d8cfc2cd9c55a9498a7cd3a5124046f28cbab1ba53b2750162ea04",
+   "sha256_png": "4f3601ef08e3d89e5f4d67a5e5e83e8342810049ed9a1c19b5137c4e6f3fcf6b"
+  },
+  {
+   "name": "prop-market-pottery-table",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    24,
+    61,
+    227,
+    228
+   ],
+   "margin_min": 24,
+   "footing_row": 217,
+   "coverage": {
+    "32": 0.33,
+    "48": 0.326,
+    "64": 0.324
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "5069ad07078ca6308c5449937fc7831b701a6f03d00aba9ccdbb355a3e5572c9",
+   "sha256_png": "c0422717ecda72f66d6741d3e1bc290f300af174bccce48ddb83757925519659"
+  },
+  {
+   "name": "prop-market-produce-crates",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    24,
+    86,
+    228,
+    227
+   ],
+   "margin_min": 24,
+   "footing_row": 216,
+   "coverage": {
+    "32": 0.323,
+    "48": 0.318,
+    "64": 0.318
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "832f9a344cb0f4817e501f22c5c91bc99a5831b7e5f1212a8d5fff878c503bee",
+   "sha256_png": "53316c88491b8959d1fc9cefd209534cc74ee2aa8cb1c44b4fb8d3a43b983218"
+  },
+  {
+   "name": "prop-market-spice-sacks",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    36,
+    100,
+    219,
+    228
+   ],
+   "margin_min": 27,
+   "footing_row": 218,
+   "coverage": {
+    "32": 0.28,
+    "48": 0.281,
+    "64": 0.284
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "176caa3397ab95952a67b84ce6fd0de959d8d8eba5a8edae216498f9d7efb1b8",
+   "sha256_png": "9c97e4347085e5ac1f99c4a0563d58aebab5e286fecd114b1292069456557498"
+  }
+ ],
+ "manifest_sha256": "fc35172d4c33c49fe0f3c7c4aaa67809903626c6d51d94e5ca3411b184254971"
+}

@@ -1,0 +1,396 @@
+{
+ "item_counts": {
+  "PASS": 8,
+  "FAIL": 0,
+  "denominator_items": 8
+ },
+ "atomic_checks": {
+  "per_item": 13,
+  "total": 104,
+  "global": {
+   "unique_png_hashes": true,
+   "unique_svg_hashes": true,
+   "item_count_8": true,
+   "credits_exact_line": true,
+   "readme_line1_exact": true,
+   "negation_words_zero": true,
+   "no_batch_ids_or_internal_names": true,
+   "manifest_lists_every_asset_and_doc_file": true,
+   "manifest_hashes_and_sizes_match": true
+  }
+ },
+ "results": [
+  {
+   "name": "icon-wood-brace-drill",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    65,
+    23,
+    197,
+    235
+   ],
+   "margin_min": 20,
+   "bbox_centre": [
+    131.0,
+    129.0
+   ],
+   "coverage": {
+    "32": 0.206,
+    "48": 0.197,
+    "64": 0.194
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "45840b137378bbe147ccd4a01621942c1a331d274faed72d83aeff9cb806913c",
+   "sha256_png": "7d84d3af74a71fdbfaabfcbc0f03893f5d65f325e81069eff4f976ebfe0fa291"
+  },
+  {
+   "name": "icon-wood-chisel",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    31,
+    43,
+    227,
+    208
+   ],
+   "margin_min": 28,
+   "bbox_centre": [
+    129.0,
+    125.5
+   ],
+   "coverage": {
+    "32": 0.164,
+    "48": 0.16,
+    "64": 0.157
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "9e9b8013b535277f759843834d695c62825c1666d4586bfe00c06f8d964ad147",
+   "sha256_png": "6082f4f849d006046aff9f19e69644318bb8898f05ef73e41a79fa2bdd31fc59"
+  },
+  {
+   "name": "icon-wood-glue-pot",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    23,
+    34,
+    236,
+    232
+   ],
+   "margin_min": 19,
+   "bbox_centre": [
+    129.5,
+    133.0
+   ],
+   "coverage": {
+    "32": 0.38,
+    "48": 0.373,
+    "64": 0.368
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "fa10bc976064c1106bd38a430e1f849910e95ef5db3c4bddb38f5053096912ac",
+   "sha256_png": "7cfa8e0730b7ed52da130969cbc45b305b651dd167ba1dd54f917bdec901ea98"
+  },
+  {
+   "name": "icon-wood-hand-plane",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    24,
+    65,
+    233,
+    201
+   ],
+   "margin_min": 22,
+   "bbox_centre": [
+    128.5,
+    133.0
+   ],
+   "coverage": {
+    "32": 0.335,
+    "48": 0.342,
+    "64": 0.338
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "86f1e2c090c54b76f097e774811419f98cfd6c0ca86231cee6ddc13e88ff8b0c",
+   "sha256_png": "16526b8837ed52dd84a5cf083df6d211576f6c9d5049f9eef8cf7639bf4620df"
+  },
+  {
+   "name": "icon-wood-lumber-stack",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    27,
+    67,
+    224,
+    213
+   ],
+   "margin_min": 27,
+   "bbox_centre": [
+    125.5,
+    140.0
+   ],
+   "coverage": {
+    "32": 0.401,
+    "48": 0.395,
+    "64": 0.383
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "1be22ed7775ab9e2c8194f9bb98f3cd3ee703f1814a617691088bfb2272af231",
+   "sha256_png": "2e296f86b205fb719629504ea4addcc2ddc29646fc0ac17c1fe4040382f16e41"
+  },
+  {
+   "name": "icon-wood-mallet",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    44,
+    30,
+    218,
+    231
+   ],
+   "margin_min": 24,
+   "bbox_centre": [
+    131.0,
+    130.5
+   ],
+   "coverage": {
+    "32": 0.275,
+    "48": 0.267,
+    "64": 0.263
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "4a27697e8f671cd8f1f3bb09ef969438c30529ffcb1c5ef5f7fe22e1cf90b145",
+   "sha256_png": "9100c0395c104693fc6e8ceb1bed67ee518ac7959a6d9ac4fedad70023344308"
+  },
+  {
+   "name": "icon-wood-plumb-bob",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    88,
+    22,
+    167,
+    232
+   ],
+   "margin_min": 22,
+   "bbox_centre": [
+    127.5,
+    127.0
+   ],
+   "coverage": {
+    "32": 0.17,
+    "48": 0.17,
+    "64": 0.167
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "8f7dc389e3640f347aa40a21f1b353d805f53015b90d753b5924900dd0486631",
+   "sha256_png": "3c93b021237bbbe481a7cc436438cf67d82e67bac7330e3acaac636e707d1fab"
+  },
+  {
+   "name": "icon-wood-rip-saw",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    35,
+    42,
+    224,
+    216
+   ],
+   "margin_min": 31,
+   "bbox_centre": [
+    129.5,
+    129.0
+   ],
+   "coverage": {
+    "32": 0.22,
+    "48": 0.213,
+    "64": 0.208
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "8d425d9d2e65cc3d9e1ca63f1cb81f12053f824086e63b139a56c9e58fbf5b0a",
+   "sha256_png": "169f1c0468f3d89f17341153dcff3edd25822e1ebbea39353269526d8f80fb86"
+  }
+ ],
+ "manifest_sha256": "454be054389a919361dad05ee9f99a908ae33bb557ba545393b3f4348364d518"
+}

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-weather-louvred-shelter">
+  <!-- Open Kit CC0 original geometry: white wooden instrument shelter with a double roof, parallel louvred slats, a louvred front door with a brass knob and four slender legs. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-weather-louvred-shelter</title>
+  <g transform="translate(0 -6) translate(128 128) scale(0.94) translate(-128 -128)">
+  <rect x="66" y="160" width="14" height="76" rx="3" fill="#a8aeb8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <rect x="150" y="160" width="14" height="76" rx="3" fill="#a8aeb8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <rect x="110" y="150" width="12" height="74" rx="3" fill="#a8aeb8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <rect x="192" y="150" width="12" height="74" rx="3" fill="#a8aeb8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M160 86 L206 66 L206 156 L160 176 Z" fill="#a8aeb8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M164 90 L202 73 L202 78 L164 95 Z" fill="#7a96b4" opacity="0.6"/>
+  <path d="M164 104 L202 87 L202 92 L164 109 Z" fill="#7a96b4" opacity="0.6"/>
+  <path d="M164 118 L202 101 L202 106 L164 123 Z" fill="#7a96b4" opacity="0.6"/>
+  <path d="M164 132 L202 115 L202 120 L164 137 Z" fill="#7a96b4" opacity="0.6"/>
+  <path d="M164 146 L202 129 L202 134 L164 151 Z" fill="#7a96b4" opacity="0.6"/>
+  <path d="M164 160 L202 143 L202 148 L164 165 Z" fill="#7a96b4" opacity="0.6"/>
+  <path d="M56 86 L160 86 L160 176 L56 176 Z" fill="#e2e6ea" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <rect x="66" y="94" width="84" height="74" rx="4" fill="#fbfcfd" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <rect x="70" y="100" width="76" height="5" rx="2" fill="#a8aeb8" opacity="0.85"/>
+  <rect x="70" y="111" width="76" height="5" rx="2" fill="#a8aeb8" opacity="0.85"/>
+  <rect x="70" y="122" width="76" height="5" rx="2" fill="#a8aeb8" opacity="0.85"/>
+  <rect x="70" y="133" width="76" height="5" rx="2" fill="#a8aeb8" opacity="0.85"/>
+  <rect x="70" y="144" width="76" height="5" rx="2" fill="#a8aeb8" opacity="0.85"/>
+  <rect x="70" y="155" width="76" height="5" rx="2" fill="#a8aeb8" opacity="0.85"/>
+  <circle cx="140" cy="132" r="5" fill="#c8963a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" />
+  <path d="M44 86 L100 54 L218 54 L214 66 L162 92 L44 92 Z" fill="#fbfcfd" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M48 76 L104 46 L222 46 L218 56 L104 56 L52 84 Z" fill="#e2e6ea" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  </g>
+</svg>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-kite-whirligig">
+  <!-- Open Kit CC0 original geometry: twirling bamboo whirligig toy with a two-blade vermilion and marigold propeller on a slim node-marked bamboo stick, with two sky-cyan spin arcs above. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-kite-whirligig</title>
+  <g transform="translate(0 -12) translate(128 128) scale(1.04) translate(-128 -128)">
+  <path d="M124 112 L132 112 L134 228 C134 234 122 234 122 228 Z" fill="#d8b060" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M123 150 L133 150" fill="none" stroke="#9a7430" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M123 190 L133 190" fill="none" stroke="#9a7430" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M126 118 L127 224" fill="none" stroke="#f4dc98" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 104 C104 84 64 82 28 92 C30 104 56 116 88 116 C104 116 118 112 128 108 Z" fill="#e8481e" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M128 104 C152 124 192 126 228 116 C226 104 200 92 168 92 C152 92 138 96 128 100 Z" fill="#ffc21e" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M44 96 C70 90 98 92 116 100 C94 98 68 98 44 104 Z" fill="#ff8a5a" opacity="0.85"/>
+  <path d="M212 112 C186 118 158 116 140 108 C162 110 188 110 212 104 Z" fill="#ffe48a" opacity="0.85"/>
+  <circle cx="128" cy="106" r="9" fill="#d8aa70" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M44 64 C80 48 176 48 212 64" fill="none" stroke="#3ec4e8" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" opacity="0.85"/>
+  <path d="M70 48 C100 38 156 38 186 48" fill="none" stroke="#3ec4e8" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" opacity="0.6"/>
+  </g>
+</svg>

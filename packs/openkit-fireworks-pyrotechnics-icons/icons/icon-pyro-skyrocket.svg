@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-pyro-skyrocket">
+  <!-- Open Kit CC0 original geometry: red and gold striped skyrocket with a pointed crimson nose cone, a slender bamboo guide stick and a small amber tail flame. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-pyro-skyrocket</title>
+  <g transform="translate(2 -8) translate(128 128) scale(0.86) translate(-128 -128)">
+  <g transform="translate(118 128) rotate(28) scale(1)">
+  <rect x="26" y="-40" width="10" height="150" rx="4" fill="#d8b060" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <rect x="28" y="-36" width="3" height="142" rx="1.5" fill="#f4dc98" opacity="0.9"/>
+  <rect x="-24" y="-60" width="48" height="120" rx="6" fill="#d0202a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <rect x="-24" y="-40" width="48" height="14" rx="0" fill="#e0a42a" />
+  <rect x="-24" y="-8" width="48" height="14" rx="0" fill="#e0a42a" />
+  <rect x="-24" y="24" width="48" height="14" rx="0" fill="#e0a42a" />
+  <rect x="-18" y="-56" width="8" height="112" rx="3" fill="#ff5a4a" opacity="0.6"/>
+  <rect x="-24" y="-60" width="48" height="120" rx="6" fill="none" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M-28 -60 L0 -110 L28 -60 Z" fill="#7a0e14" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M-16 -64 L0 -96 L-4 -64 Z" fill="#ff5a4a" opacity="0.7"/>
+  <path d="M-14 64 L0 92 L14 64 Z" fill="#f08a1e" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M-6 66 L0 80 L6 66 Z" fill="#fff4c0" />
+  </g>
+  </g>
+</svg>

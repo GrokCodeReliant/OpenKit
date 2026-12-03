@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-sprites-props-potter-kiln",
+  "family": "potter-kiln-props",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "world-prop footing: floor-contact centre near x=128, y=216 on the untrimmed 256x256 canvas; pivot (128, 216); the soft contact shadow sits under the footing",
+  "layout": "sprites/<name>.svg + sprites/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and are listed in the checksum file",
+  "items": [
+    {
+      "id": "prop-potter-kick-thrower",
+      "kind": "sprite",
+      "function": "traditional pine kick wheel frame with a heavy stone flywheel below a splash pan and slate wheelhead holding a half thrown terracotta vase with an attached seat",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-potter-kick-thrower.svg",
+      "png": "sprites/prop-potter-kick-thrower.png",
+      "sha256_svg": "a53de85b559a13956a1f0ab63f51163eaae589f7d17ddf31d43c3b67dc2898cd",
+      "bytes_svg": 3189,
+      "sha256_png": "8ca40f03b052d6d3cbb390d0b471298b29c8d96a32248225355451881acba487",
+      "bytes_png": 10310
+    },
+    {
+      "id": "prop-potter-updraught-hovel",
+      "kind": "sprite",
+      "function": "tall tapered firebrick bottle kiln hovel with staggered brick courses a pale stoneware flue rim and a bricked arched clamming door with a glowing spyhole",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-potter-updraught-hovel.svg",
+      "png": "sprites/prop-potter-updraught-hovel.png",
+      "sha256_svg": "70fb15fef5a4030cc628ee102ca54885d98901cb1087acd88379ece6a633ee4b",
+      "bytes_svg": 7733,
+      "sha256_png": "3af4124dcf1eb437aad660b52b2d696a63efe5319e7355a60988a69922a1c3b7",
+      "bytes_png": 11324
+    },
+    {
+      "id": "prop-potter-wedging-plaster",
+      "kind": "sprite",
+      "function": "stout pine wedging table with a thick plaster top holding a spiral kneaded mound of buff stoneware clay a damp sponge and a brass wire cutter resting flat",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-potter-wedging-plaster.svg",
+      "png": "sprites/prop-potter-wedging-plaster.png",
+      "sha256_svg": "171b1ff5fca709fd21a112485f2b6df6c306ad822d3f3b7b7dbcc4573611e1f5",
+      "bytes_svg": 3211,
+      "sha256_png": "a01cd0481a1b33fb17e4a7bae231f40ec3e914e7cf6150e1606c396134091083",
+      "bytes_png": 7265
+    },
+    {
+      "id": "prop-potter-greenware-stillage",
+      "kind": "sprite",
+      "function": "tall open pine stillage with three level plank shelves lined with pale leather hard greenware bowls pitchers and mugs",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-potter-greenware-stillage.svg",
+      "png": "sprites/prop-potter-greenware-stillage.png",
+      "sha256_svg": "0ac04d03673147b934e0cb665b9e05ce866e722b1e12d3ec41e3696c3c214e5c",
+      "bytes_svg": 7162,
+      "sha256_png": "af305107404f48a9c73279325785680b0d6f358ad786dd4662087d83d32e6a62",
+      "bytes_png": 12406
+    },
+    {
+      "id": "prop-potter-twin-crocks",
+      "kind": "sprite",
+      "function": "twin heavy stoneware glaze crocks with dark dipped shoulders standing side by side filled with celadon green and cobalt blue glaze with upright wooden paddles",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-potter-twin-crocks.svg",
+      "png": "sprites/prop-potter-twin-crocks.png",
+      "sha256_svg": "ea5bc251683fd1d0b6c59229c6cedada545a7897b14f83e016fe0fa13046ac19",
+      "bytes_svg": 2501,
+      "sha256_png": "238a7f1b9e97f7727fc3612f0e9b741d8dfb3f58a3bdbb3610199c56249b4282",
+      "bytes_png": 10220
+    },
+    {
+      "id": "prop-potter-pugmill-extruder",
+      "kind": "sprite",
+      "function": "horizontal cast iron pugmill extruder on straight iron legs and a timber saddle with a top hopper of clay and a fresh terracotta clay log resting on a catch board",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-potter-pugmill-extruder.svg",
+      "png": "sprites/prop-potter-pugmill-extruder.png",
+      "sha256_svg": "e26717d261b323c7dc238e6da259de27c24d2e161a4307f8b938fa1edc4bc278",
+      "bytes_svg": 3416,
+      "sha256_png": "2cb38db1a3f1f0ecfab7ed623ef7580c04dcb7acaae6482698b3fefde055551a",
+      "bytes_png": 7469
+    },
+    {
+      "id": "prop-potter-bat-caddie",
+      "kind": "sprite",
+      "function": "sturdy slatted pine caddie holding round wooden throwing bats upright in parallel slots beside a stacked pair of damp stoneware clay blocks",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-potter-bat-caddie.svg",
+      "png": "sprites/prop-potter-bat-caddie.png",
+      "sha256_svg": "2c212dad86b699ad8e65c071e4e9589a7ed32ccba18dfb9193cfde558a62d978",
+      "bytes_svg": 3355,
+      "sha256_png": "f423a27d490c7ac9e3aa5b572795620c2729b6dae1419e21a42bd0c8e9fd9c92",
+      "bytes_png": 7403
+    },
+    {
+      "id": "prop-potter-saggar-bung",
+      "kind": "sprite",
+      "function": "ware board stacked with a tall bung of fireclay saggars holding a celadon teapot beside a shorter bung topped with an ochre stoneware pitcher",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-potter-saggar-bung.svg",
+      "png": "sprites/prop-potter-saggar-bung.png",
+      "sha256_svg": "774f855bb8ab38fca2161b89aeba413993212ec0ce3830b99dae3a3dbcf88809",
+      "bytes_svg": 4522,
+      "sha256_png": "671c820c647db052607ed6c44930856259a6725fecc7f63e6c0911f89403816e",
+      "bytes_png": 9613
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "07f45290a2fc5c0e4e9880f0c2344c913a004d967e0e9d9a48fd9bdfb4cb3d7a",
+      "bytes": 2607
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "aa9c8d0eadc165d49bbb3a220dbbef8a9a9709c3be63eb79fb76501a263c7113",
+      "bytes": 988
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "cea381b24f3dbd860168db1c1d278fcf311e1f22a669342bfc9e05f3fd416714",
+      "bytes": 3893
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "439348f50d7ccbe963a477461ac291e9c27d2a29ca08c6e0557bb2b913659e96",
+      "bytes": 71131
+    },
+    {
+      "path": "sprites/prop-potter-bat-caddie.png",
+      "sha256": "f423a27d490c7ac9e3aa5b572795620c2729b6dae1419e21a42bd0c8e9fd9c92",
+      "bytes": 7403
+    },
+    {
+      "path": "sprites/prop-potter-bat-caddie.svg",
+      "sha256": "2c212dad86b699ad8e65c071e4e9589a7ed32ccba18dfb9193cfde558a62d978",
+      "bytes": 3355
+    },
+    {
+      "path": "sprites/prop-potter-greenware-stillage.png",
+      "sha256": "af305107404f48a9c73279325785680b0d6f358ad786dd4662087d83d32e6a62",
+      "bytes": 12406
+    },
+    {
+      "path": "sprites/prop-potter-greenware-stillage.svg",
+      "sha256": "0ac04d03673147b934e0cb665b9e05ce866e722b1e12d3ec41e3696c3c214e5c",
+      "bytes": 7162
+    },
+    {
+      "path": "sprites/prop-potter-kick-thrower.png",
+      "sha256": "8ca40f03b052d6d3cbb390d0b471298b29c8d96a32248225355451881acba487",
+      "bytes": 10310
+    },
+    {
+      "path": "sprites/prop-potter-kick-thrower.svg",
+      "sha256": "a53de85b559a13956a1f0ab63f51163eaae589f7d17ddf31d43c3b67dc2898cd",
+      "bytes": 3189
+    },
+    {
+      "path": "sprites/prop-potter-pugmill-extruder.png",
+      "sha256": "2cb38db1a3f1f0ecfab7ed623ef7580c04dcb7acaae6482698b3fefde055551a",
+      "bytes": 7469
+    },
+    {
+      "path": "sprites/prop-potter-pugmill-extruder.svg",
+      "sha256": "e26717d261b323c7dc238e6da259de27c24d2e161a4307f8b938fa1edc4bc278",
+      "bytes": 3416
+    },
+    {
+      "path": "sprites/prop-potter-saggar-bung.png",
+      "sha256": "671c820c647db052607ed6c44930856259a6725fecc7f63e6c0911f89403816e",
+      "bytes": 9613
+    },
+    {
+      "path": "sprites/prop-potter-saggar-bung.svg",
+      "sha256": "774f855bb8ab38fca2161b89aeba413993212ec0ce3830b99dae3a3dbcf88809",
+      "bytes": 4522
+    },
+    {
+      "path": "sprites/prop-potter-twin-crocks.png",
+      "sha256": "238a7f1b9e97f7727fc3612f0e9b741d8dfb3f58a3bdbb3610199c56249b4282",
+      "bytes": 10220
+    },
+    {
+      "path": "sprites/prop-potter-twin-crocks.svg",
+      "sha256": "ea5bc251683fd1d0b6c59229c6cedada545a7897b14f83e016fe0fa13046ac19",
+      "bytes": 2501
+    },
+    {
+      "path": "sprites/prop-potter-updraught-hovel.png",
+      "sha256": "3af4124dcf1eb437aad660b52b2d696a63efe5319e7355a60988a69922a1c3b7",
+      "bytes": 11324
+    },
+    {
+      "path": "sprites/prop-potter-updraught-hovel.svg",
+      "sha256": "70fb15fef5a4030cc628ee102ca54885d98901cb1087acd88379ece6a633ee4b",
+      "bytes": 7733
+    },
+    {
+      "path": "sprites/prop-potter-wedging-plaster.png",
+      "sha256": "a01cd0481a1b33fb17e4a7bae231f40ec3e914e7cf6150e1606c396134091083",
+      "bytes": 7265
+    },
+    {
+      "path": "sprites/prop-potter-wedging-plaster.svg",
+      "sha256": "171b1ff5fca709fd21a112485f2b6df6c306ad822d3f3b7b7dbcc4573611e1f5",
+      "bytes": 3211
+    }
+  ]
+}

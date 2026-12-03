@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-coffee-pour-carafe">
+  <!-- Open Kit CC0 original geometry: hourglass clear glass pour-over coffee carafe with dark brewed coffee inside, a stitched leather collar and a wooden toggle bead on a cord. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-coffee-pour-carafe</title>
+  <g transform="translate(0 -2) translate(128 128) scale(0.94) translate(-128 -128)">
+  <path d="M64 36 H192 L150 118 V134 L204 220 Q206 232 194 232 H62 Q50 232 52 220 L106 134 V118 Z" fill="#cfe8ee" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M84 186 H172 L196 222 Q197 224 194 224 H62 Q59 224 60 222 Z" fill="#3a1c10" />
+  <path d="M84 186 H172 L176 192 H80 Z" fill="#9a4e24" opacity="0.9"/>
+  <path d="M70 36 H84 L112 118 V132 L66 218 H60 L104 134 V118 Z" fill="#f2fcff" opacity="0.85"/>
+  <path d="M64 36 H192 L150 118 V134 L204 220 Q206 232 194 232 H62 Q50 232 52 220 L106 134 V118 Z" fill="none" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M184 34 L206 26 L198 48 Z" fill="#cfe8ee" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M98 112 H158 V140 H98 Z" fill="#8a5428" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M102 116 H154 V122 H102 Z" fill="#b87a40" opacity="0.9"/>
+  <path d="M102 133 H154" fill="none" stroke="#4a2a14" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4" opacity="0.8"/>
+  <path d="M98 126 C70 128 62 150 74 162" fill="none" stroke="#1c161e" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M98 126 C70 128 62 150 74 162" fill="none" stroke="#b87a40" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="76" cy="170" rx="11" ry="15" fill="#5e3a24" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <ellipse cx="73" cy="165" rx="3.4" ry="5" fill="#8a5a38" />
+  </g>
+</svg>

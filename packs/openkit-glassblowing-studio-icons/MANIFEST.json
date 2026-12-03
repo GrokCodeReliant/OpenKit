@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-glassblowing-studio-icons",
+  "family": "glassblowing-studio-icons",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "inventory icon visual-center on an untrimmed 256x256 canvas",
+  "layout": "icons/<name>.svg + icons/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and carry their own listing",
+  "items": [
+    {
+      "id": "icon-glass-blowpipe",
+      "kind": "icon",
+      "function": "long diagonal brushed-steel glassblower blowpipe with a brass mouthpiece at the upper right and a glowing molten orange-gold gather blob swelling at the lower-left tip",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-glass-blowpipe.svg",
+      "png": "icons/icon-glass-blowpipe.png",
+      "sha256_svg": "80a68ff3f7d8454540ed526762eceda55932952087ee39bff7e63465226af954",
+      "bytes_svg": 2385,
+      "sha256_png": "4f29e0cf785afe82d3f76246ff633009f6b163c79f9efab3736a83ac6ef268bf",
+      "bytes_png": 12997
+    },
+    {
+      "id": "icon-glass-frit-scoop",
+      "kind": "icon",
+      "function": "shallow brass scoop brimming with sparkling crushed jewel-toned glass frit grains in cobalt, turquoise, amber, and ruby",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-glass-frit-scoop.svg",
+      "png": "icons/icon-glass-frit-scoop.png",
+      "sha256_svg": "06f1cf7470955405d2a791150c5d963fddeb82531adc0393c6fabf6280d9cae3",
+      "bytes_svg": 18152,
+      "sha256_png": "ae2cdb437dea0ae25c22c368d3e62449d8783e9f438c016157b35fff008a9a0b",
+      "bytes_png": 21106
+    },
+    {
+      "id": "icon-glass-heat-mitt",
+      "kind": "icon",
+      "function": "thick stitched cream-and-tan quilted hot-shop heat-resistant mitt with a dark leather cuff trim",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-glass-heat-mitt.svg",
+      "png": "icons/icon-glass-heat-mitt.png",
+      "sha256_svg": "e832347bb65891729dff1f64b6b03726b48833d0558fbb2a899faee96e1a77bd",
+      "bytes_svg": 5290,
+      "sha256_png": "3aeecdd2ec431dbe4babd8a7b92ad263e64d28cacc57435544f2569a1cfcdbba",
+      "bytes_png": 16715
+    },
+    {
+      "id": "icon-glass-jacks",
+      "kind": "icon",
+      "function": "classic U-shaped spring-steel glassblowing jacks with two parallel curved steel blades joined by a springy U-bend strap at one end",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-glass-jacks.svg",
+      "png": "icons/icon-glass-jacks.png",
+      "sha256_svg": "ba69339db641cdb2593639e88c7d09fe28c249a34884e0043c177b3bed0ac3d4",
+      "bytes_svg": 2188,
+      "sha256_png": "91dff4181840f3c07ef608ad9ae1a217d83cdaf9e010154bdacad866e8bedc20",
+      "bytes_png": 12554
+    },
+    {
+      "id": "icon-glass-paperweight",
+      "kind": "icon",
+      "function": "domed crystal-clear glass paperweight enclosing a swirling golden-and-cobalt vortex ribbon inside",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-glass-paperweight.svg",
+      "png": "icons/icon-glass-paperweight.png",
+      "sha256_svg": "3a8fff8dc29e93697dc5b2513d19c3ba64fb8dcf8823f2bfdc194066bf0ca42a",
+      "bytes_svg": 12911,
+      "sha256_png": "4bf2007f7e12ed782c01b05a08471586bfbf60cda4e84abe194167f7a1cb3975",
+      "bytes_png": 31720
+    },
+    {
+      "id": "icon-glass-shaping-block",
+      "kind": "icon",
+      "function": "hand-carved wooden cherry-wood glass-shaping scoop block with a curved hollow bowl, a short stub handle, and a faint charred rim from hot glass",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-glass-shaping-block.svg",
+      "png": "icons/icon-glass-shaping-block.png",
+      "sha256_svg": "d9d3698c56aa046436976af34aba3531f872ec365e8377dd28c8835f8b457b9c",
+      "bytes_svg": 2297,
+      "sha256_png": "21b51fab726ff3021ee1e0a75cf353cd784acd5d00bf5ecdad2e43e11113565b",
+      "bytes_png": 14095
+    },
+    {
+      "id": "icon-glass-stained-rosette",
+      "kind": "icon",
+      "function": "circular six-petal stained-glass sun-catcher medallion leaded in dark pewter with alternating cobalt, amber, emerald, and ruby glass segments",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-glass-stained-rosette.svg",
+      "png": "icons/icon-glass-stained-rosette.png",
+      "sha256_svg": "4b3b22e8a87918f973ced069afa8710ba18e3bb96321346b170aab29302a1112",
+      "bytes_svg": 5053,
+      "sha256_png": "18188a9322aef8d79aabe57b220fdb2922c9ad857f8d4a9958a3917a227a1324",
+      "bytes_png": 27178
+    },
+    {
+      "id": "icon-glass-swirl-vase",
+      "kind": "icon",
+      "function": "hand-blown fluted turquoise-and-cobalt art glass vase with graceful curved spiral ribbons and bright specular highlights",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-glass-swirl-vase.svg",
+      "png": "icons/icon-glass-swirl-vase.png",
+      "sha256_svg": "590246848bb3e2c6d2134c08d7eaf9ca7f10e622ef4db92c60df56eca9b45a7c",
+      "bytes_svg": 9584,
+      "sha256_png": "635625db440af9fd834e645950b6a9ffc9f2201ed8c234226cc5e8d6af2a56ca",
+      "bytes_png": 25708
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "60c4ecb6b1bd4d4aaa5889a8208c0048c84db7f102057e5a8d4a8ac6abf8c3dc",
+      "bytes": 2608
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "638324faf3bec97a4f948969a35e16f506b3a461e60f7d2c31333acec2e19c4d",
+      "bytes": 978
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "58de2324ba8f93a692375aecd1c3c09a5207c2334342ec1397fbc95e60d5fa5e",
+      "bytes": 3839
+    },
+    {
+      "path": "icons/icon-glass-blowpipe.png",
+      "sha256": "4f29e0cf785afe82d3f76246ff633009f6b163c79f9efab3736a83ac6ef268bf",
+      "bytes": 12997
+    },
+    {
+      "path": "icons/icon-glass-blowpipe.svg",
+      "sha256": "80a68ff3f7d8454540ed526762eceda55932952087ee39bff7e63465226af954",
+      "bytes": 2385
+    },
+    {
+      "path": "icons/icon-glass-frit-scoop.png",
+      "sha256": "ae2cdb437dea0ae25c22c368d3e62449d8783e9f438c016157b35fff008a9a0b",
+      "bytes": 21106
+    },
+    {
+      "path": "icons/icon-glass-frit-scoop.svg",
+      "sha256": "06f1cf7470955405d2a791150c5d963fddeb82531adc0393c6fabf6280d9cae3",
+      "bytes": 18152
+    },
+    {
+      "path": "icons/icon-glass-heat-mitt.png",
+      "sha256": "3aeecdd2ec431dbe4babd8a7b92ad263e64d28cacc57435544f2569a1cfcdbba",
+      "bytes": 16715
+    },
+    {
+      "path": "icons/icon-glass-heat-mitt.svg",
+      "sha256": "e832347bb65891729dff1f64b6b03726b48833d0558fbb2a899faee96e1a77bd",
+      "bytes": 5290
+    },
+    {
+      "path": "icons/icon-glass-jacks.png",
+      "sha256": "91dff4181840f3c07ef608ad9ae1a217d83cdaf9e010154bdacad866e8bedc20",
+      "bytes": 12554
+    },
+    {
+      "path": "icons/icon-glass-jacks.svg",
+      "sha256": "ba69339db641cdb2593639e88c7d09fe28c249a34884e0043c177b3bed0ac3d4",
+      "bytes": 2188
+    },
+    {
+      "path": "icons/icon-glass-paperweight.png",
+      "sha256": "4bf2007f7e12ed782c01b05a08471586bfbf60cda4e84abe194167f7a1cb3975",
+      "bytes": 31720
+    },
+    {
+      "path": "icons/icon-glass-paperweight.svg",
+      "sha256": "3a8fff8dc29e93697dc5b2513d19c3ba64fb8dcf8823f2bfdc194066bf0ca42a",
+      "bytes": 12911
+    },
+    {
+      "path": "icons/icon-glass-shaping-block.png",
+      "sha256": "21b51fab726ff3021ee1e0a75cf353cd784acd5d00bf5ecdad2e43e11113565b",
+      "bytes": 14095
+    },
+    {
+      "path": "icons/icon-glass-shaping-block.svg",
+      "sha256": "d9d3698c56aa046436976af34aba3531f872ec365e8377dd28c8835f8b457b9c",
+      "bytes": 2297
+    },
+    {
+      "path": "icons/icon-glass-stained-rosette.png",
+      "sha256": "18188a9322aef8d79aabe57b220fdb2922c9ad857f8d4a9958a3917a227a1324",
+      "bytes": 27178
+    },
+    {
+      "path": "icons/icon-glass-stained-rosette.svg",
+      "sha256": "4b3b22e8a87918f973ced069afa8710ba18e3bb96321346b170aab29302a1112",
+      "bytes": 5053
+    },
+    {
+      "path": "icons/icon-glass-swirl-vase.png",
+      "sha256": "635625db440af9fd834e645950b6a9ffc9f2201ed8c234226cc5e8d6af2a56ca",
+      "bytes": 25708
+    },
+    {
+      "path": "icons/icon-glass-swirl-vase.svg",
+      "sha256": "590246848bb3e2c6d2134c08d7eaf9ca7f10e622ef4db92c60df56eca9b45a7c",
+      "bytes": 9584
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "5315fed3c907a15b2089da3fbe7745accf2a38312ebfcdd0e0c3c00dc9e1d1eb",
+      "bytes": 238364
+    }
+  ]
+}

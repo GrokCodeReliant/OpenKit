@@ -1,0 +1,311 @@
+{
+  "pack": "openkit-tiles-snow-tundra",
+  "family": "tiles-snow-tundra",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "tiling_convention": "world-grid tiles on an untrimmed 256x256 canvas; seamless-xy tiles wrap on both axes, seamless-x tiles wrap on the horizontal axis, overlay tiles keep alpha for placement on any floor; not inventory icons",
+  "layout": "tiles/<name>.svg + tiles/<name>.png; sheet/CONTACT_SHEET.png; sheet/SEAM_PREVIEW.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and are not listed in files[]",
+  "items": [
+    {
+      "id": "tile-tundra-snow-fresh",
+      "kind": "tile",
+      "function": "seamless wind-rippled fresh snowfield with cool-blue drift shadows",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-tundra-snow-fresh.svg",
+      "png": "tiles/tile-tundra-snow-fresh.png",
+      "sha256_svg": "869fada257f9929582d25a3f5414cf7a7afd85243909e6ac5934648dc368a0ba",
+      "bytes_svg": 139729,
+      "sha256_png": "05b646ebe972d546047b091d1e129cc1c71216ecfcfcac2b2fd0399049bf3aac",
+      "bytes_png": 41170
+    },
+    {
+      "id": "tile-tundra-snow-packed",
+      "kind": "tile",
+      "function": "seamless trodden icy-snow trail with scattered frost-crusted pebbles",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-tundra-snow-packed.svg",
+      "png": "tiles/tile-tundra-snow-packed.png",
+      "sha256_svg": "573351d7f933879be0da46cd72f5df6bc60c2db6be527ef69343e2f14a3857a1",
+      "bytes_svg": 103643,
+      "sha256_png": "f4f22eee609004e33436dd8adf6b2a351ef59c8d620501eaf49f2fd06b73c225",
+      "bytes_png": 49504
+    },
+    {
+      "id": "tile-tundra-permafrost",
+      "kind": "tile",
+      "function": "seamless frozen rocky tundra ground with tufts of pale winter sedge, lichen, and snow in the joints",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-tundra-permafrost.svg",
+      "png": "tiles/tile-tundra-permafrost.png",
+      "sha256_svg": "0e76f46aa526dd3e5e059fb2c8ce82904c7cb1f3afa6890f787f93d93d89e051",
+      "bytes_svg": 109442,
+      "sha256_png": "0ea63c35df64fee7ddba1ef0409551d553de86c9ac4896576f7a23aca277fae2",
+      "bytes_png": 68201
+    },
+    {
+      "id": "tile-tundra-ice-sheet",
+      "kind": "tile",
+      "function": "seamless clear glacial blue ice floor with fine fracture lines, air bubbles, and pale frost reflections",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-tundra-ice-sheet.svg",
+      "png": "tiles/tile-tundra-ice-sheet.png",
+      "sha256_svg": "14eff7ecb48794a758a83537b66a74eb00dbddc32bc4df1d09c84f8659c10a37",
+      "bytes_svg": 57977,
+      "sha256_png": "5827d317fa1eb059514ae5151c152df153450491f6e5aded75efb42522e323ce",
+      "bytes_png": 35484
+    },
+    {
+      "id": "tile-tundra-water-icy",
+      "kind": "tile",
+      "function": "seamless frigid dark-navy arctic stream water with drifting slush streaks",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-tundra-water-icy.svg",
+      "png": "tiles/tile-tundra-water-icy.png",
+      "sha256_svg": "36b6b4cc7d01333158c5572e93c7384e8df48b02619dc848dd987a2bc32a090c",
+      "bytes_svg": 103982,
+      "sha256_png": "ed5ff797910df4cb5bb11e3fdda8fdfe90194813675aaccd38b4b14eda3006ae",
+      "bytes_png": 43542
+    },
+    {
+      "id": "tile-tundra-ice-shore",
+      "kind": "tile",
+      "function": "snow-and-ice bank on a transparent ground, with an icicle-rimmed ice edge meeting frigid water that settles to the water-icy colour at the bottom edge; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-tundra-ice-shore.svg",
+      "png": "tiles/tile-tundra-ice-shore.png",
+      "sha256_svg": "92adc3e88c261b9a6c088da42546dcda81f3cf7a43053553f1bbc1277f1dc4aa",
+      "bytes_svg": 65411,
+      "sha256_png": "1947e2f32243ac76a463e5154cbc083f7da5d01f9b94b48d2c65c48e30127791",
+      "bytes_png": 24910
+    },
+    {
+      "id": "tile-tundra-cliff-top",
+      "kind": "tile",
+      "function": "seamless snow-capped rugged alpine rock plateau of slate boulders",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-tundra-cliff-top.svg",
+      "png": "tiles/tile-tundra-cliff-top.png",
+      "sha256_svg": "aa046ce72e9267b6bee59ae0c84a89d8a3cf155bdea9c28b8b400f90437e11af",
+      "bytes_svg": 62698,
+      "sha256_png": "e29a62a19e8fcb2d14f74e9fbe235840dee3b85b3d00751f5ae51bf350822e3f",
+      "bytes_png": 53950
+    },
+    {
+      "id": "tile-tundra-cliff-face",
+      "kind": "tile",
+      "function": "seamless steep frosted granite cliff face with snow-lipped, icicle-rimmed ledges and dark crevices",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-tundra-cliff-face.svg",
+      "png": "tiles/tile-tundra-cliff-face.png",
+      "sha256_svg": "1e902d612e1126c034c6ec0bdb68d05b043c15a4b48b88cdfcc8707b7d9910ca",
+      "bytes_svg": 198758,
+      "sha256_png": "9a04b6e55586353fa74a6eeb73baf85d064eb331955077969785f11ca49f8059",
+      "bytes_png": 70983
+    },
+    {
+      "id": "tile-tundra-cliff-corner",
+      "kind": "tile",
+      "function": "outer snow-capped cliff corner with a rounded transparent top-left; the right and bottom edges carry the cliff-top rock",
+      "tiling": "edge-piece",
+      "svg": "tiles/tile-tundra-cliff-corner.svg",
+      "png": "tiles/tile-tundra-cliff-corner.png",
+      "sha256_svg": "c24b95a342af7d038b36b4e2fef335756da715b81705d8e94277e440d196b257",
+      "bytes_svg": 67535,
+      "sha256_png": "4ffbd7a7c1f653da38b31895578610f83bf797a5f7d71ca6095cb710c34ec786",
+      "bytes_png": 54737
+    },
+    {
+      "id": "tile-tundra-pine-sapling",
+      "kind": "tile",
+      "function": "snow-laden evergreen pine cluster on a snowdrift, on a transparent ground; a floor overlay",
+      "tiling": "overlay",
+      "svg": "tiles/tile-tundra-pine-sapling.svg",
+      "png": "tiles/tile-tundra-pine-sapling.png",
+      "sha256_svg": "fa5b9d25fe33a75874ecf6d7e3beb2efc386008901f8bb454958596d51c9fd56",
+      "bytes_svg": 13559,
+      "sha256_png": "bb0e5f9417139bfb36a6f5dddc7d2bf8de4c6dfb374fdebdf5b59748b7ed4316",
+      "bytes_png": 30925
+    },
+    {
+      "id": "tile-tundra-ice-spire",
+      "kind": "tile",
+      "function": "jagged glacial ice crystal cluster sprouting from a snowdrift on a transparent ground; a floor overlay",
+      "tiling": "overlay",
+      "svg": "tiles/tile-tundra-ice-spire.svg",
+      "png": "tiles/tile-tundra-ice-spire.png",
+      "sha256_svg": "e586fa272c641b63d8561191186d6d6e92edc85c85085e14ecb4bf327084efcc",
+      "bytes_svg": 14905,
+      "sha256_png": "437e8cc53a8e250957362152e2444338749df7fb747ab636d6f9ebbd3eb99e73",
+      "bytes_png": 47031
+    },
+    {
+      "id": "tile-tundra-timber-bridge",
+      "kind": "tile",
+      "function": "frosted timber plank bridge on two round beams with snow-dusted edges and iron bands, over a transparent gap; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-tundra-timber-bridge.svg",
+      "png": "tiles/tile-tundra-timber-bridge.png",
+      "sha256_svg": "1ee355f933122ce89415011c81aab5750f604588f52d00b2435b69d4e7a854ce",
+      "bytes_svg": 58191,
+      "sha256_png": "19ef621be10960e21d2145ac2a76b8ad5186c5d1cda24583a012cdf1dc7916fb",
+      "bytes_png": 30369
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "2c76c62a254fef29d1bb51cfca8a0b3b5c4d6989025f4cab19ace27229511d82",
+      "bytes": 77
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "7054f58acd293ee7582b6317919278f39b00a539b3a3d27d9109ba45ab40c82e",
+      "bytes": 4542
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "6c7f6b00734ec9c75a5660463800df1dbfe208d8d26647a7b143ae05575f4885",
+      "bytes": 1249
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "6b4b143e698f638d30f4a5a8b429693becfe41ae7906341f3366a1a44324fa8a",
+      "bytes": 4175
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "0fd36c2ba041e4775512b65e2c25737ef8c06687804bb939375976104fd69b7c",
+      "bytes": 533532
+    },
+    {
+      "path": "sheet/SEAM_PREVIEW.png",
+      "sha256": "e12ee3b5d0646fe1ae5d22f994f00ac5ffe92b8a2cd60fd228549d1de0c9370c",
+      "bytes": 703324
+    },
+    {
+      "path": "tiles/tile-tundra-cliff-corner.png",
+      "sha256": "4ffbd7a7c1f653da38b31895578610f83bf797a5f7d71ca6095cb710c34ec786",
+      "bytes": 54737
+    },
+    {
+      "path": "tiles/tile-tundra-cliff-corner.svg",
+      "sha256": "c24b95a342af7d038b36b4e2fef335756da715b81705d8e94277e440d196b257",
+      "bytes": 67535
+    },
+    {
+      "path": "tiles/tile-tundra-cliff-face.png",
+      "sha256": "9a04b6e55586353fa74a6eeb73baf85d064eb331955077969785f11ca49f8059",
+      "bytes": 70983
+    },
+    {
+      "path": "tiles/tile-tundra-cliff-face.svg",
+      "sha256": "1e902d612e1126c034c6ec0bdb68d05b043c15a4b48b88cdfcc8707b7d9910ca",
+      "bytes": 198758
+    },
+    {
+      "path": "tiles/tile-tundra-cliff-top.png",
+      "sha256": "e29a62a19e8fcb2d14f74e9fbe235840dee3b85b3d00751f5ae51bf350822e3f",
+      "bytes": 53950
+    },
+    {
+      "path": "tiles/tile-tundra-cliff-top.svg",
+      "sha256": "aa046ce72e9267b6bee59ae0c84a89d8a3cf155bdea9c28b8b400f90437e11af",
+      "bytes": 62698
+    },
+    {
+      "path": "tiles/tile-tundra-ice-sheet.png",
+      "sha256": "5827d317fa1eb059514ae5151c152df153450491f6e5aded75efb42522e323ce",
+      "bytes": 35484
+    },
+    {
+      "path": "tiles/tile-tundra-ice-sheet.svg",
+      "sha256": "14eff7ecb48794a758a83537b66a74eb00dbddc32bc4df1d09c84f8659c10a37",
+      "bytes": 57977
+    },
+    {
+      "path": "tiles/tile-tundra-ice-shore.png",
+      "sha256": "1947e2f32243ac76a463e5154cbc083f7da5d01f9b94b48d2c65c48e30127791",
+      "bytes": 24910
+    },
+    {
+      "path": "tiles/tile-tundra-ice-shore.svg",
+      "sha256": "92adc3e88c261b9a6c088da42546dcda81f3cf7a43053553f1bbc1277f1dc4aa",
+      "bytes": 65411
+    },
+    {
+      "path": "tiles/tile-tundra-ice-spire.png",
+      "sha256": "437e8cc53a8e250957362152e2444338749df7fb747ab636d6f9ebbd3eb99e73",
+      "bytes": 47031
+    },
+    {
+      "path": "tiles/tile-tundra-ice-spire.svg",
+      "sha256": "e586fa272c641b63d8561191186d6d6e92edc85c85085e14ecb4bf327084efcc",
+      "bytes": 14905
+    },
+    {
+      "path": "tiles/tile-tundra-permafrost.png",
+      "sha256": "0ea63c35df64fee7ddba1ef0409551d553de86c9ac4896576f7a23aca277fae2",
+      "bytes": 68201
+    },
+    {
+      "path": "tiles/tile-tundra-permafrost.svg",
+      "sha256": "0e76f46aa526dd3e5e059fb2c8ce82904c7cb1f3afa6890f787f93d93d89e051",
+      "bytes": 109442
+    },
+    {
+      "path": "tiles/tile-tundra-pine-sapling.png",
+      "sha256": "bb0e5f9417139bfb36a6f5dddc7d2bf8de4c6dfb374fdebdf5b59748b7ed4316",
+      "bytes": 30925
+    },
+    {
+      "path": "tiles/tile-tundra-pine-sapling.svg",
+      "sha256": "fa5b9d25fe33a75874ecf6d7e3beb2efc386008901f8bb454958596d51c9fd56",
+      "bytes": 13559
+    },
+    {
+      "path": "tiles/tile-tundra-snow-fresh.png",
+      "sha256": "05b646ebe972d546047b091d1e129cc1c71216ecfcfcac2b2fd0399049bf3aac",
+      "bytes": 41170
+    },
+    {
+      "path": "tiles/tile-tundra-snow-fresh.svg",
+      "sha256": "869fada257f9929582d25a3f5414cf7a7afd85243909e6ac5934648dc368a0ba",
+      "bytes": 139729
+    },
+    {
+      "path": "tiles/tile-tundra-snow-packed.png",
+      "sha256": "f4f22eee609004e33436dd8adf6b2a351ef59c8d620501eaf49f2fd06b73c225",
+      "bytes": 49504
+    },
+    {
+      "path": "tiles/tile-tundra-snow-packed.svg",
+      "sha256": "573351d7f933879be0da46cd72f5df6bc60c2db6be527ef69343e2f14a3857a1",
+      "bytes": 103643
+    },
+    {
+      "path": "tiles/tile-tundra-timber-bridge.png",
+      "sha256": "19ef621be10960e21d2145ac2a76b8ad5186c5d1cda24583a012cdf1dc7916fb",
+      "bytes": 30369
+    },
+    {
+      "path": "tiles/tile-tundra-timber-bridge.svg",
+      "sha256": "1ee355f933122ce89415011c81aab5750f604588f52d00b2435b69d4e7a854ce",
+      "bytes": 58191
+    },
+    {
+      "path": "tiles/tile-tundra-water-icy.png",
+      "sha256": "ed5ff797910df4cb5bb11e3fdda8fdfe90194813675aaccd38b4b14eda3006ae",
+      "bytes": 43542
+    },
+    {
+      "path": "tiles/tile-tundra-water-icy.svg",
+      "sha256": "36b6b4cc7d01333158c5572e93c7384e8df48b02619dc848dd987a2bc32a090c",
+      "bytes": 103982
+    }
+  ]
+}

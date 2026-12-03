@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-lab-scroll-lectern">
+  <!-- Open Kit CC0 original geometry: tall carved-wood reading stand with a sloped desk holding an unrolled cream parchment diagram scroll of circles and arcs and a small inkpot beside it. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-lab-scroll-lectern</title>
+  <ellipse cx="128" cy="221" rx="90" ry="9" fill="#1c161e" fill-opacity="0.32"/>
+  <polygon points="182,198 200,190 200,204 182,212" fill="#8a5e34" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="74,198 92,190 200,190 182,198" fill="#dcae70" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="74" y="198" width="108" height="14" rx="0" fill="#b8854e" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="108" y="124" width="40" height="76" rx="0" fill="#b8854e" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="112" y="128" width="3" height="68" fill="#dcae70" fill-opacity="0.8"/>
+  <rect x="102" y="136" width="52" height="9" rx="3" fill="#8a5e34" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="102" y="162" width="52" height="9" rx="3" fill="#8a5e34" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="100" y="188" width="56" height="9" rx="3" fill="#8a5e34" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <ellipse cx="128" cy="150" rx="12" ry="5" fill="#dcae70" stroke="#1c161e" stroke-width="2.4" />
+  <ellipse cx="128" cy="176" rx="12" ry="5" fill="#dcae70" stroke="#1c161e" stroke-width="2.4" />
+  <rect x="82" y="112" width="92" height="14" rx="0" fill="#8a5e34" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <polygon points="52,100 68,44 186,44 202,100" fill="#dcae70" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="50" y="98" width="156" height="18" rx="0" fill="#b8854e" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="54" y="102" width="148" height="2.4" fill="#ffffff" fill-opacity="0.2"/>
+  <ellipse cx="70" cy="108" rx="3.4" ry="3.4" fill="#8a5e34" stroke="#1c161e" stroke-width="1.8" />
+  <ellipse cx="128" cy="108" rx="3.4" ry="3.4" fill="#8a5e34" stroke="#1c161e" stroke-width="1.8" />
+  <ellipse cx="186" cy="108" rx="3.4" ry="3.4" fill="#8a5e34" stroke="#1c161e" stroke-width="1.8" />
+  <polygon points="68,94 158,94 146,52 80,52" fill="#efe0b8" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round" />
+  <rect x="64" y="91" width="98" height="8" rx="4" fill="#c9b080" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="76" y="46" width="74" height="9" rx="4" fill="#c9b080" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="112" cy="74" rx="17" ry="11" fill="none" stroke="#7a4a28" stroke-width="2.4"/>
+  <ellipse cx="112" cy="74" rx="9" ry="6" fill="none" stroke="#7a4a28" stroke-width="2"/>
+  <ellipse cx="112" cy="74" rx="2.6" ry="2" fill="#7a4a28"/>
+  <path d="M84 85 Q112 100 140 85" fill="none" stroke="#7a4a28" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M84 63 Q112 48 140 63" fill="none" stroke="#7a4a28" stroke-width="2.2" stroke-linecap="round"/>
+  <ellipse cx="85" cy="74" rx="4.4" ry="3.2" fill="none" stroke="#7a4a28" stroke-width="2"/><circle cx="85" cy="74" r="1.2" fill="#7a4a28"/>
+  <ellipse cx="139" cy="74" rx="4.4" ry="3.2" fill="none" stroke="#7a4a28" stroke-width="2"/><circle cx="139" cy="74" r="1.2" fill="#7a4a28"/>
+  <ellipse cx="186" cy="88" rx="12" ry="4.6" fill="#1c161e" fill-opacity="0.3"/>
+  <path d="M175 77 L175 85 Q186 92 197 85 L197 77 Z" fill="#2a2a3c" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="186" cy="77" rx="11" ry="4.4" fill="#3a3a52" stroke="#1c161e" stroke-width="3.2" />
+  <ellipse cx="186" cy="77" rx="6.4" ry="2.4" fill="#14101c" stroke="#1c161e" stroke-width="1.4" />
+  <ellipse cx="180" cy="84" rx="2" ry="3" fill="#ffffff" fill-opacity="0.4"/>
+</svg>

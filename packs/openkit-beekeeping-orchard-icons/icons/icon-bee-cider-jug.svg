@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-bee-cider-jug">
+  <!-- Open Kit CC0 original geometry: two-tone cream-and-ochre glazed stoneware orchard cider jug with a cork stopper and a single curved finger-loop handle. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-bee-cider-jug</title>
+  <g transform="translate(-6 0)">
+  <path d="M150 90 C230 70 240 160 190 158" fill="none" stroke="#1c161e" stroke-width="26" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M150 90 C230 70 240 160 190 158" fill="none" stroke="#d4902c" stroke-width="15" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M150 90 C230 70 240 160 190 158" fill="none" stroke="#f0b858" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" transform="translate(-1 -3)" opacity="0.8"/>
+  <path d="M108 42 H148 L144 76 H112 Z" fill="#d8bc88" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M114 48 H124 L122 72 H116 Z" fill="#f4e4b8" opacity="0.9"/>
+  <path d="M114 60 H142" fill="none" stroke="#a48458" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.7"/>
+  <path d="M104 72 H152 V94 C200 100 206 134 204 164 C204 206 186 222 128 222 C70 222 52 206 52 164 C50 134 56 100 104 94 Z" fill="#ecd8aa" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <path d="M54 150 C80 146 84 158 108 156 C130 154 134 164 156 160 C180 156 190 148 204 150 C206 206 186 222 128 222 C72 222 52 206 54 150 Z" fill="#d4902c" />
+  <path d="M54 150 C80 146 84 158 108 156 C130 154 134 164 156 160 C180 156 190 148 204 150" fill="none" stroke="#a8620c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M62 112 C56 126 56 142 58 156 C62 136 70 120 84 106 Z" fill="#fff0cc" opacity="0.9"/>
+  <path d="M64 168 C62 190 70 206 88 214 C74 200 72 184 78 168 Z" fill="#f0b858" opacity="0.9"/>
+  <path d="M190 170 C194 192 184 210 162 218 C182 206 188 190 186 170 Z" fill="#a8620c" opacity="0.5"/>
+  <path d="M104 72 H152 V80 H104 Z" fill="#fff0cc" opacity="0.0"/>
+  <ellipse cx="128" cy="72" rx="24" ry="6" fill="#fff0cc" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M60 184 Q128 198 196 184" fill="none" stroke="#a8620c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity="0.0"/>
+  </g>
+</svg>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-museum-glass-vitrine">
+  <!-- Open Kit CC0 original geometry: tall four post walnut and aqua glass museum vitrine holding a golden ceremonial goblet on a burgundy velvet cushion. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-museum-glass-vitrine</title>
+  <ellipse cx="126" cy="222" rx="94" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <polygon points="180,174 198,166 198,198 180,206" fill="#38220f" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="60,174 78,166 198,166 180,174" fill="#7a5636" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="60" y="174" width="120" height="32" rx="0" fill="#5a3a24" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="70" y="184" width="100" height="14" rx="2" fill="#38220f" stroke="#1c161e" stroke-width="3.2" stroke-linejoin="round"/>
+  <ellipse cx="120" cy="191" rx="3" ry="3" fill="#e0b040" stroke="#1c161e" stroke-width="2" />
+  <polygon points="180,36 198,28 198,42 180,50" fill="#38220f" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="60,36 78,28 198,28 180,36" fill="#7a5636" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="60" y="36" width="120" height="14" rx="0" fill="#5a3a24" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="80" y="50" width="8" height="124" rx="0" fill="#38220f" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round"/>
+  <rect x="184" y="40" width="8" height="126" rx="0" fill="#38220f" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round"/>
+  <polygon points="66,162 174,162 192,154 84,154" fill="#7a5636" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" />
+  <path d="M92 160 Q92 138 106 136 L150 136 Q164 138 164 160 Z" fill="#8a1f34" stroke="#1c161e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M96 144 Q128 150 160 144" fill="none" stroke="#b8445a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="94" cy="160" rx="5" ry="5" fill="#e0b040" stroke="#1c161e" stroke-width="2.6" />
+  <ellipse cx="162" cy="160" rx="5" ry="5" fill="#e0b040" stroke="#1c161e" stroke-width="2.6" />
+  <rect x="124" y="112" width="8" height="24" rx="2" fill="#e0b040" stroke="#1c161e" stroke-width="3.2" stroke-linejoin="round"/>
+  <ellipse cx="128" cy="138" rx="15" ry="5" fill="#e0b040" stroke="#1c161e" stroke-width="3.4" />
+  <path d="M100 76 Q100 112 128 114 Q156 112 156 76 Z" fill="#e0b040" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="128" cy="76" rx="28" ry="6" fill="#a07818" stroke="#1c161e" stroke-width="4" />
+  <path d="M100 76 A28 6 0 0 0 156 76" fill="none" stroke="#1c161e" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="110" cy="99" rx="3.4" ry="3.4" fill="#8a1f34" stroke="#1c161e" stroke-width="2" />
+  <ellipse cx="119" cy="97" rx="3.4" ry="3.4" fill="#1f7a54" stroke="#1c161e" stroke-width="2" />
+  <ellipse cx="128" cy="95" rx="3.4" ry="3.4" fill="#8a1f34" stroke="#1c161e" stroke-width="2" />
+  <ellipse cx="137" cy="97" rx="3.4" ry="3.4" fill="#1f7a54" stroke="#1c161e" stroke-width="2" />
+  <ellipse cx="146" cy="99" rx="3.4" ry="3.4" fill="#8a1f34" stroke="#1c161e" stroke-width="2" />
+  <path d="M96 82 Q82 84 90 100" fill="none" stroke="#1c161e" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M96 82 Q82 84 90 100" fill="none" stroke="#e0b040" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M160 82 Q174 84 166 100" fill="none" stroke="#1c161e" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M160 82 Q174 84 166 100" fill="none" stroke="#e0b040" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="112" cy="92" rx="3" ry="10" fill="#ffffff" fill-opacity="0.55"/>
+  <polygon points="66,52 174,52 174,168 66,168" fill="#bfe8e4" stroke="#1c161e" stroke-width="0" stroke-linejoin="round" fill-opacity="0.28"/>
+  <polygon points="174,52 192,44 192,160 174,168" fill="#bfe8e4" stroke="#1c161e" stroke-width="0" stroke-linejoin="round" fill-opacity="0.2"/>
+  <polygon points="80,60 96,60 122,164 106,164" fill="#ffffff" fill-opacity="0.32"/>
+  <polygon points="112,60 120,60 142,164 134,164" fill="#ffffff" fill-opacity="0.22"/>
+  <rect x="62" y="50" width="10" height="120" rx="0" fill="#5a3a24" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="168" y="50" width="10" height="120" rx="0" fill="#5a3a24" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="64" y="54" width="3" height="112" fill="#ffffff" fill-opacity="0.35"/>
+  </g>
+</svg>

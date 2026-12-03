@@ -1,0 +1,521 @@
+{
+ "item_counts": {
+  "PASS": 12,
+  "FAIL": 0,
+  "denominator_items": 12
+ },
+ "atomic_checks": {
+  "total": 159,
+  "global": {
+   "unique_png_hashes": true,
+   "unique_svg_hashes": true,
+   "item_count_12": true,
+   "credits_exact_line": true,
+   "inventory_source_line_exact": true,
+   "license_byte_identical_cc0": true,
+   "manifest_lists_every_asset_and_doc_file": true,
+   "manifest_hashes_and_sizes_match": true,
+   "mark_word_grep_word_boundary_zero": true,
+   "no_wave_ids_in_docs_manifest_svgs": true,
+   "readme_first_line_exact": true,
+   "docs_positive_wording_zero_negations": true,
+   "contact_sheet_present_4x3": true,
+   "seam_preview_present": true
+  }
+ },
+ "sheet_sizes_px": {
+  "CONTACT_SHEET": [
+   1158,
+   966
+  ],
+  "SEAM_PREVIEW": [
+   1652,
+   1720
+  ]
+ },
+ "max_seam_ratio_to_interior_p90": 1.05,
+ "results": [
+  {
+   "name": "tile-volc-basalt-floor",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 4.3,
+     "interior_median": 2.36,
+     "interior_p90": 4.11,
+     "ratio_to_p90": 1.05
+    },
+    "y": {
+     "joint": 3.16,
+     "interior_median": 2.22,
+     "interior_p90": 5.52,
+     "ratio_to_p90": 0.57
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "8e8708378af4fcfa5ca4556bc47d3f88e2720722bc7c9be2494d5d63966a02c5",
+   "sha256_png": "3a5f0d423655fb9d11841b3884bc889e85794285f541262bea433ef5951c5239"
+  },
+  {
+   "name": "tile-volc-ash-ground",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 1.07,
+     "interior_median": 1.53,
+     "interior_p90": 2.36,
+     "ratio_to_p90": 0.46
+    },
+    "y": {
+     "joint": 1.76,
+     "interior_median": 4.65,
+     "interior_p90": 10.02,
+     "ratio_to_p90": 0.18
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "dbe53413b9e92b9f5c9d1d57331445e71af668cf035b73f3dde7716d5afaf233",
+   "sha256_png": "fa39841c2a2a58888e68f24ddd77ff596417f46cc40b8ff02d8f23f261347ecc"
+  },
+  {
+   "name": "tile-volc-obsidian-flagstone",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 0.85,
+     "interior_median": 1.96,
+     "interior_p90": 12.96,
+     "ratio_to_p90": 0.07
+    },
+    "y": {
+     "joint": 4.28,
+     "interior_median": 0.9,
+     "interior_p90": 14.46,
+     "ratio_to_p90": 0.3
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "e7c501f0b1d235b1d6f4da78a364d9b8b00ea4d71ae3271809d220d6fae0cd3e",
+   "sha256_png": "f844e88de47e15ab0d6b5e9af692537bed263c4de4b50b4deefc87c9a53089fb"
+  },
+  {
+   "name": "tile-volc-lava-flow",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 2.87,
+     "interior_median": 2.5,
+     "interior_p90": 3.7,
+     "ratio_to_p90": 0.77
+    },
+    "y": {
+     "joint": 4.66,
+     "interior_median": 5.23,
+     "interior_p90": 10.99,
+     "ratio_to_p90": 0.42
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "69b1de77b79d20404b1548f41eb71fd13afda89169ebb5d72d4c1fb4edb2583d",
+   "sha256_png": "c2a8cdbe82209cc25d552c02d99f632d4e67fa6966b9806d0a4e433971fb02d5"
+  },
+  {
+   "name": "tile-volc-lava-bank",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_corners": true,
+    "png_bottom_row_opaque": true,
+    "png_bottom_edge_near_lava_flow_colour": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "bbox": [
+    0,
+    0,
+    255,
+    255
+   ],
+   "transparent_fraction": 0.202,
+   "bottom_edge_mean_rgb": [
+    211.0,
+    96.0,
+    29.0
+   ],
+   "seam": {
+    "x": {
+     "joint": 1.18,
+     "interior_median": 0.97,
+     "interior_p90": 1.8,
+     "ratio_to_p90": 0.66
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "ee3413ceed68d31c640981f3571521215fe386cde47b6f9b62504d1818ee2366",
+   "sha256_png": "e1a025e6fa2935f95a39065cdb6884f0d01d17c19c849ab7e11761c3f9835cb4"
+  },
+  {
+   "name": "tile-volc-basalt-wall-top",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 2.92,
+     "interior_median": 3.63,
+     "interior_p90": 6.93,
+     "ratio_to_p90": 0.42
+    },
+    "y": {
+     "joint": 8.28,
+     "interior_median": 2.16,
+     "interior_p90": 10.17,
+     "ratio_to_p90": 0.81
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "535cf07ea1f71f266465160616f31c1728dedcd45b9dff303d73f2d5d513590c",
+   "sha256_png": "185e559a5353ce9a43ad2250988adb9379a1f8f3346457839129854018d19d1f"
+  },
+  {
+   "name": "tile-volc-basalt-wall-face",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 6.35,
+     "interior_median": 2.79,
+     "interior_p90": 12.38,
+     "ratio_to_p90": 0.51
+    },
+    "y": {
+     "joint": 0.23,
+     "interior_median": 3.34,
+     "interior_p90": 8.99,
+     "ratio_to_p90": 0.03
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "e3f63fdeb9cebbe2dbc16ab651c4f4a18aa48b1354d07dc4e1cb6be9bd6c1aca",
+   "sha256_png": "9de1005ccb718ba63eb7df3111a4ef1259a18319440079e1f9a48303d53bc4ad"
+  },
+  {
+   "name": "tile-volc-basalt-wall-corner",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_left_corner": true,
+    "png_right_and_bottom_edges_opaque": true,
+    "png_right_edge_matches_basalt_wall_top": true,
+    "png_bottom_edge_matches_basalt_wall_top": true
+   },
+   "bbox": [
+    0,
+    0,
+    255,
+    255
+   ],
+   "transparent_fraction": 0.057,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "32ac2725a28335ebe89be66e6cb22bb997573db17624b224b148c75f20b78bc3",
+   "sha256_png": "86ea6afb71890e01ccabbdcdcf8138c814d081fc2bdf6da95f7b1dd15f570239"
+  },
+  {
+   "name": "tile-volc-cracked-ember",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 1.4,
+     "interior_median": 4.12,
+     "interior_p90": 7.61,
+     "ratio_to_p90": 0.18
+    },
+    "y": {
+     "joint": 3.72,
+     "interior_median": 2.91,
+     "interior_p90": 7.38,
+     "ratio_to_p90": 0.5
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "e938084ef6bb3d448f1296f7f3d442d59924036a97f1d7c8aeafe6666df7e993",
+   "sha256_png": "617d5021ba24316de13fdf695ec2a7f0871f81c4fc60726ad48fc30f9ce7531e"
+  },
+  {
+   "name": "tile-volc-magma-vent",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_8": true
+   },
+   "bbox": [
+    27,
+    20,
+    232,
+    239
+   ],
+   "transparent_fraction": 0.533,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "a3f45f4b870993bc5184047095723e3e7f2d7826997495573d4836679691121b",
+   "sha256_png": "3f3bc65183ffae397ceb4c783ec684c5f859000ff2ec72447247ecf4ebeea660"
+  },
+  {
+   "name": "tile-volc-obsidian-spire",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_8": true
+   },
+   "bbox": [
+    8,
+    69,
+    241,
+    244
+   ],
+   "transparent_fraction": 0.556,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "4a6c47aa7efb0ff7c5cbe1b477fbd2010c8e001c5afe90272d3ac6caad828d28",
+   "sha256_png": "b149ed5847eafebd52fb1af270c32798a4633f6bb81192f1d433370cc7cc9c7b"
+  },
+  {
+   "name": "tile-volc-cinder-bridge",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_and_bottom_rows": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "bbox": [
+    0,
+    37,
+    255,
+    227
+   ],
+   "transparent_fraction": 0.254,
+   "seam": {
+    "x": {
+     "joint": 0.77,
+     "interior_median": 2.22,
+     "interior_p90": 17.76,
+     "ratio_to_p90": 0.04
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "ff2d7c1184b5fed650de4cac00c62a16a4ade8d6e85f9c765207ff13f43493df",
+   "sha256_png": "100be8e44e29fa063979f6522571631c92cf6839de8a407f74f9815de6034d58"
+  }
+ ],
+ "manifest_sha256": "87a9478f130b7249071d294fbe94b1360d07d612cc23e652b3bc612d0458da6c"
+}

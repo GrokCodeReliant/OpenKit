@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-sprites-props-lumber-sawmill",
+  "family": "lumber-sawmill-props",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "world-prop footing: floor-contact centre near x=128, y=216 on the untrimmed 256x256 canvas; pivot (128, 216); the soft contact shadow sits under the footing",
+  "layout": "sprites/<name>.svg + sprites/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and are listed in the checksum file",
+  "items": [
+    {
+      "id": "prop-lumber-headrig",
+      "kind": "sprite",
+      "function": "heavy timber and iron head rig saw table with a toothed steel circular blade rising from the deck slot and a golden pine feed guide rail",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-lumber-headrig.svg",
+      "png": "sprites/prop-lumber-headrig.png",
+      "sha256_svg": "01581b91c12c17fe503edf8a390fb30d502666183ee4e46e6f9be9a661f1f6d1",
+      "bytes_svg": 3103,
+      "sha256_png": "eeed6f8638fc66f65857bd610cab205a3194dd9173435302a6c9cb9252bb328b",
+      "bytes_png": 8540
+    },
+    {
+      "id": "prop-lumber-plank-rick",
+      "kind": "sprite",
+      "function": "neat stacked tiers of freshly sawn golden pine boards resting in horizontal layers on short timber sleepers",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-lumber-plank-rick.svg",
+      "png": "sprites/prop-lumber-plank-rick.png",
+      "sha256_svg": "8729c9ec20455198258fd4d846264a74da6d10e9e2048ce5b810228651fd49a7",
+      "bytes_svg": 5162,
+      "sha256_png": "797dd6954f9572b90e918885467b7632aff5d618bfb64ccbb2aaf306aeeac609",
+      "bytes_png": 6765
+    },
+    {
+      "id": "prop-lumber-bucking-cradle",
+      "kind": "sprite",
+      "function": "stout weathered oak bucking cradle of two U notched saddles holding a rough cedar barked log",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-lumber-bucking-cradle.svg",
+      "png": "sprites/prop-lumber-bucking-cradle.png",
+      "sha256_svg": "1ce081a6e2afcafb2a425befb1a9ae07d9faf76736c257d74f465d24b00cf736",
+      "bytes_svg": 2498,
+      "sha256_png": "be92deee964b624bccb8e7bb481a946e1b47f4a74c3503c38536e21cd731c348",
+      "bytes_png": 8737
+    },
+    {
+      "id": "prop-lumber-drive-flywheel",
+      "kind": "sprite",
+      "function": "belt driven cast iron sawmill flywheel with five heavy spokes on an oak base with a shaft bearing and a leather belt pulley",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-lumber-drive-flywheel.svg",
+      "png": "sprites/prop-lumber-drive-flywheel.png",
+      "sha256_svg": "89174eff5e8ebf4ddd2992d1ee5aee3b1c054d2c97e1f8047a96a81670b95717",
+      "bytes_svg": 3889,
+      "sha256_png": "903b9a919b09493bde12c99f03dab7858e6d081ffd922c2d267503d746dcde6b",
+      "bytes_png": 15272
+    },
+    {
+      "id": "prop-lumber-sawdust-silo",
+      "kind": "sprite",
+      "function": "tall golden pine sawdust silo hopper on four sturdy oak legs with an angled steel discharge chute and a mound of pale gold sawdust",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-lumber-sawdust-silo.svg",
+      "png": "sprites/prop-lumber-sawdust-silo.png",
+      "sha256_svg": "b175a28b5179dc06c5486c1f22ab0e2cf0c1baeda795eedc5ac9e82a6d2be9fc",
+      "bytes_svg": 3276,
+      "sha256_png": "7541ecc9bf433ded54be95870a2e2b2778a230cc815a6325b40edc66a06e52b9",
+      "bytes_png": 7460
+    },
+    {
+      "id": "prop-lumber-kiln-slats",
+      "kind": "sprite",
+      "function": "upright oak board seasoning kiln rack holding seven spaced horizontal golden pine planks between plain side posts under a cedar roof",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-lumber-kiln-slats.svg",
+      "png": "sprites/prop-lumber-kiln-slats.png",
+      "sha256_svg": "2f9ea0b8a40f14f8c7ba3e4410137190a7c1d30091e86387e7b94892f8fc0144",
+      "bytes_svg": 4251,
+      "sha256_png": "2aa7064afb4162526f624480b41c78b4f3526c0a4c47cb4cb05588d2a3828d9f",
+      "bytes_png": 4408
+    },
+    {
+      "id": "prop-lumber-skid-windlass",
+      "kind": "sprite",
+      "function": "heavy cast iron log hauling windlass drum wound with hemp cable on two timber skids with a side hand crank and a hook",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-lumber-skid-windlass.svg",
+      "png": "sprites/prop-lumber-skid-windlass.png",
+      "sha256_svg": "50f2a74782a99b972bde260624947700081ba66e94936a9b0bd86da98660f272",
+      "bytes_svg": 3869,
+      "sha256_png": "af91c7739e4006974d95d0c3f7d35a438fd72db6a8ffa3eb589344e93f8189c0",
+      "bytes_png": 9080
+    },
+    {
+      "id": "prop-lumber-debark-trestle",
+      "kind": "sprite",
+      "function": "heavy straight legged oak debarking trestle holding a half peeled pine log with an iron log dog a wooden mallet and a curved bark spud",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-lumber-debark-trestle.svg",
+      "png": "sprites/prop-lumber-debark-trestle.png",
+      "sha256_svg": "18a3234ca4f39e8907c9bd5f3a45eaacadf9fceeeb0bd7f19310de893920afa0",
+      "bytes_svg": 3877,
+      "sha256_png": "5f3b4099eb816f09f1dbc3e0bd80796d5ed948f87aa98558f574a7e0915836f7",
+      "bytes_png": 7401
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "1fb849f6997aef1ee4225149e64173d109d70bcfa8fe0f60f5c51be0337763e8",
+      "bytes": 2710
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "951d185a26c0068ac57fca8ab8f3791b8e4a3daa0747a8a000ca40bc89857866",
+      "bytes": 986
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "4e04d71e33535cae97388da95e28e689f07dc8ae2c3fe310ec796d0e7661f322",
+      "bytes": 3682
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "61dbff3265cf7ed9b8d52cd92b849f79395a3f74611e9ac9204c66e54ab16f66",
+      "bytes": 65125
+    },
+    {
+      "path": "sprites/prop-lumber-bucking-cradle.png",
+      "sha256": "be92deee964b624bccb8e7bb481a946e1b47f4a74c3503c38536e21cd731c348",
+      "bytes": 8737
+    },
+    {
+      "path": "sprites/prop-lumber-bucking-cradle.svg",
+      "sha256": "1ce081a6e2afcafb2a425befb1a9ae07d9faf76736c257d74f465d24b00cf736",
+      "bytes": 2498
+    },
+    {
+      "path": "sprites/prop-lumber-debark-trestle.png",
+      "sha256": "5f3b4099eb816f09f1dbc3e0bd80796d5ed948f87aa98558f574a7e0915836f7",
+      "bytes": 7401
+    },
+    {
+      "path": "sprites/prop-lumber-debark-trestle.svg",
+      "sha256": "18a3234ca4f39e8907c9bd5f3a45eaacadf9fceeeb0bd7f19310de893920afa0",
+      "bytes": 3877
+    },
+    {
+      "path": "sprites/prop-lumber-drive-flywheel.png",
+      "sha256": "903b9a919b09493bde12c99f03dab7858e6d081ffd922c2d267503d746dcde6b",
+      "bytes": 15272
+    },
+    {
+      "path": "sprites/prop-lumber-drive-flywheel.svg",
+      "sha256": "89174eff5e8ebf4ddd2992d1ee5aee3b1c054d2c97e1f8047a96a81670b95717",
+      "bytes": 3889
+    },
+    {
+      "path": "sprites/prop-lumber-headrig.png",
+      "sha256": "eeed6f8638fc66f65857bd610cab205a3194dd9173435302a6c9cb9252bb328b",
+      "bytes": 8540
+    },
+    {
+      "path": "sprites/prop-lumber-headrig.svg",
+      "sha256": "01581b91c12c17fe503edf8a390fb30d502666183ee4e46e6f9be9a661f1f6d1",
+      "bytes": 3103
+    },
+    {
+      "path": "sprites/prop-lumber-kiln-slats.png",
+      "sha256": "2aa7064afb4162526f624480b41c78b4f3526c0a4c47cb4cb05588d2a3828d9f",
+      "bytes": 4408
+    },
+    {
+      "path": "sprites/prop-lumber-kiln-slats.svg",
+      "sha256": "2f9ea0b8a40f14f8c7ba3e4410137190a7c1d30091e86387e7b94892f8fc0144",
+      "bytes": 4251
+    },
+    {
+      "path": "sprites/prop-lumber-plank-rick.png",
+      "sha256": "797dd6954f9572b90e918885467b7632aff5d618bfb64ccbb2aaf306aeeac609",
+      "bytes": 6765
+    },
+    {
+      "path": "sprites/prop-lumber-plank-rick.svg",
+      "sha256": "8729c9ec20455198258fd4d846264a74da6d10e9e2048ce5b810228651fd49a7",
+      "bytes": 5162
+    },
+    {
+      "path": "sprites/prop-lumber-sawdust-silo.png",
+      "sha256": "7541ecc9bf433ded54be95870a2e2b2778a230cc815a6325b40edc66a06e52b9",
+      "bytes": 7460
+    },
+    {
+      "path": "sprites/prop-lumber-sawdust-silo.svg",
+      "sha256": "b175a28b5179dc06c5486c1f22ab0e2cf0c1baeda795eedc5ac9e82a6d2be9fc",
+      "bytes": 3276
+    },
+    {
+      "path": "sprites/prop-lumber-skid-windlass.png",
+      "sha256": "af91c7739e4006974d95d0c3f7d35a438fd72db6a8ffa3eb589344e93f8189c0",
+      "bytes": 9080
+    },
+    {
+      "path": "sprites/prop-lumber-skid-windlass.svg",
+      "sha256": "50f2a74782a99b972bde260624947700081ba66e94936a9b0bd86da98660f272",
+      "bytes": 3869
+    }
+  ]
+}

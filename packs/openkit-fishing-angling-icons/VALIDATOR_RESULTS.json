@@ -1,0 +1,396 @@
+{
+ "item_counts": {
+  "PASS": 8,
+  "FAIL": 0,
+  "denominator_items": 8
+ },
+ "atomic_checks": {
+  "per_item": 13,
+  "total": 104,
+  "global": {
+   "unique_png_hashes": true,
+   "unique_svg_hashes": true,
+   "item_count_8": true,
+   "credits_exact_line": true,
+   "manifest_lists_every_asset_and_doc_file": true,
+   "manifest_hashes_and_sizes_match": true
+  }
+ },
+ "results": [
+  {
+   "name": "icon-fish-bait-jar",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    41,
+    58,
+    214,
+    231
+   ],
+   "margin_min": 24,
+   "bbox_centre": [
+    127.5,
+    144.5
+   ],
+   "coverage": {
+    "32": 0.412,
+    "48": 0.408,
+    "64": 0.403
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "9b7997be3f2551bdffc3a36567e6baf344109d773c66145ce9c335d36a512a8f",
+   "sha256_png": "3985a066d7dd2be9a9f98b35a30d76c70eb50e5f41d34e123e679e7ede75fefc"
+  },
+  {
+   "name": "icon-fish-bobber-float",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    66,
+    29,
+    189,
+    232
+   ],
+   "margin_min": 23,
+   "bbox_centre": [
+    127.5,
+    130.5
+   ],
+   "coverage": {
+    "32": 0.229,
+    "48": 0.223,
+    "64": 0.22
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "86b8057bef624009f466cc5cc855933b9b86af2a31b346934f725cb26b150cb7",
+   "sha256_png": "7f2ea4a7cd9d86f847959abc424828f399e10041426e3b206e5703bc057f25e3"
+  },
+  {
+   "name": "icon-fish-landing-net",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    35,
+    65,
+    224,
+    220
+   ],
+   "margin_min": 31,
+   "bbox_centre": [
+    129.5,
+    142.5
+   ],
+   "coverage": {
+    "32": 0.27,
+    "48": 0.265,
+    "64": 0.26
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "2a968d79eabac7135f8519d26c69fcf0708ea0bb6f6d7e149e1d7b18497edb53",
+   "sha256_png": "54029e19ac5d1e4417d71c1a0e1cd5cd31c4f0e1c02c4f2a25ef62195e2635e2"
+  },
+  {
+   "name": "icon-fish-shell-lure",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    31,
+    83,
+    233,
+    188
+   ],
+   "margin_min": 22,
+   "bbox_centre": [
+    132.0,
+    135.5
+   ],
+   "coverage": {
+    "32": 0.206,
+    "48": 0.199,
+    "64": 0.195
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "30069a27e504c3fdf212e2fbc497e71cb1bdc25d11cf062e48782fef3d1d9073",
+   "sha256_png": "d29370ae251214ad7fac889001ca24f0a4716a975feca5b51ba59dd9385b21d6"
+  },
+  {
+   "name": "icon-fish-tackle-hook",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    56,
+    25,
+    199,
+    225
+   ],
+   "margin_min": 25,
+   "bbox_centre": [
+    127.5,
+    125.0
+   ],
+   "coverage": {
+    "32": 0.188,
+    "48": 0.18,
+    "64": 0.178
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "ec9b86711299f7f4c501ae28de636662c8a2ef898ecb5e27aad68e9515329488",
+   "sha256_png": "5a0dddeb2b4615eb4f2d068cf84bd6dc96fccb216285a78bd7183a2f6ecef2ac"
+  },
+  {
+   "name": "icon-fish-trout-catch",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    24,
+    65,
+    227,
+    200
+   ],
+   "margin_min": 24,
+   "bbox_centre": [
+    125.5,
+    132.5
+   ],
+   "coverage": {
+    "32": 0.214,
+    "48": 0.209,
+    "64": 0.204
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "9c03b6672d6a1c6357941d2fb10e45f76360cc3805447a6c83548628065725e2",
+   "sha256_png": "9a4698b0fbb1181416d74d1a75bc705a2aa0f4957b4681399c7bf3a4a71f2ce0"
+  },
+  {
+   "name": "icon-fish-wicker-creel",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    39,
+    31,
+    216,
+    227
+   ],
+   "margin_min": 28,
+   "bbox_centre": [
+    127.5,
+    129.0
+   ],
+   "coverage": {
+    "32": 0.385,
+    "48": 0.381,
+    "64": 0.376
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "35c8d2017040e499a66687d89aca5f5347d5c9075f5d5d325d235fa98666e72f",
+   "sha256_png": "bd05d13aa0f20b8502d6bad6488eec923ebc370810a942552ff3cc4cf03fc9d7"
+  },
+  {
+   "name": "icon-fish-wooden-rod",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    16,
+    31,
+    235,
+    233
+   ],
+   "margin_min": 16,
+   "bbox_centre": [
+    125.5,
+    132.0
+   ],
+   "coverage": {
+    "32": 0.187,
+    "48": 0.169,
+    "64": 0.164
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "14b1a1d26c4c79b87b3d974351f04efaf449d5c5ace4217940865a5321d64367",
+   "sha256_png": "e52f14c524c94c22b8eb462c6b4dd73103f24fd28beac8377e150e80aa5c0cd0"
+  }
+ ],
+ "manifest_sha256": "6af3cf38a8ff57ab5e25d99fb2fb54bee74f45b81226d6aadaa29a4ffd0a90d7"
+}

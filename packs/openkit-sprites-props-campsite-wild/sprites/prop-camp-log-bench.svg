@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-camp-log-bench">
+  <!-- Open Kit CC0 original geometry: rough-hewn split timber campsite log bench resting on two notched wooden saddle blocks with bark texture and pale wood grain on the seat. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-camp-log-bench</title>
+  <ellipse cx="126" cy="222" rx="104" ry="9" fill="#1c161e" fill-opacity="0.32"/>
+  <polygon points="206,118 228,106 228,152 206,164" fill="#52341c" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <path d="M24 118 L206 118 L206 160 Q206 172 192 172 L38 172 Q24 172 24 160 Z" fill="#7a5230" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M34.2 133.5 q0.4 9.5 0.5 18.9" fill="none" stroke="#52341c" stroke-width="2" stroke-linecap="round" stroke-opacity="0.8"/>
+  <path d="M45 126.2 q-1 12.7 -1.1 25.4" fill="none" stroke="#52341c" stroke-width="2" stroke-linecap="round" stroke-opacity="0.8"/>
+  <path d="M64 132.5 q-0.1 12.7 0.6 25.3" fill="none" stroke="#52341c" stroke-width="2" stroke-linecap="round" stroke-opacity="0.8"/>
+  <path d="M70 134.8 q0.1 12.9 1 25.8" fill="none" stroke="#52341c" stroke-width="2" stroke-linecap="round" stroke-opacity="0.8"/>
+  <path d="M85.9 126.9 q0.4 12.1 -0.8 24.3" fill="none" stroke="#52341c" stroke-width="2" stroke-linecap="round" stroke-opacity="0.8"/>
+  <path d="M93.4 137.9 q0.9 10.2 1.5 20.3" fill="none" stroke="#52341c" stroke-width="2" stroke-linecap="round" stroke-opacity="0.8"/>
+  <path d="M110.5 138.7 q1.2 9.6 -0.2 19.3" fill="none" stroke="#52341c" stroke-width="2" stroke-linecap="round" stroke-opacity="0.8"/>
+  <path d="M124.2 138.1 q-1.5 7.6 -1.1 15.1" fill="none" stroke="#52341c" stroke-width="2" stroke-linecap="round" stroke-opacity="0.8"/>
+  <path d="M136.6 132 q-0.8 11.2 0 22.4" fill="none" stroke="#52341c" stroke-width="2" stroke-linecap="round" stroke-opacity="0.8"/>
+  <path d="M144.5 130.8 q0.3 10.9 1.6 21.9" fill="none" stroke="#52341c" stroke-width="2" stroke-linecap="round" stroke-opacity="0.8"/>
+  <path d="M158.8 138.8 q2 12.8 0.7 25.6" fill="none" stroke="#52341c" stroke-width="2" stroke-linecap="round" stroke-opacity="0.8"/>
+  <path d="M167.2 137.9 q1.6 13.6 0.3 27.1" fill="none" stroke="#52341c" stroke-width="2" stroke-linecap="round" stroke-opacity="0.8"/>
+  <path d="M183.3 128.9 q0.3 12.6 -0.9 25.3" fill="none" stroke="#52341c" stroke-width="2" stroke-linecap="round" stroke-opacity="0.8"/>
+  <path d="M190.7 137.8 q-1.6 13.7 1.2 27.5" fill="none" stroke="#52341c" stroke-width="2" stroke-linecap="round" stroke-opacity="0.8"/>
+  <rect x="30" y="124" width="170" height="3" fill="#a07448" fill-opacity="0.7"/>
+  <polygon points="24,118 46,106 228,106 206,118" fill="#e6cc98" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <path d="M39.5 115 Q120.5 112.5 201.5 115" fill="none" stroke="#c8a868" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M45 112 Q126 109.5 207 112" fill="none" stroke="#c8a868" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M50.5 109 Q131.5 106.5 212.5 109" fill="none" stroke="#c8a868" stroke-width="1.8" stroke-linecap="round"/>
+  <ellipse cx="217.0" cy="128" rx="3" ry="6" fill="#e6cc98"/>
+  <polygon points="46,214 94,214 94,148 82,148 70,172 58,148 46,148" fill="#c8a868" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="50,210 55,210 55,156 50,154" fill="#ffffff" fill-opacity="0.25"/>
+  <path d="M60 196 Q70 192 80 196" fill="none" stroke="#7a5230" stroke-width="2"/>
+  <polygon points="150,214 198,214 198,148 186,148 174,172 162,148 150,148" fill="#c8a868" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="154,210 159,210 159,156 154,154" fill="#ffffff" fill-opacity="0.25"/>
+  <path d="M164 196 Q174 192 184 196" fill="none" stroke="#7a5230" stroke-width="2"/>
+</svg>

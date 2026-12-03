@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-clay-pottery-wheel">
+  <!-- Open Kit CC0 original geometry: top-angled potter spinning wooden wheel head with concentric turning rings and a wet clay pot being shaped in the center. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-clay-pottery-wheel</title>
+  <g transform="translate(0 4) translate(128 128) scale(0.94) translate(-128 -128)">
+  <path d="M20 160 V184 Q20 222 128 222 Q236 222 236 184 V160 Z" fill="#a8702a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <ellipse cx="128" cy="160" rx="108" ry="40" fill="#d89c48" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <ellipse cx="128" cy="162" rx="90" ry="30" fill="#a8702a" opacity="0.55"/>
+  <path d="M52 156 V170 Q52 192 128 192 Q204 192 204 170 V156 Z" fill="#a8702a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <ellipse cx="128" cy="156" rx="76" ry="30" fill="#f0c878" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <ellipse cx="128" cy="156" rx="62" ry="24" fill="none" stroke="#a8702a" stroke-width="3.5" opacity="0.9"/>
+  <ellipse cx="128" cy="156" rx="46" ry="17" fill="none" stroke="#a8702a" stroke-width="3.5" opacity="0.9"/>
+  <ellipse cx="128" cy="156" rx="30" ry="11" fill="none" stroke="#a8702a" stroke-width="3.5" opacity="0.9"/>
+  <ellipse cx="128" cy="156" rx="16" ry="6" fill="#a8702a" opacity="0.8"/>
+  <ellipse cx="100" cy="148" rx="24" ry="4" fill="#fff0c0" transform="rotate(-6 100 148)" opacity="0.8"/>
+  <path d="M92 150 C86 124 84 106 104 90 C106 80 100 72 104 64 H152 C156 72 150 80 152 90 C172 106 170 124 164 150 C150 164 106 164 92 150 Z" fill="#8a7260" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M98 128 C94 112 98 100 108 94 C102 108 104 124 108 144 Z" fill="#b4a088" opacity="0.95"/>
+  <path d="M156 100 C168 112 168 130 160 148 C164 128 162 112 150 98 Z" fill="#5a4636" opacity="0.55"/>
+  <path d="M98 104 Q128 112 158 104" fill="none" stroke="#5a4636" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" opacity="0.7"/>
+  <path d="M98 120 Q128 128 158 120" fill="none" stroke="#5a4636" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" opacity="0.7"/>
+  <path d="M98 136 Q128 144 158 136" fill="none" stroke="#5a4636" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" opacity="0.7"/>
+  <ellipse cx="128" cy="64" rx="26" ry="8" fill="#b4a088" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <ellipse cx="128" cy="65" rx="17" ry="4.6" fill="#5a4636" />
+  <ellipse cx="112" cy="130" rx="5" ry="12" fill="#e6d8c4" transform="rotate(10 112 130)" opacity="0.7"/>
+  </g>
+</svg>

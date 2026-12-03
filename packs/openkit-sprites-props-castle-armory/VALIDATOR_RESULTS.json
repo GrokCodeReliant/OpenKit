@@ -1,0 +1,400 @@
+{
+ "item_counts": {
+  "PASS": 8,
+  "FAIL": 0,
+  "denominator_items": 8
+ },
+ "atomic_checks": {
+  "per_item": 16,
+  "total": 128,
+  "global": {
+   "unique_png_hashes": true,
+   "unique_svg_hashes": true,
+   "item_count_8": true,
+   "credits_exact_line": true,
+   "license_byte_identical_cc0": true,
+   "inventory_source_line": true,
+   "mark_word_grep_word_boundary_zero": true,
+   "no_wave_ids_in_docs_or_manifest": true,
+   "readme_line1_exact": true,
+   "honest_look_line3_exact": true,
+   "docs_positive_wording_only": true,
+   "manifest_lists_every_asset_and_doc_file": true,
+   "manifest_hashes_and_sizes_match": true,
+   "sheet_png_present": true
+  }
+ },
+ "results": [
+  {
+   "name": "prop-armory-armor-dummy",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    46,
+    28,
+    209,
+    228
+   ],
+   "margin_min": 27,
+   "footing_row": 221,
+   "coverage": {
+    "32": 0.249,
+    "48": 0.24,
+    "64": 0.244
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "b9bebe3ec1a91d6707c7ca4467191409dfebb01886d237840f5d8d284a04cd84",
+   "sha256_png": "c3257336e855464b6b1e3e2d4281ecf990625f62f398d75a26eedae416acf6ef"
+  },
+  {
+   "name": "prop-armory-arrow-barrel",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    46,
+    23,
+    209,
+    228
+   ],
+   "margin_min": 23,
+   "footing_row": 219,
+   "coverage": {
+    "32": 0.29,
+    "48": 0.287,
+    "64": 0.294
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "b9165841958f64c4d9287b64ed620e5169ebf4af7153447f6ae6f294cd20b936",
+   "sha256_png": "14b21450dccae59db956f3905fa465cc0952e20e770a5f1bb9d4cc0a5b3bf26a"
+  },
+  {
+   "name": "prop-armory-banner-stand",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    48,
+    25,
+    207,
+    228
+   ],
+   "margin_min": 25,
+   "footing_row": 216,
+   "coverage": {
+    "32": 0.312,
+    "48": 0.308,
+    "64": 0.292
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "d0dd07c56d3f0251c86ea9dd7c969a74e78a5e00ed9dd28534da88a74e5081c0",
+   "sha256_png": "319c0c585ff040cb7980ac645a1c18848f11de514e2d12cdbd3ec42361d851ca"
+  },
+  {
+   "name": "prop-armory-iron-brazier",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    44,
+    31,
+    211,
+    228
+   ],
+   "margin_min": 27,
+   "footing_row": 218,
+   "coverage": {
+    "32": 0.259,
+    "48": 0.262,
+    "64": 0.259
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "827bc3c9bb00792b1a9f012477131a9980514f7833ac2bc12f992d69236a2f98",
+   "sha256_png": "c567047d204a84a20b48a740112b1e6076481091d2cbdd6daa2a750cef786161"
+  },
+  {
+   "name": "prop-armory-shield-stand",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    28,
+    43,
+    227,
+    229
+   ],
+   "margin_min": 26,
+   "footing_row": 215,
+   "coverage": {
+    "32": 0.317,
+    "48": 0.327,
+    "64": 0.315
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "91f7547f819cfea67dc4b645313ef1e0e6c5c8e80384e0f24e682f5a587ec2a1",
+   "sha256_png": "ca86cddbe8254a5f5ccfc5cbe155383455f68f0a07e03bde5d250743097d8f14"
+  },
+  {
+   "name": "prop-armory-stone-pedestal",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    30,
+    41,
+    225,
+    228
+   ],
+   "margin_min": 27,
+   "footing_row": 216,
+   "coverage": {
+    "32": 0.33,
+    "48": 0.327,
+    "64": 0.33
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "dfa3e12208790ad17709818eebb81936b176cf6d74eb939e6b8c0f18cc9a2780",
+   "sha256_png": "865a909ea750af4e931fbd22cef78e020330692b5047a68146235a683192534f"
+  },
+  {
+   "name": "prop-armory-war-drum",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    34,
+    57,
+    221,
+    229
+   ],
+   "margin_min": 26,
+   "footing_row": 219,
+   "coverage": {
+    "32": 0.345,
+    "48": 0.347,
+    "64": 0.346
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "0a5e973445c34a7467909c89aaafd021ad932ed384813695731d11a931ab6db4",
+   "sha256_png": "8f6c0aa1680f7b8ee53e6cd0fba8d819ec268a751b80dc2b29cd644cf2bee557"
+  },
+  {
+   "name": "prop-armory-weapon-rack",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.05_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "footing_row_within_216_pm_8": true,
+    "horizontal_centre_within_24px": true,
+    "no_crossing_line_segments": true,
+    "no_self_intersecting_polygons": true
+   },
+   "bbox": [
+    28,
+    19,
+    227,
+    227
+   ],
+   "margin_min": 19,
+   "footing_row": 216,
+   "coverage": {
+    "32": 0.447,
+    "48": 0.441,
+    "64": 0.438
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "eb0890ab772c74cb1efca6e0c91fd874a2aeca41c9be7ac6d7d80726c91c8d85",
+   "sha256_png": "3485d65f8ea2ab424f7286e9838d5db5f1c73d45296f60f41521aa826c70c06b"
+  }
+ ],
+ "manifest_sha256": "6abc13dbc14db8d6b38d34ff7adf8c8a490849c34bba8a7589146f2f5a609fc3"
+}

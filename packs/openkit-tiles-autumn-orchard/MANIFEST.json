@@ -1,0 +1,311 @@
+{
+  "pack": "openkit-tiles-autumn-orchard",
+  "family": "tiles-autumn-orchard",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "tiling_convention": "world-grid tiles on an untrimmed 256x256 canvas; seamless-xy tiles wrap on both axes, seamless-x tiles wrap on the horizontal axis, overlay tiles keep alpha for placement on any floor",
+  "layout": "tiles/<name>.svg + tiles/<name>.png; sheet/CONTACT_SHEET.png; sheet/SEAM_PREVIEW.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and sit outside in files[]",
+  "items": [
+    {
+      "id": "tile-autumn-fallen-leaves",
+      "kind": "tile",
+      "function": "seamless rich carpet of overlapping burnt-orange, crimson, and golden maple and oak autumn leaves over dark woodland loam",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-autumn-fallen-leaves.svg",
+      "png": "tiles/tile-autumn-fallen-leaves.png",
+      "sha256_svg": "f4eeecc086f6433267548db09a7690b907229df3a642d969e56635b18e91c07c",
+      "bytes_svg": 658117,
+      "sha256_png": "3d83da74ae8b16752fea8938854fa4a2f187c7ebaba84ffc3392dc04edaf5417",
+      "bytes_png": 121184
+    },
+    {
+      "id": "tile-autumn-amber-grass",
+      "kind": "tile",
+      "function": "seamless warm golden-olive autumn meadow turf with subtle tufted grass blades and scattered amber leaf flecks",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-autumn-amber-grass.svg",
+      "png": "tiles/tile-autumn-amber-grass.png",
+      "sha256_svg": "e2ac364917271ece4a1f0ccf1c0a968e0edbe28c21ae22af234402b31e674b67",
+      "bytes_svg": 176833,
+      "sha256_png": "2aa7be930c36fe327e007071ebb914461ab53fb4cf19264a6dbc72b3e7a03987",
+      "bytes_png": 56364
+    },
+    {
+      "id": "tile-autumn-soil-furrow",
+      "kind": "tile",
+      "function": "seamless tilled dark-brown orchard and garden soil in gentle horizontal furrows with subtle clod texture and tiny pale pebbles",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-autumn-soil-furrow.svg",
+      "png": "tiles/tile-autumn-soil-furrow.png",
+      "sha256_svg": "348cc9a265ee81a74194d6218797a83253fe1fd5273ea2fc58c91dd07bd267cd",
+      "bytes_svg": 202940,
+      "sha256_png": "d01ed0d822a6f4a2a0ab85dd787d6e7b405b881098e583a79fe5609bb1877809",
+      "bytes_png": 54109
+    },
+    {
+      "id": "tile-autumn-gravel-path",
+      "kind": "tile",
+      "function": "seamless packed warm buff-and-grey orchard gravel footpath with rounded pebbles and scattered fallen red leaves along the grit",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-autumn-gravel-path.svg",
+      "png": "tiles/tile-autumn-gravel-path.png",
+      "sha256_svg": "b3b249bd77f06e4972734ac5c01112bdf270e349a8ae8bed109df5475a355659",
+      "bytes_svg": 410949,
+      "sha256_png": "96399ddd044bda2e291d00f893b422214bb108ddc9ef4c7552248dd6446c4348",
+      "bytes_png": 102150
+    },
+    {
+      "id": "tile-autumn-creek-water",
+      "kind": "tile",
+      "function": "seamless cool clear slate-blue autumn brook water with gentle horizontal ripples, sunlit glints, and a few tiny floating golden leaves",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-autumn-creek-water.svg",
+      "png": "tiles/tile-autumn-creek-water.png",
+      "sha256_svg": "5a0c5a4a904438adee291cb958b6b281fe7048f6d814d6f3a68a26793c597af1",
+      "bytes_svg": 92736,
+      "sha256_png": "e533eb2f73b2654c72d5f2c922f7633da3f1c3c03f5be14fb1228d86abd5e563",
+      "bytes_png": 42723
+    },
+    {
+      "id": "tile-autumn-creek-bank",
+      "kind": "tile",
+      "function": "leafy grassy stream bank on a transparent ground overhanging the cool slate-blue creek-water base colour at the bottom edge; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-autumn-creek-bank.svg",
+      "png": "tiles/tile-autumn-creek-bank.png",
+      "sha256_svg": "b45489423069a2f3100f5a3ed01d8879c8cd40cebe48a92b3fb043b56a83396b",
+      "bytes_svg": 145955,
+      "sha256_png": "e650fcac7e05a004b969ae39d84fc3774fde4fd4052e4c860ed3c7d3b4a5c885",
+      "bytes_png": 33987
+    },
+    {
+      "id": "tile-autumn-stone-wall-top",
+      "kind": "tile",
+      "function": "seamless mossy drystone orchard terrace capstones in warm russet-grey fieldstone with tiny amber moss tufts in the joints",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-autumn-stone-wall-top.svg",
+      "png": "tiles/tile-autumn-stone-wall-top.png",
+      "sha256_svg": "42e1757655a176b09d8a375e2e7507a05cff520c9710fbd37d3ca27221f94b25",
+      "bytes_svg": 106713,
+      "sha256_png": "495df880b0500422d1221370314a6e556655b278e1ce92f9ea1fdce7d6945afd",
+      "bytes_png": 52779
+    },
+    {
+      "id": "tile-autumn-stone-wall-face",
+      "kind": "tile",
+      "function": "seamless stacked drystone orchard retaining wall face in warm weathered fieldstone courses with tucked golden leaves",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-autumn-stone-wall-face.svg",
+      "png": "tiles/tile-autumn-stone-wall-face.png",
+      "sha256_svg": "0d0e056ccacc1fc9184158874ef06d502a989c3240344ef45be840357a0f2386",
+      "bytes_svg": 124329,
+      "sha256_png": "ef50d423d048fe98cc19852d8b43cf1bccabe82276735e445b8de2a4aa62ef66",
+      "bytes_png": 52871
+    },
+    {
+      "id": "tile-autumn-stone-wall-corner",
+      "kind": "tile",
+      "function": "outer drystone terrace corner with a rounded transparent top-left; the right and bottom edges carry the stone-wall-top fieldstones",
+      "tiling": "edge-piece",
+      "svg": "tiles/tile-autumn-stone-wall-corner.svg",
+      "png": "tiles/tile-autumn-stone-wall-corner.png",
+      "sha256_svg": "41dd9e8596494dc92e6c14d77a0200074e6d48c69bb9a018ceda4ef1d0921ba2",
+      "bytes_svg": 111514,
+      "sha256_png": "f31b835fcffe86ca51236b0fccbc76cdfc7ba701e595c2c5f1b8bfeeb8e2957c",
+      "bytes_png": 52988
+    },
+    {
+      "id": "tile-autumn-pumpkin-patch",
+      "kind": "tile",
+      "function": "cluster of three plump ribbed orange harvest pumpkins with curling green vines and broad autumn leaves on a transparent ground; a floor overlay",
+      "tiling": "overlay",
+      "svg": "tiles/tile-autumn-pumpkin-patch.svg",
+      "png": "tiles/tile-autumn-pumpkin-patch.png",
+      "sha256_svg": "dd47cb5c3c19b13fe88950219a4479479faf76e56a96738e5bf438ee135a7e40",
+      "bytes_svg": 38104,
+      "sha256_png": "15161b2a6bd552bf50706f0eb38f103f8c126e460f4b5b238d22b6802ddb5b05",
+      "bytes_png": 38074
+    },
+    {
+      "id": "tile-autumn-apple-stump",
+      "kind": "tile",
+      "function": "weathered cut apple-tree stump surrounded by fallen crimson and gold apples and curled russet leaves on a transparent ground; a floor overlay",
+      "tiling": "overlay",
+      "svg": "tiles/tile-autumn-apple-stump.svg",
+      "png": "tiles/tile-autumn-apple-stump.png",
+      "sha256_svg": "58db7ce096f3fc0b7eb28d620d20443224c79bf2eed82a1281f1062b2e6245bf",
+      "bytes_svg": 29080,
+      "sha256_png": "7197f4d9a383e2602bff1371b61936d794531fd88ddfacad2b417f191837da30",
+      "bytes_png": 22417
+    },
+    {
+      "id": "tile-autumn-wood-bridge",
+      "kind": "tile",
+      "function": "rustic split-oak timber orchard footbridge planks with warm wooden side rails and a few blown autumn leaves over a transparent gap; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-autumn-wood-bridge.svg",
+      "png": "tiles/tile-autumn-wood-bridge.png",
+      "sha256_svg": "8d11c219affa2e67687d05bb2d87f03dec70497c9c88ee9a25eb45f2f7fe72f9",
+      "bytes_svg": 37917,
+      "sha256_png": "5f7a0fcdb5fb0ba46b5bbb42c9905038bad56d68b47503528bfed21682b311f2",
+      "bytes_png": 20559
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "2c76c62a254fef29d1bb51cfca8a0b3b5c4d6989025f4cab19ace27229511d82",
+      "bytes": 77
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "93bb24b41dfb1e02bfc85665d8de25764bb8e07ebc45563559a2cc7d76247dd3",
+      "bytes": 4566
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "0fa7285017f82ec594ecfc1c6864eb30b78ebf73542071e792a6884faaf47988",
+      "bytes": 1222
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "67fccdc19ac0fb22111efa28f6a31d58c16ddc99f26b5a6c23736665da5f03d8",
+      "bytes": 5146
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "1964bf7f24e7ca7c8d94b6484adbaa600b2cd9e9b5ef9a10b8a670e9516a1a3d",
+      "bytes": 617226
+    },
+    {
+      "path": "sheet/SEAM_PREVIEW.png",
+      "sha256": "e4d50609a426942bf5db6e5b77995e2dcd9986a0be676470b626406af7217ce5",
+      "bytes": 838121
+    },
+    {
+      "path": "tiles/tile-autumn-amber-grass.png",
+      "sha256": "2aa7be930c36fe327e007071ebb914461ab53fb4cf19264a6dbc72b3e7a03987",
+      "bytes": 56364
+    },
+    {
+      "path": "tiles/tile-autumn-amber-grass.svg",
+      "sha256": "e2ac364917271ece4a1f0ccf1c0a968e0edbe28c21ae22af234402b31e674b67",
+      "bytes": 176833
+    },
+    {
+      "path": "tiles/tile-autumn-apple-stump.png",
+      "sha256": "7197f4d9a383e2602bff1371b61936d794531fd88ddfacad2b417f191837da30",
+      "bytes": 22417
+    },
+    {
+      "path": "tiles/tile-autumn-apple-stump.svg",
+      "sha256": "58db7ce096f3fc0b7eb28d620d20443224c79bf2eed82a1281f1062b2e6245bf",
+      "bytes": 29080
+    },
+    {
+      "path": "tiles/tile-autumn-creek-bank.png",
+      "sha256": "e650fcac7e05a004b969ae39d84fc3774fde4fd4052e4c860ed3c7d3b4a5c885",
+      "bytes": 33987
+    },
+    {
+      "path": "tiles/tile-autumn-creek-bank.svg",
+      "sha256": "b45489423069a2f3100f5a3ed01d8879c8cd40cebe48a92b3fb043b56a83396b",
+      "bytes": 145955
+    },
+    {
+      "path": "tiles/tile-autumn-creek-water.png",
+      "sha256": "e533eb2f73b2654c72d5f2c922f7633da3f1c3c03f5be14fb1228d86abd5e563",
+      "bytes": 42723
+    },
+    {
+      "path": "tiles/tile-autumn-creek-water.svg",
+      "sha256": "5a0c5a4a904438adee291cb958b6b281fe7048f6d814d6f3a68a26793c597af1",
+      "bytes": 92736
+    },
+    {
+      "path": "tiles/tile-autumn-fallen-leaves.png",
+      "sha256": "3d83da74ae8b16752fea8938854fa4a2f187c7ebaba84ffc3392dc04edaf5417",
+      "bytes": 121184
+    },
+    {
+      "path": "tiles/tile-autumn-fallen-leaves.svg",
+      "sha256": "f4eeecc086f6433267548db09a7690b907229df3a642d969e56635b18e91c07c",
+      "bytes": 658117
+    },
+    {
+      "path": "tiles/tile-autumn-gravel-path.png",
+      "sha256": "96399ddd044bda2e291d00f893b422214bb108ddc9ef4c7552248dd6446c4348",
+      "bytes": 102150
+    },
+    {
+      "path": "tiles/tile-autumn-gravel-path.svg",
+      "sha256": "b3b249bd77f06e4972734ac5c01112bdf270e349a8ae8bed109df5475a355659",
+      "bytes": 410949
+    },
+    {
+      "path": "tiles/tile-autumn-pumpkin-patch.png",
+      "sha256": "15161b2a6bd552bf50706f0eb38f103f8c126e460f4b5b238d22b6802ddb5b05",
+      "bytes": 38074
+    },
+    {
+      "path": "tiles/tile-autumn-pumpkin-patch.svg",
+      "sha256": "dd47cb5c3c19b13fe88950219a4479479faf76e56a96738e5bf438ee135a7e40",
+      "bytes": 38104
+    },
+    {
+      "path": "tiles/tile-autumn-soil-furrow.png",
+      "sha256": "d01ed0d822a6f4a2a0ab85dd787d6e7b405b881098e583a79fe5609bb1877809",
+      "bytes": 54109
+    },
+    {
+      "path": "tiles/tile-autumn-soil-furrow.svg",
+      "sha256": "348cc9a265ee81a74194d6218797a83253fe1fd5273ea2fc58c91dd07bd267cd",
+      "bytes": 202940
+    },
+    {
+      "path": "tiles/tile-autumn-stone-wall-corner.png",
+      "sha256": "f31b835fcffe86ca51236b0fccbc76cdfc7ba701e595c2c5f1b8bfeeb8e2957c",
+      "bytes": 52988
+    },
+    {
+      "path": "tiles/tile-autumn-stone-wall-corner.svg",
+      "sha256": "41dd9e8596494dc92e6c14d77a0200074e6d48c69bb9a018ceda4ef1d0921ba2",
+      "bytes": 111514
+    },
+    {
+      "path": "tiles/tile-autumn-stone-wall-face.png",
+      "sha256": "ef50d423d048fe98cc19852d8b43cf1bccabe82276735e445b8de2a4aa62ef66",
+      "bytes": 52871
+    },
+    {
+      "path": "tiles/tile-autumn-stone-wall-face.svg",
+      "sha256": "0d0e056ccacc1fc9184158874ef06d502a989c3240344ef45be840357a0f2386",
+      "bytes": 124329
+    },
+    {
+      "path": "tiles/tile-autumn-stone-wall-top.png",
+      "sha256": "495df880b0500422d1221370314a6e556655b278e1ce92f9ea1fdce7d6945afd",
+      "bytes": 52779
+    },
+    {
+      "path": "tiles/tile-autumn-stone-wall-top.svg",
+      "sha256": "42e1757655a176b09d8a375e2e7507a05cff520c9710fbd37d3ca27221f94b25",
+      "bytes": 106713
+    },
+    {
+      "path": "tiles/tile-autumn-wood-bridge.png",
+      "sha256": "5f7a0fcdb5fb0ba46b5bbb42c9905038bad56d68b47503528bfed21682b311f2",
+      "bytes": 20559
+    },
+    {
+      "path": "tiles/tile-autumn-wood-bridge.svg",
+      "sha256": "8d11c219affa2e67687d05bb2d87f03dec70497c9c88ee9a25eb45f2f7fe72f9",
+      "bytes": 37917
+    }
+  ]
+}

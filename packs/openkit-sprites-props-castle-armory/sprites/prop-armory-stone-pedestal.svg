@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-armory-stone-pedestal">
+  <!-- Open Kit CC0 original geometry: carved grey castle stone display plinth with stepped molding holding a polished steel knight's helm on a small crimson velvet cushion. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-armory-stone-pedestal</title>
+  <ellipse cx="128" cy="221" rx="98" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <polygon points="184,190 206,180 206,204 184,214" fill="#6c6c7a" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="46,190 68,180 206,180 184,190" fill="#c2c2cc" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="46" y="190" width="138" height="24" rx="0" fill="#9c9ca8" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <polygon points="168,142 188,134 188,182 168,190" fill="#6c6c7a" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="62,142 82,134 188,134 168,142" fill="#c2c2cc" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="62" y="142" width="106" height="48" rx="0" fill="#9c9ca8" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="76" y="150" width="78" height="32" rx="0" fill="#6c6c7a" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round"/>
+  <rect x="82" y="156" width="66" height="20" rx="0" fill="#9c9ca8" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  <rect x="76" y="150" width="78" height="3" fill="#000000" fill-opacity="0.18"/>
+  <polygon points="178,128 200,120 200,134 178,142" fill="#6c6c7a" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="52,128 74,120 200,120 178,128" fill="#c2c2cc" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="52" y="128" width="126" height="14" rx="0" fill="#9c9ca8" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <circle cx="60" cy="196" r="1.8" fill="#6c6c7a" fill-opacity="0.8"/>
+  <circle cx="110" cy="202" r="1.8" fill="#6c6c7a" fill-opacity="0.8"/>
+  <circle cx="150" cy="198" r="1.8" fill="#6c6c7a" fill-opacity="0.8"/>
+  <circle cx="70" cy="160" r="1.8" fill="#6c6c7a" fill-opacity="0.8"/>
+  <circle cx="100" cy="170" r="1.8" fill="#6c6c7a" fill-opacity="0.8"/>
+  <circle cx="134" cy="164" r="1.8" fill="#6c6c7a" fill-opacity="0.8"/>
+  <rect x="55" y="130" width="120" height="3" fill="#ffffff" fill-opacity="0.3"/>
+  <path d="M83 126 C79 114 91 112 131 112 C171 112 183 114 179 126 C175 134 87 134 83 126 Z" fill="#b02a3c" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M93 118 C111 114 141 114 155 117" stroke="#dc5468" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <ellipse cx="81" cy="128" rx="4.4" ry="4.4" fill="#e0b040" stroke="#1c161e" stroke-width="2.6" />
+  <ellipse cx="181" cy="128" rx="4.4" ry="4.4" fill="#e0b040" stroke="#1c161e" stroke-width="2.6" />
+  <path d="M98 114 C94 76 102 46 130 44 C158 46 166 76 162 114 Q130 122 98 114 Z" fill="#aeb8c6" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="104" y="78" width="52" height="8" rx="4" fill="#2a1c26" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M104 52 C100 70 100 98 104 110 L114 111 C110 96 110 66 118 50 Z" fill="#ffffff" fill-opacity="0.5"/>
+  <path d="M98 114 Q130 122 162 114" fill="none" stroke="#6e7a8c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <circle cx="124" cy="98" r="2" fill="#2a1c26"/>
+  <circle cx="134" cy="98" r="2" fill="#2a1c26"/>
+  <circle cx="144" cy="98" r="2" fill="#2a1c26"/>
+  <circle cx="124" cy="105" r="2" fill="#2a1c26"/>
+  <circle cx="134" cy="105" r="2" fill="#2a1c26"/>
+  <circle cx="144" cy="105" r="2" fill="#2a1c26"/>
+</svg>

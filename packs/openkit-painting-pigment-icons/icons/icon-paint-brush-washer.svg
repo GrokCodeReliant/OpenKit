@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-paint-brush-washer">
+  <!-- Open Kit CC0 original geometry: cylindrical brass-and-glass studio brush-washer jar with a coiled brass brush-holder spring lip along the top rim and swirling pale-teal turpentine inside. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-paint-brush-washer</title>
+  <g transform="translate(0 -6) translate(128 128) scale(0.96) translate(-128 -128)">
+  <path d="M66 90 V198 Q66 224 128 224 Q190 224 190 198 V90 Z" fill="#d8eaea" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M70 112 Q128 126 186 112 V198 Q186 218 128 218 Q70 218 70 198 Z" fill="#8ad4d8" />
+  <ellipse cx="128" cy="112" rx="58" ry="11" fill="#d0f4f2" />
+  <path d="M84 146 C100 130 124 134 120 150 C116 164 94 162 98 150" fill="none" stroke="#d0f4f2" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" opacity="0.95"/>
+  <path d="M140 172 C150 154 176 158 172 174 C168 188 148 186 152 176" fill="none" stroke="#d0f4f2" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" opacity="0.95"/>
+  <path d="M92 196 C110 204 134 204 154 198" fill="none" stroke="#3a8a96" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity="0.45"/>
+  <path d="M74 120 H82 V196 H74 Z" fill="#f4fcfc" opacity="0.9"/>
+  <path d="M176 120 H184 V196 H176 Z" fill="#98b8bc" opacity="0.4"/>
+  <path d="M66 90 V198 Q66 224 128 224 Q190 224 190 198 V90" fill="none" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M60 196 Q128 232 196 196 V210 Q128 246 60 210 Z" fill="#c8963a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M64 200 Q128 234 192 200 V204 Q128 238 64 204 Z" fill="#fff0b0" opacity="0.8"/>
+  <ellipse cx="128" cy="90" rx="68" ry="15" fill="#c8963a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <ellipse cx="128" cy="90" rx="56" ry="9" fill="#2a2a30" />
+  <ellipse cx="128" cy="92" rx="54" ry="7" fill="#8ad4d8" />
+  <path d="M70 86 Q128 74 186 86" fill="none" stroke="#fff0b0" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" opacity="0.9"/>
+  <path d="M66 64 H190" fill="none" stroke="#1c161e" stroke-width="11" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M66 64 H190" fill="none" stroke="#7a5218" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="70" cy="64" rx="6" ry="14" fill="none" transform="rotate(-24 70 64)" stroke="#1c161e" stroke-width="10"/>
+  <ellipse cx="89.5" cy="64" rx="6" ry="14" fill="none" transform="rotate(-24 89.5 64)" stroke="#1c161e" stroke-width="10"/>
+  <ellipse cx="109" cy="64" rx="6" ry="14" fill="none" transform="rotate(-24 109 64)" stroke="#1c161e" stroke-width="10"/>
+  <ellipse cx="128.5" cy="64" rx="6" ry="14" fill="none" transform="rotate(-24 128.5 64)" stroke="#1c161e" stroke-width="10"/>
+  <ellipse cx="148" cy="64" rx="6" ry="14" fill="none" transform="rotate(-24 148 64)" stroke="#1c161e" stroke-width="10"/>
+  <ellipse cx="167.5" cy="64" rx="6" ry="14" fill="none" transform="rotate(-24 167.5 64)" stroke="#1c161e" stroke-width="10"/>
+  <ellipse cx="187" cy="64" rx="6" ry="14" fill="none" transform="rotate(-24 187 64)" stroke="#1c161e" stroke-width="10"/>
+  <ellipse cx="70" cy="64" rx="6" ry="14" fill="none" transform="rotate(-24 70 64)" stroke="#c8963a" stroke-width="5"/>
+  <ellipse cx="89.5" cy="64" rx="6" ry="14" fill="none" transform="rotate(-24 89.5 64)" stroke="#c8963a" stroke-width="5"/>
+  <ellipse cx="109" cy="64" rx="6" ry="14" fill="none" transform="rotate(-24 109 64)" stroke="#c8963a" stroke-width="5"/>
+  <ellipse cx="128.5" cy="64" rx="6" ry="14" fill="none" transform="rotate(-24 128.5 64)" stroke="#c8963a" stroke-width="5"/>
+  <ellipse cx="148" cy="64" rx="6" ry="14" fill="none" transform="rotate(-24 148 64)" stroke="#c8963a" stroke-width="5"/>
+  <ellipse cx="167.5" cy="64" rx="6" ry="14" fill="none" transform="rotate(-24 167.5 64)" stroke="#c8963a" stroke-width="5"/>
+  <ellipse cx="187" cy="64" rx="6" ry="14" fill="none" transform="rotate(-24 187 64)" stroke="#c8963a" stroke-width="5"/>
+  <path d="M64 62 H74 V84 H64 Z" fill="#c8963a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M182 62 H192 V84 H182 Z" fill="#c8963a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  </g>
+</svg>

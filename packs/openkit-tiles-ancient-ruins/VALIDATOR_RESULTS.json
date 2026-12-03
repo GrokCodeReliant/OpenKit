@@ -1,0 +1,520 @@
+{
+ "item_counts": {
+  "PASS": 12,
+  "FAIL": 0,
+  "denominator_items": 12
+ },
+ "atomic_checks": {
+  "total": 158,
+  "global": {
+   "unique_png_hashes": true,
+   "unique_svg_hashes": true,
+   "item_count_12": true,
+   "credits_exact_line": true,
+   "inventory_source_line_exact": true,
+   "license_byte_identical_cc0": true,
+   "manifest_lists_every_asset_and_doc_file": true,
+   "manifest_hashes_and_sizes_match": true,
+   "mark_word_grep_word_boundary_zero": true,
+   "no_batch_ids_in_docs_manifest_svgs": true,
+   "readme_first_line_exact": true,
+   "docs_positive_wording_zero_negations": true,
+   "contact_sheet_present_4x3": true,
+   "seam_preview_present": true
+  }
+ },
+ "sheet_sizes_px": {
+  "CONTACT_SHEET": [
+   1158,
+   966
+  ],
+  "SEAM_PREVIEW": [
+   1652,
+   1720
+  ]
+ },
+ "max_seam_ratio_to_interior_p90": 1.07,
+ "results": [
+  {
+   "name": "tile-ruin-mossy-flagstone",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 2.0,
+     "interior_median": 3.15,
+     "interior_p90": 9.17,
+     "ratio_to_p90": 0.22
+    },
+    "y": {
+     "joint": 4.37,
+     "interior_median": 2.9,
+     "interior_p90": 18.12,
+     "ratio_to_p90": 0.24
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "57746897b063e9a86415034d8bab5e79a05ae5b2958816919570844baf88e5bf",
+   "sha256_png": "94981c55f199e847ef73e1178f9ece03903e2493c72decca18c76440b543a7a0"
+  },
+  {
+   "name": "tile-ruin-cracked-marble",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 0.22,
+     "interior_median": 1.0,
+     "interior_p90": 6.78,
+     "ratio_to_p90": 0.03
+    },
+    "y": {
+     "joint": 1.18,
+     "interior_median": 2.05,
+     "interior_p90": 6.1,
+     "ratio_to_p90": 0.19
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "73dd203f3c7a97e23a422b80b40a540ed4a1303e2a976bf97759f23830b062ef",
+   "sha256_png": "c7520345a6c47f17a55335705bce7d393a9a816540cc9a4a4629cf3ea9d3df56"
+  },
+  {
+   "name": "tile-ruin-overgrown-turf",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 5.63,
+     "interior_median": 3.87,
+     "interior_p90": 5.27,
+     "ratio_to_p90": 1.07
+    },
+    "y": {
+     "joint": 1.68,
+     "interior_median": 2.44,
+     "interior_p90": 6.52,
+     "ratio_to_p90": 0.26
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "33dc8bb0f91f03d4118db917bb266b9cbfb91f617f592d133100d75e9a0bb933",
+   "sha256_png": "cefa7c4bcb5a33bb1626729782ca8247ec05c2fe6615bfb90f8e1dcb9e3eb34d"
+  },
+  {
+   "name": "tile-ruin-gravel-rubble",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 4.13,
+     "interior_median": 4.85,
+     "interior_p90": 6.83,
+     "ratio_to_p90": 0.61
+    },
+    "y": {
+     "joint": 6.23,
+     "interior_median": 5.44,
+     "interior_p90": 7.75,
+     "ratio_to_p90": 0.8
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "3b6e8388166c6276b484f7158c0c15d08fec130d4d6aa2f25403230829eeb8e0",
+   "sha256_png": "5db936f0531314e43a4f39b4e972b7202b4abd88f3ba92cca3d5558ca8e0d1c2"
+  },
+  {
+   "name": "tile-ruin-reflecting-pool",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 1.79,
+     "interior_median": 1.2,
+     "interior_p90": 1.95,
+     "ratio_to_p90": 0.92
+    },
+    "y": {
+     "joint": 0.9,
+     "interior_median": 2.58,
+     "interior_p90": 12.41,
+     "ratio_to_p90": 0.07
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "5a0928a9aaa37a7f623549b2b4b2cb9ccf1ed85631190722dcb339e825049bc7",
+   "sha256_png": "84aae7f96bd29c4665caa13ad7298d0d265771bccc73e468633f05149c3b9893"
+  },
+  {
+   "name": "tile-ruin-pool-curb",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_corners": true,
+    "png_bottom_row_opaque": true,
+    "png_bottom_edge_near_pool_water_colour": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "bbox": [
+    0,
+    65,
+    255,
+    255
+   ],
+   "transparent_fraction": 0.272,
+   "bottom_edge_mean_rgb": [
+    48.0,
+    156.0,
+    152.0
+   ],
+   "seam": {
+    "x": {
+     "joint": 0.69,
+     "interior_median": 0.66,
+     "interior_p90": 2.91,
+     "ratio_to_p90": 0.24
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "5e7c11525ab4dd12e40d1ac641547e9165a74d3c844bf7c4d54f71e2c0f12530",
+   "sha256_png": "42afc072e28e381b96c2f706ec3024f49b2afcf4bfa0d2306996e0a5ddb0fb6a"
+  },
+  {
+   "name": "tile-ruin-terrace-top",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 0.29,
+     "interior_median": 0.88,
+     "interior_p90": 10.36,
+     "ratio_to_p90": 0.03
+    },
+    "y": {
+     "joint": 0.86,
+     "interior_median": 0.82,
+     "interior_p90": 14.92,
+     "ratio_to_p90": 0.06
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "7d5cacb2f4e7bad9f883fa9935bc9a85e02ff0effbf3c9463bb91cad217f4026",
+   "sha256_png": "09acd20b6f65f1ddcf9590c4e24630d0c780a2f0fb2170245e0c9c8d8e9976cd"
+  },
+  {
+   "name": "tile-ruin-carved-wall-face",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 2.07,
+     "interior_median": 3.3,
+     "interior_p90": 8.92,
+     "ratio_to_p90": 0.23
+    },
+    "y": {
+     "joint": 1.51,
+     "interior_median": 4.1,
+     "interior_p90": 26.31,
+     "ratio_to_p90": 0.06
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "de94049761f1f7f7c2aeeccb33a203a8e0f57a2b99e8b0bf7d7551fc768bf3c9",
+   "sha256_png": "3fe91b560f2ac358a3ed10d59b2f4cf536ee0a32eb142ce417695e0dae6d2c2e"
+  },
+  {
+   "name": "tile-ruin-terrace-corner",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_left_corner": true,
+    "png_right_and_bottom_edges_opaque": true,
+    "png_right_edge_matches_terrace_top": true,
+    "png_bottom_edge_matches_terrace_top": true
+   },
+   "bbox": [
+    0,
+    0,
+    255,
+    255
+   ],
+   "transparent_fraction": 0.056,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "be96e4f09e0d05ed9c708749998003005b2741258afa783a58a201e3cdd62f9f",
+   "sha256_png": "fa86d55011fde5efdbed8a929ff0c1d24eb03040298a07300cc3eb2c5b928964"
+  },
+  {
+   "name": "tile-ruin-broken-pillar",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_8": true
+   },
+   "bbox": [
+    24,
+    41,
+    233,
+    241
+   ],
+   "transparent_fraction": 0.577,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "07932d9a65b33a1243ce9a5a4d96b84ae57a2a611d43395b4252b4afc9ede72c",
+   "sha256_png": "861b0476e0b343caa50e106dc202a7f1a103f4bb3bae75eb1a96855dabeff131"
+  },
+  {
+   "name": "tile-ruin-ivy-urn",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_8": true
+   },
+   "bbox": [
+    48,
+    40,
+    207,
+    243
+   ],
+   "transparent_fraction": 0.705,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "524b94ef7259a0dea0a494eadf07170ec5eb0faa2f909ce3d39ab7837fe00f83",
+   "sha256_png": "dd633f11d3ce57adfd1a8e963f5363d62512e8f94a65f2d530134e8d952d7318"
+  },
+  {
+   "name": "tile-ruin-stone-causeway",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "bbox": [
+    0,
+    31,
+    255,
+    224
+   ],
+   "transparent_fraction": 0.271,
+   "seam": {
+    "x": {
+     "joint": 3.24,
+     "interior_median": 0.89,
+     "interior_p90": 10.06,
+     "ratio_to_p90": 0.32
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "d1df0d714ddf2160da5b13a44dd1c7e0295f9e7448c44e69af63aa0b0f3d2f88",
+   "sha256_png": "8497dfe210fbb7eaaa843422fbb5ea026e6d63f4a508b5c65c663c9382405099"
+  }
+ ],
+ "manifest_sha256": "5e5d2f7ff626db358e9fed6dd0755bfa8266440411801fdffb8418fd8c406430"
+}

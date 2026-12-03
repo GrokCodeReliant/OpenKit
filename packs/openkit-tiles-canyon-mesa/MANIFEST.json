@@ -1,0 +1,311 @@
+{
+  "pack": "openkit-tiles-canyon-mesa",
+  "family": "tiles-canyon-mesa",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "tiling_convention": "world-grid tiles on an untrimmed 256x256 canvas; seamless-xy tiles wrap on both axes, seamless-x tiles wrap on the horizontal axis, overlay tiles keep alpha for placement on any floor",
+  "layout": "tiles/<name>.svg + tiles/<name>.png; sheet/CONTACT_SHEET.png; sheet/SEAM_PREVIEW.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and sit outside in files[]",
+  "items": [
+    {
+      "id": "tile-canyon-red-sandstone",
+      "kind": "tile",
+      "function": "seamless sun-warmed terracotta sandstone slickrock floor with subtle layered wind-carved horizontal ripples and pale ochre mineral streaks",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-canyon-red-sandstone.svg",
+      "png": "tiles/tile-canyon-red-sandstone.png",
+      "sha256_svg": "722abb937baa78fff36909a5f6660839798771a69dfbe2cd0db4afb9228df166",
+      "bytes_svg": 185720,
+      "sha256_png": "52c3c7c2196f3ed3cebed461eb90005d041aeaedfc7156282163a38d71d82036",
+      "bytes_png": 57813
+    },
+    {
+      "id": "tile-canyon-cracked-clay",
+      "kind": "tile",
+      "function": "seamless sun-baked buff-terracotta dry canyon flat with organic polygonal mud-crack plates separated by dark three-way cracks",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-canyon-cracked-clay.svg",
+      "png": "tiles/tile-canyon-cracked-clay.png",
+      "sha256_svg": "632211fa837b665ae4ca777fdc58eeb7cd98b69c98eb9dcb84952f32d6608ea3",
+      "bytes_svg": 102443,
+      "sha256_png": "9577525ad16d954d468d804dba52bbbf0bbb5fb13d13ff3ae2da9c8146fa7936",
+      "bytes_png": 72720
+    },
+    {
+      "id": "tile-canyon-red-gravel",
+      "kind": "tile",
+      "function": "seamless rust-red scree and rounded sandstone pebbles scattered across packed ochre dust",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-canyon-red-gravel.svg",
+      "png": "tiles/tile-canyon-red-gravel.png",
+      "sha256_svg": "01af3ef4a7cd84f87dadb142e0f3727721091d34aefdbc07de3b75fb77d1809c",
+      "bytes_svg": 178537,
+      "sha256_png": "5ea8cca782ae609ca834d322ef7817cd551a8b9b20b019f8d3fdb41b548d96ef",
+      "bytes_png": 68214
+    },
+    {
+      "id": "tile-canyon-sagebrush-dust",
+      "kind": "tile",
+      "function": "seamless dusty terracotta floor dotted with compact grey-green desert sagebrush tufts and tiny pale-gold rabbitbrush blooms",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-canyon-sagebrush-dust.svg",
+      "png": "tiles/tile-canyon-sagebrush-dust.png",
+      "sha256_svg": "65b30d6fa27ca0b8e46f68bf03a4e31e3d48ed7110949e6932d393722ce3c022",
+      "bytes_svg": 415504,
+      "sha256_png": "0f3c7333f9e0b95a84bb823a960ac7b7ccc0e1241280a3314edf0c3f98862afb",
+      "bytes_png": 61009
+    },
+    {
+      "id": "tile-canyon-river-gorge",
+      "kind": "tile",
+      "function": "seamless bright turquoise-teal canyon river water with sinuous horizontal current lines and pale foam streaks",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-canyon-river-gorge.svg",
+      "png": "tiles/tile-canyon-river-gorge.png",
+      "sha256_svg": "5c374a7e50f7d46fd626cd35fc7bbbba23f6705e52da546be80ae03f4a79fa5e",
+      "bytes_svg": 121059,
+      "sha256_png": "fdf8951aebf0b7010eec7fd0ab965bfacff673bfbfde829b16f18016878ef862",
+      "bytes_png": 52124
+    },
+    {
+      "id": "tile-canyon-gorge-bank",
+      "kind": "tile",
+      "function": "jagged stepped terracotta sandstone ledge dusted with pebbles that meets the turquoise-teal river-gorge water colour cleanly at the bottom edge; transparent top edge; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-canyon-gorge-bank.svg",
+      "png": "tiles/tile-canyon-gorge-bank.png",
+      "sha256_svg": "9216ca078b35425af78c6f38ba582af1aaf5adb463e1c9ca4f40223b076b6e58",
+      "bytes_svg": 63401,
+      "sha256_png": "ffc54e084bb52a186dfb031fddb1b2977effbd5c749bebbf36723de81265cf8c",
+      "bytes_png": 16913
+    },
+    {
+      "id": "tile-canyon-mesa-cap",
+      "kind": "tile",
+      "function": "seamless flat-topped warm ochre-and-sienna layered caprock flagstones with shallow eroded hollows",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-canyon-mesa-cap.svg",
+      "png": "tiles/tile-canyon-mesa-cap.png",
+      "sha256_svg": "afe2f3bd1693931dd4f15f1218a7117ef3a6ad5d6aa0d702000b932a83be566b",
+      "bytes_svg": 111710,
+      "sha256_png": "646fbcffd4b347234f4007428b92608271fa73d29f80837e6ffa9e727354d493",
+      "bytes_png": 20791
+    },
+    {
+      "id": "tile-canyon-cliff-strata",
+      "kind": "tile",
+      "function": "seamless vertical red-rock canyon cliff face showing dramatic horizontal sedimentary strata bands in rust, ochre, cream, and deep burnt umber",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-canyon-cliff-strata.svg",
+      "png": "tiles/tile-canyon-cliff-strata.png",
+      "sha256_svg": "32aa127e8d24da94f1cbdd532dcbb35a7beeb0937e57387a0078649468527525",
+      "bytes_svg": 159651,
+      "sha256_png": "75ea9fd0b22ad1f6e544359620b7b234bb7c2fe84b308ccfbccea617f9b948ea",
+      "bytes_png": 49851
+    },
+    {
+      "id": "tile-canyon-mesa-corner",
+      "kind": "tile",
+      "function": "rounded transparent top-left outer mesa rim corner; the right and bottom edges carry the mesa-cap flagstones",
+      "tiling": "edge-piece",
+      "svg": "tiles/tile-canyon-mesa-corner.svg",
+      "png": "tiles/tile-canyon-mesa-corner.png",
+      "sha256_svg": "ad03175112cd2012dfe4c0575acf7e8f30848638c53c526391704e7785918376",
+      "bytes_svg": 339894,
+      "sha256_png": "8d88b96b67dfd0737b140622128446139bf4e562310a065b23a24dd10bc48b45",
+      "bytes_png": 24673
+    },
+    {
+      "id": "tile-canyon-prickly-pear",
+      "kind": "tile",
+      "function": "cluster of flat emerald-olive prickly pear cactus pads topped with bright coral-orange buds and tiny golden spine tufts on a soft shadow over a transparent ground; a floor overlay",
+      "tiling": "overlay",
+      "svg": "tiles/tile-canyon-prickly-pear.svg",
+      "png": "tiles/tile-canyon-prickly-pear.png",
+      "sha256_svg": "346b6314a8e387f7a598a313226142ff66f4c1d1664afb6365dc274257814ea8",
+      "bytes_svg": 42790,
+      "sha256_png": "3ea9a347b207fdca3e927598fe6d009a7e31693dec997964cdc21ffdb70baa15",
+      "bytes_png": 24257
+    },
+    {
+      "id": "tile-canyon-layered-hoodoo",
+      "kind": "tile",
+      "function": "sculpted wind-eroded red-and-ochre sandstone hoodoo rock spire with banded sedimentary rings on a transparent ground; a floor overlay",
+      "tiling": "overlay",
+      "svg": "tiles/tile-canyon-layered-hoodoo.svg",
+      "png": "tiles/tile-canyon-layered-hoodoo.png",
+      "sha256_svg": "16b621466cf687679d84d11d636f2e74ce564b78bfe2f8e086c8d8ae6a5606ce",
+      "bytes_svg": 49627,
+      "sha256_png": "98dd7a59845f4208bf6a4e8e0b2c25c03ceb0003fd0a9dbdd49e09809b5943d6",
+      "bytes_png": 20579
+    },
+    {
+      "id": "tile-canyon-plank-bridge",
+      "kind": "tile",
+      "function": "weathered desert canyon suspension walkway of parallel vertical sun-bleached timber planks flanked by parallel taut hemp side ropes along the top and bottom over a transparent gap; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-canyon-plank-bridge.svg",
+      "png": "tiles/tile-canyon-plank-bridge.png",
+      "sha256_svg": "ebd71bbbc22f6019a3fef760820d1f5a4e02f174cdf544d7470618aad962ac11",
+      "bytes_svg": 57661,
+      "sha256_png": "c07c96fde28983ee01595e921f5414813b2f74401551fe89c851c6bfc9dd70eb",
+      "bytes_png": 26128
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "2c76c62a254fef29d1bb51cfca8a0b3b5c4d6989025f4cab19ace27229511d82",
+      "bytes": 77
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "582ff9ab702ec9076e81c2b428eafa0ef7e34d2f2fd2fa6190b6afeb0338456a",
+      "bytes": 3306
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "64a9494560cc3756b8ae4d65bb1b67587df25eb27477d1e30b24660d9eb6e014",
+      "bytes": 1201
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "cf16fdd682ed96dd4e784184cfc54a3fa63e079b0dfe0cfc3875dbae14c836c6",
+      "bytes": 5207
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "92200ef60881363341379e6f97f7d028e9eecc16dd798c42fd63f835a248ec71",
+      "bytes": 488489
+    },
+    {
+      "path": "sheet/SEAM_PREVIEW.png",
+      "sha256": "c87f4ab5d03c46dc4cc616d588e4d372e330f64d4757c150a9474a807601696b",
+      "bytes": 742421
+    },
+    {
+      "path": "tiles/tile-canyon-cliff-strata.png",
+      "sha256": "75ea9fd0b22ad1f6e544359620b7b234bb7c2fe84b308ccfbccea617f9b948ea",
+      "bytes": 49851
+    },
+    {
+      "path": "tiles/tile-canyon-cliff-strata.svg",
+      "sha256": "32aa127e8d24da94f1cbdd532dcbb35a7beeb0937e57387a0078649468527525",
+      "bytes": 159651
+    },
+    {
+      "path": "tiles/tile-canyon-cracked-clay.png",
+      "sha256": "9577525ad16d954d468d804dba52bbbf0bbb5fb13d13ff3ae2da9c8146fa7936",
+      "bytes": 72720
+    },
+    {
+      "path": "tiles/tile-canyon-cracked-clay.svg",
+      "sha256": "632211fa837b665ae4ca777fdc58eeb7cd98b69c98eb9dcb84952f32d6608ea3",
+      "bytes": 102443
+    },
+    {
+      "path": "tiles/tile-canyon-gorge-bank.png",
+      "sha256": "ffc54e084bb52a186dfb031fddb1b2977effbd5c749bebbf36723de81265cf8c",
+      "bytes": 16913
+    },
+    {
+      "path": "tiles/tile-canyon-gorge-bank.svg",
+      "sha256": "9216ca078b35425af78c6f38ba582af1aaf5adb463e1c9ca4f40223b076b6e58",
+      "bytes": 63401
+    },
+    {
+      "path": "tiles/tile-canyon-layered-hoodoo.png",
+      "sha256": "98dd7a59845f4208bf6a4e8e0b2c25c03ceb0003fd0a9dbdd49e09809b5943d6",
+      "bytes": 20579
+    },
+    {
+      "path": "tiles/tile-canyon-layered-hoodoo.svg",
+      "sha256": "16b621466cf687679d84d11d636f2e74ce564b78bfe2f8e086c8d8ae6a5606ce",
+      "bytes": 49627
+    },
+    {
+      "path": "tiles/tile-canyon-mesa-cap.png",
+      "sha256": "646fbcffd4b347234f4007428b92608271fa73d29f80837e6ffa9e727354d493",
+      "bytes": 20791
+    },
+    {
+      "path": "tiles/tile-canyon-mesa-cap.svg",
+      "sha256": "afe2f3bd1693931dd4f15f1218a7117ef3a6ad5d6aa0d702000b932a83be566b",
+      "bytes": 111710
+    },
+    {
+      "path": "tiles/tile-canyon-mesa-corner.png",
+      "sha256": "8d88b96b67dfd0737b140622128446139bf4e562310a065b23a24dd10bc48b45",
+      "bytes": 24673
+    },
+    {
+      "path": "tiles/tile-canyon-mesa-corner.svg",
+      "sha256": "ad03175112cd2012dfe4c0575acf7e8f30848638c53c526391704e7785918376",
+      "bytes": 339894
+    },
+    {
+      "path": "tiles/tile-canyon-plank-bridge.png",
+      "sha256": "c07c96fde28983ee01595e921f5414813b2f74401551fe89c851c6bfc9dd70eb",
+      "bytes": 26128
+    },
+    {
+      "path": "tiles/tile-canyon-plank-bridge.svg",
+      "sha256": "ebd71bbbc22f6019a3fef760820d1f5a4e02f174cdf544d7470618aad962ac11",
+      "bytes": 57661
+    },
+    {
+      "path": "tiles/tile-canyon-prickly-pear.png",
+      "sha256": "3ea9a347b207fdca3e927598fe6d009a7e31693dec997964cdc21ffdb70baa15",
+      "bytes": 24257
+    },
+    {
+      "path": "tiles/tile-canyon-prickly-pear.svg",
+      "sha256": "346b6314a8e387f7a598a313226142ff66f4c1d1664afb6365dc274257814ea8",
+      "bytes": 42790
+    },
+    {
+      "path": "tiles/tile-canyon-red-gravel.png",
+      "sha256": "5ea8cca782ae609ca834d322ef7817cd551a8b9b20b019f8d3fdb41b548d96ef",
+      "bytes": 68214
+    },
+    {
+      "path": "tiles/tile-canyon-red-gravel.svg",
+      "sha256": "01af3ef4a7cd84f87dadb142e0f3727721091d34aefdbc07de3b75fb77d1809c",
+      "bytes": 178537
+    },
+    {
+      "path": "tiles/tile-canyon-red-sandstone.png",
+      "sha256": "52c3c7c2196f3ed3cebed461eb90005d041aeaedfc7156282163a38d71d82036",
+      "bytes": 57813
+    },
+    {
+      "path": "tiles/tile-canyon-red-sandstone.svg",
+      "sha256": "722abb937baa78fff36909a5f6660839798771a69dfbe2cd0db4afb9228df166",
+      "bytes": 185720
+    },
+    {
+      "path": "tiles/tile-canyon-river-gorge.png",
+      "sha256": "fdf8951aebf0b7010eec7fd0ab965bfacff673bfbfde829b16f18016878ef862",
+      "bytes": 52124
+    },
+    {
+      "path": "tiles/tile-canyon-river-gorge.svg",
+      "sha256": "5c374a7e50f7d46fd626cd35fc7bbbba23f6705e52da546be80ae03f4a79fa5e",
+      "bytes": 121059
+    },
+    {
+      "path": "tiles/tile-canyon-sagebrush-dust.png",
+      "sha256": "0f3c7333f9e0b95a84bb823a960ac7b7ccc0e1241280a3314edf0c3f98862afb",
+      "bytes": 61009
+    },
+    {
+      "path": "tiles/tile-canyon-sagebrush-dust.svg",
+      "sha256": "65b30d6fa27ca0b8e46f68bf03a4e31e3d48ed7110949e6932d393722ce3c022",
+      "bytes": 415504
+    }
+  ]
+}

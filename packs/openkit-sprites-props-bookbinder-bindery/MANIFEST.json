@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-sprites-props-bookbinder-bindery",
+  "family": "bookbinder-bindery-props",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "world-prop footing: floor-contact centre near x=128, y=216 on the untrimmed 256x256 canvas; pivot (128, 216); the soft contact shadow sits under the footing",
+  "layout": "sprites/<name>.svg + sprites/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and are listed in the checksum file",
+  "items": [
+    {
+      "id": "prop-bindery-signature-gatherer",
+      "kind": "sprite",
+      "function": "long oak gathering table with four neat piles of folded cream rag paper signatures carrying stepped collation marks two finished leather volumes and a resting bone folder",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-bindery-signature-gatherer.svg",
+      "png": "sprites/prop-bindery-signature-gatherer.png",
+      "sha256_svg": "65a6ee1e6bae388b7ea6952d3a7971535fd3d0b8932be1351ad0ebe374232e77",
+      "bytes_svg": 6598,
+      "sha256_png": "2dfd79dab1c5257e9b2f04494fe8698325ec19aae608a162c265b91baa02d1b3",
+      "bytes_png": 3846
+    },
+    {
+      "id": "prop-bindery-sewing-cordframe",
+      "kind": "sprite",
+      "function": "beechwood sewing cordframe with two threaded uprights wooden nuts a top bar and five parallel linen cords holding a pile of folded cream signatures",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-bindery-sewing-cordframe.svg",
+      "png": "sprites/prop-bindery-sewing-cordframe.png",
+      "sha256_svg": "299036add5bc63bd3f9493f936c8a794657ed583222e791b8807bf975fafe16b",
+      "bytes_svg": 4910,
+      "sha256_png": "270fb599ee785c8b54c644a21a75be185cb5b0e581269ba95be3e46efc489523",
+      "bytes_png": 5036
+    },
+    {
+      "id": "prop-bindery-finishing-palisade",
+      "kind": "sprite",
+      "function": "upright oak finishing palisade with two ledges of brass finishing tools standing parallel in turned handles with wheel pallet gouge and dot heads",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-bindery-finishing-palisade.svg",
+      "png": "sprites/prop-bindery-finishing-palisade.png",
+      "sha256_svg": "742179a07fee972309242ea23772fe88adeb1c37822def3e681d823bb310ab37",
+      "bytes_svg": 7603,
+      "sha256_png": "b938f2302d2a96710bc7e9df287951b0663caca9585e6c0c9b9bc53fa3da56fd",
+      "bytes_png": 7600
+    },
+    {
+      "id": "prop-bindery-marbling-sizebox",
+      "kind": "sprite",
+      "function": "waist high zinc marbling size box on straight oak legs swirled with turquoise and gold size beneath a drying dowel hung with a fresh marbled sheet",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-bindery-marbling-sizebox.svg",
+      "png": "sprites/prop-bindery-marbling-sizebox.png",
+      "sha256_svg": "8c0c349cc91cd193bfe13055ec82228afa9f9831ebfd825928ca5a6a6dfaeb67",
+      "bytes_svg": 3077,
+      "sha256_png": "85c2100ebaa0c2aea8dd39cb2ad7810ad9b93e40e01c7a67e1eb058e7a479860",
+      "bytes_png": 7652
+    },
+    {
+      "id": "prop-bindery-gilding-heater",
+      "kind": "sprite",
+      "function": "small iron gilding heater with a brass rim and a glowing grate on an oak stand with three parallel brass pallet irons warming in the rim and a gold leaf cushion",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-bindery-gilding-heater.svg",
+      "png": "sprites/prop-bindery-gilding-heater.png",
+      "sha256_svg": "4ab8122404e09c0a72c10bafcde168495793e7d6f2f8cd79e1123774be40b275",
+      "bytes_svg": 3836,
+      "sha256_png": "359533eaffc23e6744adcbb4e4daf3d9e185846f4214644f49d49711885a6408",
+      "bytes_png": 7240
+    },
+    {
+      "id": "prop-bindery-endpaper-planchest",
+      "kind": "sprite",
+      "function": "wide low oak endpaper plan chest with four broad drawers brass pulls and fresh marbled endpaper sheets laid on top",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-bindery-endpaper-planchest.svg",
+      "png": "sprites/prop-bindery-endpaper-planchest.png",
+      "sha256_svg": "04a3ba729d4b6bf1b9c85cb3edcc84420fd737dd49eeee8b9e43eca4bddaac4c",
+      "bytes_svg": 4412,
+      "sha256_png": "9591114cc7089e40d8d65c1c0b14966bc409d887dc42a745cc35809b0a665e12",
+      "bytes_png": 5680
+    },
+    {
+      "id": "prop-bindery-lying-plough",
+      "kind": "sprite",
+      "function": "beech lying press resting across an open oak shaving tub with a book block clamped between the cheeks a plough riding on top and leather parings in the tub",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-bindery-lying-plough.svg",
+      "png": "sprites/prop-bindery-lying-plough.png",
+      "sha256_svg": "7c9886c2fd0dc03efdb640a80969322fd65c0675ec991e1642b8c30d834963c2",
+      "bytes_svg": 3296,
+      "sha256_png": "167a90298c7cd7f89d7aaedc9ec282a6bf62000f965af72c6741915b18474e96",
+      "bytes_png": 5341
+    },
+    {
+      "id": "prop-bindery-cover-slatbank",
+      "kind": "sprite",
+      "function": "leaning oak cover slatbank with three level slats holding pasted burgundy forest green and navy leather covers with gold fillet borders and marbled endpapers",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-bindery-cover-slatbank.svg",
+      "png": "sprites/prop-bindery-cover-slatbank.png",
+      "sha256_svg": "f4bf03c419f1b2db47f851fa354d06fc9e8228ba0a6f63fbf564e2015da1e738",
+      "bytes_svg": 5539,
+      "sha256_png": "acad582947e4535bd6a61ee6726b6b2b8f3fd7596b9740f9efeb5fbfe92dd150",
+      "bytes_png": 11247
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "b2833c8a2874552cf776fb9eabb6f12c451093e2463e6754be088f2975cd6e95",
+      "bytes": 2495
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "3698536e13fb2a123d629c015eddd4987517fae15e6871a27c161e96419ea73b",
+      "bytes": 1042
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "d6a0ed38139daabe0caf2fe8a5d6aea95959e703107624027ca138e38118527a",
+      "bytes": 3933
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "4e48a82453253affc4df505b43fdac325b0258ade3b7704448d2ecfd846429ba",
+      "bytes": 56229
+    },
+    {
+      "path": "sprites/prop-bindery-cover-slatbank.png",
+      "sha256": "acad582947e4535bd6a61ee6726b6b2b8f3fd7596b9740f9efeb5fbfe92dd150",
+      "bytes": 11247
+    },
+    {
+      "path": "sprites/prop-bindery-cover-slatbank.svg",
+      "sha256": "f4bf03c419f1b2db47f851fa354d06fc9e8228ba0a6f63fbf564e2015da1e738",
+      "bytes": 5539
+    },
+    {
+      "path": "sprites/prop-bindery-endpaper-planchest.png",
+      "sha256": "9591114cc7089e40d8d65c1c0b14966bc409d887dc42a745cc35809b0a665e12",
+      "bytes": 5680
+    },
+    {
+      "path": "sprites/prop-bindery-endpaper-planchest.svg",
+      "sha256": "04a3ba729d4b6bf1b9c85cb3edcc84420fd737dd49eeee8b9e43eca4bddaac4c",
+      "bytes": 4412
+    },
+    {
+      "path": "sprites/prop-bindery-finishing-palisade.png",
+      "sha256": "b938f2302d2a96710bc7e9df287951b0663caca9585e6c0c9b9bc53fa3da56fd",
+      "bytes": 7600
+    },
+    {
+      "path": "sprites/prop-bindery-finishing-palisade.svg",
+      "sha256": "742179a07fee972309242ea23772fe88adeb1c37822def3e681d823bb310ab37",
+      "bytes": 7603
+    },
+    {
+      "path": "sprites/prop-bindery-gilding-heater.png",
+      "sha256": "359533eaffc23e6744adcbb4e4daf3d9e185846f4214644f49d49711885a6408",
+      "bytes": 7240
+    },
+    {
+      "path": "sprites/prop-bindery-gilding-heater.svg",
+      "sha256": "4ab8122404e09c0a72c10bafcde168495793e7d6f2f8cd79e1123774be40b275",
+      "bytes": 3836
+    },
+    {
+      "path": "sprites/prop-bindery-lying-plough.png",
+      "sha256": "167a90298c7cd7f89d7aaedc9ec282a6bf62000f965af72c6741915b18474e96",
+      "bytes": 5341
+    },
+    {
+      "path": "sprites/prop-bindery-lying-plough.svg",
+      "sha256": "7c9886c2fd0dc03efdb640a80969322fd65c0675ec991e1642b8c30d834963c2",
+      "bytes": 3296
+    },
+    {
+      "path": "sprites/prop-bindery-marbling-sizebox.png",
+      "sha256": "85c2100ebaa0c2aea8dd39cb2ad7810ad9b93e40e01c7a67e1eb058e7a479860",
+      "bytes": 7652
+    },
+    {
+      "path": "sprites/prop-bindery-marbling-sizebox.svg",
+      "sha256": "8c0c349cc91cd193bfe13055ec82228afa9f9831ebfd825928ca5a6a6dfaeb67",
+      "bytes": 3077
+    },
+    {
+      "path": "sprites/prop-bindery-sewing-cordframe.png",
+      "sha256": "270fb599ee785c8b54c644a21a75be185cb5b0e581269ba95be3e46efc489523",
+      "bytes": 5036
+    },
+    {
+      "path": "sprites/prop-bindery-sewing-cordframe.svg",
+      "sha256": "299036add5bc63bd3f9493f936c8a794657ed583222e791b8807bf975fafe16b",
+      "bytes": 4910
+    },
+    {
+      "path": "sprites/prop-bindery-signature-gatherer.png",
+      "sha256": "2dfd79dab1c5257e9b2f04494fe8698325ec19aae608a162c265b91baa02d1b3",
+      "bytes": 3846
+    },
+    {
+      "path": "sprites/prop-bindery-signature-gatherer.svg",
+      "sha256": "65a6ee1e6bae388b7ea6952d3a7971535fd3d0b8932be1351ad0ebe374232e77",
+      "bytes": 6598
+    }
+  ]
+}

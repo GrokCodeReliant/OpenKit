@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-space-fuel-cell">
+  <!-- Open Kit CC0 original geometry: horizontal titanium and cobalt pressurized fuel canister with a glowing cyan level window, brass end caps and a brass top valve. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-space-fuel-cell</title>
+  <g transform="translate(0 2) translate(128 128) scale(0.98) translate(-128 -128)">
+  <path d="M166 76 H182 V100 H166 Z" fill="#c8963a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M158 68 H190 V80 H158 Z" fill="#f0c864" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M56 96 H200 V164 H56 Z" fill="#7a8494" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M60 100 H196 V112 H60 Z" fill="#dce4ee" opacity="0.8"/>
+  <path d="M60 150 H196 V160 H60 Z" fill="#4a525e" opacity="0.6"/>
+  <path d="M64 96 H84 V164 H64 Z" fill="#2a5ad0" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M67 100 H72 V160 H67 Z" fill="#6a96f4" opacity="0.8"/>
+  <path d="M172 96 H192 V164 H172 Z" fill="#2a5ad0" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M175 100 H180 V160 H175 Z" fill="#6a96f4" opacity="0.8"/>
+  <path d="M96 116 H160 V144 H96 Z" fill="#1c2028" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M99 124 H146 V141 H99 Z" fill="#30d8f8" />
+  <path d="M99 124 H146 V128 H99 Z" fill="#b8f8ff" />
+  <ellipse cx="128" cy="130" rx="50" ry="26" fill="#b8f8ff" opacity="0.12"/>
+  <path d="M30 104 Q30 92 42 92 H58 V168 H42 Q30 168 30 156 Z" fill="#c8963a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M226 104 Q226 92 214 92 H198 V168 H214 Q226 168 226 156 Z" fill="#c8963a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M36 100 H44 V160 H36 Z" fill="#f0c864" opacity="0.8"/>
+  </g>
+</svg>

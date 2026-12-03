@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-soda-draft-fount">
+  <!-- Open Kit CC0 original geometry: cream marble and chrome soda fountain unit with three swan neck chrome draft spouts and cherry pistachio and lemon flavor knobs over a mint enamel panel. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-soda-draft-fount</title>
+  <ellipse cx="126" cy="222" rx="104" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <polygon points="210,122 222,116 222,200 210,206" fill="#c8bca4" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="44,122 56,116 222,116 210,122" fill="#fffaf0" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="44" y="122" width="166" height="84" rx="0" fill="#f0e8d8" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M71.7 128 Q90.7 164 142.8 200" fill="none" stroke="#b8aa98" stroke-width="1.6"/>
+  <path d="M134.9 128 Q153.9 164 190.2 200" fill="none" stroke="#b8aa98" stroke-width="1.6"/>
+  <rect x="60" y="146" width="134" height="44" rx="4" fill="#8ed0c4" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="66" y="152" width="122" height="4" rx="0" fill="#c4f0e8"/>
+  <rect x="40" y="116" width="174" height="8" rx="2" fill="#c8d0dc" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <polygon points="168,100 176,96 176,112 168,116" fill="#7a8698" stroke="#1c161e" stroke-width="4" stroke-linejoin="round" />
+  <polygon points="88,100 96,96 176,96 168,100" fill="#ffffff" stroke="#1c161e" stroke-width="4" stroke-linejoin="round" />
+  <rect x="88" y="100" width="80" height="16" rx="0" fill="#c8d0dc" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M98 102 L98 64 Q98 50 110 52 Q118 54 118 66 L118 72" fill="none" stroke="#1c161e" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M98 102 L98 64 Q98 50 110 52 Q118 54 118 66 L118 72" fill="none" stroke="#c8d0dc" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M96.5 98 L96.5 66" stroke="#ffffff" stroke-width="1.6"/>
+  <ellipse cx="118" cy="74" rx="3.4" ry="2.4" fill="#7a8698" stroke="#1c161e" stroke-width="2" />
+  <rect x="94" y="88" width="8" height="10" rx="3" fill="#c8283a" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M126 102 L126 64 Q126 50 138 52 Q146 54 146 66 L146 72" fill="none" stroke="#1c161e" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M126 102 L126 64 Q126 50 138 52 Q146 54 146 66 L146 72" fill="none" stroke="#c8d0dc" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M124.5 98 L124.5 66" stroke="#ffffff" stroke-width="1.6"/>
+  <ellipse cx="146" cy="74" rx="3.4" ry="2.4" fill="#7a8698" stroke="#1c161e" stroke-width="2" />
+  <rect x="122" y="88" width="8" height="10" rx="3" fill="#b4d488" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M154 102 L154 64 Q154 50 166 52 Q174 54 174 66 L174 72" fill="none" stroke="#1c161e" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M154 102 L154 64 Q154 50 166 52 Q174 54 174 66 L174 72" fill="none" stroke="#c8d0dc" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M152.5 98 L152.5 66" stroke="#ffffff" stroke-width="1.6"/>
+  <ellipse cx="174" cy="74" rx="3.4" ry="2.4" fill="#7a8698" stroke="#1c161e" stroke-width="2" />
+  <rect x="150" y="88" width="8" height="10" rx="3" fill="#f4e070" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  <rect x="110" y="116" width="70" height="4" rx="0" fill="#7a8698"/>
+  </g>
+</svg>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-creamery-smoke-larder">
+  <!-- Open Kit CC0 original geometry: tall open beech smoke larder with a rail of smoked amber cheese gourds hanging on linen cords at staggered heights over a glowing ember tray with smoke rising from the vent. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-creamery-smoke-larder</title>
+  <ellipse cx="128" cy="222" rx="96" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <rect x="52" y="196" width="14" height="10" rx="1" fill="#8a6440" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="190" y="196" width="14" height="10" rx="1" fill="#8a6440" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <polygon points="210,52 220,47 220,193 210,198" fill="#8a6440" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="42,52 52,47 220,47 210,52" fill="#e4bc8c" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="42" y="52" width="168" height="146" rx="0" fill="#c89a6a" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="56" y="64" width="140" height="120" rx="0" fill="#2a2018"/>
+  <rect x="56" y="74" width="140" height="6" rx="1" fill="#8a6440" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M76 80 L76 94" fill="none" stroke="#b8ac92" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M76 94 Q64 102 66 116 Q76 126 86 116 Q88 102 76 94 Z" fill="#b07a3a" stroke="#1c161e" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M71 104 Q69 112 73 118" fill="none" stroke="#d8a060" stroke-width="2"/>
+  <rect x="73" y="93" width="6" height="3" rx="1" fill="#e8e0cc" stroke="#1c161e" stroke-width="1.2" stroke-linejoin="round"/>
+  <path d="M100 80 L100 110" fill="none" stroke="#b8ac92" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M100 110 Q88 118 90 132 Q100 142 110 132 Q112 118 100 110 Z" fill="#b07a3a" stroke="#1c161e" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M95 120 Q93 128 97 134" fill="none" stroke="#d8a060" stroke-width="2"/>
+  <rect x="97" y="109" width="6" height="3" rx="1" fill="#e8e0cc" stroke="#1c161e" stroke-width="1.2" stroke-linejoin="round"/>
+  <path d="M124 80 L124 98" fill="none" stroke="#b8ac92" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M124 98 Q112 106 114 120 Q124 130 134 120 Q136 106 124 98 Z" fill="#b07a3a" stroke="#1c161e" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M119 108 Q117 116 121 122" fill="none" stroke="#d8a060" stroke-width="2"/>
+  <rect x="121" y="97" width="6" height="3" rx="1" fill="#e8e0cc" stroke="#1c161e" stroke-width="1.2" stroke-linejoin="round"/>
+  <path d="M148 80 L148 114" fill="none" stroke="#b8ac92" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M148 114 Q136 122 138 136 Q148 146 158 136 Q160 122 148 114 Z" fill="#b07a3a" stroke="#1c161e" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M143 124 Q141 132 145 138" fill="none" stroke="#d8a060" stroke-width="2"/>
+  <rect x="145" y="113" width="6" height="3" rx="1" fill="#e8e0cc" stroke="#1c161e" stroke-width="1.2" stroke-linejoin="round"/>
+  <path d="M172 80 L172 96" fill="none" stroke="#b8ac92" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M172 96 Q160 104 162 118 Q172 128 182 118 Q184 104 172 96 Z" fill="#b07a3a" stroke="#1c161e" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M167 106 Q165 114 169 120" fill="none" stroke="#d8a060" stroke-width="2"/>
+  <rect x="169" y="95" width="6" height="3" rx="1" fill="#e8e0cc" stroke="#1c161e" stroke-width="1.2" stroke-linejoin="round"/>
+  <rect x="70" y="170" width="112" height="12" rx="2" fill="#3a3a46" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="126" cy="170" rx="44" ry="3" fill="#f89030" fill-opacity="0.8"/>
+  <rect x="110" y="38" width="32" height="14" rx="2" fill="#8a6440" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <path d="M116 34 Q110 28 116 22" fill="none" stroke="#ffffff" stroke-opacity="0.6" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M136 34 Q142 28 136 22" fill="none" stroke="#ffffff" stroke-opacity="0.6" stroke-width="4.4" stroke-linecap="round"/>
+  </g>
+</svg>

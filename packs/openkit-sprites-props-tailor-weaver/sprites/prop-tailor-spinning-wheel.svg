@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-tailor-spinning-wheel">
+  <!-- Open Kit CC0 original geometry: traditional timber spinning wheel with a five-spoke flywheel on a sloped bench, a spindle with a bobbin, and a coil of wool roving. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. No fonts/scripts/external refs. -->
+  <title>prop-tailor-spinning-wheel</title>
+  <ellipse cx="122" cy="220" rx="100" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <rect x="66" y="171.7" width="12" height="22.3" rx="0" fill="#48291a" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="168" y="166.1" width="12" height="27.9" rx="0" fill="#48291a" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="32" y="179.6" width="14" height="34.4" rx="0" fill="#6a4328" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="190" y="170.9" width="14" height="43.1" rx="0" fill="#6a4328" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="46" y="196" width="144" height="8" rx="0" fill="#48291a" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <polygon points="206,160 220,144 220,156 206,172" fill="#8a5e34" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="24,170 38,154 220,144 206,160" fill="#dcae70" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="24,170 206,160 206,172 24,182" fill="#b8854e" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="58" y="126" width="10" height="44.1" rx="0" fill="#6a4328" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="108" y="126" width="10" height="41.4" rx="0" fill="#6a4328" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="52" y="128" width="66" height="8" rx="2" fill="#8a5a38" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="76" y="112" width="22" height="28" rx="3" fill="#efe6d0" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <line x1="79" y1="118" x2="95" y2="118" stroke="#c9bd9c" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="79" y1="124" x2="95" y2="124" stroke="#c9bd9c" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="79" y1="130" x2="95" y2="130" stroke="#c9bd9c" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="79" y1="136" x2="95" y2="136" stroke="#c9bd9c" stroke-width="1.8" stroke-linecap="round"/>
+  <ellipse cx="87" cy="112" rx="11" ry="3.5" fill="#d8ccac" stroke="#1c161e" stroke-width="3" />
+  <path d="M87 112 L87 98" fill="none" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M87 112 L87 98" fill="none" stroke="#3c3c48" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="50" cy="157" rx="22" ry="7" fill="#1c161e" fill-opacity="0.3"/>
+  <ellipse cx="48" cy="154" rx="18" ry="7.6" fill="#e8dfc8" stroke="#1c161e" stroke-width="2.6" />
+  <ellipse cx="48" cy="154" rx="13" ry="5.5" fill="#f4eedc" stroke="#1c161e" stroke-width="2.6" />
+  <ellipse cx="48" cy="154" rx="8" ry="3.4" fill="#e0d6bc" stroke="#1c161e" stroke-width="2.6" />
+  <path d="M64 152 C76 146 80 142 86 138" fill="none" stroke="#1c161e" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M64 152 C76 146 80 142 86 138" fill="none" stroke="#f4eedc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="149" y="104" width="10" height="60" rx="0" fill="#6a4328" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="163" y="104" width="10" height="60" rx="0" fill="#6a4328" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M132 78 C130 110 110 126 92 140" fill="none" stroke="#7a5a3a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+  <circle cx="166" cy="104" r="42" fill="none" stroke="#1c161e" stroke-width="13"/>
+  <line x1="166" y1="104" x2="166" y2="65" stroke="#1c161e" stroke-width="8" stroke-linecap="round"/>
+  <line x1="166" y1="104" x2="203.1" y2="91.9" stroke="#1c161e" stroke-width="8" stroke-linecap="round"/>
+  <line x1="166" y1="104" x2="188.9" y2="135.6" stroke="#1c161e" stroke-width="8" stroke-linecap="round"/>
+  <line x1="166" y1="104" x2="143.1" y2="135.6" stroke="#1c161e" stroke-width="8" stroke-linecap="round"/>
+  <line x1="166" y1="104" x2="128.9" y2="91.9" stroke="#1c161e" stroke-width="8" stroke-linecap="round"/>
+  <line x1="166" y1="104" x2="166" y2="65" stroke="#b8854e" stroke-width="4.2" stroke-linecap="round"/>
+  <line x1="166" y1="104" x2="203.1" y2="91.9" stroke="#b8854e" stroke-width="4.2" stroke-linecap="round"/>
+  <line x1="166" y1="104" x2="188.9" y2="135.6" stroke="#b8854e" stroke-width="4.2" stroke-linecap="round"/>
+  <line x1="166" y1="104" x2="143.1" y2="135.6" stroke="#b8854e" stroke-width="4.2" stroke-linecap="round"/>
+  <line x1="166" y1="104" x2="128.9" y2="91.9" stroke="#b8854e" stroke-width="4.2" stroke-linecap="round"/>
+  <circle cx="166" cy="104" r="42" fill="none" stroke="#8a5e34" stroke-width="7"/>
+  <circle cx="166" cy="104" r="43.5" fill="none" stroke="#dcae70" stroke-width="1.6" stroke-dasharray="40 200"/>
+  <ellipse cx="166" cy="104" rx="8" ry="8" fill="#d8a93c" stroke="#1c161e" stroke-width="3.5" />
+  <ellipse cx="164" cy="102" rx="2.6" ry="2.6" fill="#f4d57c" />
+</svg>

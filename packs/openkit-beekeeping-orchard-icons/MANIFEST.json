@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-beekeeping-orchard-icons",
+  "family": "beekeeping-orchard-icons",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "inventory icon visual-center on an untrimmed 256x256 canvas",
+  "layout": "icons/<name>.svg + icons/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and carry their own listing",
+  "items": [
+    {
+      "id": "icon-bee-cider-jug",
+      "kind": "icon",
+      "function": "two-tone cream-and-ochre glazed stoneware orchard cider jug with a cork stopper and a single curved finger-loop handle",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-bee-cider-jug.svg",
+      "png": "icons/icon-bee-cider-jug.png",
+      "sha256_svg": "2871771e9e8cb36e94629f153a16fc02bf374532be324c9969b92af3a3c79222",
+      "bytes_svg": 2511,
+      "sha256_png": "1a99eeb6d85b0c6e5ad858e7c731a69013cb721072cb7bfbcc615fcaa1780808",
+      "bytes_png": 14349
+    },
+    {
+      "id": "icon-bee-hive-tool",
+      "kind": "icon",
+      "function": "angled painted crimson-and-steel flat beekeeper's J-hook prying hive tool with a round thumb hole",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-bee-hive-tool.svg",
+      "png": "icons/icon-bee-hive-tool.png",
+      "sha256_svg": "47c39f9236e9a00990ce0bd988a68a25db01c631bf60dd69fab0ed6df201e794",
+      "bytes_svg": 1953,
+      "sha256_png": "08f98bf57a66e7dde70be5df4e9da3110cb91fa0827bd7a470e833d80fd58c5a",
+      "bytes_png": 15494
+    },
+    {
+      "id": "icon-bee-honey-jar",
+      "kind": "icon",
+      "function": "plump clear glass jar filled with glowing golden amber honey, topped with a plain crimson cloth cap tied with a twine cord",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-bee-honey-jar.svg",
+      "png": "icons/icon-bee-honey-jar.png",
+      "sha256_svg": "55f195d7681e246846c48032e4157ecba767fc9c62cc895530e276abe7fd0f47",
+      "bytes_svg": 3311,
+      "sha256_png": "c81a6762c8316c169cf3e2773d92b7fa48ef3af5814968c5a6eda72dfd909241",
+      "bytes_png": 15895
+    },
+    {
+      "id": "icon-bee-honeycomb-hex",
+      "kind": "icon",
+      "function": "chunky golden amber hexagonal honeycomb slab showing seven neat hexagonal wax cells with glossy honey drips along the lower edge",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-bee-honeycomb-hex.svg",
+      "png": "icons/icon-bee-honeycomb-hex.png",
+      "sha256_svg": "39a0d31063a0e8ac789a19b17945e08701609fa5475544ca9c7ac045adb522b1",
+      "bytes_svg": 6920,
+      "sha256_png": "25e4337d566560783df88cee1d40f7d4f8783fba6d7d9119d39a583b3b6447ad",
+      "bytes_png": 18706
+    },
+    {
+      "id": "icon-bee-orchard-apple",
+      "kind": "icon",
+      "function": "glossy plump crimson-and-gold orchard apple with a short curved brown stem and a single bright emerald leaf",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-bee-orchard-apple.svg",
+      "png": "icons/icon-bee-orchard-apple.png",
+      "sha256_svg": "89c5ec47226caedf34ab5b24e481e4d1139e3e64387f236f93c2916778a45d42",
+      "bytes_svg": 2101,
+      "sha256_png": "e1ebd3f06faf74607ebbb77e43c7c4fad1345e88ba50079947dc77e6e7d34f9b",
+      "bytes_png": 14989
+    },
+    {
+      "id": "icon-bee-skep-hive",
+      "kind": "icon",
+      "function": "classic domed coiled-straw beekeeping skep hive with parallel horizontal coil bands and a dark arched entrance opening at the bottom",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-bee-skep-hive.svg",
+      "png": "icons/icon-bee-skep-hive.png",
+      "sha256_svg": "d8fdec9b3109291bda071d5af5d00b1469175f89e44bffc1030c18b9981ccbd3",
+      "bytes_svg": 7067,
+      "sha256_png": "b504b104a40eab4e6047b5f41df0d5fbfd349da585719a6f2ea752a71f2c6f54",
+      "bytes_png": 22093
+    },
+    {
+      "id": "icon-bee-smoker-bellows",
+      "kind": "icon",
+      "function": "angled tinplate bee smoker cylinder with a conical nozzle, wooden leather accordion bellows, and a soft pale smoke puff curling from the spout",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-bee-smoker-bellows.svg",
+      "png": "icons/icon-bee-smoker-bellows.png",
+      "sha256_svg": "4bfa28c042826cb04c03738573d48facea73b7146b3c12edbc88f0ca703caf5e",
+      "bytes_svg": 4138,
+      "sha256_png": "8080a002cdcc85f5d7b208c356a23df356f9a8abbafe1e7f3771252247cdd641",
+      "bytes_png": 11400
+    },
+    {
+      "id": "icon-bee-wax-candle",
+      "kind": "icon",
+      "function": "rolled golden-ochre honeycomb beeswax pillar candle with soft melted wax drips and a bright teardrop flame",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-bee-wax-candle.svg",
+      "png": "icons/icon-bee-wax-candle.png",
+      "sha256_svg": "edadfd1fa0d79b96b5d0b3918874ba2a659d0a98ce6317dbfd60e677e323cc97",
+      "bytes_svg": 7388,
+      "sha256_png": "9fecea592b5586512f21768ec774fd64719316fc73e4fdc3d7b612b1044af77f",
+      "bytes_png": 13424
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "33e3a177db6480cccf9d1b41c55caf2a0ab2d62ca152c6223b9c8af55f2a93f3",
+      "bytes": 2481
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "398e94dc851c1fd6d32121812044a7671fe146532a8f0527ce9207f8c02ef1ca",
+      "bytes": 963
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "abcd59cdd184f22a808dc5281777375fc34a04a8dce05649c2f4724f680fef3f",
+      "bytes": 3698
+    },
+    {
+      "path": "icons/icon-bee-cider-jug.png",
+      "sha256": "1a99eeb6d85b0c6e5ad858e7c731a69013cb721072cb7bfbcc615fcaa1780808",
+      "bytes": 14349
+    },
+    {
+      "path": "icons/icon-bee-cider-jug.svg",
+      "sha256": "2871771e9e8cb36e94629f153a16fc02bf374532be324c9969b92af3a3c79222",
+      "bytes": 2511
+    },
+    {
+      "path": "icons/icon-bee-hive-tool.png",
+      "sha256": "08f98bf57a66e7dde70be5df4e9da3110cb91fa0827bd7a470e833d80fd58c5a",
+      "bytes": 15494
+    },
+    {
+      "path": "icons/icon-bee-hive-tool.svg",
+      "sha256": "47c39f9236e9a00990ce0bd988a68a25db01c631bf60dd69fab0ed6df201e794",
+      "bytes": 1953
+    },
+    {
+      "path": "icons/icon-bee-honey-jar.png",
+      "sha256": "c81a6762c8316c169cf3e2773d92b7fa48ef3af5814968c5a6eda72dfd909241",
+      "bytes": 15895
+    },
+    {
+      "path": "icons/icon-bee-honey-jar.svg",
+      "sha256": "55f195d7681e246846c48032e4157ecba767fc9c62cc895530e276abe7fd0f47",
+      "bytes": 3311
+    },
+    {
+      "path": "icons/icon-bee-honeycomb-hex.png",
+      "sha256": "25e4337d566560783df88cee1d40f7d4f8783fba6d7d9119d39a583b3b6447ad",
+      "bytes": 18706
+    },
+    {
+      "path": "icons/icon-bee-honeycomb-hex.svg",
+      "sha256": "39a0d31063a0e8ac789a19b17945e08701609fa5475544ca9c7ac045adb522b1",
+      "bytes": 6920
+    },
+    {
+      "path": "icons/icon-bee-orchard-apple.png",
+      "sha256": "e1ebd3f06faf74607ebbb77e43c7c4fad1345e88ba50079947dc77e6e7d34f9b",
+      "bytes": 14989
+    },
+    {
+      "path": "icons/icon-bee-orchard-apple.svg",
+      "sha256": "89c5ec47226caedf34ab5b24e481e4d1139e3e64387f236f93c2916778a45d42",
+      "bytes": 2101
+    },
+    {
+      "path": "icons/icon-bee-skep-hive.png",
+      "sha256": "b504b104a40eab4e6047b5f41df0d5fbfd349da585719a6f2ea752a71f2c6f54",
+      "bytes": 22093
+    },
+    {
+      "path": "icons/icon-bee-skep-hive.svg",
+      "sha256": "d8fdec9b3109291bda071d5af5d00b1469175f89e44bffc1030c18b9981ccbd3",
+      "bytes": 7067
+    },
+    {
+      "path": "icons/icon-bee-smoker-bellows.png",
+      "sha256": "8080a002cdcc85f5d7b208c356a23df356f9a8abbafe1e7f3771252247cdd641",
+      "bytes": 11400
+    },
+    {
+      "path": "icons/icon-bee-smoker-bellows.svg",
+      "sha256": "4bfa28c042826cb04c03738573d48facea73b7146b3c12edbc88f0ca703caf5e",
+      "bytes": 4138
+    },
+    {
+      "path": "icons/icon-bee-wax-candle.png",
+      "sha256": "9fecea592b5586512f21768ec774fd64719316fc73e4fdc3d7b612b1044af77f",
+      "bytes": 13424
+    },
+    {
+      "path": "icons/icon-bee-wax-candle.svg",
+      "sha256": "edadfd1fa0d79b96b5d0b3918874ba2a659d0a98ce6317dbfd60e677e323cc97",
+      "bytes": 7388
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "2fac4eb6f591b445da5c734b7de8515718964ed66a27968ac7dea3302f5c8e97",
+      "bytes": 200730
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-tropfruit-mangosteen">
+  <!-- Open Kit CC0 original geometry: deep-purple mangosteen crowned with a five-lobe emerald calyx, with a small white segmented wedge resting beside it. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-tropfruit-mangosteen</title>
+  <g transform="translate(-8 -4) translate(128 128) scale(0.94) translate(-128 -128)">
+  <circle cx="112" cy="140" r="70" fill="#6a2e7a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <circle cx="102" cy="132" r="49" fill="#9a5aae" opacity="0.35"/>
+  <ellipse cx="84" cy="118" rx="16" ry="10" fill="#ffffff" transform="rotate(-35 84 118)" opacity="0.45"/>
+  <g transform="translate(112 78) scale(1 0.55) rotate(18)">
+  <path d="M0 0 C20 -6 30 -26 22 -42 C10 -46 -10 -46 -22 -42 C-30 -26 -20 -6 0 0 Z" fill="#34a050" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <ellipse cx="0" cy="-24" rx="7" ry="12" fill="#86d48a" opacity="0.7"/>
+  </g>
+  <g transform="translate(112 78) scale(1 0.55) rotate(90)">
+  <path d="M0 0 C20 -6 30 -26 22 -42 C10 -46 -10 -46 -22 -42 C-30 -26 -20 -6 0 0 Z" fill="#34a050" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <ellipse cx="0" cy="-24" rx="7" ry="12" fill="#86d48a" opacity="0.7"/>
+  </g>
+  <g transform="translate(112 78) scale(1 0.55) rotate(162)">
+  <path d="M0 0 C20 -6 30 -26 22 -42 C10 -46 -10 -46 -22 -42 C-30 -26 -20 -6 0 0 Z" fill="#34a050" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <ellipse cx="0" cy="-24" rx="7" ry="12" fill="#86d48a" opacity="0.7"/>
+  </g>
+  <g transform="translate(112 78) scale(1 0.55) rotate(234)">
+  <path d="M0 0 C20 -6 30 -26 22 -42 C10 -46 -10 -46 -22 -42 C-30 -26 -20 -6 0 0 Z" fill="#34a050" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <ellipse cx="0" cy="-24" rx="7" ry="12" fill="#86d48a" opacity="0.7"/>
+  </g>
+  <g transform="translate(112 78) scale(1 0.55) rotate(306)">
+  <path d="M0 0 C20 -6 30 -26 22 -42 C10 -46 -10 -46 -22 -42 C-30 -26 -20 -6 0 0 Z" fill="#34a050" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <ellipse cx="0" cy="-24" rx="7" ry="12" fill="#86d48a" opacity="0.7"/>
+  </g>
+  <path d="M112 76 L116 52" fill="none" stroke="#000" stroke-width="11" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M112 76 L116 52" fill="none" stroke="#1e6a3a" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M150 214 C150 184 170 166 200 166 C224 166 236 186 230 206 C222 222 170 226 150 214 Z" fill="#fffcf4" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M174 172 C168 190 168 206 176 220" fill="none" stroke="#d8d0c0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M202 168 C198 186 198 204 206 220" fill="none" stroke="#d8d0c0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="186" cy="180" rx="10" ry="5" fill="#ffffff" />
+  </g>
+</svg>

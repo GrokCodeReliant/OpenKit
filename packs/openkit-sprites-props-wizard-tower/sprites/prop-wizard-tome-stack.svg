@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-wizard-tome-stack">
+  <!-- Open Kit CC0 original geometry: stack of three oversized plum indigo and amethyst spell tomes with gilded clasps and a hanging gold ribbon bookmark beneath a floating amber candle flame. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-wizard-tome-stack</title>
+  <defs><radialGradient id="cg" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#ffb43a" stop-opacity="0.7"/><stop offset="1" stop-color="#ffb43a" stop-opacity="0"/></radialGradient></defs>
+  <ellipse cx="126" cy="222" rx="104" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 10)">
+  <g>
+  <rect x="40" y="168" width="168" height="36" rx="0" fill="#7a2a66" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="56" y="175" width="144" height="22" rx="0" fill="#f0d89a" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="58" y="180.5" width="140" height="1.6" fill="#c8a860"/>
+  <rect x="58" y="186.0" width="140" height="1.6" fill="#c8a860"/>
+  <rect x="58" y="191.5" width="140" height="1.6" fill="#c8a860"/>
+  <rect x="40" y="168" width="16" height="36" rx="0" fill="#4a163e" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round"/>
+  <rect x="42" y="176" width="12" height="4" fill="#d8aa44" stroke="#1c161e" stroke-width="1.4"/>
+  <rect x="42" y="192" width="12" height="4" fill="#d8aa44" stroke="#1c161e" stroke-width="1.4"/>
+  <rect x="200" y="171" width="3" height="30" fill="#d8aa44"/>
+  </g>
+  <g>
+  <rect x="56" y="132" width="140" height="34" rx="0" fill="#2e2e72" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="72" y="139" width="116" height="20" rx="0" fill="#f0d89a" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="74" y="144.0" width="112" height="1.6" fill="#c8a860"/>
+  <rect x="74" y="149.0" width="112" height="1.6" fill="#c8a860"/>
+  <rect x="74" y="154.0" width="112" height="1.6" fill="#c8a860"/>
+  <rect x="56" y="132" width="16" height="34" rx="0" fill="#181850" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round"/>
+  <rect x="58" y="140" width="12" height="4" fill="#d8aa44" stroke="#1c161e" stroke-width="1.4"/>
+  <rect x="58" y="154" width="12" height="4" fill="#d8aa44" stroke="#1c161e" stroke-width="1.4"/>
+  <rect x="188" y="135" width="3" height="28" fill="#d8aa44"/>
+  </g>
+  <g transform="rotate(-3 127.0 115.0)">
+  <rect x="70" y="100" width="114" height="30" rx="0" fill="#6a2a9a" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="86" y="107" width="90" height="16" rx="0" fill="#f0d89a" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="88" y="111.0" width="86" height="1.6" fill="#c8a860"/>
+  <rect x="88" y="115.0" width="86" height="1.6" fill="#c8a860"/>
+  <rect x="88" y="119.0" width="86" height="1.6" fill="#c8a860"/>
+  <rect x="70" y="100" width="16" height="30" rx="0" fill="#4a1a78" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round"/>
+  <rect x="72" y="108" width="12" height="4" fill="#d8aa44" stroke="#1c161e" stroke-width="1.4"/>
+  <rect x="72" y="118" width="12" height="4" fill="#d8aa44" stroke="#1c161e" stroke-width="1.4"/>
+  <rect x="176" y="103" width="3" height="24" fill="#d8aa44"/>
+  </g>
+  <polygon points="190,150 200,150 200,176 195,171 190,176" fill="#d8aa44" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" />
+  <ellipse cx="128" cy="50" rx="44" ry="36" fill="url(#cg)"/>
+  <rect x="121" y="54" width="14" height="28" rx="2" fill="#fff0c4" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <path d="M128 24 C140 36 142 46 134 52 C130 55 126 55 122 52 C114 46 116 36 128 24 Z" fill="#ffb43a" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 36 C134 42 135 48 130 51 C128 52 126 52 124 51 C120 48 122 42 128 36 Z" fill="#fff0a0" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="128" cy="86" rx="12" ry="3" fill="#ffb43a" fill-opacity="0.5"/>
+  </g>
+</svg>

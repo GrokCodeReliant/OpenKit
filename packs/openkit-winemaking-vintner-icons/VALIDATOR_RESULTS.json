@@ -1,0 +1,395 @@
+{
+ "item_counts": {
+  "PASS": 8,
+  "FAIL": 0,
+  "denominator_items": 8
+ },
+ "atomic_checks": {
+  "per_item": 13,
+  "total": 104,
+  "global": {
+   "unique_png_hashes": true,
+   "unique_svg_hashes": true,
+   "item_count_8": true,
+   "credits_exact_line": true,
+   "readme_line1_exact": true,
+   "negation_words_zero": true,
+   "no_batch_ids_or_internal_names": true,
+   "manifest_lists_every_asset_and_doc_file": true,
+   "manifest_hashes_and_sizes_match": true
+  }
+ },
+ "results": [
+  {
+   "name": "icon-vintner-barrel-spigot",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    33,
+    25,
+    211,
+    237
+   ],
+   "margin_min": 18,
+   "bbox_centre": [
+    122.0,
+    131.0
+   ],
+   "coverage": {
+    "32": 0.277,
+    "48": 0.27,
+    "64": 0.269
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "cb54eadafc871178e8c16da968300339e2158e0e58403f6dbd9480ef1d137602",
+   "sha256_png": "fb8bc44f36fa48e881cf63b02ed4b9ce5494b658c28e30554461b465d39a4b22"
+  },
+  {
+   "name": "icon-vintner-cellar-hydrometer",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    75,
+    20,
+    180,
+    226
+   ],
+   "margin_min": 20,
+   "bbox_centre": [
+    127.5,
+    123.0
+   ],
+   "coverage": {
+    "32": 0.287,
+    "48": 0.272,
+    "64": 0.264
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "b7541ddabfd128d4a2622540fb7a5adbd31941cbff0888edd239dd09ffb8c38e",
+   "sha256_png": "3dbd80f894e8b1c9c67a5ff8986fbd06377e1c7082c0d5a4c450e5c96ea5fcaa"
+  },
+  {
+   "name": "icon-vintner-cork-stopper",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    58,
+    34,
+    206,
+    225
+   ],
+   "margin_min": 30,
+   "bbox_centre": [
+    132.0,
+    129.5
+   ],
+   "coverage": {
+    "32": 0.304,
+    "48": 0.301,
+    "64": 0.298
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "6306641b8ea43f9d92dfd4bc6c69b4c1f0e36d91711b5dd445fea3de2a3351a1",
+   "sha256_png": "a7665529135324e8f54660169693bb7e5baf5f01384ca402f4602bdbca16ae28"
+  },
+  {
+   "name": "icon-vintner-corkscrew",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    53,
+    34,
+    192,
+    229
+   ],
+   "margin_min": 26,
+   "bbox_centre": [
+    122.5,
+    131.5
+   ],
+   "coverage": {
+    "32": 0.196,
+    "48": 0.184,
+    "64": 0.179
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "0a906c8636d488ec7be760b430a3f749a9c0412f44813b0bccb049843a3b421c",
+   "sha256_png": "952572b0ef63f1ab2e88d2869921f1569f711e422385e24c35b633fd051b26a1"
+  },
+  {
+   "name": "icon-vintner-glass-decanter",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    48,
+    27,
+    207,
+    230
+   ],
+   "margin_min": 25,
+   "bbox_centre": [
+    127.5,
+    128.5
+   ],
+   "coverage": {
+    "32": 0.302,
+    "48": 0.291,
+    "64": 0.291
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "505f242f555d756748be97fc180e7fcea2eedd9f2bebbc8d965ce54eb14d0dae",
+   "sha256_png": "e9f9e830acc5bf7331e1ef06d9e61c2f5790cca52f681f0d5f1356ba473efe5b"
+  },
+  {
+   "name": "icon-vintner-grape-cluster",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    47,
+    20,
+    216,
+    231
+   ],
+   "margin_min": 20,
+   "bbox_centre": [
+    131.5,
+    125.5
+   ],
+   "coverage": {
+    "32": 0.336,
+    "48": 0.332,
+    "64": 0.326
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "1751bc7848f74a2c143dd73f8570c0f1aad5c07aca1bad56ca9de5a93817b0a5",
+   "sha256_png": "e46905663c0863295b84c2dd0d34c226802a18cc6dc9369e1bb548a6f092e881"
+  },
+  {
+   "name": "icon-vintner-grape-crusher",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    36,
+    31,
+    223,
+    234
+   ],
+   "margin_min": 21,
+   "bbox_centre": [
+    129.5,
+    132.5
+   ],
+   "coverage": {
+    "32": 0.329,
+    "48": 0.325,
+    "64": 0.322
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "a23a5398bccd8eaf9db95049900dec93a27cac47c7ede51c8687c70f780dfdb6",
+   "sha256_png": "ab51380a4160f02e0f317ee0320b4c9cefc1d3f1b86733b5aeafb727368b20ff"
+  },
+  {
+   "name": "icon-vintner-wine-thief",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    65,
+    26,
+    192,
+    227
+   ],
+   "margin_min": 26,
+   "bbox_centre": [
+    128.5,
+    126.5
+   ],
+   "coverage": {
+    "32": 0.183,
+    "48": 0.178,
+    "64": 0.174
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "96f4221306527c70bd487b109f98999def93351601abf98517a64c7a38c6967c",
+   "sha256_png": "8330c2b740e1330cd7c23316f4447c074ce596f15280d7816367fb06950d8896"
+  }
+ ],
+ "manifest_sha256": "bd70a8eb6488d49e3eee1af5f38d408124628d7cbfb42994770a2fab03b3aa17"
+}

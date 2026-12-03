@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-soapery-batter-brickpan">
+  <!-- Open Kit CC0 original geometry: low terracotta brick firebox with a glowing arched fire opening under a wide shallow iron pan brimming with ivory soap batter and an upright pine paddle standing at one end. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-soapery-batter-brickpan</title>
+  <ellipse cx="124" cy="222" rx="100" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <polygon points="196,126 206,121 206,201 196,206" fill="#8a3a24" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="40,126 50,121 206,121 196,126" fill="#e08a68" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="40" y="126" width="156" height="80" rx="0" fill="#c06040" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M42 146 L194 146" fill="none" stroke="#8a3a24" stroke-width="1.8" stroke-opacity="1" stroke-linecap="round"/>
+  <path d="M60 126 L60 146" fill="none" stroke="#8a3a24" stroke-width="1.6" stroke-opacity="1" stroke-linecap="round"/>
+  <path d="M156 126 L156 146" fill="none" stroke="#8a3a24" stroke-width="1.6" stroke-opacity="1" stroke-linecap="round"/>
+  <path d="M188 126 L188 146" fill="none" stroke="#8a3a24" stroke-width="1.6" stroke-opacity="1" stroke-linecap="round"/>
+  <path d="M42 166 L194 166" fill="none" stroke="#8a3a24" stroke-width="1.8" stroke-opacity="1" stroke-linecap="round"/>
+  <path d="M76 146 L76 166" fill="none" stroke="#8a3a24" stroke-width="1.6" stroke-opacity="1" stroke-linecap="round"/>
+  <path d="M172 146 L172 166" fill="none" stroke="#8a3a24" stroke-width="1.6" stroke-opacity="1" stroke-linecap="round"/>
+  <path d="M42 186 L194 186" fill="none" stroke="#8a3a24" stroke-width="1.8" stroke-opacity="1" stroke-linecap="round"/>
+  <path d="M60 166 L60 186" fill="none" stroke="#8a3a24" stroke-width="1.6" stroke-opacity="1" stroke-linecap="round"/>
+  <path d="M156 166 L156 186" fill="none" stroke="#8a3a24" stroke-width="1.6" stroke-opacity="1" stroke-linecap="round"/>
+  <path d="M188 166 L188 186" fill="none" stroke="#8a3a24" stroke-width="1.6" stroke-opacity="1" stroke-linecap="round"/>
+  <path d="M90 206 L90 160 Q118 140 146 160 L146 206 Z" fill="#24242c" stroke="#1c161e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M98 206 L98 164 Q118 150 138 164 L138 206 Z" fill="#f07a2a" stroke="#1c161e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="118" cy="190" rx="14" ry="10" fill="#ffc060" />
+  <path d="M32 106 L204 106 L196 128 L40 128 Z" fill="#3e3e46" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="118" cy="106" rx="86" ry="8" fill="#24242c" stroke="#1c161e" stroke-width="3.6" />
+  <ellipse cx="118" cy="106" rx="80" ry="5" fill="#f4ecd6" />
+  <ellipse cx="84" cy="105" rx="3" ry="1.8" fill="#fffaf0" stroke="#1c161e" stroke-width="1.2" />
+  <ellipse cx="112" cy="105" rx="2.4" ry="1.4" fill="#fffaf0" stroke="#1c161e" stroke-width="1.2" />
+  <ellipse cx="140" cy="105" rx="3.4" ry="2" fill="#fffaf0" stroke="#1c161e" stroke-width="1.2" />
+  <ellipse cx="160" cy="105" rx="2" ry="1.2" fill="#fffaf0" stroke="#1c161e" stroke-width="1.2" />
+  <path d="M212 206 L208 202 L206 168 L222 168 L220 202 Z" fill="#d8b07a" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M213 168 L210 70" fill="none" stroke="#1c161e" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M213 168 L210 70" fill="none" stroke="#f0d0a0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+</svg>

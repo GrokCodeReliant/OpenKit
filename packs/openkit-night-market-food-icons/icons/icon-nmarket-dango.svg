@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-nmarket-dango">
+  <!-- Open Kit CC0 original geometry: single straight bamboo skewer holding three round mochi dumplings in blush pink, ivory and matcha green. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-nmarket-dango</title>
+  <g transform="translate(128 128) scale(0.96) translate(-128 -128)">
+  <g transform="translate(128 128) rotate(28)">
+  <path d="M-6 -122 L6 -122 L5 120 C5 126 -5 126 -5 120 Z" fill="#d4ae72" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <circle cx="0" cy="-70" r="34" fill="#f4a4b8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <ellipse cx="-10" cy="-82" rx="12" ry="7" fill="#ffd0dc" opacity="0.9"/>
+  <circle cx="0" cy="-6" r="34" fill="#f6eedc" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <ellipse cx="-10" cy="-18" rx="12" ry="7" fill="#fffcf4" opacity="0.9"/>
+  <circle cx="0" cy="58" r="34" fill="#86b456" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <ellipse cx="-10" cy="46" rx="12" ry="7" fill="#c0e094" opacity="0.9"/>
+  </g>
+  </g>
+</svg>

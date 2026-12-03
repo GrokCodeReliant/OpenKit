@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-deepsea-diving-icons",
+  "family": "deepsea-diving-icons",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "inventory icon visual-center on an untrimmed 256x256 canvas",
+  "layout": "icons/<name>.svg + icons/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and carry their own listing",
+  "items": [
+    {
+      "id": "icon-diver-air-pump",
+      "kind": "icon",
+      "function": "wooden-cased hand-crank diving air pump with a five-spoke gunmetal flywheel, a wooden crank knob, brass air outlets, and a brass pressure dial",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-diver-air-pump.svg",
+      "png": "icons/icon-diver-air-pump.png",
+      "sha256_svg": "ba02895161dc6a4a2ddbf19bd210620eff574654222d8af8c21ee05cd8f50a92",
+      "bytes_svg": 4623,
+      "sha256_png": "79e0bc75267788be690714d0d6ee80278605865ccfd51ba4c974160f9f5a66fe",
+      "bytes_png": 17690
+    },
+    {
+      "id": "icon-diver-copper-helmet",
+      "kind": "icon",
+      "function": "classic round copper diving helmet with three round brass-rimmed viewports, parallel horizontal guard bars on the front port, a brass neck ring, and a bolted breastplate collar",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-diver-copper-helmet.svg",
+      "png": "icons/icon-diver-copper-helmet.png",
+      "sha256_svg": "5b3a46b4e93a9df8c654ed99646e6320068642d677e2629a0132c59e4e1179fe",
+      "bytes_svg": 4589,
+      "sha256_png": "a111f021ca40508b2cc1429e712a3e4e1d6ede0549fb40b43e2cd879e2811656",
+      "bytes_png": 21811
+    },
+    {
+      "id": "icon-diver-dive-slate",
+      "kind": "icon",
+      "function": "grey underwater writing slate in a riveted brass frame with chalky notes and tally strokes, and a brass pencil tied on a cord",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-diver-dive-slate.svg",
+      "png": "icons/icon-diver-dive-slate.png",
+      "sha256_svg": "0c5b347519a4cc922cd08789b4022fcf985e2d84d28ad014b89f89cf9a2a0475",
+      "bytes_svg": 3031,
+      "sha256_png": "a7163b5d8a857ed04ba1be6361131286feda62d375934ca12a7c75b69d3ddb2f",
+      "bytes_png": 6963
+    },
+    {
+      "id": "icon-diver-helmet-spanner",
+      "kind": "icon",
+      "function": "polished brass helmet spanner with an open jaw for the breastplate wing nuts, a tapered handle, and a round ring end",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-diver-helmet-spanner.svg",
+      "png": "icons/icon-diver-helmet-spanner.png",
+      "sha256_svg": "3ed84df650053d8fea5a5ce2f8d11a9deef23f3f62c0ba6767ed651adc2d91f5",
+      "bytes_svg": 1880,
+      "sha256_png": "e61ecdf8c34aaaa5e7a21598ac622d928c072600f84d2db113f6fbc00ad666be",
+      "bytes_png": 14025
+    },
+    {
+      "id": "icon-diver-jellyfish",
+      "kind": "icon",
+      "function": "glowing teal-green jellyfish with a scalloped domed bell, bright spots, two frilly oral arms, and four parallel wavy tentacles",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-diver-jellyfish.svg",
+      "png": "icons/icon-diver-jellyfish.png",
+      "sha256_svg": "d06aeff28ec50445d37e694033fa5fdc1432a7b2497f01f1a8645cd65504da6b",
+      "bytes_svg": 3475,
+      "sha256_png": "9ac885d61c3055e40ad91c23178d4c348ca7478bc6156a8090b9203338cfa6bb",
+      "bytes_png": 19655
+    },
+    {
+      "id": "icon-diver-red-coral",
+      "kind": "icon",
+      "function": "branching precious red coral with rounded tips growing from a blue-grey sea rock touched with teal growth",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-diver-red-coral.svg",
+      "png": "icons/icon-diver-red-coral.png",
+      "sha256_svg": "0bd32748fa25c41f8e26b0f538b71d17a512ef255ca923b475a43f964570c40d",
+      "bytes_svg": 5560,
+      "sha256_png": "bd199c36eaacdb32f286e051bf67d1918d8c9f64293358ec4e1305f05bd81fad",
+      "bytes_png": 18094
+    },
+    {
+      "id": "icon-diver-starfish",
+      "kind": "icon",
+      "function": "five-armed orange sea star with rounded arm tips and rows of pale bumps along each arm",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-diver-starfish.svg",
+      "png": "icons/icon-diver-starfish.png",
+      "sha256_svg": "195049333fd4fcb182f7681e9ddd2a73b7866e534c4e2b988e699bd4940ec70e",
+      "bytes_svg": 2244,
+      "sha256_png": "0c8e6fd6429839dd7c10728329b9ccab7d75968a77f1db6120975b742e2be87f",
+      "bytes_png": 13935
+    },
+    {
+      "id": "icon-diver-stockless-anchor",
+      "kind": "icon",
+      "function": "gunmetal iron stockless anchor with a top ring, a straight shank, a round crown, and two curved pointed flukes dotted with teal sea growth",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-diver-stockless-anchor.svg",
+      "png": "icons/icon-diver-stockless-anchor.png",
+      "sha256_svg": "9fb69f1e40749ce38b4232a070aaee6692161c5b37a17560a6390604b23d7410",
+      "bytes_svg": 2296,
+      "sha256_png": "08c4e9b3b84451945f451e4ef5781d4e25638f3f8fc94caa735c5dcc096df527",
+      "bytes_png": 13203
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "4272a1f6cd57b9e74a2ce8a31ea30666df14e98932dacfb7133a978f0b7dabca",
+      "bytes": 1813
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "f09cbce5a454ef4bfa41178b3fa5ec98b9c0e5dab27d4654ec1a99d2cde01847",
+      "bytes": 966
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "6d72b653854f22d5f375ae10522d46c8ee1bd57ff87d869149241df97aa4283a",
+      "bytes": 3611
+    },
+    {
+      "path": "icons/icon-diver-air-pump.png",
+      "sha256": "79e0bc75267788be690714d0d6ee80278605865ccfd51ba4c974160f9f5a66fe",
+      "bytes": 17690
+    },
+    {
+      "path": "icons/icon-diver-air-pump.svg",
+      "sha256": "ba02895161dc6a4a2ddbf19bd210620eff574654222d8af8c21ee05cd8f50a92",
+      "bytes": 4623
+    },
+    {
+      "path": "icons/icon-diver-copper-helmet.png",
+      "sha256": "a111f021ca40508b2cc1429e712a3e4e1d6ede0549fb40b43e2cd879e2811656",
+      "bytes": 21811
+    },
+    {
+      "path": "icons/icon-diver-copper-helmet.svg",
+      "sha256": "5b3a46b4e93a9df8c654ed99646e6320068642d677e2629a0132c59e4e1179fe",
+      "bytes": 4589
+    },
+    {
+      "path": "icons/icon-diver-dive-slate.png",
+      "sha256": "a7163b5d8a857ed04ba1be6361131286feda62d375934ca12a7c75b69d3ddb2f",
+      "bytes": 6963
+    },
+    {
+      "path": "icons/icon-diver-dive-slate.svg",
+      "sha256": "0c5b347519a4cc922cd08789b4022fcf985e2d84d28ad014b89f89cf9a2a0475",
+      "bytes": 3031
+    },
+    {
+      "path": "icons/icon-diver-helmet-spanner.png",
+      "sha256": "e61ecdf8c34aaaa5e7a21598ac622d928c072600f84d2db113f6fbc00ad666be",
+      "bytes": 14025
+    },
+    {
+      "path": "icons/icon-diver-helmet-spanner.svg",
+      "sha256": "3ed84df650053d8fea5a5ce2f8d11a9deef23f3f62c0ba6767ed651adc2d91f5",
+      "bytes": 1880
+    },
+    {
+      "path": "icons/icon-diver-jellyfish.png",
+      "sha256": "9ac885d61c3055e40ad91c23178d4c348ca7478bc6156a8090b9203338cfa6bb",
+      "bytes": 19655
+    },
+    {
+      "path": "icons/icon-diver-jellyfish.svg",
+      "sha256": "d06aeff28ec50445d37e694033fa5fdc1432a7b2497f01f1a8645cd65504da6b",
+      "bytes": 3475
+    },
+    {
+      "path": "icons/icon-diver-red-coral.png",
+      "sha256": "bd199c36eaacdb32f286e051bf67d1918d8c9f64293358ec4e1305f05bd81fad",
+      "bytes": 18094
+    },
+    {
+      "path": "icons/icon-diver-red-coral.svg",
+      "sha256": "0bd32748fa25c41f8e26b0f538b71d17a512ef255ca923b475a43f964570c40d",
+      "bytes": 5560
+    },
+    {
+      "path": "icons/icon-diver-starfish.png",
+      "sha256": "0c8e6fd6429839dd7c10728329b9ccab7d75968a77f1db6120975b742e2be87f",
+      "bytes": 13935
+    },
+    {
+      "path": "icons/icon-diver-starfish.svg",
+      "sha256": "195049333fd4fcb182f7681e9ddd2a73b7866e534c4e2b988e699bd4940ec70e",
+      "bytes": 2244
+    },
+    {
+      "path": "icons/icon-diver-stockless-anchor.png",
+      "sha256": "08c4e9b3b84451945f451e4ef5781d4e25638f3f8fc94caa735c5dcc096df527",
+      "bytes": 13203
+    },
+    {
+      "path": "icons/icon-diver-stockless-anchor.svg",
+      "sha256": "9fb69f1e40749ce38b4232a070aaee6692161c5b37a17560a6390604b23d7410",
+      "bytes": 2296
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "8a8b2a687425ee7c1b62fbb7a8ff2feb49ef0a949b725576e955db9bc71d23c2",
+      "bytes": 190078
+    }
+  ]
+}

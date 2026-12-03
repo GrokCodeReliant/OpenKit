@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-florist-kraft-wrapdesk">
+  <!-- Open Kit CC0 original geometry: sage painted wrapping desk with a kraft paper roll dispenser at one end a tied kraft wrapped bouquet resting on top and a twine spool. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-florist-kraft-wrapdesk</title>
+  <ellipse cx="126" cy="222" rx="104" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <polygon points="204,132 216,126 216,200 204,206" fill="#64806a" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="40,132 52,126 216,126 204,132" fill="#c4d8c0" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="40" y="132" width="164" height="74" rx="0" fill="#9cb49a" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="52" y="146" width="140" height="50" rx="2" fill="#c4d8c0" stroke="#1c161e" stroke-width="3.2" stroke-linejoin="round"/>
+  <rect x="36" y="122" width="176" height="12" rx="2" fill="#d8b888" stroke="#1c161e" stroke-width="4.2" stroke-linejoin="round"/>
+  <rect x="42" y="70" width="8" height="52" rx="1" fill="#9a7c50" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round"/>
+  <rect x="104" y="70" width="8" height="52" rx="1" fill="#9a7c50" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round"/>
+  <rect x="50" y="74" width="54" height="22" rx="10" fill="#c49a64" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <rect x="54" y="77" width="46" height="4" rx="2" fill="#e4c08c"/>
+  <path d="M54 94 L100 94 L100 120 L54 120 Z" fill="#e4c08c" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M132 120 L176 106 L190 116 L184 120 Z" fill="#c49a64" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="186" cy="100" rx="10" ry="9" fill="#f0a0b8" stroke="#1c161e" stroke-width="2.6" />
+  <ellipse cx="185" cy="98.8" rx="6.2" ry="5.2" fill="#ffd0dc" />
+  <ellipse cx="186.5" cy="100" rx="3" ry="2.6" fill="#c0607e" />
+  <ellipse cx="196" cy="108" rx="4" ry="4" fill="#f08068" stroke="#1c161e" stroke-width="2" />
+  <ellipse cx="199.8" cy="110.8" rx="4" ry="4" fill="#f08068" stroke="#1c161e" stroke-width="2" />
+  <ellipse cx="198.4" cy="115.2" rx="4" ry="4" fill="#f08068" stroke="#1c161e" stroke-width="2" />
+  <ellipse cx="193.6" cy="115.2" rx="4" ry="4" fill="#f08068" stroke="#1c161e" stroke-width="2" />
+  <ellipse cx="192.2" cy="110.8" rx="4" ry="4" fill="#f08068" stroke="#1c161e" stroke-width="2" />
+  <ellipse cx="196" cy="112" rx="2.4" ry="2.4" fill="#f4cc3c" stroke="#1c161e" stroke-width="1.6" />
+  <ellipse cx="178" cy="92.5" rx="3.5" ry="3.5" fill="#a898d8" stroke="#1c161e" stroke-width="2" />
+  <ellipse cx="181.3" cy="94.9" rx="3.5" ry="3.5" fill="#a898d8" stroke="#1c161e" stroke-width="2" />
+  <ellipse cx="180.1" cy="98.8" rx="3.5" ry="3.5" fill="#a898d8" stroke="#1c161e" stroke-width="2" />
+  <ellipse cx="175.9" cy="98.8" rx="3.5" ry="3.5" fill="#a898d8" stroke="#1c161e" stroke-width="2" />
+  <ellipse cx="174.7" cy="94.9" rx="3.5" ry="3.5" fill="#a898d8" stroke="#1c161e" stroke-width="2" />
+  <ellipse cx="178" cy="96" rx="2.1" ry="2.1" fill="#f4cc3c" stroke="#1c161e" stroke-width="1.6" />
+  <rect x="150" y="109" width="4" height="11" rx="1" fill="#d8c08a" stroke="#1c161e" stroke-width="1.6" stroke-linejoin="round"/>
+  <polygon points="132,106 136,104 136,118 132,120" fill="#a88c5c" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round" />
+  <polygon points="118,106 122,104 136,104 132,106" fill="#f0e0b0" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round" />
+  <rect x="118" y="106" width="14" height="14" rx="0" fill="#d8c08a" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round"/>
+  </g>
+</svg>

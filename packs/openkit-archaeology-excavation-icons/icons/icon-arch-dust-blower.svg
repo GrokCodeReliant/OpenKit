@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-arch-dust-blower">
+  <!-- Open Kit CC0 original geometry: pear-shaped crimson rubber air-bulb dust blower with a brass collar and a tapered brass nozzle for cleaning delicate fossils. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-arch-dust-blower</title>
+  <g transform="translate(12 -4) rotate(38 128 128) translate(128 128) scale(0.86) translate(-128 -128)">
+  <path d="M122 90 H134 L131 22 Q128 14 125 22 Z" fill="#c8963a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M124 82 H128 L127 28 Z" fill="#fff0b0" opacity="0.9"/>
+  <path d="M112 86 H144 V108 H112 Z" fill="#c8963a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M116 90 H122 V104 H116 Z" fill="#fff0b0" opacity="0.9"/>
+  <path d="M114 106 H142 C146 130 190 150 190 188 C190 222 162 240 128 240 C94 240 66 222 66 188 C66 150 110 130 114 106 Z" fill="#c81e3c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M84 184 C84 160 106 144 116 128 C108 146 102 160 104 184 C106 204 114 216 124 224 C102 222 84 208 84 184 Z" fill="#f0586e" opacity="0.95"/>
+  <path d="M178 190 C178 214 160 228 140 232 C164 220 168 200 166 176 C174 168 178 178 178 190 Z" fill="#7a0c1c" opacity="0.6"/>
+  <path d="M120 236 H136 L134 248 H122 Z" fill="#7a0c1c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  </g>
+</svg>

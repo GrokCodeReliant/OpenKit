@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-clock-tuning-fork">
+  <!-- Open Kit CC0 original geometry: oversized brass tuning fork with a ruby jewel on a walnut resonator box with a round sound hole and an ivory headed striker leaning beside it. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-clock-tuning-fork</title>
+  <ellipse cx="126" cy="222" rx="100" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 9) translate(128 206) scale(0.94) translate(-128 -206)">
+  <polygon points="184,150 206,140 206,190 184,200" fill="#38220f" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="64,150 86,140 206,140 184,150" fill="#7a5636" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="64" y="150" width="120" height="50" rx="0" fill="#5a3a24" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <ellipse cx="124" cy="176" rx="20" ry="20" fill="#14100f" stroke="#1c161e" stroke-width="4.6" />
+  <ellipse cx="124" cy="176" rx="14" ry="14" fill="#2a1810" />
+  <path d="M108 168 Q124 160 140 168" fill="none" stroke="#7a5636" stroke-width="3" stroke-opacity="0.6"/>
+  <rect x="68" y="190" width="112" height="4" rx="0" fill="#38220f"/>
+  <rect x="121" y="112" width="14" height="40" rx="2" fill="#d8aa44" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round"/>
+  <rect x="124" y="116" width="3" height="32" fill="#ffffff" fill-opacity="0.5"/>
+  <path d="M106 108 Q106 124 128 124 Q150 124 150 108" fill="none" stroke="#1c161e" stroke-width="16" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M106 108 Q106 124 128 124 Q150 124 150 108" fill="none" stroke="#d8aa44" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M106 112 L106 42" fill="none" stroke="#1c161e" stroke-width="16" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M106 112 L106 42" fill="none" stroke="#d8aa44" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M150 112 L150 42" fill="none" stroke="#1c161e" stroke-width="16" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M150 112 L150 42" fill="none" stroke="#d8aa44" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M103 108 L103 46" stroke="#f6dc88" stroke-width="2.6" stroke-linecap="round"/><path d="M147 108 L147 46" stroke="#f6dc88" stroke-width="2.6" stroke-linecap="round"/>
+  <ellipse cx="128" cy="128" rx="6" ry="6" fill="#c8203c" stroke="#1c161e" stroke-width="3.2" />
+  <path d="M97.6 34.0 Q128 13.2 158.4 34" fill="none" stroke="#ffb43a" stroke-width="3" stroke-linecap="round" stroke-opacity="0.9"/>
+  <path d="M78.6 34.0 Q128 0.19999999999999574 177.4 34" fill="none" stroke="#ffb43a" stroke-width="3" stroke-linecap="round" stroke-opacity="0.5"/>
+  <path d="M208 198 L196 128" fill="none" stroke="#1c161e" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M208 198 L196 128" fill="none" stroke="#7a5636" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="194" cy="120" rx="11" ry="11" fill="#f6efd8" stroke="#1c161e" stroke-width="4" />
+  <ellipse cx="191" cy="116" rx="3.6" ry="3" fill="#ffffff" fill-opacity="0.7"/>
+  </g>
+</svg>

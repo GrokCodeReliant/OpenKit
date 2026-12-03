@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-bind-bone-folder">
+  <!-- Open Kit CC0 original geometry: smooth tapered cream-ivory bookbinder bone folder tool resting at a gentle diagonal with a polished sheen and a tiny leather lanyard hole at one end. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-bind-bone-folder</title>
+  <g transform="translate(-4 -16) rotate(-26 128 128) translate(128 128) scale(0.96) translate(-128 -128)">
+  <path d="M52 132 C34 160 36 192 60 196 C78 198 76 170 62 140" fill="none" stroke="#1c161e" stroke-width="11" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M52 132 C34 160 36 192 60 196 C78 198 76 170 62 140" fill="none" stroke="#5e3a24" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M34 126 C34 96 62 90 88 92 L204 108 C226 112 240 122 242 128 C240 134 226 144 204 148 L88 164 C62 166 34 160 34 126 Z" fill="#f2e8cc" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <path d="M46 112 C54 100 70 98 86 100 L206 114 C222 118 232 124 236 128 C226 122 214 118 204 116 L88 106 C70 106 54 110 46 120 Z" fill="#fffaea" opacity="0.95"/>
+  <path d="M46 144 C56 154 72 156 88 154 L204 140 C218 138 230 134 236 130 C222 140 206 146 204 146 L88 160 C68 162 52 158 46 148 Z" fill="#d6c6a0" opacity="0.75"/>
+  <path d="M100 124 Q135.0 130.0 170 130" fill="none" stroke="#d6c6a0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" opacity="0.6"/>
+  <path d="M112 134 Q146.0 137.0 180 134" fill="none" stroke="#d6c6a0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" opacity="0.6"/>
+  <path d="M96 144 Q123.0 145.0 150 140" fill="none" stroke="#d6c6a0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" opacity="0.6"/>
+  <circle cx="62" cy="128" r="9" fill="#2a1c10" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <circle cx="62" cy="128" r="9" fill="none" stroke="#fffaea" stroke-width="2" stroke-dasharray="14 80" transform="rotate(200 62 128)" opacity="0.9"/>
+  </g>
+</svg>

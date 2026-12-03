@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-bard-horn">
+  <!-- Open Kit CC0 original geometry: curved brass bardic bugle horn with a flared bell, a coiled loop, and a braided crimson cord wrap. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-bard-horn</title>
+  <g transform="translate(-4 6) translate(128 128) scale(0.88) translate(-128 -128)">
+  <path d="M50 50 H170 A31 31 0 0 1 170 112 H86 A31 31 0 0 0 86 174 H150" fill="none" stroke="#1c161e" stroke-width="28" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M50 50 H170 A31 31 0 0 1 170 112 H86 A31 31 0 0 0 86 174 H150" fill="none" stroke="#a88040" stroke-width="18" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M50 50 H170 A31 31 0 0 1 170 112 H86 A31 31 0 0 0 86 174 H150" fill="none" stroke="#d4aa58" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" transform="translate(0 -5)"/>
+  <path d="M50 50 H170 A31 31 0 0 1 170 112 H86 A31 31 0 0 0 86 174 H150" fill="none" stroke="#6a4a24" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" transform="translate(0 6)" opacity="0.8"/>
+  <path d="M26 36 H48 L58 44 V56 L48 64 H26 Q18 50 26 36 Z" fill="#d4aa58" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M30 40 H46 L52 46 H30 Z" fill="#f0d890" opacity="0.9"/>
+  <path d="M96 38 L104 62" fill="none" stroke="#1c161e" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M96 38 L104 62" fill="none" stroke="#c42438" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M105 38 L113 62" fill="none" stroke="#1c161e" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M105 38 L113 62" fill="none" stroke="#c42438" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M114 38 L122 62" fill="none" stroke="#1c161e" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M114 38 L122 62" fill="none" stroke="#c42438" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M123 38 L131 62" fill="none" stroke="#1c161e" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M123 38 L131 62" fill="none" stroke="#c42438" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M132 38 L140 62" fill="none" stroke="#1c161e" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M132 38 L140 62" fill="none" stroke="#c42438" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M141 38 L149 62" fill="none" stroke="#1c161e" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M141 38 L149 62" fill="none" stroke="#c42438" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M150 38 L158 62" fill="none" stroke="#1c161e" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M150 38 L158 62" fill="none" stroke="#c42438" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M92 40 H160" fill="none" stroke="#ee5a6a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+  <path d="M160 56 C176 66 178 78 170 92" fill="none" stroke="#1c161e" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M160 56 C176 66 178 78 170 92" fill="none" stroke="#c42438" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M162 90 H178 L180 108 H160 Z" fill="#c42438" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M148 160 Q196 160 232 138 Q246 174 232 210 Q196 188 148 188 Z" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <path d="M154 164 Q196 164 226 146 Q232 156 234 164 Q196 174 154 174 Z" fill="#f0d890" opacity="0.85"/>
+  <path d="M154 184 Q196 182 228 202 L232 196 Q196 182 154 180 Z" fill="#6a4a24" opacity="0.6"/>
+  <ellipse cx="236" cy="174" rx="11" ry="37" fill="#d4aa58" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <ellipse cx="238" cy="174" rx="6" ry="29" fill="#3a2418" />
+  <path d="M232 150 Q226 172 232 198" fill="none" stroke="#f0d890" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" opacity="0.9"/>
+  </g>
+</svg>

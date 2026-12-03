@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-scribe-cartography-icons",
+  "family": "scribe-cartography-icons",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "inventory icon visual-center on an untrimmed 256x256 canvas",
+  "layout": "icons/<name>.svg + icons/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and carry their own listing",
+  "items": [
+    {
+      "id": "icon-scribe-brass-caliper",
+      "kind": "icon",
+      "function": "hinged two-legged brass cartographer map dividers caliper with a round pivot head and curved legs opening downward in a clean A shape",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-scribe-brass-caliper.svg",
+      "png": "icons/icon-scribe-brass-caliper.png",
+      "sha256_svg": "e6310835ce8e643e1fe87a9129e1e7007a55a0e5f1277c83a0f88e812a5824c6",
+      "bytes_svg": 5559,
+      "sha256_png": "49a5a91a2ef6f213f1ad2e3b51a6e6a17f5d2aec1a346e6bdfb6bcf92d263fea",
+      "bytes_png": 15666
+    },
+    {
+      "id": "icon-scribe-inkwell-pot",
+      "kind": "icon",
+      "function": "faceted glass and brass scriptorium inkwell filled with deep midnight-blue ink, a hinged brass lid flipped open, and a subtle glass glint",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-scribe-inkwell-pot.svg",
+      "png": "icons/icon-scribe-inkwell-pot.png",
+      "sha256_svg": "3cb9ad231a7dc46df4a7127045279b01c3cfa46d94e9efaca5e7d9e24fc60c38",
+      "bytes_svg": 3245,
+      "sha256_png": "54a28d058d7978404e067d4b4ea36eab00eccd88dcf36d7307736ebe2eaa2a58",
+      "bytes_png": 13558
+    },
+    {
+      "id": "icon-scribe-quill-feather",
+      "kind": "icon",
+      "function": "graceful diagonal ivory and gold goose quill pen with neatly notched feather barbs and a dark ink-dipped nib tip",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-scribe-quill-feather.svg",
+      "png": "icons/icon-scribe-quill-feather.png",
+      "sha256_svg": "b1a5e93cadf60eaffaaad499ab22289d0a6a45bdfcfccc4af980d7586691bedb",
+      "bytes_svg": 12693,
+      "sha256_png": "e2936f3ed1b1ee743e5ede25f0effa1e892aaface5af4ee9e93eefafbc4cc2a3",
+      "bytes_png": 31309
+    },
+    {
+      "id": "icon-scribe-rolled-map",
+      "kind": "icon",
+      "function": "partially unrolled warm cream parchment chart tied with a single crimson ribbon band, showing a tiny curved coastline line and three mountain peaks",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-scribe-rolled-map.svg",
+      "png": "icons/icon-scribe-rolled-map.png",
+      "sha256_svg": "66021f43bedf4087161dcd8cc3079110e35ca67aed08717512b4be01ff6b9530",
+      "bytes_svg": 3516,
+      "sha256_png": "25a7c15453de7eb91f10041af6e6568b98fd9d37cc37acf0c7fa3a22d5130cd6",
+      "bytes_png": 19449
+    },
+    {
+      "id": "icon-scribe-sand-shaker",
+      "kind": "icon",
+      "function": "classic turned brass pounce blotting sand shaker pot with a perforated domed lid and a small crescent of pale golden drying sand spilled beside its base",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-scribe-sand-shaker.svg",
+      "png": "icons/icon-scribe-sand-shaker.png",
+      "sha256_svg": "86ad75aa1ff42e6731531902bcb57bc430b0293b7cf65851cda76aa7ccd46a07",
+      "bytes_svg": 2997,
+      "sha256_png": "66ccd785cb205b5e4674a79d887fff05f96deebbeab3cf4ad3f1e3220d7358ab",
+      "bytes_png": 12896
+    },
+    {
+      "id": "icon-scribe-seal-stamp",
+      "kind": "icon",
+      "function": "turned walnut wood desk signet stamp handle with a flared brass collar and a round flat brass sealing base",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-scribe-seal-stamp.svg",
+      "png": "icons/icon-scribe-seal-stamp.png",
+      "sha256_svg": "edc547ec916dca77e6ce4d185199e3bf22871422cd5eed5d9f06ba74a190fcf0",
+      "bytes_svg": 3004,
+      "sha256_png": "e290400817da50fcf91662942faabf7c252844dd7cf6b47f63e5d6d70f531e8a",
+      "bytes_png": 12888
+    },
+    {
+      "id": "icon-scribe-vellum-book",
+      "kind": "icon",
+      "function": "angled thick leather-bound ledger journal in deep burgundy with brass corner guards, a ribbed spine, and warm cream page edges",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-scribe-vellum-book.svg",
+      "png": "icons/icon-scribe-vellum-book.png",
+      "sha256_svg": "839bf4872316e706c4adc6dcd57c1a42721ebc60838dd71f43e6fb31c4c9066e",
+      "bytes_svg": 4175,
+      "sha256_png": "f37940d1474032bb906894bc2e4387c773ce869de3a858636bf84e10c8cef8a3",
+      "bytes_png": 17060
+    },
+    {
+      "id": "icon-scribe-wax-seal",
+      "kind": "icon",
+      "function": "plump round crimson sealing wax medallion stamped with a raised six-petal rosette center and a scalloped organic wax rim with drips",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-scribe-wax-seal.svg",
+      "png": "icons/icon-scribe-wax-seal.png",
+      "sha256_svg": "b0c3c65fc490aec71b80a1e825b109b95bdd32eeaf7d01b94db3b4b5f3b038d4",
+      "bytes_svg": 6522,
+      "sha256_png": "0f2126a4c99e13839d7341debfbb7d759af2ef433af1e9851ed187d477451ac5",
+      "bytes_png": 24020
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "5d881ec568d72bc21c3162e47c3f13ec1bc196be2d99fba67d8bdcdb6d37a47b",
+      "bytes": 2541
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "08ff318593cedd803fcd74637c000d6af40f1560046f6c35fcd2002db26381af",
+      "bytes": 988
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "ddcdd6b4ede8d900806eecc63b867f987fcd8311c342c21a89ae9cc06cd19c77",
+      "bytes": 3626
+    },
+    {
+      "path": "icons/icon-scribe-brass-caliper.png",
+      "sha256": "49a5a91a2ef6f213f1ad2e3b51a6e6a17f5d2aec1a346e6bdfb6bcf92d263fea",
+      "bytes": 15666
+    },
+    {
+      "path": "icons/icon-scribe-brass-caliper.svg",
+      "sha256": "e6310835ce8e643e1fe87a9129e1e7007a55a0e5f1277c83a0f88e812a5824c6",
+      "bytes": 5559
+    },
+    {
+      "path": "icons/icon-scribe-inkwell-pot.png",
+      "sha256": "54a28d058d7978404e067d4b4ea36eab00eccd88dcf36d7307736ebe2eaa2a58",
+      "bytes": 13558
+    },
+    {
+      "path": "icons/icon-scribe-inkwell-pot.svg",
+      "sha256": "3cb9ad231a7dc46df4a7127045279b01c3cfa46d94e9efaca5e7d9e24fc60c38",
+      "bytes": 3245
+    },
+    {
+      "path": "icons/icon-scribe-quill-feather.png",
+      "sha256": "e2936f3ed1b1ee743e5ede25f0effa1e892aaface5af4ee9e93eefafbc4cc2a3",
+      "bytes": 31309
+    },
+    {
+      "path": "icons/icon-scribe-quill-feather.svg",
+      "sha256": "b1a5e93cadf60eaffaaad499ab22289d0a6a45bdfcfccc4af980d7586691bedb",
+      "bytes": 12693
+    },
+    {
+      "path": "icons/icon-scribe-rolled-map.png",
+      "sha256": "25a7c15453de7eb91f10041af6e6568b98fd9d37cc37acf0c7fa3a22d5130cd6",
+      "bytes": 19449
+    },
+    {
+      "path": "icons/icon-scribe-rolled-map.svg",
+      "sha256": "66021f43bedf4087161dcd8cc3079110e35ca67aed08717512b4be01ff6b9530",
+      "bytes": 3516
+    },
+    {
+      "path": "icons/icon-scribe-sand-shaker.png",
+      "sha256": "66ccd785cb205b5e4674a79d887fff05f96deebbeab3cf4ad3f1e3220d7358ab",
+      "bytes": 12896
+    },
+    {
+      "path": "icons/icon-scribe-sand-shaker.svg",
+      "sha256": "86ad75aa1ff42e6731531902bcb57bc430b0293b7cf65851cda76aa7ccd46a07",
+      "bytes": 2997
+    },
+    {
+      "path": "icons/icon-scribe-seal-stamp.png",
+      "sha256": "e290400817da50fcf91662942faabf7c252844dd7cf6b47f63e5d6d70f531e8a",
+      "bytes": 12888
+    },
+    {
+      "path": "icons/icon-scribe-seal-stamp.svg",
+      "sha256": "edc547ec916dca77e6ce4d185199e3bf22871422cd5eed5d9f06ba74a190fcf0",
+      "bytes": 3004
+    },
+    {
+      "path": "icons/icon-scribe-vellum-book.png",
+      "sha256": "f37940d1474032bb906894bc2e4387c773ce869de3a858636bf84e10c8cef8a3",
+      "bytes": 17060
+    },
+    {
+      "path": "icons/icon-scribe-vellum-book.svg",
+      "sha256": "839bf4872316e706c4adc6dcd57c1a42721ebc60838dd71f43e6fb31c4c9066e",
+      "bytes": 4175
+    },
+    {
+      "path": "icons/icon-scribe-wax-seal.png",
+      "sha256": "0f2126a4c99e13839d7341debfbb7d759af2ef433af1e9851ed187d477451ac5",
+      "bytes": 24020
+    },
+    {
+      "path": "icons/icon-scribe-wax-seal.svg",
+      "sha256": "b0c3c65fc490aec71b80a1e825b109b95bdd32eeaf7d01b94db3b4b5f3b038d4",
+      "bytes": 6522
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "aaa030b96e7e479901aa69a15b5473238d1a24c0d9cf6d187c4dcf056b7ae2aa",
+      "bytes": 219417
+    }
+  ]
+}

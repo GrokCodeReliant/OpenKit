@@ -1,0 +1,311 @@
+{
+  "pack": "openkit-tiles-forest-glade",
+  "family": "tiles-forest-glade",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "tiling_convention": "world-grid tiles on an untrimmed 256x256 canvas; seamless-xy tiles wrap on both axes, seamless-x tiles wrap on the horizontal axis, overlay tiles keep alpha for placement on any floor; not inventory icons",
+  "layout": "tiles/<name>.svg + tiles/<name>.png; sheet/CONTACT_SHEET.png; sheet/SEAM_PREVIEW.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and are not listed in files[]",
+  "items": [
+    {
+      "id": "tile-forest-grass-lush",
+      "kind": "tile",
+      "function": "seamless lush woodland meadow grass with tufted blades and clover",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-forest-grass-lush.svg",
+      "png": "tiles/tile-forest-grass-lush.png",
+      "sha256_svg": "afef76ad639adb5a8d67ca701c66db75212816d66452cd794d35fda1a507c272",
+      "bytes_svg": 195606,
+      "sha256_png": "1702c56ea308f612aa44f566759e698eca425c88a4b9d5a1095fb585b8fa6f9b",
+      "bytes_png": 61127
+    },
+    {
+      "id": "tile-forest-grass-wildflower",
+      "kind": "tile",
+      "function": "seamless forest grass scattered with tiny buttercup, daisy, and lavender blooms",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-forest-grass-wildflower.svg",
+      "png": "tiles/tile-forest-grass-wildflower.png",
+      "sha256_svg": "8dace8727ba478e0a57711e934d4cfdf428dbee881206c7796205b19303bfd6a",
+      "bytes_svg": 196056,
+      "sha256_png": "5663004805fcd7108c9a377f2724f409c3b02ce1d723aa26cd0bb61f36bd8b5f",
+      "bytes_png": 54939
+    },
+    {
+      "id": "tile-forest-soil-trail",
+      "kind": "tile",
+      "function": "seamless packed earthen forest path with scattered pebbles, twigs, and dry cracks",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-forest-soil-trail.svg",
+      "png": "tiles/tile-forest-soil-trail.png",
+      "sha256_svg": "92933025ae08bf91cf5fd6e3af7e3a64f83396cc4d4b8a45a49bee237552e152",
+      "bytes_svg": 104943,
+      "sha256_png": "7a8e2ded747d72cb82fa7c856884226c8b803f1367b44fce988f114094da9ee8",
+      "bytes_png": 46176
+    },
+    {
+      "id": "tile-forest-moss-floor",
+      "kind": "tile",
+      "function": "seamless deep mossy woodland floor with fallen oak leaves and pine needles",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-forest-moss-floor.svg",
+      "png": "tiles/tile-forest-moss-floor.png",
+      "sha256_svg": "ec1f3324a2b15f1649f8e1d2930fa9c35e63e6edb61416e90b90c339585581a0",
+      "bytes_svg": 175678,
+      "sha256_png": "a9957dd762961e9aebae28897d20a212f5b450d2947a2702dc0f28c458f7a5ee",
+      "bytes_png": 60184
+    },
+    {
+      "id": "tile-forest-brook-water",
+      "kind": "tile",
+      "function": "seamless clear woodland stream water with gentle current streaks and pebble hints",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-forest-brook-water.svg",
+      "png": "tiles/tile-forest-brook-water.png",
+      "sha256_svg": "399f6ff07af11503d1e48e91eb04f2dabf5d4185f9ade286f7c6833b8be39ad0",
+      "bytes_svg": 111347,
+      "sha256_png": "28f36b2ce5a7cd4af7f6d79beef4e60c20155f5cfe5f2f020ad1738e1af5966b",
+      "bytes_png": 46417
+    },
+    {
+      "id": "tile-forest-brook-bank",
+      "kind": "tile",
+      "function": "grassy bank with an earthen lip on a transparent ground, meeting clear brook water that settles to the brook-water colour at the bottom edge; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-forest-brook-bank.svg",
+      "png": "tiles/tile-forest-brook-bank.png",
+      "sha256_svg": "913af320b857a1848d5f7a3cdbd6fdc3ab406bfbd6353e318f5241ddd5533f68",
+      "bytes_svg": 106306,
+      "sha256_png": "702de61cb537475bbcb2b9e79e54095d7317118720d5cd9b237907db96c62b90",
+      "bytes_png": 37246
+    },
+    {
+      "id": "tile-forest-canopy-top",
+      "kind": "tile",
+      "function": "seamless dense layered oak-leaf canopy for impassable tree walls",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-forest-canopy-top.svg",
+      "png": "tiles/tile-forest-canopy-top.png",
+      "sha256_svg": "7b242d5a1418d20918db0de1704024ce3c24f2845cc5b039801629e2432ab299",
+      "bytes_svg": 183024,
+      "sha256_png": "71886d42d92dc394b74546b06bf4ef00bdc00894a291d1d16f250e872dc65711",
+      "bytes_png": 85135
+    },
+    {
+      "id": "tile-forest-cliff-hedge",
+      "kind": "tile",
+      "function": "seamless mossy earth embankment face with ledges, tangled roots, and embedded stones",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-forest-cliff-hedge.svg",
+      "png": "tiles/tile-forest-cliff-hedge.png",
+      "sha256_svg": "599cb3258937e6540028c2c707b6de88aae04c1544efe6583658a3053325b0a1",
+      "bytes_svg": 224682,
+      "sha256_png": "8408f85aa84262019da1fa68d942f68662c243b00fbd695d82d0c766aacd830c",
+      "bytes_png": 77359
+    },
+    {
+      "id": "tile-forest-canopy-corner",
+      "kind": "tile",
+      "function": "outer forest canopy corner with a rounded, leaf-scalloped transparent top-left; the right and bottom edges carry the canopy-top leaves",
+      "tiling": "edge-piece",
+      "svg": "tiles/tile-forest-canopy-corner.svg",
+      "png": "tiles/tile-forest-canopy-corner.png",
+      "sha256_svg": "37d240f21edbd86acd52c33ae3036b0b3007786e55813b6e610546d2a7f2909b",
+      "bytes_svg": 187867,
+      "sha256_png": "32f1029795f5fafc335b3f639892dc9629f79109ee6df6235b2c0bc0a6389a98",
+      "bytes_png": 82959
+    },
+    {
+      "id": "tile-forest-fern-cluster",
+      "kind": "tile",
+      "function": "vibrant green fern fronds with a small toadstool cluster on a transparent ground; a floor overlay",
+      "tiling": "overlay",
+      "svg": "tiles/tile-forest-fern-cluster.svg",
+      "png": "tiles/tile-forest-fern-cluster.png",
+      "sha256_svg": "4d22ef5ce116d14b903cf1b26a7d4f2734affa21ddfd833c285274e6e0ae665e",
+      "bytes_svg": 120733,
+      "sha256_png": "a71c30c51dc3acb45f47a1789064fb1932dfcbc7249590fd55f91e1e03a7c62d",
+      "bytes_png": 64098
+    },
+    {
+      "id": "tile-forest-fallen-log",
+      "kind": "tile",
+      "function": "mossy weathered fallen oak trunk with bark ridges, a cut end with growth rings, and a branch stub on a transparent ground; a floor overlay",
+      "tiling": "overlay",
+      "svg": "tiles/tile-forest-fallen-log.svg",
+      "png": "tiles/tile-forest-fallen-log.png",
+      "sha256_svg": "9e3c64474848be7ceb935e5d0ffa2baf2c9564d755514d9d8efaab88a0b1d051",
+      "bytes_svg": 28962,
+      "sha256_png": "1e9823f617ff75fba5690ec24c05b6cb3ef9a9d6c9dce9d7372ac3ec6daf0769",
+      "bytes_png": 25288
+    },
+    {
+      "id": "tile-forest-footbridge",
+      "kind": "tile",
+      "function": "rustic timber-plank footbridge on two round beams, lashed with twine, over a transparent gap; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-forest-footbridge.svg",
+      "png": "tiles/tile-forest-footbridge.png",
+      "sha256_svg": "2b88d1e02eeb0c0d659ef6e91be17a13b019ca5d50d002f04ced18aba930a5b7",
+      "bytes_svg": 45747,
+      "sha256_png": "d29d9b818e8723dfdd2611cfd107a092d4cc6cf4c1f94f5f09c73c0a08a44ffa",
+      "bytes_png": 22615
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "2c76c62a254fef29d1bb51cfca8a0b3b5c4d6989025f4cab19ace27229511d82",
+      "bytes": 77
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "cefe9eca04c59fd0b846f9bdb06f59feeed37115dc347dbf6d7bdb6b0bafd44a",
+      "bytes": 4360
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "4e530889b11614c12f2e98ab8b35ace7feeed73b1f716332f10b0d448d329d58",
+      "bytes": 1263
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "c0c3ccd7595194ed5381e7d45511a4b8a47a7580f5707f104478a6c70ebf56a0",
+      "bytes": 4153
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "c0b3e90bdc3dca5b7fdc2b01bdd56ce1b657c290481402d924e9f50e46cd3cb4",
+      "bytes": 623696
+    },
+    {
+      "path": "sheet/SEAM_PREVIEW.png",
+      "sha256": "da24bda8e0a0d2a8885f229f5d5d7cdc555f8bab3348a34f20b70b95b24885d4",
+      "bytes": 745585
+    },
+    {
+      "path": "tiles/tile-forest-brook-bank.png",
+      "sha256": "702de61cb537475bbcb2b9e79e54095d7317118720d5cd9b237907db96c62b90",
+      "bytes": 37246
+    },
+    {
+      "path": "tiles/tile-forest-brook-bank.svg",
+      "sha256": "913af320b857a1848d5f7a3cdbd6fdc3ab406bfbd6353e318f5241ddd5533f68",
+      "bytes": 106306
+    },
+    {
+      "path": "tiles/tile-forest-brook-water.png",
+      "sha256": "28f36b2ce5a7cd4af7f6d79beef4e60c20155f5cfe5f2f020ad1738e1af5966b",
+      "bytes": 46417
+    },
+    {
+      "path": "tiles/tile-forest-brook-water.svg",
+      "sha256": "399f6ff07af11503d1e48e91eb04f2dabf5d4185f9ade286f7c6833b8be39ad0",
+      "bytes": 111347
+    },
+    {
+      "path": "tiles/tile-forest-canopy-corner.png",
+      "sha256": "32f1029795f5fafc335b3f639892dc9629f79109ee6df6235b2c0bc0a6389a98",
+      "bytes": 82959
+    },
+    {
+      "path": "tiles/tile-forest-canopy-corner.svg",
+      "sha256": "37d240f21edbd86acd52c33ae3036b0b3007786e55813b6e610546d2a7f2909b",
+      "bytes": 187867
+    },
+    {
+      "path": "tiles/tile-forest-canopy-top.png",
+      "sha256": "71886d42d92dc394b74546b06bf4ef00bdc00894a291d1d16f250e872dc65711",
+      "bytes": 85135
+    },
+    {
+      "path": "tiles/tile-forest-canopy-top.svg",
+      "sha256": "7b242d5a1418d20918db0de1704024ce3c24f2845cc5b039801629e2432ab299",
+      "bytes": 183024
+    },
+    {
+      "path": "tiles/tile-forest-cliff-hedge.png",
+      "sha256": "8408f85aa84262019da1fa68d942f68662c243b00fbd695d82d0c766aacd830c",
+      "bytes": 77359
+    },
+    {
+      "path": "tiles/tile-forest-cliff-hedge.svg",
+      "sha256": "599cb3258937e6540028c2c707b6de88aae04c1544efe6583658a3053325b0a1",
+      "bytes": 224682
+    },
+    {
+      "path": "tiles/tile-forest-fallen-log.png",
+      "sha256": "1e9823f617ff75fba5690ec24c05b6cb3ef9a9d6c9dce9d7372ac3ec6daf0769",
+      "bytes": 25288
+    },
+    {
+      "path": "tiles/tile-forest-fallen-log.svg",
+      "sha256": "9e3c64474848be7ceb935e5d0ffa2baf2c9564d755514d9d8efaab88a0b1d051",
+      "bytes": 28962
+    },
+    {
+      "path": "tiles/tile-forest-fern-cluster.png",
+      "sha256": "a71c30c51dc3acb45f47a1789064fb1932dfcbc7249590fd55f91e1e03a7c62d",
+      "bytes": 64098
+    },
+    {
+      "path": "tiles/tile-forest-fern-cluster.svg",
+      "sha256": "4d22ef5ce116d14b903cf1b26a7d4f2734affa21ddfd833c285274e6e0ae665e",
+      "bytes": 120733
+    },
+    {
+      "path": "tiles/tile-forest-footbridge.png",
+      "sha256": "d29d9b818e8723dfdd2611cfd107a092d4cc6cf4c1f94f5f09c73c0a08a44ffa",
+      "bytes": 22615
+    },
+    {
+      "path": "tiles/tile-forest-footbridge.svg",
+      "sha256": "2b88d1e02eeb0c0d659ef6e91be17a13b019ca5d50d002f04ced18aba930a5b7",
+      "bytes": 45747
+    },
+    {
+      "path": "tiles/tile-forest-grass-lush.png",
+      "sha256": "1702c56ea308f612aa44f566759e698eca425c88a4b9d5a1095fb585b8fa6f9b",
+      "bytes": 61127
+    },
+    {
+      "path": "tiles/tile-forest-grass-lush.svg",
+      "sha256": "afef76ad639adb5a8d67ca701c66db75212816d66452cd794d35fda1a507c272",
+      "bytes": 195606
+    },
+    {
+      "path": "tiles/tile-forest-grass-wildflower.png",
+      "sha256": "5663004805fcd7108c9a377f2724f409c3b02ce1d723aa26cd0bb61f36bd8b5f",
+      "bytes": 54939
+    },
+    {
+      "path": "tiles/tile-forest-grass-wildflower.svg",
+      "sha256": "8dace8727ba478e0a57711e934d4cfdf428dbee881206c7796205b19303bfd6a",
+      "bytes": 196056
+    },
+    {
+      "path": "tiles/tile-forest-moss-floor.png",
+      "sha256": "a9957dd762961e9aebae28897d20a212f5b450d2947a2702dc0f28c458f7a5ee",
+      "bytes": 60184
+    },
+    {
+      "path": "tiles/tile-forest-moss-floor.svg",
+      "sha256": "ec1f3324a2b15f1649f8e1d2930fa9c35e63e6edb61416e90b90c339585581a0",
+      "bytes": 175678
+    },
+    {
+      "path": "tiles/tile-forest-soil-trail.png",
+      "sha256": "7a8e2ded747d72cb82fa7c856884226c8b803f1367b44fce988f114094da9ee8",
+      "bytes": 46176
+    },
+    {
+      "path": "tiles/tile-forest-soil-trail.svg",
+      "sha256": "92933025ae08bf91cf5fd6e3af7e3a64f83396cc4d4b8a45a49bee237552e152",
+      "bytes": 104943
+    }
+  ]
+}

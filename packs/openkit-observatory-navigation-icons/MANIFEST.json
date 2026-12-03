@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-observatory-navigation-icons",
+  "family": "observatory-navigation-icons",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "inventory icon visual-center on untrimmed 256x256 canvas; not an engine ground-plane pivot",
+  "layout": "icons/<name>.svg + icons/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and are not listed in files[]",
+  "items": [
+    {
+      "id": "icon-nav-astrolabe",
+      "kind": "icon",
+      "function": "brass astrolabe with a suspension ring, a ticked limb, an offset rete ring, and a sweeping S-shaped alidade",
+      "alignment": "visual-center on untrimmed 256x256; not engine ground pivot",
+      "svg": "icons/icon-nav-astrolabe.svg",
+      "png": "icons/icon-nav-astrolabe.png",
+      "sha256_svg": "504dd07a0dd837602f591d6eacc91f6d9c8e37fc9f2b16a9fbd3b0800c2bcc74",
+      "bytes_svg": 6603,
+      "sha256_png": "36bd08d82a5dc8cf2d49d588e1b713e82757143bb2c15d2c5e6a5473797dce7f",
+      "bytes_png": 27422
+    },
+    {
+      "id": "icon-nav-spyglass",
+      "kind": "icon",
+      "function": "extended brass and leather handheld telescope angled diagonally with a glass lens glare",
+      "alignment": "visual-center on untrimmed 256x256; not engine ground pivot",
+      "svg": "icons/icon-nav-spyglass.svg",
+      "png": "icons/icon-nav-spyglass.png",
+      "sha256_svg": "8be10db220248768742f66458acdabf6e76917d59992361ff71c0871a7c41983",
+      "bytes_svg": 2744,
+      "sha256_png": "1499bc433ae3320779185d670d7cd1e682e85613f23e506d1a67ad4f97ebb8c8",
+      "bytes_png": 15114
+    },
+    {
+      "id": "icon-nav-star-chart",
+      "kind": "icon",
+      "function": "unrolled parchment scroll with a navy celestial panel, dotted constellation curves, and a wax seal on a ribbon tab",
+      "alignment": "visual-center on untrimmed 256x256; not engine ground pivot",
+      "svg": "icons/icon-nav-star-chart.svg",
+      "png": "icons/icon-nav-star-chart.png",
+      "sha256_svg": "9dd9cc2046e6135b1b5e34f24703ffec1a241cf0b03c768e0d112ba12242a63c",
+      "bytes_svg": 4087,
+      "sha256_png": "5a87f33736628dc533a87a90713032cc501fe142c93bccdf166a5f44ba29d622",
+      "bytes_png": 11021
+    },
+    {
+      "id": "icon-nav-orrery",
+      "kind": "icon",
+      "function": "compact brass tabletop planetary model on a turned pedestal with three tilted rings and three small spheres",
+      "alignment": "visual-center on untrimmed 256x256; not engine ground pivot",
+      "svg": "icons/icon-nav-orrery.svg",
+      "png": "icons/icon-nav-orrery.png",
+      "sha256_svg": "bfdd6c31c2a544faf840db1064ca381cad854e3bdf82a50a0b7985989ad3c05e",
+      "bytes_svg": 3363,
+      "sha256_png": "5815c0900f305dfd809656926139db1ed85c928b608982411786242be2355c1b",
+      "bytes_png": 22217
+    },
+    {
+      "id": "icon-nav-sundial",
+      "kind": "icon",
+      "function": "octagonal stone dial plate in three-quarter view with a brass ring, etched hour ticks, and a slanted brass gnomon",
+      "alignment": "visual-center on untrimmed 256x256; not engine ground pivot",
+      "svg": "icons/icon-nav-sundial.svg",
+      "png": "icons/icon-nav-sundial.png",
+      "sha256_svg": "6a83abaa88c439b1846162a1cb4ec5bd334ffacf65bfdfe91cbb68569b94f61c",
+      "bytes_svg": 5699,
+      "sha256_png": "7a53a74da8175477533d6834490b2a4ce7568be9f93f1684fbca5070ba41618f",
+      "bytes_png": 13851
+    },
+    {
+      "id": "icon-nav-sextant",
+      "kind": "icon",
+      "function": "brass sextant with a curved graduated limb, an index arm, an eyepiece tube, and a prism housing",
+      "alignment": "visual-center on untrimmed 256x256; not engine ground pivot",
+      "svg": "icons/icon-nav-sextant.svg",
+      "png": "icons/icon-nav-sextant.png",
+      "sha256_svg": "7c96d6c4f35f8fbeda7d7a0f793f778d9a0486b0ad7e6eb5e27a007511014b5d",
+      "bytes_svg": 5154,
+      "sha256_png": "6a702b6088812a796488457b6ba4b527cfe03865b98aaf3a5b92ef7883b12c65",
+      "bytes_png": 18799
+    },
+    {
+      "id": "icon-nav-hourglass",
+      "kind": "icon",
+      "function": "walnut and brass hourglass frame with two glass bulbs and amber sand pouring through the waist",
+      "alignment": "visual-center on untrimmed 256x256; not engine ground pivot",
+      "svg": "icons/icon-nav-hourglass.svg",
+      "png": "icons/icon-nav-hourglass.png",
+      "sha256_svg": "f463b9104c941284e62d759379e17e85512b530c5d92d79a27e24da1e8abf88a",
+      "bytes_svg": 3986,
+      "sha256_png": "d2b84192c0df2b0a52bef9d3f6674826e163b6209ca492c21c0c28546e275f17",
+      "bytes_png": 13095
+    },
+    {
+      "id": "icon-nav-celestial-globe",
+      "kind": "icon",
+      "function": "tilted indigo celestial sphere in a brass meridian ring and horizon cradle on a turned wooden base, with a gilded ecliptic band and star dots",
+      "alignment": "visual-center on untrimmed 256x256; not engine ground pivot",
+      "svg": "icons/icon-nav-celestial-globe.svg",
+      "png": "icons/icon-nav-celestial-globe.png",
+      "sha256_svg": "c60a00428426119f705edcecc82572be4f7aad96893738348361772b9a77481d",
+      "bytes_svg": 4092,
+      "sha256_png": "850f11b6ffdddd3a44b57aa4fc9f0cfff6ab89650e48f2a766d50a2e7788c3a2",
+      "bytes_png": 28819
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "877d1369e9c2f7dfb43f78236932e7191cb319063c4cc8f3631e2bcec0b5bb4f",
+      "bytes": 2280
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "d1b361cab4c94920f0e4129d35d06c1f3be08c976de2a7a8708fb40c8d7a4f7f",
+      "bytes": 980
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "2a620f1fb61ef96b706b30d6e8c369e73da68936fe355191ba7069d96f63a726",
+      "bytes": 3028
+    },
+    {
+      "path": "icons/icon-nav-astrolabe.png",
+      "sha256": "36bd08d82a5dc8cf2d49d588e1b713e82757143bb2c15d2c5e6a5473797dce7f",
+      "bytes": 27422
+    },
+    {
+      "path": "icons/icon-nav-astrolabe.svg",
+      "sha256": "504dd07a0dd837602f591d6eacc91f6d9c8e37fc9f2b16a9fbd3b0800c2bcc74",
+      "bytes": 6603
+    },
+    {
+      "path": "icons/icon-nav-celestial-globe.png",
+      "sha256": "850f11b6ffdddd3a44b57aa4fc9f0cfff6ab89650e48f2a766d50a2e7788c3a2",
+      "bytes": 28819
+    },
+    {
+      "path": "icons/icon-nav-celestial-globe.svg",
+      "sha256": "c60a00428426119f705edcecc82572be4f7aad96893738348361772b9a77481d",
+      "bytes": 4092
+    },
+    {
+      "path": "icons/icon-nav-hourglass.png",
+      "sha256": "d2b84192c0df2b0a52bef9d3f6674826e163b6209ca492c21c0c28546e275f17",
+      "bytes": 13095
+    },
+    {
+      "path": "icons/icon-nav-hourglass.svg",
+      "sha256": "f463b9104c941284e62d759379e17e85512b530c5d92d79a27e24da1e8abf88a",
+      "bytes": 3986
+    },
+    {
+      "path": "icons/icon-nav-orrery.png",
+      "sha256": "5815c0900f305dfd809656926139db1ed85c928b608982411786242be2355c1b",
+      "bytes": 22217
+    },
+    {
+      "path": "icons/icon-nav-orrery.svg",
+      "sha256": "bfdd6c31c2a544faf840db1064ca381cad854e3bdf82a50a0b7985989ad3c05e",
+      "bytes": 3363
+    },
+    {
+      "path": "icons/icon-nav-sextant.png",
+      "sha256": "6a702b6088812a796488457b6ba4b527cfe03865b98aaf3a5b92ef7883b12c65",
+      "bytes": 18799
+    },
+    {
+      "path": "icons/icon-nav-sextant.svg",
+      "sha256": "7c96d6c4f35f8fbeda7d7a0f793f778d9a0486b0ad7e6eb5e27a007511014b5d",
+      "bytes": 5154
+    },
+    {
+      "path": "icons/icon-nav-spyglass.png",
+      "sha256": "1499bc433ae3320779185d670d7cd1e682e85613f23e506d1a67ad4f97ebb8c8",
+      "bytes": 15114
+    },
+    {
+      "path": "icons/icon-nav-spyglass.svg",
+      "sha256": "8be10db220248768742f66458acdabf6e76917d59992361ff71c0871a7c41983",
+      "bytes": 2744
+    },
+    {
+      "path": "icons/icon-nav-star-chart.png",
+      "sha256": "5a87f33736628dc533a87a90713032cc501fe142c93bccdf166a5f44ba29d622",
+      "bytes": 11021
+    },
+    {
+      "path": "icons/icon-nav-star-chart.svg",
+      "sha256": "9dd9cc2046e6135b1b5e34f24703ffec1a241cf0b03c768e0d112ba12242a63c",
+      "bytes": 4087
+    },
+    {
+      "path": "icons/icon-nav-sundial.png",
+      "sha256": "7a53a74da8175477533d6834490b2a4ce7568be9f93f1684fbca5070ba41618f",
+      "bytes": 13851
+    },
+    {
+      "path": "icons/icon-nav-sundial.svg",
+      "sha256": "6a83abaa88c439b1846162a1cb4ec5bd334ffacf65bfdfe91cbb68569b94f61c",
+      "bytes": 5699
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "67f7badd56f56b3b420dac9283404a963696936e9d368dfc58deb66df2536f28",
+      "bytes": 230055
+    }
+  ]
+}

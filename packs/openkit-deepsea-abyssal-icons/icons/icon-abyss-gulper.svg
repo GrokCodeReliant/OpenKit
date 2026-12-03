@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-abyss-gulper">
+  <!-- Open Kit CC0 original geometry: gulper eel with an enormous violet pouch jaw open wide, a tiny head and a long whip tail curling to a glowing magenta tip. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-abyss-gulper</title>
+  <g transform="translate(4 -8)">
+  <path d="M118 132 C150 140 182 150 204 170 C224 190 214 214 194 212 C178 210 176 192 190 186" fill="none" stroke="#1c161e" stroke-width="18" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M118 132 C150 140 182 150 204 170 C224 190 214 214 194 212 C178 210 176 192 190 186" fill="none" stroke="#6a5aa0" stroke-width="10" stroke-linejoin="round" stroke-linecap="round" />
+  <circle cx="192" cy="186" r="12" fill="#ff8ac8" opacity="0.5"/>
+  <circle cx="192" cy="186" r="6" fill="#e03a98" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  <path d="M118 120 C102 104 80 70 40 58 C30 96 32 150 44 186 C80 174 104 150 118 140 Z" fill="#6a5aa0" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M112 124 C98 112 78 88 50 76 C46 106 48 146 56 172 C82 160 100 146 112 134 Z" fill="#1a1236" />
+  <path d="M112 124 C98 112 78 88 50 76" fill="none" stroke="#a090d8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M112 134 C100 146 82 160 56 172" fill="none" stroke="#a090d8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M106 116 C118 112 134 118 136 130 C134 140 120 146 108 140 Z" fill="#6a5aa0" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <circle cx="116" cy="122" r="5" fill="#e8f8ff" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" />
+  <circle cx="116" cy="122" r="2" fill="#1c161e" />
+  <circle cx="64" cy="120" r="3" fill="#9af2ff" opacity="0.8"/>
+  <circle cx="80" cy="132" r="2.4" fill="#9af2ff" opacity="0.8"/>
+  </g>
+</svg>

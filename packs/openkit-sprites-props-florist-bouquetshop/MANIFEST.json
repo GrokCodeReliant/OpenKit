@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-sprites-props-florist-bouquetshop",
+  "family": "florist-bouquetshop-props",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "world-prop footing: floor-contact centre near x=128, y=216 on the untrimmed 256x256 canvas; pivot (128, 216); the soft contact shadow sits under the footing",
+  "layout": "sprites/<name>.svg + sprites/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and are listed in the checksum file",
+  "items": [
+    {
+      "id": "prop-florist-zinc-pailsteps",
+      "kind": "sprite",
+      "function": "stepped sage painted pine stand holding three galvanized zinc pails brimming with peonies tulips and sunflowers",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-florist-zinc-pailsteps.svg",
+      "png": "sprites/prop-florist-zinc-pailsteps.png",
+      "sha256_svg": "357b74aff7650936e3af0a25d964cfa3cb89d8493d55020818ff922c52c79eb9",
+      "bytes_svg": 8295,
+      "sha256_png": "79243eca8bc2fa440bccf51af7e1e7e3e29d68777699f122906c6f42b8c915cc",
+      "bytes_png": 18047
+    },
+    {
+      "id": "prop-florist-kraft-wrapdesk",
+      "kind": "sprite",
+      "function": "sage painted wrapping desk with a kraft paper roll dispenser at one end a tied kraft wrapped bouquet resting on top and a twine spool",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-florist-kraft-wrapdesk.svg",
+      "png": "sprites/prop-florist-kraft-wrapdesk.png",
+      "sha256_svg": "3f8170d1ad8d86364becc62666a4ba2e3b526b691b31fc5bffa563c7baf95da7",
+      "bytes_svg": 3978,
+      "sha256_png": "74b9ed14da35a45538805dd95667fe082e6ae38c12d60d2dd694b872af6a0ce1",
+      "bytes_png": 7079
+    },
+    {
+      "id": "prop-florist-orchid-staircase",
+      "kind": "sprite",
+      "function": "whitewashed pine A shaped orchid staircase with three narrowing shelves of potted orchids in terracotta and zinc pots",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-florist-orchid-staircase.svg",
+      "png": "sprites/prop-florist-orchid-staircase.png",
+      "sha256_svg": "05171b16a7f78085513c9ee2b595fa7126a6ff211a2c410ce3fcb39da4be263f",
+      "bytes_svg": 22515,
+      "sha256_png": "429093bc55ee3dab1f9456150b22e1c8f2893834c40116da6319d9b93a13d6d6",
+      "bytes_png": 18204
+    },
+    {
+      "id": "prop-florist-cooler-closet",
+      "kind": "sprite",
+      "function": "tall sage painted chilled flower closet with a single pane glass door and two level shelves of vase arrangements",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-florist-cooler-closet.svg",
+      "png": "sprites/prop-florist-cooler-closet.png",
+      "sha256_svg": "7759e16545d9c918f310037ca81aabcade9ecac8a05ba20a4fb3e0dae5de2d7f",
+      "bytes_svg": 9616,
+      "sha256_png": "1288ed18f4288af33611cf664e47e52c1c39dcc2b562d802312e447a08494c54",
+      "bytes_png": 12773
+    },
+    {
+      "id": "prop-florist-stem-sinkboard",
+      "kind": "sprite",
+      "function": "pine stem conditioning sinkboard with a zinc lined sink of fresh water a brass gooseneck tap and trimmed stems laid parallel beside closed shears",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-florist-stem-sinkboard.svg",
+      "png": "sprites/prop-florist-stem-sinkboard.png",
+      "sha256_svg": "a6412c42c80c4fbf783369d6da5fc6717f06ec4f8d6c8958c63b1880dd78eb27",
+      "bytes_svg": 4463,
+      "sha256_png": "30934ea9d69ecd5ee68ff28f30e52b0c01c786dc6a8da59d4fbb921a4d568ed1",
+      "bytes_png": 5934
+    },
+    {
+      "id": "prop-florist-evergreen-hoopstand",
+      "kind": "sprite",
+      "function": "tall three leg pine display hoopstand holding a lush round evergreen wreath with peony blooms and red berry clusters hung from a ribbon",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-florist-evergreen-hoopstand.svg",
+      "png": "sprites/prop-florist-evergreen-hoopstand.png",
+      "sha256_svg": "9e13ce4200801b917de9a9fa993eb57015b96397b3e4274e94415e42ea96fa69",
+      "bytes_svg": 6136,
+      "sha256_png": "713c7e3b9884c3d6483380754eb201fa8594f347a429083d7bef6b4a77ac7edc",
+      "bytes_png": 20531
+    },
+    {
+      "id": "prop-florist-succulent-cloches",
+      "kind": "sprite",
+      "function": "round whitewashed pedestal table holding three glass cloches over potted succulents and a mossy bloom garden",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-florist-succulent-cloches.svg",
+      "png": "sprites/prop-florist-succulent-cloches.png",
+      "sha256_svg": "154134dd6f2242bd4331ae2f604a7e681d18e9cfb272940a9e14033540c6437e",
+      "bytes_svg": 5371,
+      "sha256_png": "896fc5ed685a8347017a983947ebae9f0ffc7c557ee361ac2b0e87bd81762cdb",
+      "bytes_png": 12133
+    },
+    {
+      "id": "prop-florist-whitewash-dresser",
+      "kind": "sprite",
+      "function": "open whitewashed pine dresser with two level shelves of assorted glass and ceramic vases in coral lavender sage buttercup and ivory",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-florist-whitewash-dresser.svg",
+      "png": "sprites/prop-florist-whitewash-dresser.png",
+      "sha256_svg": "47fa6ea753d0e8f9638fbb52ce00c80b908c79debf0796d92c252e055f7bfcb1",
+      "bytes_svg": 6541,
+      "sha256_png": "b46ebb21f7a545bdd4a282a4353e2b1106f435381743ca931a6a98e7ca33da43",
+      "bytes_png": 12122
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "1771337626e38cc83a8e10283fb958af60da012d83d20ca8fb912abb41ddf31c",
+      "bytes": 2568
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "4df1810e95d818c4b7a2fc1c45e9d38f0a6a9c07dd5c2cc985e0236f67d32c90",
+      "bytes": 1044
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "a514aa9e6d62c16ea707ea3c201c7769a75ed2b4baace05114d7d430d6a792f6",
+      "bytes": 3718
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "6f3a46d9d3e01cd1ed697ed66c8970d63b1c9c1894afa670bf98160065ad06c5",
+      "bytes": 100623
+    },
+    {
+      "path": "sprites/prop-florist-cooler-closet.png",
+      "sha256": "1288ed18f4288af33611cf664e47e52c1c39dcc2b562d802312e447a08494c54",
+      "bytes": 12773
+    },
+    {
+      "path": "sprites/prop-florist-cooler-closet.svg",
+      "sha256": "7759e16545d9c918f310037ca81aabcade9ecac8a05ba20a4fb3e0dae5de2d7f",
+      "bytes": 9616
+    },
+    {
+      "path": "sprites/prop-florist-evergreen-hoopstand.png",
+      "sha256": "713c7e3b9884c3d6483380754eb201fa8594f347a429083d7bef6b4a77ac7edc",
+      "bytes": 20531
+    },
+    {
+      "path": "sprites/prop-florist-evergreen-hoopstand.svg",
+      "sha256": "9e13ce4200801b917de9a9fa993eb57015b96397b3e4274e94415e42ea96fa69",
+      "bytes": 6136
+    },
+    {
+      "path": "sprites/prop-florist-kraft-wrapdesk.png",
+      "sha256": "74b9ed14da35a45538805dd95667fe082e6ae38c12d60d2dd694b872af6a0ce1",
+      "bytes": 7079
+    },
+    {
+      "path": "sprites/prop-florist-kraft-wrapdesk.svg",
+      "sha256": "3f8170d1ad8d86364becc62666a4ba2e3b526b691b31fc5bffa563c7baf95da7",
+      "bytes": 3978
+    },
+    {
+      "path": "sprites/prop-florist-orchid-staircase.png",
+      "sha256": "429093bc55ee3dab1f9456150b22e1c8f2893834c40116da6319d9b93a13d6d6",
+      "bytes": 18204
+    },
+    {
+      "path": "sprites/prop-florist-orchid-staircase.svg",
+      "sha256": "05171b16a7f78085513c9ee2b595fa7126a6ff211a2c410ce3fcb39da4be263f",
+      "bytes": 22515
+    },
+    {
+      "path": "sprites/prop-florist-stem-sinkboard.png",
+      "sha256": "30934ea9d69ecd5ee68ff28f30e52b0c01c786dc6a8da59d4fbb921a4d568ed1",
+      "bytes": 5934
+    },
+    {
+      "path": "sprites/prop-florist-stem-sinkboard.svg",
+      "sha256": "a6412c42c80c4fbf783369d6da5fc6717f06ec4f8d6c8958c63b1880dd78eb27",
+      "bytes": 4463
+    },
+    {
+      "path": "sprites/prop-florist-succulent-cloches.png",
+      "sha256": "896fc5ed685a8347017a983947ebae9f0ffc7c557ee361ac2b0e87bd81762cdb",
+      "bytes": 12133
+    },
+    {
+      "path": "sprites/prop-florist-succulent-cloches.svg",
+      "sha256": "154134dd6f2242bd4331ae2f604a7e681d18e9cfb272940a9e14033540c6437e",
+      "bytes": 5371
+    },
+    {
+      "path": "sprites/prop-florist-whitewash-dresser.png",
+      "sha256": "b46ebb21f7a545bdd4a282a4353e2b1106f435381743ca931a6a98e7ca33da43",
+      "bytes": 12122
+    },
+    {
+      "path": "sprites/prop-florist-whitewash-dresser.svg",
+      "sha256": "47fa6ea753d0e8f9638fbb52ce00c80b908c79debf0796d92c252e055f7bfcb1",
+      "bytes": 6541
+    },
+    {
+      "path": "sprites/prop-florist-zinc-pailsteps.png",
+      "sha256": "79243eca8bc2fa440bccf51af7e1e7e3e29d68777699f122906c6f42b8c915cc",
+      "bytes": 18047
+    },
+    {
+      "path": "sprites/prop-florist-zinc-pailsteps.svg",
+      "sha256": "357b74aff7650936e3af0a25d964cfa3cb89d8493d55020818ff922c52c79eb9",
+      "bytes": 8295
+    }
+  ]
+}

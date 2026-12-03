@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-sprites-props-umbrella-parasolmaker",
+  "family": "umbrella-parasolmaker-props",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "world-prop footing: floor-contact centre near x=128, y=216 on the untrimmed 256x256 canvas; pivot (128, 216); the soft contact shadow sits under the footing",
+  "layout": "sprites/<name>.svg + sprites/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and are listed in the checksum file",
+  "items": [
+    {
+      "id": "prop-parasol-crook-bendform",
+      "kind": "sprite",
+      "function": "low pale ash steam box with soft steam rising and a mahogany half round bending form on top holding a freshly bent bamboo crook held by a brass clamp",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-parasol-crook-bendform.svg",
+      "png": "sprites/prop-parasol-crook-bendform.png",
+      "sha256_svg": "55df7224a0013b25cbc79cd9d0efc7d46976b866d701664afd0bba31cdf5e4f5",
+      "bytes_svg": 2819,
+      "sha256_png": "334203fe4984302d2d4ce3299b4228301905430497b6110d15f69b99250359f9",
+      "bytes_png": 9757
+    },
+    {
+      "id": "prop-parasol-cane-slotstand",
+      "kind": "sprite",
+      "function": "tall slender mahogany cane stand with an arched backboard and a slotted base holding five parallel upright crook handles in bamboo burgundy ash and teal with brass tips",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-parasol-cane-slotstand.svg",
+      "png": "sprites/prop-parasol-cane-slotstand.png",
+      "sha256_svg": "e8df2ec9c8f43ce5d0ae10e165895f27854a8c75cb7f35a7436884dc03f6aad8",
+      "bytes_svg": 4002,
+      "sha256_png": "3942d605b962f3633896da417e922abb9837882212fbaeacd010c731aa47a449",
+      "bytes_png": 8061
+    },
+    {
+      "id": "prop-parasol-gore-cutslab",
+      "kind": "sprite",
+      "function": "straight legged pale ash table with layered burgundy and ivory triangular silk gores a mahogany gore template and a brass pattern weight",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-parasol-gore-cutslab.svg",
+      "png": "sprites/prop-parasol-gore-cutslab.png",
+      "sha256_svg": "a24a2bf2dedde47f4657b70fafb038519d0f9c55f21b70167ce3f0cf9932e318",
+      "bytes_svg": 2154,
+      "sha256_png": "00a8cc80392634fcdddc430bb97785d2d1162c178c68debd166745544df37506",
+      "bytes_png": 6588
+    },
+    {
+      "id": "prop-parasol-furled-holdall",
+      "kind": "sprite",
+      "function": "turned mahogany holdall with brass bands holding three furled parasols in terracotta teal and cream splaying gently outward with crook handles",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-parasol-furled-holdall.svg",
+      "png": "sprites/prop-parasol-furled-holdall.png",
+      "sha256_svg": "65ec00d0248f01144300d661e7b507ff6dbdbd390639dd4fd9839d9243301b67",
+      "bytes_svg": 3865,
+      "sha256_png": "d462998766c51c63acf025ee37d21a38148951c3af5eef736bdde158652b42f3",
+      "bytes_png": 12173
+    },
+    {
+      "id": "prop-parasol-ribfan-testpost",
+      "kind": "sprite",
+      "function": "single mahogany test post on a wide turned base holding an open scalloped cream and teal dome canopy with brass rib tips fanning from one apex ferrule",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-parasol-ribfan-testpost.svg",
+      "png": "sprites/prop-parasol-ribfan-testpost.png",
+      "sha256_svg": "3a3026ea8fbb41bb714e83e79db43e73cd9766dfa4718090c20588557216ac12",
+      "bytes_svg": 3609,
+      "sha256_png": "271b528aa17047f2cd14ca3b813a5b076babdd36f18b059f07eae881407c03f7",
+      "bytes_png": 16929
+    },
+    {
+      "id": "prop-parasol-ferrule-drawerchest",
+      "kind": "sprite",
+      "function": "compact low oak parts chest on short straight feet with staggered brass pulled drawers and a mahogany top tray of brass ferrule tips sliding runners and curved spring catches",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-parasol-ferrule-drawerchest.svg",
+      "png": "sprites/prop-parasol-ferrule-drawerchest.png",
+      "sha256_svg": "0088acecd890e85d7de3bd02a9f7ceac687a42ded596ff64ef5b419b1a0677de",
+      "bytes_svg": 5214,
+      "sha256_png": "1464c1ffb0a608e5fe10b5e8b41042917e167ad935e851d21a58331493e2116e",
+      "bytes_png": 5195
+    },
+    {
+      "id": "prop-parasol-handle-dripframe",
+      "kind": "sprite",
+      "function": "open pale ash drying frame of two upright posts and a top rail with four freshly lacquered crook handles hanging from staggered hooks over a copper drip trough",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-parasol-handle-dripframe.svg",
+      "png": "sprites/prop-parasol-handle-dripframe.png",
+      "sha256_svg": "f3bd75c7ed857486865a57e28cb33695ebfedf1ebab7fb4069d983e3e1783be4",
+      "bytes_svg": 5228,
+      "sha256_png": "ac6107887b9fe64d3a4ba1d09ecae279a4674f8a9677203cf20de5139ebf8ca1",
+      "bytes_png": 9167
+    },
+    {
+      "id": "prop-parasol-sunshade-windowstep",
+      "kind": "sprite",
+      "function": "wide stepped mahogany window plinth showing an open burgundy and ivory striped sun parasol tilted to one side beside a folded teal travel brolly and two silk thread spools",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-parasol-sunshade-windowstep.svg",
+      "png": "sprites/prop-parasol-sunshade-windowstep.png",
+      "sha256_svg": "e63c5b07613b5b8c5dba8648376e0178a43f0107c4b9772c9d06f7dada615cc9",
+      "bytes_svg": 3714,
+      "sha256_png": "a168c5aa906b7069cd38a3b77f279e12525bf7472230a53fd280407ecc56a9d7",
+      "bytes_png": 12417
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "c628f0f96342d8e4a4714a382de1db5ad04ecad82b2012a6e5293421de67966c",
+      "bytes": 2484
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "be4691ad5a07cff8f8decd0ae88e579b67bf8570e2190e1052da01a1f971610f",
+      "bytes": 1069
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "74011d0dfc8760e05cd6cf53d3653d368f10c5a96950d4b40ece4a713899c5ee",
+      "bytes": 3735
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "3bd0afcc1efc43b1e15af24e0727bad3ef586d322479018a451aea04d667395a",
+      "bytes": 81283
+    },
+    {
+      "path": "sprites/prop-parasol-cane-slotstand.png",
+      "sha256": "3942d605b962f3633896da417e922abb9837882212fbaeacd010c731aa47a449",
+      "bytes": 8061
+    },
+    {
+      "path": "sprites/prop-parasol-cane-slotstand.svg",
+      "sha256": "e8df2ec9c8f43ce5d0ae10e165895f27854a8c75cb7f35a7436884dc03f6aad8",
+      "bytes": 4002
+    },
+    {
+      "path": "sprites/prop-parasol-crook-bendform.png",
+      "sha256": "334203fe4984302d2d4ce3299b4228301905430497b6110d15f69b99250359f9",
+      "bytes": 9757
+    },
+    {
+      "path": "sprites/prop-parasol-crook-bendform.svg",
+      "sha256": "55df7224a0013b25cbc79cd9d0efc7d46976b866d701664afd0bba31cdf5e4f5",
+      "bytes": 2819
+    },
+    {
+      "path": "sprites/prop-parasol-ferrule-drawerchest.png",
+      "sha256": "1464c1ffb0a608e5fe10b5e8b41042917e167ad935e851d21a58331493e2116e",
+      "bytes": 5195
+    },
+    {
+      "path": "sprites/prop-parasol-ferrule-drawerchest.svg",
+      "sha256": "0088acecd890e85d7de3bd02a9f7ceac687a42ded596ff64ef5b419b1a0677de",
+      "bytes": 5214
+    },
+    {
+      "path": "sprites/prop-parasol-furled-holdall.png",
+      "sha256": "d462998766c51c63acf025ee37d21a38148951c3af5eef736bdde158652b42f3",
+      "bytes": 12173
+    },
+    {
+      "path": "sprites/prop-parasol-furled-holdall.svg",
+      "sha256": "65ec00d0248f01144300d661e7b507ff6dbdbd390639dd4fd9839d9243301b67",
+      "bytes": 3865
+    },
+    {
+      "path": "sprites/prop-parasol-gore-cutslab.png",
+      "sha256": "00a8cc80392634fcdddc430bb97785d2d1162c178c68debd166745544df37506",
+      "bytes": 6588
+    },
+    {
+      "path": "sprites/prop-parasol-gore-cutslab.svg",
+      "sha256": "a24a2bf2dedde47f4657b70fafb038519d0f9c55f21b70167ce3f0cf9932e318",
+      "bytes": 2154
+    },
+    {
+      "path": "sprites/prop-parasol-handle-dripframe.png",
+      "sha256": "ac6107887b9fe64d3a4ba1d09ecae279a4674f8a9677203cf20de5139ebf8ca1",
+      "bytes": 9167
+    },
+    {
+      "path": "sprites/prop-parasol-handle-dripframe.svg",
+      "sha256": "f3bd75c7ed857486865a57e28cb33695ebfedf1ebab7fb4069d983e3e1783be4",
+      "bytes": 5228
+    },
+    {
+      "path": "sprites/prop-parasol-ribfan-testpost.png",
+      "sha256": "271b528aa17047f2cd14ca3b813a5b076babdd36f18b059f07eae881407c03f7",
+      "bytes": 16929
+    },
+    {
+      "path": "sprites/prop-parasol-ribfan-testpost.svg",
+      "sha256": "3a3026ea8fbb41bb714e83e79db43e73cd9766dfa4718090c20588557216ac12",
+      "bytes": 3609
+    },
+    {
+      "path": "sprites/prop-parasol-sunshade-windowstep.png",
+      "sha256": "a168c5aa906b7069cd38a3b77f279e12525bf7472230a53fd280407ecc56a9d7",
+      "bytes": 12417
+    },
+    {
+      "path": "sprites/prop-parasol-sunshade-windowstep.svg",
+      "sha256": "e63c5b07613b5b8c5dba8648376e0178a43f0107c4b9772c9d06f7dada615cc9",
+      "bytes": 3714
+    }
+  ]
+}

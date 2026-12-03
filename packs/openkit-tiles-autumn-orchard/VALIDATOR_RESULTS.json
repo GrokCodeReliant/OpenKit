@@ -1,0 +1,521 @@
+{
+ "item_counts": {
+  "PASS": 12,
+  "FAIL": 0,
+  "denominator_items": 12
+ },
+ "atomic_checks": {
+  "total": 159,
+  "global": {
+   "unique_png_hashes": true,
+   "unique_svg_hashes": true,
+   "item_count_12": true,
+   "credits_exact_line": true,
+   "inventory_source_line_exact": true,
+   "license_byte_identical_cc0": true,
+   "manifest_lists_every_asset_and_doc_file": true,
+   "manifest_hashes_and_sizes_match": true,
+   "mark_word_grep_word_boundary_zero": true,
+   "no_wave_ids_in_docs_manifest_svgs": true,
+   "readme_first_line_exact": true,
+   "docs_positive_wording_zero_negations": true,
+   "contact_sheet_present_4x3": true,
+   "seam_preview_present": true
+  }
+ },
+ "sheet_sizes_px": {
+  "CONTACT_SHEET": [
+   1158,
+   966
+  ],
+  "SEAM_PREVIEW": [
+   1652,
+   1720
+  ]
+ },
+ "max_seam_ratio_to_interior_p90": 0.95,
+ "results": [
+  {
+   "name": "tile-autumn-fallen-leaves",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 7.12,
+     "interior_median": 7.58,
+     "interior_p90": 9.89,
+     "ratio_to_p90": 0.72
+    },
+    "y": {
+     "joint": 6.58,
+     "interior_median": 7.65,
+     "interior_p90": 9.69,
+     "ratio_to_p90": 0.68
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "f4eeecc086f6433267548db09a7690b907229df3a642d969e56635b18e91c07c",
+   "sha256_png": "3d83da74ae8b16752fea8938854fa4a2f187c7ebaba84ffc3392dc04edaf5417"
+  },
+  {
+   "name": "tile-autumn-amber-grass",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 1.5,
+     "interior_median": 2.74,
+     "interior_p90": 4.13,
+     "ratio_to_p90": 0.36
+    },
+    "y": {
+     "joint": 1.24,
+     "interior_median": 1.75,
+     "interior_p90": 2.37,
+     "ratio_to_p90": 0.52
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "e2ac364917271ece4a1f0ccf1c0a968e0edbe28c21ae22af234402b31e674b67",
+   "sha256_png": "2aa7be930c36fe327e007071ebb914461ab53fb4cf19264a6dbc72b3e7a03987"
+  },
+  {
+   "name": "tile-autumn-soil-furrow",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 0.62,
+     "interior_median": 1.38,
+     "interior_p90": 2.12,
+     "ratio_to_p90": 0.29
+    },
+    "y": {
+     "joint": 2.05,
+     "interior_median": 3.46,
+     "interior_p90": 5.53,
+     "ratio_to_p90": 0.37
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "348cc9a265ee81a74194d6218797a83253fe1fd5273ea2fc58c91dd07bd267cd",
+   "sha256_png": "d01ed0d822a6f4a2a0ab85dd787d6e7b405b881098e583a79fe5609bb1877809"
+  },
+  {
+   "name": "tile-autumn-gravel-path",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 9.18,
+     "interior_median": 7.24,
+     "interior_p90": 9.63,
+     "ratio_to_p90": 0.95
+    },
+    "y": {
+     "joint": 9.91,
+     "interior_median": 9.17,
+     "interior_p90": 11.87,
+     "ratio_to_p90": 0.83
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "b3b249bd77f06e4972734ac5c01112bdf270e349a8ae8bed109df5475a355659",
+   "sha256_png": "96399ddd044bda2e291d00f893b422214bb108ddc9ef4c7552248dd6446c4348"
+  },
+  {
+   "name": "tile-autumn-creek-water",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 0.9,
+     "interior_median": 0.86,
+     "interior_p90": 1.65,
+     "ratio_to_p90": 0.55
+    },
+    "y": {
+     "joint": 0.13,
+     "interior_median": 3.1,
+     "interior_p90": 9.46,
+     "ratio_to_p90": 0.01
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "5a0c5a4a904438adee291cb958b6b281fe7048f6d814d6f3a68a26793c597af1",
+   "sha256_png": "e533eb2f73b2654c72d5f2c922f7633da3f1c3c03f5be14fb1228d86abd5e563"
+  },
+  {
+   "name": "tile-autumn-creek-bank",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_corners": true,
+    "png_bottom_row_opaque": true,
+    "png_bottom_edge_near_creek_water_colour": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "bbox": [
+    0,
+    57,
+    255,
+    255
+   ],
+   "transparent_fraction": 0.281,
+   "bottom_edge_mean_rgb": [
+    78.0,
+    122.0,
+    149.0
+   ],
+   "seam": {
+    "x": {
+     "joint": 1.0,
+     "interior_median": 2.97,
+     "interior_p90": 4.92,
+     "ratio_to_p90": 0.2
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "b45489423069a2f3100f5a3ed01d8879c8cd40cebe48a92b3fb043b56a83396b",
+   "sha256_png": "e650fcac7e05a004b969ae39d84fc3774fde4fd4052e4c860ed3c7d3b4a5c885"
+  },
+  {
+   "name": "tile-autumn-stone-wall-top",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 1.82,
+     "interior_median": 2.28,
+     "interior_p90": 6.82,
+     "ratio_to_p90": 0.27
+    },
+    "y": {
+     "joint": 1.91,
+     "interior_median": 2.8,
+     "interior_p90": 7.02,
+     "ratio_to_p90": 0.27
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "42e1757655a176b09d8a375e2e7507a05cff520c9710fbd37d3ca27221f94b25",
+   "sha256_png": "495df880b0500422d1221370314a6e556655b278e1ce92f9ea1fdce7d6945afd"
+  },
+  {
+   "name": "tile-autumn-stone-wall-face",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 0.71,
+     "interior_median": 2.17,
+     "interior_p90": 7.85,
+     "ratio_to_p90": 0.09
+    },
+    "y": {
+     "joint": 0.84,
+     "interior_median": 1.55,
+     "interior_p90": 17.52,
+     "ratio_to_p90": 0.05
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "0d0e056ccacc1fc9184158874ef06d502a989c3240344ef45be840357a0f2386",
+   "sha256_png": "ef50d423d048fe98cc19852d8b43cf1bccabe82276735e445b8de2a4aa62ef66"
+  },
+  {
+   "name": "tile-autumn-stone-wall-corner",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_left_corner": true,
+    "png_right_and_bottom_edges_opaque": true,
+    "png_right_edge_matches_stone_wall_top": true,
+    "png_bottom_edge_matches_stone_wall_top": true
+   },
+   "bbox": [
+    0,
+    0,
+    255,
+    255
+   ],
+   "transparent_fraction": 0.056,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "41dd9e8596494dc92e6c14d77a0200074e6d48c69bb9a018ceda4ef1d0921ba2",
+   "sha256_png": "f31b835fcffe86ca51236b0fccbc76cdfc7ba701e595c2c5f1b8bfeeb8e2957c"
+  },
+  {
+   "name": "tile-autumn-pumpkin-patch",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_8": true
+   },
+   "bbox": [
+    12,
+    46,
+    235,
+    239
+   ],
+   "transparent_fraction": 0.634,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "dd47cb5c3c19b13fe88950219a4479479faf76e56a96738e5bf438ee135a7e40",
+   "sha256_png": "15161b2a6bd552bf50706f0eb38f103f8c126e460f4b5b238d22b6802ddb5b05"
+  },
+  {
+   "name": "tile-autumn-apple-stump",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_8": true
+   },
+   "bbox": [
+    19,
+    91,
+    235,
+    244
+   ],
+   "transparent_fraction": 0.718,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "58db7ce096f3fc0b7eb28d620d20443224c79bf2eed82a1281f1062b2e6245bf",
+   "sha256_png": "7197f4d9a383e2602bff1371b61936d794531fd88ddfacad2b417f191837da30"
+  },
+  {
+   "name": "tile-autumn-wood-bridge",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_and_bottom_rows": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "bbox": [
+    0,
+    35,
+    255,
+    221
+   ],
+   "transparent_fraction": 0.275,
+   "seam": {
+    "x": {
+     "joint": 0.13,
+     "interior_median": 2.77,
+     "interior_p90": 12.92,
+     "ratio_to_p90": 0.01
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "8d11c219affa2e67687d05bb2d87f03dec70497c9c88ee9a25eb45f2f7fe72f9",
+   "sha256_png": "5f7a0fcdb5fb0ba46b5bbb42c9905038bad56d68b47503528bfed21682b311f2"
+  }
+ ],
+ "manifest_sha256": "eafcb0a5a83be243212d7cef849ef57b1bc6d2a587050516008f2ef3f1d6104e"
+}

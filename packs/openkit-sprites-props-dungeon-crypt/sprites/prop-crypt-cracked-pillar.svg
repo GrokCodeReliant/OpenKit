@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-crypt-cracked-pillar">
+  <!-- Open Kit CC0 original geometry: weathered fluted dungeon stone column with a riveted dark iron collar band, a mossy base plinth and a broken slanted top edge. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-crypt-cracked-pillar</title>
+  <defs><clipPath id="pc"><polygon points="96,190 96,94 110,86 122,100 134,70 148,80 160,62 160,190"/></clipPath></defs>
+  <ellipse cx="124" cy="222" rx="94" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <polygon points="170,186 190,176 190,200 170,210" fill="#4e525e" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="66,186 86,176 190,176 170,186" fill="#a0a4b2" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="66" y="186" width="104" height="24" rx="0" fill="#7a7e8c" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <polygon points="160,190 160,62 172,56 172,184" fill="#6e7280" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="96,190 96,94 110,86 122,100 134,70 148,80 160,62 160,190" fill="#a4a8b4" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="96.0" y="60" width="5.4" height="130" fill="#6e7280" fill-opacity="0.35" clip-path="url(#pc)"/>
+  <rect x="106.7" y="60" width="5.4" height="130" fill="#6e7280" fill-opacity="0.35" clip-path="url(#pc)"/>
+  <rect x="117.4" y="60" width="5.4" height="130" fill="#6e7280" fill-opacity="0.35" clip-path="url(#pc)"/>
+  <rect x="128.1" y="60" width="5.4" height="130" fill="#6e7280" fill-opacity="0.35" clip-path="url(#pc)"/>
+  <rect x="138.8" y="60" width="5.4" height="130" fill="#6e7280" fill-opacity="0.35" clip-path="url(#pc)"/>
+  <rect x="149.5" y="60" width="5.4" height="130" fill="#6e7280" fill-opacity="0.35" clip-path="url(#pc)"/>
+  <rect x="99" y="70" width="4" height="116" fill="#ffffff" fill-opacity="0.35" clip-path="url(#pc)"/>
+  <rect x="92" y="128" width="72" height="14" rx="1" fill="#3a3a46" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round"/>
+  <polygon points="164,128 172,122 172,136 164,142" fill="#22222c" stroke="#1c161e" stroke-width="4" stroke-linejoin="round" />
+  <circle cx="102" cy="135" r="2" fill="#8a90a0" stroke="#1c161e" stroke-width="1.2"/>
+  <circle cx="118" cy="135" r="2" fill="#8a90a0" stroke="#1c161e" stroke-width="1.2"/>
+  <circle cx="134" cy="135" r="2" fill="#8a90a0" stroke="#1c161e" stroke-width="1.2"/>
+  <circle cx="150" cy="135" r="2" fill="#8a90a0" stroke="#1c161e" stroke-width="1.2"/>
+  <path d="M122 100 L128 112 L122 122" fill="none" stroke="#6e7280" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M140 150 L134 160 L140 170" fill="none" stroke="#6e7280" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M68 186 Q76.8 179 87.8 182.5 Q98.8 178.3 112 186 Q98.8 189.5 90.0 188.1 Q76.8 190.2 68 186 Z" fill="#6a8a44" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M76.8 183.2 Q83.4 180.4 90.0 183.2" fill="none" stroke="#9ab868" stroke-width="2" stroke-linecap="round"/>
+  <path d="M142 187 Q148.0 181 155.5 184.0 Q163.0 180.4 172 187 Q163.0 190.0 157.0 188.8 Q148.0 190.6 142 187 Z" fill="#6a8a44" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M148.0 184.6 Q152.5 182.2 157.0 184.6" fill="none" stroke="#9ab868" stroke-width="2" stroke-linecap="round"/>
+  <polygon points="176,208 186,196 198,200 202,210" fill="#a4a8b4" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round" />
+  <polygon points="204,210 210,202 220,206 220,212" fill="#6e7280" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round" />
+</svg>

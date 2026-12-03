@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-soapery-pourslab-castbox">
+  <!-- Open Kit CC0 original geometry: long pine pouring mould box with its front side hinged down showing a cream soap slab with three sage ripples on a low oak plinth with a wooden smoothing scraper. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-soapery-pourslab-castbox</title>
+  <ellipse cx="128" cy="222" rx="104" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <polygon points="220,176 230,171 230,201 220,206" fill="#7a5228" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="36,176 46,171 230,171 220,176" fill="#d8a468" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="36" y="176" width="184" height="30" rx="0" fill="#b07c44" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M56 150 L56 120 L60 116 L196 116 L200 120 L200 150 Z" fill="#a07a48" stroke="#1c161e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M62 150 L62 126 L194 126 L194 150 Z" fill="#f4ecd6" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M66 132 Q90 128 112 132 Q136 136 160 132 Q178 129 190 132" fill="none" stroke="#a8c094" stroke-width="2.4" stroke-opacity="1" stroke-linecap="round"/>
+  <path d="M66 138 Q90 134 112 138 Q136 142 160 138 Q178 135 190 138" fill="none" stroke="#6e8a5e" stroke-width="2.4" stroke-opacity="1" stroke-linecap="round"/>
+  <path d="M66 144 Q90 140 112 144 Q136 148 160 144 Q178 141 190 144" fill="none" stroke="#a8c094" stroke-width="2.4" stroke-opacity="1" stroke-linecap="round"/>
+  <path d="M50 150 L206 150 L212 166 L44 166 Z" fill="#d8b07a" stroke="#1c161e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="80" cy="151" rx="3.4" ry="2.4" fill="#62626e" stroke="#1c161e" stroke-width="1.4" />
+  <ellipse cx="176" cy="151" rx="3.4" ry="2.4" fill="#62626e" stroke="#1c161e" stroke-width="1.4" />
+  <rect x="52" y="166" width="152" height="10" rx="1" fill="#a07a48" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="140" y="168" width="50" height="8" rx="2" fill="#d8a468" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round"/>
+  <rect x="124" y="170" width="18" height="4" rx="2" fill="#7a5228" stroke="#1c161e" stroke-width="1.6" stroke-linejoin="round"/>
+  </g>
+</svg>

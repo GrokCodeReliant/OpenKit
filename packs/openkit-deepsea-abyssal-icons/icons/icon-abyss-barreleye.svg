@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-abyss-barreleye">
+  <!-- Open Kit CC0 original geometry: sleek slate-blue barreleye fish with a clear domed head revealing two glowing seafoam tubular eyes that gaze upward. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-abyss-barreleye</title>
+  <g transform="translate(-8 4) translate(128 128) scale(0.92) translate(-128 -128)">
+  <path d="M200 128 L236 100 C240 120 240 142 236 160 Z" fill="#5e6890" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M36 136 C44 112 80 98 120 98 C160 98 196 112 206 130 C196 152 160 168 120 168 C80 168 44 158 36 136 Z" fill="#5e6890" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M60 126 C80 112 110 108 150 110 C116 114 86 120 66 134 Z" fill="#9aa4c8" opacity="0.7"/>
+  <path d="M110 150 C126 162 146 172 162 186 C146 186 124 176 108 160 Z" fill="#9aa4c8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M140 98 L152 80 L170 98 Z" fill="#5e6890" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M54 116 C54 74 82 50 108 50 C134 50 150 74 146 112 Z" fill="#e8f8ff" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" fill-opacity="0.55"/>
+  <path d="M79 108 L79 76 C79 68 93 68 93 76 L93 108 Z" fill="#1f8a5a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <ellipse cx="86" cy="74" rx="7" ry="4" fill="#7affd0" />
+  <ellipse cx="86" cy="72" rx="10" ry="6" fill="#7affd0" opacity="0.35"/>
+  <path d="M105 108 L105 76 C105 68 119 68 119 76 L119 108 Z" fill="#1f8a5a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <ellipse cx="112" cy="74" rx="7" ry="4" fill="#7affd0" />
+  <ellipse cx="112" cy="72" rx="10" ry="6" fill="#7affd0" opacity="0.35"/>
+  <path d="M66 84 C72 68 86 58 100 56 C86 64 76 74 72 90 Z" fill="#ffffff" opacity="0.6"/>
+  <path d="M40 140 C46 144 52 144 58 142" fill="none" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+</svg>

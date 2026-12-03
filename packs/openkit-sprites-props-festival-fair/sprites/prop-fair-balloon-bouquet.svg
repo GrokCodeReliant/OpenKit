@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-fair-balloon-bouquet">
+  <!-- Open Kit CC0 original geometry: bouquet of five glossy festival balloons tied by strings to a crimson and cream striped weighted drum. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-fair-balloon-bouquet</title>
+  <defs><clipPath id="wd"><path d="M92 176 L92 204 A36 9 0 0 0 164 204 L164 176 Z"/></clipPath></defs>
+  <ellipse cx="126" cy="222" rx="70" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <path d="M128 170 C128 146 70 166 70 136" fill="none" stroke="#1c161e" stroke-width="4.6" stroke-linecap="round"/>
+  <path d="M128 170 C128 146 70 166 70 136" fill="none" stroke="#e8e0cc" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M128 170 C128 146 100 122 100 92" fill="none" stroke="#1c161e" stroke-width="4.6" stroke-linecap="round"/>
+  <path d="M128 170 C128 146 100 122 100 92" fill="none" stroke="#e8e0cc" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M128 170 C128 146 156 122 156 92" fill="none" stroke="#1c161e" stroke-width="4.6" stroke-linecap="round"/>
+  <path d="M128 170 C128 146 156 122 156 92" fill="none" stroke="#e8e0cc" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M128 170 C128 146 186 166 186 136" fill="none" stroke="#1c161e" stroke-width="4.6" stroke-linecap="round"/>
+  <path d="M128 170 C128 146 186 166 186 136" fill="none" stroke="#e8e0cc" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M128 170 C128 146 128 164 128 134" fill="none" stroke="#1c161e" stroke-width="4.6" stroke-linecap="round"/>
+  <path d="M128 170 C128 146 128 164 128 134" fill="none" stroke="#e8e0cc" stroke-width="1.8" stroke-linecap="round"/>
+  <polygon points="65,138 75,138 70,130" fill="#8a1426" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" />
+  <ellipse cx="70" cy="106" rx="22" ry="27" fill="#c8283c" stroke="#1c161e" stroke-width="4.6" />
+  <ellipse cx="62" cy="95" rx="5" ry="8" fill="#ffffff" fill-opacity="0.55" transform="rotate(25 62 95)"/>
+  <polygon points="95,94 105,94 100,86" fill="#b07c10" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" />
+  <ellipse cx="100" cy="62" rx="22" ry="27" fill="#f0b82a" stroke="#1c161e" stroke-width="4.6" />
+  <ellipse cx="92" cy="51" rx="5" ry="8" fill="#ffffff" fill-opacity="0.55" transform="rotate(25 92 51)"/>
+  <polygon points="151,94 161,94 156,86" fill="#126a6e" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" />
+  <ellipse cx="156" cy="62" rx="22" ry="27" fill="#1f9a9a" stroke="#1c161e" stroke-width="4.6" />
+  <ellipse cx="148" cy="51" rx="5" ry="8" fill="#ffffff" fill-opacity="0.55" transform="rotate(25 148 51)"/>
+  <polygon points="181,138 191,138 186,130" fill="#4a163e" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" />
+  <ellipse cx="186" cy="106" rx="22" ry="27" fill="#7a2a66" stroke="#1c161e" stroke-width="4.6" />
+  <ellipse cx="178" cy="95" rx="5" ry="8" fill="#ffffff" fill-opacity="0.55" transform="rotate(25 178 95)"/>
+  <polygon points="123,136 133,136 128,128" fill="#d8caa4" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" />
+  <ellipse cx="128" cy="104" rx="22" ry="27" fill="#f8eed4" stroke="#1c161e" stroke-width="4.6" />
+  <ellipse cx="120" cy="93" rx="5" ry="8" fill="#ffffff" fill-opacity="0.55" transform="rotate(25 120 93)"/>
+  <path d="M92 176 L92 204 A36 9 0 0 0 164 204 L164 176 Z" fill="#f8eed4" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="96" y="170" width="7" height="44" fill="#c8283c" clip-path="url(#wd)"/>
+  <rect x="110" y="170" width="7" height="44" fill="#c8283c" clip-path="url(#wd)"/>
+  <rect x="124" y="170" width="7" height="44" fill="#c8283c" clip-path="url(#wd)"/>
+  <rect x="138" y="170" width="7" height="44" fill="#c8283c" clip-path="url(#wd)"/>
+  <rect x="152" y="170" width="7" height="44" fill="#c8283c" clip-path="url(#wd)"/>
+  <path d="M92 176 L92 204 A36 9 0 0 0 164 204 L164 176" fill="none" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="128" cy="176" rx="36" ry="9" fill="#f0b82a" stroke="#1c161e" stroke-width="4.6" />
+  <ellipse cx="128" cy="176" rx="8" ry="3" fill="#b07c10" stroke="#1c161e" stroke-width="2.6" />
+</svg>

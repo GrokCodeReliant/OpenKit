@@ -1,0 +1,520 @@
+{
+ "item_counts": {
+  "PASS": 12,
+  "FAIL": 0,
+  "denominator_items": 12
+ },
+ "atomic_checks": {
+  "total": 159,
+  "global": {
+   "unique_png_hashes": true,
+   "unique_svg_hashes": true,
+   "item_count_12": true,
+   "credits_exact_line": true,
+   "inventory_source_line_exact": true,
+   "license_byte_identical_cc0": true,
+   "manifest_lists_every_asset_and_doc_file": true,
+   "manifest_hashes_and_sizes_match": true,
+   "mark_word_grep_word_boundary_zero": true,
+   "no_wave_ids_in_docs_manifest_svgs": true,
+   "readme_first_line_exact": true,
+   "docs_positive_wording_zero_negations": true,
+   "contact_sheet_present_4x3": true,
+   "seam_preview_present": true
+  }
+ },
+ "sheet_sizes_px": {
+  "CONTACT_SHEET": [
+   1158,
+   966
+  ],
+  "SEAM_PREVIEW": [
+   1652,
+   1720
+  ]
+ },
+ "max_seam_ratio_to_interior_p90": 0.91,
+ "results": [
+  {
+   "name": "tile-swamp-mud-ground",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 1.76,
+     "interior_median": 0.96,
+     "interior_p90": 1.95,
+     "ratio_to_p90": 0.9
+    },
+    "y": {
+     "joint": 1.03,
+     "interior_median": 2.47,
+     "interior_p90": 4.94,
+     "ratio_to_p90": 0.21
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "9cc352e1a273038cca8d272cabfeddbf6b41d1f95ac6fe7e240e9c66ce4a19a8",
+   "sha256_png": "dbe4d6d2d725b8228d03f81a5555230751ded82a4f65c9709f99e9b60ca1e386"
+  },
+  {
+   "name": "tile-swamp-moss-turf",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 1.64,
+     "interior_median": 2.87,
+     "interior_p90": 4.62,
+     "ratio_to_p90": 0.36
+    },
+    "y": {
+     "joint": 2.86,
+     "interior_median": 2.8,
+     "interior_p90": 4.06,
+     "ratio_to_p90": 0.7
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "b1cd74990c9188be48a4dc7547a1a69076081f41e7085667d3aed9a5cd9197d8",
+   "sha256_png": "66ebb2605cc69faf209d73568bebd85a49854440f4c0df92d1e833de1344ab6d"
+  },
+  {
+   "name": "tile-swamp-flagstone-sunken",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 3.99,
+     "interior_median": 2.39,
+     "interior_p90": 4.62,
+     "ratio_to_p90": 0.86
+    },
+    "y": {
+     "joint": 3.16,
+     "interior_median": 3.06,
+     "interior_p90": 4.76,
+     "ratio_to_p90": 0.66
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "c60e1d4e647d192654034bfb9755b872e38165dfb6c1fd9e18b9ae082daec176",
+   "sha256_png": "b84b03ee79fd9a01f18ad0bc4bace610d5096d15e76ddf91fb17b0b46975d262"
+  },
+  {
+   "name": "tile-swamp-bog-water",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 0.57,
+     "interior_median": 2.05,
+     "interior_p90": 3.34,
+     "ratio_to_p90": 0.17
+    },
+    "y": {
+     "joint": 3.09,
+     "interior_median": 4.1,
+     "interior_p90": 6.78,
+     "ratio_to_p90": 0.46
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "d2a38def7cf24aaa150aaa396b14514bacfd0becb2327ccfd17378d88503f46b",
+   "sha256_png": "d7acf27a90d4f00b9a98e8278896314f452f586b00f02b1d722d101b4c82a1d1"
+  },
+  {
+   "name": "tile-swamp-water-bank",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_corners": true,
+    "png_bottom_row_opaque": true,
+    "png_bottom_edge_near_bog_water_colour": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "bbox": [
+    0,
+    7,
+    255,
+    255
+   ],
+   "transparent_fraction": 0.259,
+   "bottom_edge_mean_rgb": [
+    54.0,
+    95.0,
+    86.0
+   ],
+   "seam": {
+    "x": {
+     "joint": 0.58,
+     "interior_median": 3.35,
+     "interior_p90": 6.49,
+     "ratio_to_p90": 0.09
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "7214ec3bf4f983811b9185451fb7daaf6d0fc099981c0bacc95a798bf776f4e6",
+   "sha256_png": "993f744ff868a25eebf3f337a5b2bdd7267731daa0c33ebc7f6a0ed0a68cd084"
+  },
+  {
+   "name": "tile-swamp-peat-mound-top",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 1.04,
+     "interior_median": 1.17,
+     "interior_p90": 2.55,
+     "ratio_to_p90": 0.41
+    },
+    "y": {
+     "joint": 1.34,
+     "interior_median": 1.32,
+     "interior_p90": 3.58,
+     "ratio_to_p90": 0.37
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "0a474a9614721f7499433286c2f1b8bda8d0d9a7b3e62eb5e0d44d929254b8d9",
+   "sha256_png": "8c0a8e9654220f753bc7d4a3dd3b7331b513ae3ca2e45843f99e822fcd396a89"
+  },
+  {
+   "name": "tile-swamp-peat-bank-face",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 3.56,
+     "interior_median": 2.15,
+     "interior_p90": 4.27,
+     "ratio_to_p90": 0.83
+    },
+    "y": {
+     "joint": 2.05,
+     "interior_median": 1.33,
+     "interior_p90": 11.37,
+     "ratio_to_p90": 0.18
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "f657093f1bb3b1077046ec34fb6d8a9618c4cade8c567c472e77e446aa307dd4",
+   "sha256_png": "195dc3edf45f4d08e4a3946685c998c3a0db84688ddf4f4195cfeb6a2aac8649"
+  },
+  {
+   "name": "tile-swamp-peat-mound-corner",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_left_corner": true,
+    "png_right_and_bottom_edges_opaque": true,
+    "png_right_edge_matches_peat_mound_top": true,
+    "png_bottom_edge_matches_peat_mound_top": true
+   },
+   "bbox": [
+    0,
+    0,
+    255,
+    255
+   ],
+   "transparent_fraction": 0.056,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "393a3ad90df17dfc20d7f9683f541d260e73489ae660c151b43b54cc83382215",
+   "sha256_png": "f8c42cb684200b881eabd987690e7f83adcddfcf07b9d0c83fe28c6f3341c595"
+  },
+  {
+   "name": "tile-swamp-duckweed-pool",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 3.75,
+     "interior_median": 3.67,
+     "interior_p90": 5.55,
+     "ratio_to_p90": 0.68
+    },
+    "y": {
+     "joint": 6.3,
+     "interior_median": 4.69,
+     "interior_p90": 6.89,
+     "ratio_to_p90": 0.91
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "5aecb40aed6fa271fa07349755617eb2697b1c87afea036931e37b3398b9b729",
+   "sha256_png": "fba694c9e0f0253cb216345a1978f770118ada8b7754c81c77d1e79c2e91efb5"
+  },
+  {
+   "name": "tile-swamp-lily-pads",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_8": true
+   },
+   "bbox": [
+    27,
+    58,
+    230,
+    215
+   ],
+   "transparent_fraction": 0.611,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "d43bb06c032aa31a598c16ff39fe943e4448174f80f05e22bcda4e3272d9bda9",
+   "sha256_png": "bdb1d9999d31f61bf94866b04d07e7d2d09769a4b5149655b96ed0971b20756a"
+  },
+  {
+   "name": "tile-swamp-cypress-roots",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_8": true
+   },
+   "bbox": [
+    19,
+    54,
+    245,
+    246
+   ],
+   "transparent_fraction": 0.68,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "0c0fcab61907d2c477a6da598fd7368670f89aab09609f3f52669bab8a7eac21",
+   "sha256_png": "e3ee685ef82355c93f8081f27839bb87d3f1ae58d478fd6747de5e985d5f4a8c"
+  },
+  {
+   "name": "tile-swamp-plank-causeway",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_and_bottom_rows": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "bbox": [
+    0,
+    37,
+    255,
+    228
+   ],
+   "transparent_fraction": 0.25,
+   "seam": {
+    "x": {
+     "joint": 1.08,
+     "interior_median": 3.97,
+     "interior_p90": 14.16,
+     "ratio_to_p90": 0.08
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "fb12ed5fdc914becc1eaa1fc4aa8af9fbf7208ca45cdd4097c7aed2b7a5cda96",
+   "sha256_png": "86f39ecfd22005531ca3230e8805a35214853bb42b92352b637bf4d889cde408"
+  }
+ ],
+ "manifest_sha256": "8c22c66def889a3e0af568aa884a05ab5d27b6a55da8c573bd02701a7e2fe821"
+}

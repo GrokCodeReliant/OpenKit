@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-photo-negative-strip">
+  <!-- Open Kit CC0 original geometry: short horizontal amber negative strip with rounded sprocket holes along both long edges and three frames of inverted hill scenes split by vertical gaps. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-photo-negative-strip</title>
+  <g transform="rotate(-8 128 128) translate(128 128) scale(0.88) translate(-128 -128)">
+  <path d="M18 82 H238 V174 H18 Z" fill="#d8862a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M22 86 H234 V92 H22 Z" fill="#f8b85a" opacity="0.8"/>
+  <rect x="28" y="90" width="9" height="8" rx="2" fill="#8a4a10" />
+  <rect x="28" y="158" width="9" height="8" rx="2" fill="#8a4a10" />
+  <rect x="45" y="90" width="9" height="8" rx="2" fill="#8a4a10" />
+  <rect x="45" y="158" width="9" height="8" rx="2" fill="#8a4a10" />
+  <rect x="62" y="90" width="9" height="8" rx="2" fill="#8a4a10" />
+  <rect x="62" y="158" width="9" height="8" rx="2" fill="#8a4a10" />
+  <rect x="79" y="90" width="9" height="8" rx="2" fill="#8a4a10" />
+  <rect x="79" y="158" width="9" height="8" rx="2" fill="#8a4a10" />
+  <rect x="96" y="90" width="9" height="8" rx="2" fill="#8a4a10" />
+  <rect x="96" y="158" width="9" height="8" rx="2" fill="#8a4a10" />
+  <rect x="113" y="90" width="9" height="8" rx="2" fill="#8a4a10" />
+  <rect x="113" y="158" width="9" height="8" rx="2" fill="#8a4a10" />
+  <rect x="130" y="90" width="9" height="8" rx="2" fill="#8a4a10" />
+  <rect x="130" y="158" width="9" height="8" rx="2" fill="#8a4a10" />
+  <rect x="147" y="90" width="9" height="8" rx="2" fill="#8a4a10" />
+  <rect x="147" y="158" width="9" height="8" rx="2" fill="#8a4a10" />
+  <rect x="164" y="90" width="9" height="8" rx="2" fill="#8a4a10" />
+  <rect x="164" y="158" width="9" height="8" rx="2" fill="#8a4a10" />
+  <rect x="181" y="90" width="9" height="8" rx="2" fill="#8a4a10" />
+  <rect x="181" y="158" width="9" height="8" rx="2" fill="#8a4a10" />
+  <rect x="198" y="90" width="9" height="8" rx="2" fill="#8a4a10" />
+  <rect x="198" y="158" width="9" height="8" rx="2" fill="#8a4a10" />
+  <rect x="215" y="90" width="9" height="8" rx="2" fill="#8a4a10" />
+  <rect x="215" y="158" width="9" height="8" rx="2" fill="#8a4a10" />
+  <path d="M26 104 H92 V152 H26 Z" fill="#5a2c0e" />
+  <path d="M30 148 L44 128 L56 140 L70 120 L88 148 Z" fill="#f8b85a" opacity="0.85"/>
+  <circle cx="42" cy="116" r="6" fill="#2a1406" />
+  <path d="M96 104 H162 V152 H96 Z" fill="#5a2c0e" />
+  <path d="M100 148 L114 128 L126 140 L140 120 L158 148 Z" fill="#f8b85a" opacity="0.85"/>
+  <circle cx="120" cy="116" r="6" fill="#2a1406" />
+  <path d="M166 104 H226 V152 H166 Z" fill="#5a2c0e" />
+  <path d="M170 148 L184 128 L196 140 L210 120 L222 148 Z" fill="#f8b85a" opacity="0.85"/>
+  <circle cx="198" cy="116" r="6" fill="#2a1406" />
+  </g>
+</svg>

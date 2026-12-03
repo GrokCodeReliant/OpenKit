@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-shell-ribbed-limpet">
+  <!-- Open Kit CC0 original geometry: low cone-shaped cream limpet shell with curved radial ribs, rust-brown rays and a small apex clinging to a grey tide rock. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-shell-ribbed-limpet</title>
+  <g transform="translate(0 -18) translate(128 128) scale(0.92) translate(-128 -128)">
+  <path d="M14 200 C20 180 60 176 128 178 C196 176 238 182 242 200 C236 226 190 236 128 236 C66 236 18 226 14 200 Z" fill="#7a8490" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M30 202 C40 192 80 190 120 192 C80 196 50 200 34 210 Z" fill="#a8b2bc" opacity="0.8"/>
+  <path d="M28 186 C50 140 90 86 118 66 C150 84 206 140 230 186 C220 210 170 222 128 222 C86 222 38 210 28 186 Z" fill="#ecdcb8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M118 72 L32 189.1 Q48 206.4 64 202.4 Z" fill="#a8521e" opacity="0.75"/>
+  <path d="M118 72 L88 208.8 Q101 216.5 114 212.5 Z" fill="#a8521e" opacity="0.75"/>
+  <path d="M118 72 L142 212.5 Q157 216.5 172 208 Z" fill="#a8521e" opacity="0.75"/>
+  <path d="M118 72 L198 200.3 Q212 204.3 226 188.1 Z" fill="#a8521e" opacity="0.75"/>
+  <path d="M111.6 76 Q78 125.2 48 194.4" fill="none" stroke="#fff6e2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M114.0 76 Q93 130.3 78 204.5" fill="none" stroke="#fff6e2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M116.24 76 Q107 132.9 106 209.7" fill="none" stroke="#fff6e2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M118.48 76 Q121 133.5 134 210.9" fill="none" stroke="#fff6e2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M120.56 76 Q134 132.2 160 208.3" fill="none" stroke="#fff6e2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M122.64 76 Q147 129.1 186 202.3" fill="none" stroke="#fff6e2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M124.88 76 Q161 123.9 214 191.8" fill="none" stroke="#fff6e2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M70 168 C80 130 100 96 116 76 C108 100 96 130 92 170 Z" fill="#ffffff" opacity="0.5"/>
+  <path d="M28 186 C50 140 90 86 118 66 C150 84 206 140 230 186 C220 210 170 222 128 222 C86 222 38 210 28 186 Z" fill="none" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <circle cx="118" cy="68" r="6" fill="#c8a878" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  </g>
+</svg>

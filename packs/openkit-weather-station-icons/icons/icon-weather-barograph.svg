@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-weather-barograph">
+  <!-- Open Kit CC0 original geometry: recording barograph with a stack of silver aneroid capsules driving a brass pen arm that draws a purple ink trace on a cream chart drum, on a mahogany base. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-weather-barograph</title>
+  <g transform="translate(0 -4) translate(128 128) scale(0.96) translate(-128 -128)">
+  <path d="M26 176 L230 176 L222 212 L34 212 Z" fill="#6e3220" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M34 182 L222 182 L220 190 L36 190 Z" fill="#9c5434" opacity="0.8"/>
+  <rect x="118" y="194" width="20" height="8" rx="3" fill="#c8963a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  <rect x="132" y="70" width="84" height="110" rx="10" fill="#fff2d4" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <ellipse cx="174" cy="70" rx="42" ry="10" fill="#d4d8de" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M138 104 H210" fill="none" stroke="#78b4e4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="0.7"/>
+  <path d="M138 150 H210" fill="none" stroke="#78b4e4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="0.7"/>
+  <path d="M138 132 C150 118 160 140 172 126 C184 112 194 134 206 122" fill="none" stroke="#6a3aa8" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="196" y="78" width="10" height="96" rx="4" fill="#ffffff" opacity="0.6"/>
+  <ellipse cx="76" cy="164" rx="36" ry="9" fill="#a4aab2" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <ellipse cx="76" cy="148" rx="36" ry="9" fill="#a4aab2" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <ellipse cx="76" cy="132" rx="36" ry="9" fill="#a4aab2" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <ellipse cx="76" cy="116" rx="36" ry="9" fill="#a4aab2" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <ellipse cx="76" cy="112" rx="36" ry="9" fill="#d4d8de" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <rect x="72" y="82" width="8" height="30" rx="3" fill="#6e747c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <path d="M76 84 L170 126" fill="none" stroke="#1c161e" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M76 84 L170 126" fill="none" stroke="#f0c864" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+  <circle cx="76" cy="84" r="7" fill="#c8963a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  <circle cx="172" cy="127" r="4" fill="#6a3aa8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.4" />
+  </g>
+</svg>

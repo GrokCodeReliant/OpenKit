@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-deck-cargo-hatch">
+  <!-- Open Kit CC0 original geometry: raised square deck hatch coaming with parallel pine slats and two brass ring pulls. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-deck-cargo-hatch</title>
+  <ellipse cx="126" cy="222" rx="104" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 12)">
+  <polygon points="166,150 206,120 206,170 166,200" fill="#a8844c" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="38,150 78,120 206,120 166,150" fill="#a87040" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="52,147 160,147 192,123 84,123" fill="#2a1c14" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" />
+  <polygon points="59,144 161,144 167,139.5 65,139.5" fill="#d4b27c" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round" />
+  <polygon points="65,139.5 167,139.5 173,135 71,135" fill="#ecd2a0" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round" />
+  <polygon points="71,135 173,135 179,130.5 77,130.5" fill="#d4b27c" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round" />
+  <polygon points="77,130.5 179,130.5 185,126 83,126" fill="#ecd2a0" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round" />
+  <rect x="38" y="150" width="128" height="50" rx="0" fill="#d4b27c" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="41" y="163" width="122" height="2.4" fill="#a8844c" fill-opacity="0.8"/>
+  <rect x="41" y="176" width="122" height="2.4" fill="#a8844c" fill-opacity="0.8"/>
+  <rect x="41" y="189" width="122" height="2.4" fill="#a8844c" fill-opacity="0.8"/>
+  <rect x="41" y="154" width="122" height="2.4" fill="#ffffff" fill-opacity="0.3"/>
+  <rect x="38" y="148" width="12" height="54" rx="2" fill="#d8a93c" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <circle cx="44" cy="158" r="1.8" fill="#f4d57c" stroke="#1c161e" stroke-width="1.2"/>
+  <circle cx="44" cy="192" r="1.8" fill="#f4d57c" stroke="#1c161e" stroke-width="1.2"/>
+  <rect x="154" y="148" width="12" height="54" rx="2" fill="#d8a93c" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <circle cx="160" cy="158" r="1.8" fill="#f4d57c" stroke="#1c161e" stroke-width="1.2"/>
+  <circle cx="160" cy="192" r="1.8" fill="#f4d57c" stroke="#1c161e" stroke-width="1.2"/>
+  <ellipse cx="99" cy="135" rx="11" ry="5.6" fill="#d8a93c" stroke="#1c161e" stroke-width="3.4" />
+  <ellipse cx="99" cy="135" rx="6.4" ry="2.8" fill="#2a1c14" stroke="#1c161e" stroke-width="2" />
+  <ellipse cx="99" cy="136.6" rx="7" ry="3" fill="none" stroke="#1c161e" stroke-width="1.4" />
+  <ellipse cx="97" cy="132" rx="4" ry="1.2" fill="#ffffff" fill-opacity="0.6"/>
+  <ellipse cx="145" cy="135" rx="11" ry="5.6" fill="#d8a93c" stroke="#1c161e" stroke-width="3.4" />
+  <ellipse cx="145" cy="135" rx="6.4" ry="2.8" fill="#2a1c14" stroke="#1c161e" stroke-width="2" />
+  <ellipse cx="145" cy="136.6" rx="7" ry="3" fill="none" stroke="#1c161e" stroke-width="1.4" />
+  <ellipse cx="143" cy="132" rx="4" ry="1.2" fill="#ffffff" fill-opacity="0.6"/>
+  </g>
+</svg>

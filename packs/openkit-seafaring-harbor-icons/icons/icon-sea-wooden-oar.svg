@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-sea-wooden-oar">
+  <!-- Open Kit CC0 original geometry: angled varnished ash rowing oar with a copper-bound blade tip and a leather collar. Inventory icon; visual center alignment on 256 canvas (not an engine ground pivot). No fonts/scripts/external refs. -->
+  <title>icon-sea-wooden-oar</title>
+  <g transform="translate(-10 2) rotate(-40 128 128) translate(128 128) scale(0.92) translate(-128 -128)">
+  <path d="M40 120 H168 V136 H40 Z" fill="#c28c48" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M42 122 H166 V127 H42 Z" fill="#fbe2a8" opacity="0.85"/>
+  <path d="M42 132 H166 V135 H42 Z" fill="#8a5a28" opacity="0.7"/>
+  <path d="M12 114 Q30 108 46 114 V142 Q30 148 12 142 Q4 128 12 114 Z" fill="#e6b870" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M16 118 Q30 114 40 118 V123 Q28 121 16 125 Z" fill="#fbe2a8" opacity="0.9"/>
+  <path d="M26 118 V138" fill="none" stroke="#8a5a28" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M84 110 H116 V146 H84 Z" fill="#84502c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M88 114 H96 V142 H88 Z" fill="#b27a46" />
+  <path d="M102 114 V142" fill="none" stroke="#46281a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M110 114 V142" fill="none" stroke="#46281a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M156 118 Q176 92 206 90 H236 Q254 96 256 128 Q254 160 236 166 H206 Q176 164 156 138 Z" fill="#e6b870" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <path d="M164 118 Q182 98 206 97 H238 Q246 100 248 112 H172 Z" fill="#fbe2a8" opacity="0.75"/>
+  <path d="M164 140 Q182 158 206 159 H238 Q246 156 248 146 H172 Z" fill="#8a5a28" opacity="0.55"/>
+  <path d="M166 128 H226" fill="none" stroke="#8a5a28" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M226 91 H238 Q254 96 256 128 Q254 160 238 165 H226 Q236 128 226 91 Z" fill="#c06a38" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M236 102 Q244 128 236 154" fill="none" stroke="#eaa268" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+</svg>

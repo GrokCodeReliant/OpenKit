@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-parasol-cane-slotstand">
+  <!-- Open Kit CC0 original geometry: tall slender mahogany cane stand with an arched backboard and a slotted base holding five parallel upright crook handles in bamboo burgundy ash and teal with brass tips. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-parasol-cane-slotstand</title>
+  <ellipse cx="128" cy="222" rx="84" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <path d="M60 188 L60 52 Q128 10 196 52 L196 188 Z" fill="#4e1e14" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M70 188 L70 58 Q128 24 186 58 L186 188 Z" fill="#7a3424" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  <polygon points="208,184 216,180 216,202 208,206" fill="#4e1e14" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round" />
+  <polygon points="48,184 56,180 216,180 208,184" fill="#a85a40" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round" />
+  <rect x="48" y="184" width="160" height="22" rx="0" fill="#7a3424" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round"/>
+  <ellipse cx="78" cy="188" rx="6" ry="2.4" fill="#4e1e14" stroke="#1c161e" stroke-width="1.6" />
+  <path d="M78 186 L78 64 A8 8 0 0 1 94 64 L94 70" fill="none" stroke="#1c161e" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M78 186 L78 64 A8 8 0 0 1 94 64 L94 70" fill="none" stroke="#d8b86a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="74" y="180" width="8" height="6" rx="1" fill="#d8aa44" stroke="#1c161e" stroke-width="1.6" stroke-linejoin="round"/>
+  <ellipse cx="100" cy="188" rx="6" ry="2.4" fill="#4e1e14" stroke="#1c161e" stroke-width="1.6" />
+  <path d="M100 186 L100 78 A8 8 0 0 1 116 78 L116 84" fill="none" stroke="#1c161e" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M100 186 L100 78 A8 8 0 0 1 116 78 L116 84" fill="none" stroke="#8a2436" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="96" y="180" width="8" height="6" rx="1" fill="#d8aa44" stroke="#1c161e" stroke-width="1.6" stroke-linejoin="round"/>
+  <ellipse cx="122" cy="188" rx="6" ry="2.4" fill="#4e1e14" stroke="#1c161e" stroke-width="1.6" />
+  <path d="M122 186 L122 56 A8 8 0 0 1 138 56 L138 62" fill="none" stroke="#1c161e" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M122 186 L122 56 A8 8 0 0 1 138 56 L138 62" fill="none" stroke="#dcc8a0" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="118" y="180" width="8" height="6" rx="1" fill="#d8aa44" stroke="#1c161e" stroke-width="1.6" stroke-linejoin="round"/>
+  <ellipse cx="144" cy="188" rx="6" ry="2.4" fill="#4e1e14" stroke="#1c161e" stroke-width="1.6" />
+  <path d="M144 186 L144 74 A8 8 0 0 1 160 74 L160 80" fill="none" stroke="#1c161e" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M144 186 L144 74 A8 8 0 0 1 160 74 L160 80" fill="none" stroke="#2a8a8a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="140" y="180" width="8" height="6" rx="1" fill="#d8aa44" stroke="#1c161e" stroke-width="1.6" stroke-linejoin="round"/>
+  <ellipse cx="166" cy="188" rx="6" ry="2.4" fill="#4e1e14" stroke="#1c161e" stroke-width="1.6" />
+  <path d="M166 186 L166 68 A8 8 0 0 1 182 68 L182 74" fill="none" stroke="#1c161e" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M166 186 L166 68 A8 8 0 0 1 182 68 L182 74" fill="none" stroke="#d8b86a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="162" y="180" width="8" height="6" rx="1" fill="#d8aa44" stroke="#1c161e" stroke-width="1.6" stroke-linejoin="round"/>
+  </g>
+</svg>

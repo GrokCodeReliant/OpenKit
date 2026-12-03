@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-bakery-butter-churn">
+  <!-- Open Kit CC0 original geometry: tapered oak-stave dasher churn banded with two iron hoops, a snug wooden lid, and a tall vertical plunger rising from the center, beside a small ceramic crock of butter. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-bakery-butter-churn</title>
+  <defs><clipPath id="cc"><path d="M78.0 118 L130.0 118 L142.0 210 A38.0 9 0 0 1 66.0 210 Z"/></clipPath></defs>
+  <ellipse cx="126" cy="221" rx="96" ry="9" fill="#1c161e" fill-opacity="0.32"/>
+  <path d="M78.0 118 L130.0 118 L142.0 210 A38.0 9 0 0 1 66.0 210 Z" fill="#b8854e"/><g clip-path="url(#cc)">
+  <line x1="83.2" y1="118" x2="73.6" y2="220" stroke="#8a5e34" stroke-width="2"/>
+  <line x1="93.6" y1="118" x2="88.8" y2="220" stroke="#8a5e34" stroke-width="2"/>
+  <line x1="104" y1="118" x2="104" y2="220" stroke="#8a5e34" stroke-width="2"/>
+  <line x1="114.4" y1="118" x2="119.2" y2="220" stroke="#8a5e34" stroke-width="2"/>
+  <line x1="124.8" y1="118" x2="134.4" y2="220" stroke="#8a5e34" stroke-width="2"/>
+  <ellipse cx="90" cy="164" rx="6" ry="38" fill="#ffffff" fill-opacity="0.16"/>
+  <rect x="112" y="118" width="50" height="110" fill="#1c161e" fill-opacity="0.16"/></g>
+  <path d="M74.3 146 A29.7 8 0 0 0 133.7 146" fill="none" stroke="#1c161e" stroke-width="9.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M74.3 146 A29.7 8 0 0 0 133.7 146" fill="none" stroke="#3c3c48" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M74.3 146 A29.7 8 0 0 0 133.7 146" fill="none" stroke="#6a6a78" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" transform="translate(0,-1.4)"/>
+  <path d="M68.9 188 A35.1 8 0 0 0 139.1 188" fill="none" stroke="#1c161e" stroke-width="9.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M68.9 188 A35.1 8 0 0 0 139.1 188" fill="none" stroke="#3c3c48" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M68.9 188 A35.1 8 0 0 0 139.1 188" fill="none" stroke="#6a6a78" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" transform="translate(0,-1.4)"/>
+  <path d="M78.0 118 L130.0 118 L142.0 210 A38.0 9 0 0 1 66.0 210 Z" fill="none" stroke="#1c161e" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="104" cy="118" rx="29" ry="9" fill="#dcae70" stroke="#1c161e" stroke-width="4.5" />
+  <ellipse cx="104" cy="118" rx="18" ry="5" fill="#8a5e34" stroke="#1c161e" stroke-width="2.4" />
+  <ellipse cx="104" cy="117" rx="7" ry="3.4" fill="#2a1a12" stroke="#1c161e" stroke-width="2.6" />
+  <rect x="100" y="36" width="8" height="82" rx="0" fill="#b8854e" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <line x1="103" y1="44" x2="103" y2="112" stroke="#dcae70" stroke-width="1.6" stroke-linecap="round"/>
+  <ellipse cx="104" cy="114" rx="8" ry="3" fill="#d8a93c" stroke="#1c161e" stroke-width="2.6" />
+  <ellipse cx="104" cy="32" rx="9" ry="9" fill="#dcae70" stroke="#1c161e" stroke-width="4" />
+  <ellipse cx="101.5" cy="29" rx="2.8" ry="2.8" fill="#f6d8a0" />
+  <ellipse cx="188" cy="213" rx="28" ry="5" fill="#1c161e" fill-opacity="0.3"/>
+  <path d="M164 176 L208 176 C214 188 214 204 208 212 L164 212 C158 204 158 188 164 176 Z" fill="#c9a97a" stroke="#1c161e" stroke-width="3.8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M160 194 Q186 200 212 194" fill="none" stroke="#8a4a2a" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="172" cy="190" rx="3.4" ry="9" fill="#ffffff" fill-opacity="0.35"/>
+  <ellipse cx="186" cy="176" rx="22" ry="6.5" fill="#a88a5a" stroke="#1c161e" stroke-width="3.6" />
+  <ellipse cx="186" cy="175" rx="16" ry="4.2" fill="#f2d462" />
+  <ellipse cx="181" cy="174" rx="7" ry="1.6" fill="#fff4b0" fill-opacity="0.8"/>
+</svg>

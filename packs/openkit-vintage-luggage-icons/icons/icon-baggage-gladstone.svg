@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-baggage-gladstone">
+  <!-- Open Kit CC0 original geometry: structured cognac-brown leather gladstone travel bag with a hinged brass top frame, an arched handle and darker side gussets. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-baggage-gladstone</title>
+  <g transform="translate(0 -10) translate(128 128) scale(1.08) translate(-128 -128)">
+  <path d="M96.0 92 C96.0 48 160.0 48 160.0 92" fill="none" stroke="#000" stroke-width="16" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M96.0 92 C96.0 48 160.0 48 160.0 92" fill="none" stroke="#6a2e14" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M90.0 88 L102.0 88 Q105.0 88 105.0 91 L105.0 95 Q105.0 98 102.0 98 L90.0 98 Q87.0 98 87.0 95 L87.0 91 Q87.0 88 90.0 88 Z" fill="#e0b040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  <path d="M154.0 88 L166.0 88 Q169.0 88 169.0 91 L169.0 95 Q169.0 98 166.0 98 L154.0 98 Q151.0 98 151.0 95 L151.0 91 Q151.0 88 154.0 88 Z" fill="#e0b040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  <path d="M58 96 L198 96 C214 130 224 176 216 208 C214 216 208 220 200 220 L56 220 C48 220 42 216 40 208 C32 176 42 130 58 96 Z" fill="#a04a1e" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M58 96 C48 130 44 176 52 216 L72 216 C66 176 68 130 74 104 Z" fill="#6a2e14" opacity="0.7"/>
+  <path d="M198 96 C208 130 212 176 204 216 L184 216 C190 176 188 130 182 104 Z" fill="#6a2e14" opacity="0.7"/>
+  <path d="M84 114 C80 150 80 180 86 206 L100 206 C96 180 96 150 100 114 Z" fill="#d0763a" opacity="0.5"/>
+  <path d="M55 88 L201 88 Q206 88 206 93 L206 97 Q206 102 201 102 L55 102 Q50 102 50 97 L50 93 Q50 88 55 88 Z" fill="#e0b040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <path d="M58 93 L198 93" fill="none" stroke="#ffe08a" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M122 98 L134 98 Q138 98 138 102 L138 112 Q138 116 134 116 L122 116 Q118 116 118 112 L118 102 Q118 98 122 98 Z" fill="#e0b040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+  <circle cx="128" cy="107" r="3" fill="#a8781e" />
+  <circle cx="60" cy="214" r="3.2" fill="#e0b040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.6" />
+  <circle cx="92" cy="214" r="3.2" fill="#e0b040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.6" />
+  <circle cx="128" cy="214" r="3.2" fill="#e0b040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.6" />
+  <circle cx="164" cy="214" r="3.2" fill="#e0b040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.6" />
+  <circle cx="196" cy="214" r="3.2" fill="#e0b040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.6" />
+  </g>
+</svg>

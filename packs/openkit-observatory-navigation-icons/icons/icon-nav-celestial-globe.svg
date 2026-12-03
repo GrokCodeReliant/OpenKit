@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-nav-celestial-globe">
+  <!-- Open Kit CC0 original geometry: tilted indigo celestial sphere in a brass meridian ring and horizon cradle on a turned wooden base, with a gilded ecliptic band and star dots. Inventory icon; visual center alignment on 256 canvas (not an engine ground pivot). No fonts/scripts/external refs. -->
+  <title>icon-nav-celestial-globe</title>
+  <g transform="translate(0 -2) translate(128 128) scale(0.86) translate(-128 -128)">
+  <ellipse cx="128" cy="232" rx="60" ry="12" fill="#5e3a24" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <ellipse cx="128" cy="228" rx="54" ry="8" fill="#8a5a38" />
+  <path d="M112 226 H144 L138 206 H118 Z" fill="#5e3a24" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M118 208 Q104 196 118 184 H138 Q152 196 138 208 Z" fill="#8a5a38" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <ellipse cx="128" cy="176" rx="94" ry="22" fill="none" stroke="#1c161e" stroke-width="16"/>
+  <ellipse cx="128" cy="176" rx="94" ry="22" fill="none" stroke="#a88040" stroke-width="8"/>
+  <g transform="rotate(23 128 104)">
+  <path d="M128 10 A72 94 0 0 0 128 198" fill="none" stroke="#1c161e" stroke-width="18" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 10 A72 94 0 0 0 128 198" fill="none" stroke="#a88040" stroke-width="10" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <circle cx="128" cy="104" r="64" fill="#2a3a78" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <circle cx="122" cy="98" r="56" fill="#233466" />
+  <circle cx="114" cy="90" r="38" fill="#3c5090" opacity="0.55"/>
+  <g transform="rotate(-22 128 104)">
+  <path d="M64 104 A64 20 0 0 0 192 104" fill="none" stroke="#1c161e" stroke-width="22" stroke-linecap="butt"/>
+  <path d="M64 104 A64 20 0 0 0 192 104" fill="none" stroke="#d4aa58" stroke-width="14" stroke-linecap="butt"/>
+  <path d="M68 105 A60 17 0 0 0 188 105" fill="none" stroke="#f0d890" stroke-width="3" stroke-linecap="butt"/>
+  </g>
+  <circle cx="94" cy="76" r="3" fill="#f0e4be" />
+  <circle cx="120" cy="60" r="2.5" fill="#f0e4be" />
+  <circle cx="148" cy="78" r="3" fill="#f0e4be" />
+  <circle cx="166" cy="96" r="2.5" fill="#f0e4be" />
+  <circle cx="88" cy="122" r="2.5" fill="#f0e4be" />
+  <circle cx="114" cy="134" r="3" fill="#f0e4be" />
+  <circle cx="156" cy="138" r="2.5" fill="#f0e4be" />
+  <circle cx="134" cy="114" r="2" fill="#f0e4be" />
+  <circle cx="108" cy="98" r="2" fill="#f0e4be" />
+  <circle cx="128" cy="104" r="64" fill="none" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M80 86 A52 52 0 0 1 114 54" fill="none" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" opacity="0.55"/>
+  <g transform="rotate(23 128 104)">
+  <path d="M128 10 A72 94 0 0 1 128 198" fill="none" stroke="#1c161e" stroke-width="18" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 10 A72 94 0 0 1 128 198" fill="none" stroke="#d4aa58" stroke-width="10" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 10 A72 94 0 0 1 128 198" fill="none" stroke="#f0d890" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="0.9"/>
+  </g>
+  <circle cx="164.7" cy="17.5" r="8" fill="#d4aa58" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <circle cx="91.3" cy="190.5" r="8" fill="#a88040" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <path d="M34 176 A94 22 0 0 0 222 176" fill="none" stroke="#1c161e" stroke-width="16" stroke-linecap="butt"/>
+  <path d="M34 176 A94 22 0 0 0 222 176" fill="none" stroke="#a88040" stroke-width="8" stroke-linecap="butt"/>
+  <path d="M42 178 A86 18 0 0 0 214 178" fill="none" stroke="#f0d890" stroke-width="2" stroke-linecap="butt"/>
+  </g>
+</svg>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-bakery-kneading-table">
+  <!-- Open Kit CC0 original geometry: sturdy pale-oak baker's worktable dusted with a soft flour patch, a rounded dough boule, a wooden rolling pin resting parallel to the front edge, and a stoneware bowl. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-bakery-kneading-table</title>
+  <ellipse cx="124" cy="220" rx="100" ry="9" fill="#1c161e" fill-opacity="0.32"/>
+  <rect x="49" y="162" width="12" height="40" rx="0" fill="#a87c46" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="183" y="162" width="12" height="40" rx="0" fill="#a87c46" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="32" y="178" width="16" height="36" rx="0" fill="#d9b078" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="176" y="178" width="16" height="36" rx="0" fill="#d9b078" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="48" y="194" width="128" height="9" rx="0" fill="#a87c46" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <polygon points="198,148 215,114 215,128 198,162" fill="#a87c46" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="26,148 198,148 215,114 43,114" fill="#ecc88c" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="26" y="148" width="172" height="14" rx="0" fill="#d9b078" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="36" y="162" width="152" height="24" rx="0" fill="#a87c46" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="50" y="167" width="60" height="14" rx="0" fill="#d9b078" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="80" cy="174" rx="3.4" ry="3.4" fill="#d8a93c" stroke="#1c161e" stroke-width="2.4" />
+  <rect x="114" y="167" width="60" height="14" rx="0" fill="#d9b078" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="144" cy="174" rx="3.4" ry="3.4" fill="#d8a93c" stroke="#1c161e" stroke-width="2.4" />
+  <line x1="38" y1="140" x2="194" y2="140" stroke="#b88a54" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M60.5 131 C64.5 117 114.5 115 142.5 123 C156.5 131 134.5 141 98.5 140 C74.5 140 58.5 137 60.5 131 Z" fill="#fffaf0" fill-opacity="0.85"/>
+  <circle cx="78.5" cy="128" r="1.6" fill="#ffffff"/>
+  <circle cx="96.5" cy="135" r="1.6" fill="#ffffff"/>
+  <circle cx="118.5" cy="127" r="1.6" fill="#ffffff"/>
+  <circle cx="134.5" cy="133" r="1.6" fill="#ffffff"/>
+  <ellipse cx="96" cy="131" rx="20" ry="6" fill="#1c161e" fill-opacity="0.3"/>
+  <path d="M74 130 C72 106 116 106 114 130 Q94 136 74 130 Z" fill="#efd9a8" stroke="#1c161e" stroke-width="3.8" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="86" cy="117" rx="8" ry="3.4" fill="#ffffff" fill-opacity="0.5"/>
+  <path d="M87 114 Q90 120 88 125" fill="none" stroke="#b88a54" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M97 114 Q100 120 98 125" fill="none" stroke="#b88a54" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M106 114 Q109 120 107 125" fill="none" stroke="#b88a54" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="182" cy="126" rx="20" ry="5" fill="#1c161e" fill-opacity="0.3"/>
+  <polygon points="160,110 200,110 193,124 167,124" fill="#c9a97a" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round" />
+  <ellipse cx="180" cy="110" rx="20" ry="6.5" fill="#a88a5a" stroke="#1c161e" stroke-width="3.6" />
+  <ellipse cx="180" cy="110.6" rx="14.5" ry="3.8" fill="#efe0b8" />
+  <path d="M161 117 Q180 122 199 117" fill="none" stroke="#3f5f8a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="158.5" cy="146" rx="40" ry="4" fill="#1c161e" fill-opacity="0.3"/>
+  <rect x="109.5" y="138" width="14" height="6" rx="3" fill="#b8854e" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  <rect x="193.5" y="138" width="14" height="6" rx="3" fill="#b8854e" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  <rect x="123.5" y="133" width="70" height="16" rx="7" fill="#dcae70" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <line x1="129.5" y1="137" x2="187.5" y2="137" stroke="#f6d8a0" stroke-width="1.8" stroke-linecap="round"/>
+</svg>

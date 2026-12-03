@@ -1,0 +1,521 @@
+{
+ "item_counts": {
+  "PASS": 12,
+  "FAIL": 0,
+  "denominator_items": 12
+ },
+ "atomic_checks": {
+  "total": 158,
+  "global": {
+   "unique_png_hashes": true,
+   "unique_svg_hashes": true,
+   "item_count_12": true,
+   "credits_exact_line": true,
+   "inventory_source_line_exact": true,
+   "license_byte_identical_cc0": true,
+   "manifest_lists_every_asset_and_doc_file": true,
+   "manifest_hashes_and_sizes_match": true,
+   "mark_word_grep_word_boundary_zero": true,
+   "no_batch_ids_in_docs_manifest_svgs": true,
+   "readme_first_line_exact": true,
+   "docs_positive_wording_zero_negations": true,
+   "contact_sheet_present_4x3": true,
+   "seam_preview_present": true
+  }
+ },
+ "sheet_sizes_px": {
+  "CONTACT_SHEET": [
+   1158,
+   966
+  ],
+  "SEAM_PREVIEW": [
+   1652,
+   1720
+  ]
+ },
+ "max_seam_ratio_to_interior_p90": 1.04,
+ "results": [
+  {
+   "name": "tile-sakura-petal-moss",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 1.91,
+     "interior_median": 3.78,
+     "interior_p90": 6.05,
+     "ratio_to_p90": 0.32
+    },
+    "y": {
+     "joint": 2.55,
+     "interior_median": 3.64,
+     "interior_p90": 5.34,
+     "ratio_to_p90": 0.48
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "814f8265a23eb434f869e063adb9ac262dd36048160e5804d151594db572c821",
+   "sha256_png": "02d3e288dc828714550181407f6c2b12a4760f6afd958a8f64870ac5214b65f8"
+  },
+  {
+   "name": "tile-sakura-zen-gravel",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 3.16,
+     "interior_median": 3.57,
+     "interior_p90": 5.1,
+     "ratio_to_p90": 0.62
+    },
+    "y": {
+     "joint": 11.83,
+     "interior_median": 14.61,
+     "interior_p90": 17.62,
+     "ratio_to_p90": 0.67
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "05b096e3e2351909d50649d558684828fcc2e5a61dddb2804074a2e6b635bcd3",
+   "sha256_png": "30550c8429a535e787f8e19de739f1d6f55b459ba7fd66b128d68cfbcc73504d"
+  },
+  {
+   "name": "tile-sakura-stepping-stones",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 2.97,
+     "interior_median": 4.42,
+     "interior_p90": 5.85,
+     "ratio_to_p90": 0.51
+    },
+    "y": {
+     "joint": 5.51,
+     "interior_median": 4.48,
+     "interior_p90": 6.1,
+     "ratio_to_p90": 0.9
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "54b207e9d3066dae8779538672c3f6b4296c0fca841cc7d90b6ddbd7c26a9d4a",
+   "sha256_png": "0fbf72b66e91f5f826dfa57a445e00ad3c4353d59df77e7d521e81280621abf2"
+  },
+  {
+   "name": "tile-sakura-cedar-deck",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 0.67,
+     "interior_median": 0.8,
+     "interior_p90": 5.89,
+     "ratio_to_p90": 0.11
+    },
+    "y": {
+     "joint": 6.79,
+     "interior_median": 8.76,
+     "interior_p90": 18.99,
+     "ratio_to_p90": 0.36
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "b05ab5b3f4257044a3cecf8f876be3b7fda051fb2ec21bbe9b6771add229b131",
+   "sha256_png": "23ad56b528e7b385578377b914fe4ccee9148e4881cc215951d62b458634b555"
+  },
+  {
+   "name": "tile-sakura-koi-pond",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 0.57,
+     "interior_median": 1.85,
+     "interior_p90": 2.94,
+     "ratio_to_p90": 0.2
+    },
+    "y": {
+     "joint": 1.84,
+     "interior_median": 4.96,
+     "interior_p90": 12.99,
+     "ratio_to_p90": 0.14
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "17372510bccd0cda6df3c918bca66b7298902859d67579d7f00d34263594677b",
+   "sha256_png": "ef518908d8a9b0d83ce628ad0caef73499b9a49d708e3b64056063c1307bd7ef"
+  },
+  {
+   "name": "tile-sakura-pond-bank",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_corners": true,
+    "png_bottom_row_opaque": true,
+    "png_bottom_edge_near_pond_water_colour": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "bbox": [
+    0,
+    49,
+    255,
+    255
+   ],
+   "transparent_fraction": 0.206,
+   "bottom_edge_mean_rgb": [
+    46.0,
+    116.0,
+    109.0
+   ],
+   "seam": {
+    "x": {
+     "joint": 1.69,
+     "interior_median": 2.12,
+     "interior_p90": 3.4,
+     "ratio_to_p90": 0.5
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "3759ffe1ae41e264c1c681b3c8c971c21fd0cac8523d305355a36313c4acf2b2",
+   "sha256_png": "657cc50b493a8a8b243ce172ba0bf445291c7f3e902db876e89d455446606464"
+  },
+  {
+   "name": "tile-sakura-slate-terrace",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 1.84,
+     "interior_median": 1.3,
+     "interior_p90": 6.44,
+     "ratio_to_p90": 0.29
+    },
+    "y": {
+     "joint": 1.16,
+     "interior_median": 2.56,
+     "interior_p90": 14.63,
+     "ratio_to_p90": 0.08
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "28635fa7a58451f2f7827ed6b7f85ef4b7de8dd0be9da6683bb3addb74306dd9",
+   "sha256_png": "f23b05b4a2ab5c22d64c299ae4164f47dbd05c5c63b8fdf5fddb0e886f0e1245"
+  },
+  {
+   "name": "tile-sakura-garden-wall",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 1.37,
+     "interior_median": 1.65,
+     "interior_p90": 5.85,
+     "ratio_to_p90": 0.23
+    },
+    "y": {
+     "joint": 20.17,
+     "interior_median": 1.65,
+     "interior_p90": 19.34,
+     "ratio_to_p90": 1.04
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "99d71249cfe5fcc4447d9795297b527fc9444503f62b7e2ef1293c8a1dbb86bd",
+   "sha256_png": "43055494d60598a2c03f35944d65cbc25b06d65d1263c5d9dc318b05f2eb8fdf"
+  },
+  {
+   "name": "tile-sakura-terrace-corner",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_left_corner": true,
+    "png_right_and_bottom_edges_opaque": true,
+    "png_right_edge_matches_slate_terrace": true,
+    "png_bottom_edge_matches_slate_terrace": true
+   },
+   "bbox": [
+    0,
+    0,
+    255,
+    255
+   ],
+   "transparent_fraction": 0.056,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "e120ef036cd154cea23fae6c3486b894ce3cbab7a2e0aa34514ec607633b3ba3",
+   "sha256_png": "8060b44fbfee4ba77962accb84d8e3e89c3b128caed62c6a9bed218ad3ef6a70"
+  },
+  {
+   "name": "tile-sakura-blossom-tree",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_8": true
+   },
+   "bbox": [
+    20,
+    13,
+    234,
+    227
+   ],
+   "transparent_fraction": 0.464,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "2de03ce22220d6b9af56a7cf2980f8c69b8a5d26aba1fd10dbbce3cf4f79fd25",
+   "sha256_png": "8288ce742307c7ff162c3e0aac03f8999515613daacf3617273e6b85ceb08a22"
+  },
+  {
+   "name": "tile-sakura-azalea-bush",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_8": true
+   },
+   "bbox": [
+    45,
+    39,
+    229,
+    228
+   ],
+   "transparent_fraction": 0.516,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "58c7f7aa987f21188d5c2cb3f9d2fbee61216d18da679c657dd24762d24a4175",
+   "sha256_png": "34aed68068e380b740f99666cee5ab6ee1a376f041db8d39ecabd548b99645a2"
+  },
+  {
+   "name": "tile-sakura-vermilion-bridge",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "bbox": [
+    0,
+    43,
+    255,
+    216
+   ],
+   "transparent_fraction": 0.32,
+   "seam": {
+    "x": {
+     "joint": 0.0,
+     "interior_median": 3.25,
+     "interior_p90": 7.27,
+     "ratio_to_p90": 0.0
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "e1d8ca6327c80478aea097d9ea5fc2afbd9a8c80a0567cf527dfcff994c3ba32",
+   "sha256_png": "8368f523380f6cdedb1d92559157e087311f465d8e031c79c1e62d0aeb8dda30"
+  }
+ ],
+ "manifest_sha256": "c894c13f247dab0bbccdd89b6f37b2c79c472b6e2639ba278072935116e71a80"
+}

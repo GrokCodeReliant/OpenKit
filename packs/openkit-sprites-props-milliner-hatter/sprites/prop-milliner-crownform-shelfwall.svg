@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-milliner-crownform-shelfwall">
+  <!-- Open Kit CC0 original geometry: open mahogany shelf wall with three level boards of turned beechwood crown forms in dome cloche boater and pinched shapes. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-milliner-crownform-shelfwall</title>
+  <ellipse cx="126" cy="222" rx="100" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <rect x="58" y="52" width="140" height="150" rx="0" fill="#3a2418"/>
+  <rect x="46" y="46" width="12" height="160" rx="1" fill="#5a2216" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round"/>
+  <rect x="198" y="46" width="12" height="160" rx="1" fill="#5a2216" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round"/>
+  <path d="M58 96 Q58 66 74 66 Q90 66 90 96 Z" fill="#d8b07a" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M64 92 Q62 80 68 74" fill="none" stroke="#f0d0a0" stroke-width="2"/>
+  <path d="M96 96 L96 74 Q96 60 110 60 Q124 60 124 74 L124 96 Z" fill="#d8b07a" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M100 92 Q98 80 104 74" fill="none" stroke="#f0d0a0" stroke-width="2"/>
+  <path d="M130 96 L131 74 L161 74 L162 96 Z" fill="#d8b07a" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="146" cy="74" rx="15" ry="4" fill="#f0d0a0" stroke="#1c161e" stroke-width="2.4" />
+  <path d="M136 92 Q134 80 140 74" fill="none" stroke="#f0d0a0" stroke-width="2"/>
+  <path d="M166 96 Q165 70 176 66 Q182 72 188 66 Q199 70 198 96 Z" fill="#d8b07a" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M172 92 Q170 80 176 74" fill="none" stroke="#f0d0a0" stroke-width="2"/>
+  <rect x="56" y="96" width="144" height="6" rx="1" fill="#8a3a26" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round"/>
+  <path d="M60 148 L60 126 Q60 112 74 112 Q88 112 88 126 L88 148 Z" fill="#d8b07a" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M64 144 Q62 132 68 126" fill="none" stroke="#f0d0a0" stroke-width="2"/>
+  <path d="M94 148 L95 126 L125 126 L126 148 Z" fill="#d8b07a" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="110" cy="126" rx="15" ry="4" fill="#f0d0a0" stroke="#1c161e" stroke-width="2.4" />
+  <path d="M100 144 Q98 132 104 126" fill="none" stroke="#f0d0a0" stroke-width="2"/>
+  <path d="M130 148 Q129 122 140 118 Q146 124 152 118 Q163 122 162 148 Z" fill="#d8b07a" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M136 144 Q134 132 140 126" fill="none" stroke="#f0d0a0" stroke-width="2"/>
+  <path d="M166 148 Q166 118 182 118 Q198 118 198 148 Z" fill="#d8b07a" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M172 144 Q170 132 176 126" fill="none" stroke="#f0d0a0" stroke-width="2"/>
+  <rect x="56" y="148" width="144" height="6" rx="1" fill="#8a3a26" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round"/>
+  <path d="M58 200 L59 178 L89 178 L90 200 Z" fill="#d8b07a" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="74" cy="178" rx="15" ry="4" fill="#f0d0a0" stroke="#1c161e" stroke-width="2.4" />
+  <path d="M64 196 Q62 184 68 178" fill="none" stroke="#f0d0a0" stroke-width="2"/>
+  <path d="M94 200 Q93 174 104 170 Q110 176 116 170 Q127 174 126 200 Z" fill="#d8b07a" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M100 196 Q98 184 104 178" fill="none" stroke="#f0d0a0" stroke-width="2"/>
+  <path d="M130 200 Q130 170 146 170 Q162 170 162 200 Z" fill="#d8b07a" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M136 196 Q134 184 140 178" fill="none" stroke="#f0d0a0" stroke-width="2"/>
+  <path d="M168 200 L168 178 Q168 164 182 164 Q196 164 196 178 L196 200 Z" fill="#d8b07a" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M172 196 Q170 184 176 178" fill="none" stroke="#f0d0a0" stroke-width="2"/>
+  <rect x="56" y="200" width="144" height="8" rx="1" fill="#8a3a26" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round"/>
+  <polygon points="212,36 220,32 220,44 212,48" fill="#5a2216" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round" />
+  <polygon points="40,36 48,32 220,32 212,36" fill="#b0583a" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round" />
+  <rect x="40" y="36" width="172" height="12" rx="0" fill="#8a3a26" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round"/>
+  </g>
+</svg>

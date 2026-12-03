@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-parlor-rook">
+  <!-- Open Kit CC0 original geometry: turned ivory chess rook with a flared base, a gently tapered tower and a crenellated crown of three merlons. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-parlor-rook</title>
+  <g transform="translate(0 -8) translate(128 128) scale(0.98) translate(-128 -128)">
+  <ellipse cx="128" cy="214" rx="64" ry="14" fill="#b8a682" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M64 212 L64 198 C64 188 192 188 192 198 L192 212 C192 224 64 224 64 212 Z" fill="#e4d6b4" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M84 192 C92 170 96 130 92 96 L164 96 C160 130 164 170 172 192 Z" fill="#e4d6b4" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M100 186 C106 160 108 130 104 104 L118 104 C118 130 116 160 112 186 Z" fill="#fbf3de" opacity="0.9"/>
+  <path d="M146 104 L156 104 C154 130 156 160 162 186 L152 186 C148 160 146 130 146 104 Z" fill="#b8a682" opacity="0.6"/>
+  <rect x="80" y="86" width="96" height="16" rx="5" fill="#e4d6b4" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M78 86 L78 46 L104 46 L104 62 L116 62 L116 46 L140 46 L140 62 L152 62 L152 46 L178 46 L178 86 Z" fill="#e4d6b4" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M84 52 L98 52 L98 80 L84 80 Z" fill="#fbf3de" opacity="0.9"/>
+  </g>
+</svg>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-tailor-dress-form">
+  <!-- Open Kit CC0 original geometry: linen-covered tailor's mannequin torso on a turned walnut tripod stand, draped with a cobalt-blue capelet. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. No fonts/scripts/external refs. -->
+  <title>prop-tailor-dress-form</title>
+  <defs><clipPath id="tq"><path d="M120 36 L136 36 C138 44 150 48 166 52 C176 54 180 62 180 70 C180 84 160 92 158 100 C156 108 170 114 170 124 C150 130 106 130 86 124 C86 114 100 108 98 100 C96 92 76 84 76 70 C76 62 80 54 90 52 C106 48 118 44 120 36 Z"/></clipPath></defs>
+  <ellipse cx="128" cy="220" rx="62" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <path d="M128 180 L140 200" fill="none" stroke="#1c161e" stroke-width="14" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 180 L140 200" fill="none" stroke="#4e2f20" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="134" cy="190" rx="6.7" ry="3.4" fill="#74472f" stroke="#1c161e" stroke-width="2.5" />
+  <path d="M128 182 L82 212" fill="none" stroke="#1c161e" stroke-width="16" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 182 L82 212" fill="none" stroke="#74472f" stroke-width="11" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="102.7" cy="198.5" rx="7.7" ry="3.4" fill="#98623f" stroke="#1c161e" stroke-width="2.5" />
+  <path d="M128 182 L174 212" fill="none" stroke="#1c161e" stroke-width="16" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 182 L174 212" fill="none" stroke="#74472f" stroke-width="11" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="153.3" cy="198.5" rx="7.7" ry="3.4" fill="#98623f" stroke="#1c161e" stroke-width="2.5" />
+  <path d="M128 120 L128 186" fill="none" stroke="#1c161e" stroke-width="17" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 120 L128 186" fill="none" stroke="#74472f" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="128" cy="149.7" rx="8.2" ry="3.4" fill="#98623f" stroke="#1c161e" stroke-width="2.5" />
+  <ellipse cx="128" cy="172.8" rx="8.2" ry="3.4" fill="#98623f" stroke="#1c161e" stroke-width="2.5" />
+  <path d="M120 36 L136 36 C138 44 150 48 166 52 C176 54 180 62 180 70 C180 84 160 92 158 100 C156 108 170 114 170 124 C150 130 106 130 86 124 C86 114 100 108 98 100 C96 92 76 84 76 70 C76 62 80 54 90 52 C106 48 118 44 120 36 Z" fill="#e6dcc0" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <g clip-path="url(#tq)"><rect x="132" y="30" width="60" height="110" fill="#1c161e" fill-opacity="0.14"/><ellipse cx="104" cy="84" rx="7" ry="22" fill="#ffffff" fill-opacity="0.35"/></g>
+  <path d="M128 56 L128 126" fill="none" stroke="#b8ac8c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 3"/>
+  <path d="M110 98 C112 106 108 116 104 124" fill="none" stroke="#b8ac8c" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M146 98 C144 106 148 116 152 124" fill="none" stroke="#b8ac8c" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="128" cy="30" rx="7.5" ry="7.5" fill="#74472f" stroke="#1c161e" stroke-width="4" />
+  <ellipse cx="126" cy="28" rx="2.4" ry="2.4" fill="#98623f" />
+  <ellipse cx="128" cy="124" rx="42" ry="5" fill="#cfc4a4" stroke="#1c161e" stroke-width="3.5" />
+  <path d="M106 46 C90 52 76 62 68 86 Q75.5 96 83 86 Q90.5 96 98 86 Q105.5 96 113 86 Q120.5 96 128 86 Q135.5 96 143 86 Q150.5 96 158 86 Q165.5 96 173 86 Q180.5 96 188 86 C180 62 166 52 150 46 C142 58 114 58 106 46 Z" fill="#2d4fa0" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M96 58 C86 66 80 74 78 88" fill="none" stroke="#1c3478" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M116 62 C113 70 112 80 112 90" fill="none" stroke="#1c3478" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M140 62 C143 70 144 80 144 90" fill="none" stroke="#1c3478" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M160 58 C170 66 176 74 178 88" fill="none" stroke="#1c3478" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="96" cy="76" rx="6" ry="14" fill="#ffffff" fill-opacity="0.18"/>
+  <ellipse cx="128" cy="50" rx="4" ry="4" fill="#d8a93c" stroke="#1c161e" stroke-width="2.6" />
+</svg>

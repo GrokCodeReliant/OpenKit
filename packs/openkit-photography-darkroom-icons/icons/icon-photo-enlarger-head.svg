@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-photo-enlarger-head">
+  <!-- Open Kit CC0 original geometry: upright darkroom enlarger with a chrome lamp housing, small pleated bellows and brass lens on a carriage arm off a single straight column above a wooden baseboard and white easel. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-photo-enlarger-head</title>
+  <g transform="translate(0 -2) translate(128 128) scale(0.98) translate(-128 -128)">
+  <path d="M40 196 L216 196 L228 222 L28 222 Z" fill="#8a5a30" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M50 200 L206 200 L208 205 L48 205 Z" fill="#b8844a" opacity="0.8"/>
+  <path d="M56 202 L140 202 L144 216 L52 216 Z" fill="#fbfbfc" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <rect x="172" y="30" width="16" height="172" rx="4" fill="#a4aab2" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <rect x="175" y="34" width="4" height="164" rx="2" fill="#f4f6f8" opacity="0.8"/>
+  <rect x="160" y="190" width="40" height="12" rx="4" fill="#2a262e" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+  <rect x="118" y="80" width="52" height="16" rx="4" fill="#2a262e" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <rect x="164" y="70" width="32" height="36" rx="6" fill="#2a262e" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M60 92 Q60 46 98 46 Q136 46 136 92 Z" fill="#d4d8de" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <path d="M70 86 Q72 56 96 54 Q80 64 80 86 Z" fill="#f4f6f8" opacity="0.9"/>
+  <rect x="54" y="88" width="88" height="32" rx="6" fill="#2a262e" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="9" />
+  <rect x="60" y="94" width="76" height="5" rx="2" fill="#4a4450" opacity="0.8"/>
+  <circle cx="98" cy="40" r="7" fill="#c8963a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <path d="M68 120 L128 120 L120 150 L76 150 Z" fill="#141216" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M76.0 128 L120.0 128" fill="none" stroke="#4a4450" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M78.0 136 L118.0 136" fill="none" stroke="#4a4450" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M80.0 144 L116.0 144" fill="none" stroke="#4a4450" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="84" y="148" width="28" height="22" rx="4" fill="#c8963a" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" />
+  <ellipse cx="98" cy="172" rx="12" ry="5" fill="#e8f4f8" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  </g>
+</svg>

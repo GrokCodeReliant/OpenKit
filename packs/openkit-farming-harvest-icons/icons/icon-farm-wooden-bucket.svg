@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="icon-farm-wooden-bucket">
+  <!-- Open Kit CC0 original geometry: tapered oak-stave farm bucket banded with two dark-iron hoops, an arched iron bail leaning to one side, and brimming pale-blue water. Inventory icon; visual center alignment on a 256 canvas. -->
+  <title>icon-farm-wooden-bucket</title>
+  <g transform="translate(0 4) translate(128 128) scale(0.94) translate(-128 -128)">
+  <path d="M60 84 C70 4 196 -6 198 78" fill="none" stroke="#1c161e" stroke-width="14" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M60 84 C70 4 196 -6 198 78" fill="none" stroke="#767e88" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M66 70 C80 18 150 6 188 30" fill="none" stroke="#a8b0ba" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" opacity="0.9"/>
+  <path d="M58 86 L198 86 L180 210 Q128 232 76 210 Z" fill="#7a4824" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <path d="M58 86 L78 86 L90.9 216 L76 216 Z" fill="#7a4824" />
+  <path d="M58 86 L76 216" fill="none" stroke="#4a2a14" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M78 86 L98 86 L105.7 216 L90.9 216 Z" fill="#a8703c" />
+  <path d="M78 86 L90.9 216" fill="none" stroke="#4a2a14" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M98 86 L118 86 L120.6 216 L105.7 216 Z" fill="#7a4824" />
+  <path d="M98 86 L105.7 216" fill="none" stroke="#4a2a14" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M118 86 L138 86 L135.4 216 L120.6 216 Z" fill="#a8703c" />
+  <path d="M118 86 L120.6 216" fill="none" stroke="#4a2a14" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M138 86 L158 86 L150.3 216 L135.4 216 Z" fill="#7a4824" />
+  <path d="M138 86 L135.4 216" fill="none" stroke="#4a2a14" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M158 86 L178 86 L165.1 216 L150.3 216 Z" fill="#a8703c" />
+  <path d="M158 86 L150.3 216" fill="none" stroke="#4a2a14" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M178 86 L198 86 L180 216 L165.1 216 Z" fill="#7a4824" />
+  <path d="M178 86 L165.1 216" fill="none" stroke="#4a2a14" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M58 86 L80 86 L90 214 L76 210 Z" fill="#d09a60" opacity="0.35"/>
+  <path d="M168 86 L198 86 L180 210 L154 218 Z" fill="#000000" opacity="0.2"/>
+  <path d="M58 86 L198 86 L180 210 Q128 232 76 210 Z" fill="none" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <path d="M60.4 116 Q128 130 195.6 116 V130 Q128 144 60.4 130 Z" fill="#454c54" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M67.9 168 Q128 182 188.1 168 V182 Q128 196 67.9 182 Z" fill="#454c54" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" />
+  <path d="M70 122 Q128 134 186 122" fill="none" stroke="#a8b0ba" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="0.6"/>
+  <ellipse cx="128" cy="86" rx="70" ry="18" fill="#a8703c" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" />
+  <ellipse cx="128" cy="86" rx="60" ry="13" fill="#b8e0f4" />
+  <ellipse cx="128" cy="84" rx="56" ry="11" fill="#eefaff" opacity="0.6"/>
+  <ellipse cx="128" cy="86" rx="60" ry="13" fill="none" stroke="#6aa8d0" stroke-width="3"/>
+  <path d="M84 84 Q104 78 126 80" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+  <circle cx="160" cy="90" r="3" fill="#ffffff" />
+  <circle cx="58" cy="88" r="7" fill="#a8b0ba" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  <circle cx="198" cy="88" r="7" fill="#a8b0ba" stroke="#1c161e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+  </g>
+</svg>
