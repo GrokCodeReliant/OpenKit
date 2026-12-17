@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-library-ladder">
+  <!-- Open Kit CC0 original geometry: leaning oak rolling library ladder with brass top hooks, iron wheels, and eight evenly spaced rungs. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. No fonts/scripts/external refs. -->
+  <title>prop-library-ladder</title>
+  <ellipse cx="112" cy="218" rx="66" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <path d="M104 60 L104 36 C104 20 126 20 126 36 L126 46" fill="none" stroke="#1c161e" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M188 60 L188 36 C188 20 210 20 210 36 L210 46" fill="none" stroke="#1c161e" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M104 60 L104 36 C104 20 126 20 126 36 L126 46" fill="none" stroke="#d8a93c" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M188 60 L188 36 C188 20 210 20 210 36 L210 46" fill="none" stroke="#d8a93c" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <polygon points="165,206 172,201 208,51 201,56" fill="#8a5e34" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="150,206 165,206 201,56 186,56" fill="#b8854e" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="153,202 156,202 192,60 189,60" fill="#dcae70" stroke="#1c161e" stroke-width="0" stroke-linejoin="round" />
+  <rect x="112.2" y="67" width="71" height="10" rx="0" fill="#dcae70" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="108.2" y="83.6" width="71" height="10" rx="0" fill="#dcae70" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="104.2" y="100.1" width="71" height="10" rx="0" fill="#dcae70" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="100.2" y="116.7" width="71" height="10" rx="0" fill="#dcae70" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="96.3" y="133.3" width="71" height="10" rx="0" fill="#dcae70" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="92.3" y="149.9" width="71" height="10" rx="0" fill="#dcae70" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="88.3" y="166.4" width="71" height="10" rx="0" fill="#dcae70" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="84.3" y="183" width="71" height="10" rx="0" fill="#dcae70" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <polygon points="81,206 88,201 124,51 117,56" fill="#8a5e34" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="66,206 81,206 117,56 102,56" fill="#b8854e" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="69,202 72,202 108,60 105,60" fill="#dcae70" stroke="#1c161e" stroke-width="0" stroke-linejoin="round" />
+  <rect x="101" y="50" width="17" height="12" rx="0" fill="#d8a93c" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="65" y="194" width="17" height="8" rx="0" fill="#d8a93c" stroke="#1c161e" stroke-width="3.5" stroke-linejoin="round"/>
+  <rect x="185" y="50" width="17" height="12" rx="0" fill="#d8a93c" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="149" y="194" width="17" height="8" rx="0" fill="#d8a93c" stroke="#1c161e" stroke-width="3.5" stroke-linejoin="round"/>
+  <ellipse cx="73.5" cy="210" rx="10" ry="10" fill="#3c3c48" stroke="#1c161e" stroke-width="4.5" />
+  <ellipse cx="73.5" cy="210" rx="3.5" ry="3.5" fill="#d8a93c" stroke="#1c161e" stroke-width="2.5" />
+  <ellipse cx="157.5" cy="210" rx="10" ry="10" fill="#3c3c48" stroke="#1c161e" stroke-width="4.5" />
+  <ellipse cx="157.5" cy="210" rx="3.5" ry="3.5" fill="#d8a93c" stroke="#1c161e" stroke-width="2.5" />
+</svg>

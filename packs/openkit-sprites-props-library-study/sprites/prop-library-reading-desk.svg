@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-library-reading-desk">
+  <!-- Open Kit CC0 original geometry: walnut study desk with an open folio, a folded parchment sheet, and a wax seal. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. No fonts/scripts/external refs. -->
+  <title>prop-library-reading-desk</title>
+  <ellipse cx="124" cy="218" rx="100" ry="9" fill="#1c161e" fill-opacity="0.32"/>
+  <rect x="60" y="134" width="12" height="54" rx="0" fill="#4e2f20" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="196" y="134" width="12" height="54" rx="0" fill="#4e2f20" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <polygon points="182,154 190,148 190,210 182,216" fill="#4e2f20" stroke="#1c161e" stroke-width="4" stroke-linejoin="round" />
+  <rect x="34" y="150" width="16" height="66" rx="0" fill="#74472f" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="178" y="150" width="16" height="66" rx="0" fill="#74472f" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <polygon points="198,120 218,70 218,84 198,134" fill="#4e2f20" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="30,120 198,120 218,70 50,70" fill="#98623f" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="30" y="120" width="168" height="14" rx="0" fill="#74472f" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="38" y="134" width="152" height="24" rx="0" fill="#4e2f20" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="52" y="139" width="60" height="14" rx="0" fill="#74472f" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="82" cy="146" rx="3.5" ry="3.5" fill="#d8a93c" stroke="#1c161e" stroke-width="2.5" />
+  <rect x="116" y="139" width="60" height="14" rx="0" fill="#74472f" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="146" cy="146" rx="3.5" ry="3.5" fill="#d8a93c" stroke="#1c161e" stroke-width="2.5" />
+  <polygon points="55.2,112 137.2,112 151.6,76 69.6,76" fill="#3a2418" stroke="#1c161e" stroke-width="4" stroke-linejoin="round" />
+  <polygon points="60.8,108 97.8,108 109,80 72,80" fill="#efe0b8" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" />
+  <polygon points="97.8,108 134.8,108 146,80 109,80" fill="#f6ebcb" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" />
+  <line x1="68.2" y1="102" x2="95.2" y2="102" stroke="#6a4a2a" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="105.2" y1="102" x2="132.2" y2="102" stroke="#6a4a2a" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="70.2" y1="97" x2="97.2" y2="97" stroke="#6a4a2a" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="107.2" y1="97" x2="134.2" y2="97" stroke="#6a4a2a" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="72.2" y1="92" x2="99.2" y2="92" stroke="#6a4a2a" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="109.2" y1="92" x2="136.2" y2="92" stroke="#6a4a2a" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="74.2" y1="87" x2="101.2" y2="87" stroke="#6a4a2a" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="111.2" y1="87" x2="133.2" y2="87" stroke="#6a4a2a" stroke-width="1.8" stroke-linecap="round"/>
+  <polygon points="152.8,108 186.4,104 194.8,78 166,80" fill="#efe0b8" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" />
+  <polygon points="169.6,106 186.4,104 194.8,78 179.4,79" fill="#cdb888" stroke="#1c161e" stroke-width="2.5" stroke-linejoin="round" />
+  <polygon points="166,80 180.4,79 168.2,92" fill="#f6ebcb" stroke="#1c161e" stroke-width="2.5" stroke-linejoin="round" />
+  <ellipse cx="174.6" cy="96" rx="8" ry="6" fill="#a82a3a" stroke="#1c161e" stroke-width="3.5" />
+  <ellipse cx="174.6" cy="96" rx="4.5" ry="3.2" fill="#6e1826" />
+</svg>

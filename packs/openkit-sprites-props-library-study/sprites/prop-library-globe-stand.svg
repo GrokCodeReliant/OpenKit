@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-library-globe-stand">
+  <!-- Open Kit CC0 original geometry: brass-ringed terrestrial globe mounted in a dark timber tripod cradle. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. No fonts/scripts/external refs. -->
+  <title>prop-library-globe-stand</title>
+  <defs><clipPath id="gc"><circle cx="128" cy="92" r="52"/></clipPath><radialGradient id="gs" cx="35%" cy="30%" r="80%"><stop offset="0" stop-color="#ffffff" stop-opacity="0.28"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0"/><stop offset="0.8" stop-color="#101830" stop-opacity="0.25"/><stop offset="1" stop-color="#101830" stop-opacity="0.5"/></radialGradient></defs>
+  <ellipse cx="128" cy="218" rx="78" ry="9" fill="#1c161e" fill-opacity="0.32"/>
+  <polygon points="120,154 140,154 154,202 136,204" fill="#33201a" stroke="#1c161e" stroke-width="4.5" stroke-linejoin="round" />
+  <ellipse cx="145" cy="204" rx="8" ry="6" fill="#d8a93c" stroke="#1c161e" stroke-width="3.5" />
+  <polygon points="84,148 104,156 74,210 58,206" fill="#74472f" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="172,148 152,156 182,210 198,206" fill="#74472f" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="96,150 104,156 74,210 66,208" fill="#4e2f20" stroke="#1c161e" stroke-width="0" stroke-linejoin="round" />
+  <polygon points="160,150 152,156 182,210 190,208" fill="#4e2f20" stroke="#1c161e" stroke-width="0" stroke-linejoin="round" />
+  <ellipse cx="66" cy="208" rx="8" ry="6" fill="#d8a93c" stroke="#1c161e" stroke-width="3.5" />
+  <ellipse cx="190" cy="208" rx="8" ry="6" fill="#d8a93c" stroke="#1c161e" stroke-width="3.5" />
+  <path d="M76 148 A52 14 0 0 1 180 148" fill="none" stroke="#1c161e" stroke-width="16" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M76 148 A52 14 0 0 1 180 148" fill="none" stroke="#4e2f20" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="128" cy="92" rx="52" ry="52" fill="#3f78a0" />
+  <g clip-path="url(#gc)">
+  <path d="M92 66 C100 52 118 50 124 58 C128 66 116 72 120 82 C112 92 104 90 98 82 C92 78 88 74 92 66 Z" fill="#6a9a50" stroke="#1c161e" stroke-width="2"/>
+  <path d="M132 84 C146 78 162 82 168 94 C172 108 160 124 148 132 C140 122 138 108 130 100 Z" fill="#c9983c" stroke="#1c161e" stroke-width="2"/>
+  <path d="M150 50 C164 52 176 60 178 70 C168 70 160 64 150 62 Z" fill="#6a9a50" stroke="#1c161e" stroke-width="2"/>
+  <path d="M96 108 C108 104 116 112 114 124 C110 134 100 130 96 120 Z" fill="#6a9a50" stroke="#1c161e" stroke-width="2"/>
+  <circle cx="128" cy="92" r="52" fill="url(#gs)"/>
+  </g>
+  <ellipse cx="128" cy="92" rx="52" ry="52" fill="none" stroke="#1c161e" stroke-width="5" />
+  <g transform="rotate(18 128 92)"><ellipse cx="128" cy="92" rx="59" ry="59" fill="none" stroke="#1c161e" stroke-width="0"/><ellipse cx="128" cy="92" rx="24" ry="60" fill="none" stroke="#1c161e" stroke-width="11"/><ellipse cx="128" cy="92" rx="24" ry="60" fill="none" stroke="#d8a93c" stroke-width="5.5"/><ellipse cx="126.5" cy="92" rx="24" ry="60" fill="none" stroke="#f4d57c" stroke-width="1.5"/><circle cx="128" cy="32" r="5" fill="#d8a93c" stroke="#1c161e" stroke-width="3"/><circle cx="128" cy="152" r="5" fill="#d8a93c" stroke="#1c161e" stroke-width="3"/></g>
+  <path d="M76 148 A52 14 0 0 0 180 148" fill="none" stroke="#1c161e" stroke-width="16" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M76 148 A52 14 0 0 0 180 148" fill="none" stroke="#74472f" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M88 157 A52 14 0 0 0 168 157" fill="none" stroke="#98623f" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+</svg>

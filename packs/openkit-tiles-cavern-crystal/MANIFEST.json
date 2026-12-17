@@ -1,0 +1,311 @@
+{
+  "pack": "openkit-tiles-cavern-crystal",
+  "family": "tiles-cavern-crystal",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "tiling_convention": "world-grid tiles on an untrimmed 256x256 canvas; seamless-xy tiles wrap on both axes, seamless-x tiles wrap on the horizontal axis, overlay tiles keep alpha for placement on any floor; not inventory icons",
+  "layout": "tiles/<name>.svg + tiles/<name>.png; sheet/CONTACT_SHEET.png; sheet/SEAM_PREVIEW.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and are not listed in files[]",
+  "items": [
+    {
+      "id": "tile-cavern-floor-slate",
+      "kind": "tile",
+      "function": "seamless dark slate flagstone floor with fine fractures and small pebbles",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-cavern-floor-slate.svg",
+      "png": "tiles/tile-cavern-floor-slate.png",
+      "sha256_svg": "afe7f1811760f588a8c1eb614d6c35e1bc6a1ec073fb3b127ecaa089a4f7a50f",
+      "bytes_svg": 92676,
+      "sha256_png": "8c41e4c436290e88a5365d35aa739e740d7d03364ada7135bc2a2bbd16f01495",
+      "bytes_png": 57685
+    },
+    {
+      "id": "tile-cavern-floor-damp",
+      "kind": "tile",
+      "function": "seamless wet basalt flagstone floor with shallow puddles that carry a specular sheen",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-cavern-floor-damp.svg",
+      "png": "tiles/tile-cavern-floor-damp.png",
+      "sha256_svg": "0a8b333f1620e5a594d0f60c61659d7ff4f5664d3d28b9fa730f11ff82da25b5",
+      "bytes_svg": 81831,
+      "sha256_png": "1805402e01b768a3f778575553d97d2a59c28d88e1606a60d3a3d6835af17b12",
+      "bytes_png": 59728
+    },
+    {
+      "id": "tile-cavern-floor-moss",
+      "kind": "tile",
+      "function": "seamless stone floor with dark emerald moss patches and moss along the joints",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-cavern-floor-moss.svg",
+      "png": "tiles/tile-cavern-floor-moss.png",
+      "sha256_svg": "6fe3430f9f036a7e45de51d30af13df39218e1e3e5a563721765078ec2adcc44",
+      "bytes_svg": 133872,
+      "sha256_png": "5e0c399cc97438c34862581dda16f1d98ea3b3fb8c03f84766cc1f7c2d7fe847",
+      "bytes_png": 61356
+    },
+    {
+      "id": "tile-cavern-floor-rubble",
+      "kind": "tile",
+      "function": "seamless field of broken scree and flat stone shards with small chips",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-cavern-floor-rubble.svg",
+      "png": "tiles/tile-cavern-floor-rubble.png",
+      "sha256_svg": "b1387bf61705c66143ca0486485329afb308770d09bc172d188222a2dd8929da",
+      "bytes_svg": 90993,
+      "sha256_png": "1f3a598cb220c21bf82385a5e8645153321c87595b8493afe888376679c19a2f",
+      "bytes_png": 70925
+    },
+    {
+      "id": "tile-cavern-water-deep",
+      "kind": "tile",
+      "function": "seamless dark teal subterranean pool with concentric ripple rings and small glints",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-cavern-water-deep.svg",
+      "png": "tiles/tile-cavern-water-deep.png",
+      "sha256_svg": "fb0925cf6e170ed3c3b86adcff2b50c3dfd69066af2e12448d44ef2cfdc8f237",
+      "bytes_svg": 136895,
+      "sha256_png": "9c9ef6bf86748f9bb64dfc5721e0ad6aeef6355ccabbc31c1caa65b81d4efb79",
+      "bytes_png": 63258
+    },
+    {
+      "id": "tile-cavern-water-shore",
+      "kind": "tile",
+      "function": "wet stone shoreline with a ragged top edge on a transparent ground, meeting shallow teal water that deepens to the pool colour at the bottom edge; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-cavern-water-shore.svg",
+      "png": "tiles/tile-cavern-water-shore.png",
+      "sha256_svg": "35ffe157952656fa34a4d47c65590c2280521f33ad94b340ac842df478f8e0c0",
+      "bytes_svg": 74710,
+      "sha256_png": "26ee66964211e3a4918e352174cbda98e6cc2f8fda8fb6b0c038d6a7da137562",
+      "bytes_png": 34748
+    },
+    {
+      "id": "tile-cavern-wall-top",
+      "kind": "tile",
+      "function": "seamless rugged cliff-cap rock of angular boulders with dark crevices",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-cavern-wall-top.svg",
+      "png": "tiles/tile-cavern-wall-top.png",
+      "sha256_svg": "be8d848e5614cf97451d22f270fd74fd3dc28d73bea173798f07f3261edb7d1b",
+      "bytes_svg": 54230,
+      "sha256_png": "4ac97e7e697fe88b0f2c9b85aa4fd2c4e13a81c986d4fa7765965d4b736dd41a",
+      "bytes_png": 47334
+    },
+    {
+      "id": "tile-cavern-wall-face",
+      "kind": "tile",
+      "function": "seamless stratified cliff face with layered ledges, lit lips, and dark crevices",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-cavern-wall-face.svg",
+      "png": "tiles/tile-cavern-wall-face.png",
+      "sha256_svg": "6236b942bd6284de4d276b00e451659f284f2e2bd0179423fe60af9f85db0b8a",
+      "bytes_svg": 175135,
+      "sha256_png": "605e3db16c1e31bd928125a6a59687210b782a36665df8552b3449a561415f59",
+      "bytes_png": 59770
+    },
+    {
+      "id": "tile-cavern-wall-corner",
+      "kind": "tile",
+      "function": "outer cavern rock corner with a rounded transparent top-left; the right and bottom edges carry the cliff-cap rock",
+      "tiling": "edge-piece",
+      "svg": "tiles/tile-cavern-wall-corner.svg",
+      "png": "tiles/tile-cavern-wall-corner.png",
+      "sha256_svg": "d33e282a294ca46463662761baa5ae3362577f57d7c82996cbefb770c4fa9d0a",
+      "bytes_svg": 56801,
+      "sha256_png": "b5943e22dfb351de6866f5da878f22f58b9321542ba2308430d3e5da80e293b7",
+      "bytes_png": 47993
+    },
+    {
+      "id": "tile-cavern-crystal-amethyst",
+      "kind": "tile",
+      "function": "glowing amethyst crystal cluster rising from a rock collar on a transparent ground; a floor overlay or a prop",
+      "tiling": "overlay",
+      "svg": "tiles/tile-cavern-crystal-amethyst.svg",
+      "png": "tiles/tile-cavern-crystal-amethyst.png",
+      "sha256_svg": "f3681aeea4209b2207ab3211e2c96ee9f2778dd29b10e6e3533ab6c251bf42be",
+      "bytes_svg": 22550,
+      "sha256_png": "e96fbe054423ba0fd596e6532c845d7538c5ddd968029248006fac753b7ac45f",
+      "bytes_png": 42621
+    },
+    {
+      "id": "tile-cavern-crystal-teal",
+      "kind": "tile",
+      "function": "luminous teal crystal cluster on a dark stone base on a transparent ground; a floor overlay or a prop",
+      "tiling": "overlay",
+      "svg": "tiles/tile-cavern-crystal-teal.svg",
+      "png": "tiles/tile-cavern-crystal-teal.png",
+      "sha256_svg": "4adb50da5f98270181d5fb077024c78dbbb886c01279655f83aff6a1bc84d737",
+      "bytes_svg": 22396,
+      "sha256_png": "08a7c65f2558203d15dc0daed7a682036757e6e01b1d4b5d2ffc14b5138d3dcb",
+      "bytes_png": 44745
+    },
+    {
+      "id": "tile-cavern-bridge-planks",
+      "kind": "tile",
+      "function": "weathered timber planks lashed with two ropes over a transparent gap; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-cavern-bridge-planks.svg",
+      "png": "tiles/tile-cavern-bridge-planks.png",
+      "sha256_svg": "6268bf9234bf77524520b7f65bcccaa37f810284b6d2e75822c52a45eed92478",
+      "bytes_svg": 44734,
+      "sha256_png": "21286afa21864c2ebe9789d4c7bd8419f5c8ebc3a69a37b76bea4d0c716a7901",
+      "bytes_png": 25709
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "2c76c62a254fef29d1bb51cfca8a0b3b5c4d6989025f4cab19ace27229511d82",
+      "bytes": 77
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "536c54efc83883506612a237ce0a4d6dbdfc455bc9b6a899ec3c21bd8f3a1ad4",
+      "bytes": 3922
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "8f0d6e6bfeb465dadd7ef215ee9524fe1cbd2c76e1001f4f8b5375c814990670",
+      "bytes": 1271
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "073346f7fbc64f552f8ffbccf8c123f558a76f093135250ea15836c0dad727b0",
+      "bytes": 3974
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "f45bdfdf76670f549d21c55a9bfb2956927769e23f68242a2ee5fbec85aa3d97",
+      "bytes": 585621
+    },
+    {
+      "path": "sheet/SEAM_PREVIEW.png",
+      "sha256": "bf054d9c67b97c1b38138f536c6ef6f48263c73ce922af05455c3f41647093f1",
+      "bytes": 760731
+    },
+    {
+      "path": "tiles/tile-cavern-bridge-planks.png",
+      "sha256": "21286afa21864c2ebe9789d4c7bd8419f5c8ebc3a69a37b76bea4d0c716a7901",
+      "bytes": 25709
+    },
+    {
+      "path": "tiles/tile-cavern-bridge-planks.svg",
+      "sha256": "6268bf9234bf77524520b7f65bcccaa37f810284b6d2e75822c52a45eed92478",
+      "bytes": 44734
+    },
+    {
+      "path": "tiles/tile-cavern-crystal-amethyst.png",
+      "sha256": "e96fbe054423ba0fd596e6532c845d7538c5ddd968029248006fac753b7ac45f",
+      "bytes": 42621
+    },
+    {
+      "path": "tiles/tile-cavern-crystal-amethyst.svg",
+      "sha256": "f3681aeea4209b2207ab3211e2c96ee9f2778dd29b10e6e3533ab6c251bf42be",
+      "bytes": 22550
+    },
+    {
+      "path": "tiles/tile-cavern-crystal-teal.png",
+      "sha256": "08a7c65f2558203d15dc0daed7a682036757e6e01b1d4b5d2ffc14b5138d3dcb",
+      "bytes": 44745
+    },
+    {
+      "path": "tiles/tile-cavern-crystal-teal.svg",
+      "sha256": "4adb50da5f98270181d5fb077024c78dbbb886c01279655f83aff6a1bc84d737",
+      "bytes": 22396
+    },
+    {
+      "path": "tiles/tile-cavern-floor-damp.png",
+      "sha256": "1805402e01b768a3f778575553d97d2a59c28d88e1606a60d3a3d6835af17b12",
+      "bytes": 59728
+    },
+    {
+      "path": "tiles/tile-cavern-floor-damp.svg",
+      "sha256": "0a8b333f1620e5a594d0f60c61659d7ff4f5664d3d28b9fa730f11ff82da25b5",
+      "bytes": 81831
+    },
+    {
+      "path": "tiles/tile-cavern-floor-moss.png",
+      "sha256": "5e0c399cc97438c34862581dda16f1d98ea3b3fb8c03f84766cc1f7c2d7fe847",
+      "bytes": 61356
+    },
+    {
+      "path": "tiles/tile-cavern-floor-moss.svg",
+      "sha256": "6fe3430f9f036a7e45de51d30af13df39218e1e3e5a563721765078ec2adcc44",
+      "bytes": 133872
+    },
+    {
+      "path": "tiles/tile-cavern-floor-rubble.png",
+      "sha256": "1f3a598cb220c21bf82385a5e8645153321c87595b8493afe888376679c19a2f",
+      "bytes": 70925
+    },
+    {
+      "path": "tiles/tile-cavern-floor-rubble.svg",
+      "sha256": "b1387bf61705c66143ca0486485329afb308770d09bc172d188222a2dd8929da",
+      "bytes": 90993
+    },
+    {
+      "path": "tiles/tile-cavern-floor-slate.png",
+      "sha256": "8c41e4c436290e88a5365d35aa739e740d7d03364ada7135bc2a2bbd16f01495",
+      "bytes": 57685
+    },
+    {
+      "path": "tiles/tile-cavern-floor-slate.svg",
+      "sha256": "afe7f1811760f588a8c1eb614d6c35e1bc6a1ec073fb3b127ecaa089a4f7a50f",
+      "bytes": 92676
+    },
+    {
+      "path": "tiles/tile-cavern-wall-corner.png",
+      "sha256": "b5943e22dfb351de6866f5da878f22f58b9321542ba2308430d3e5da80e293b7",
+      "bytes": 47993
+    },
+    {
+      "path": "tiles/tile-cavern-wall-corner.svg",
+      "sha256": "d33e282a294ca46463662761baa5ae3362577f57d7c82996cbefb770c4fa9d0a",
+      "bytes": 56801
+    },
+    {
+      "path": "tiles/tile-cavern-wall-face.png",
+      "sha256": "605e3db16c1e31bd928125a6a59687210b782a36665df8552b3449a561415f59",
+      "bytes": 59770
+    },
+    {
+      "path": "tiles/tile-cavern-wall-face.svg",
+      "sha256": "6236b942bd6284de4d276b00e451659f284f2e2bd0179423fe60af9f85db0b8a",
+      "bytes": 175135
+    },
+    {
+      "path": "tiles/tile-cavern-wall-top.png",
+      "sha256": "4ac97e7e697fe88b0f2c9b85aa4fd2c4e13a81c986d4fa7765965d4b736dd41a",
+      "bytes": 47334
+    },
+    {
+      "path": "tiles/tile-cavern-wall-top.svg",
+      "sha256": "be8d848e5614cf97451d22f270fd74fd3dc28d73bea173798f07f3261edb7d1b",
+      "bytes": 54230
+    },
+    {
+      "path": "tiles/tile-cavern-water-deep.png",
+      "sha256": "9c9ef6bf86748f9bb64dfc5721e0ad6aeef6355ccabbc31c1caa65b81d4efb79",
+      "bytes": 63258
+    },
+    {
+      "path": "tiles/tile-cavern-water-deep.svg",
+      "sha256": "fb0925cf6e170ed3c3b86adcff2b50c3dfd69066af2e12448d44ef2cfdc8f237",
+      "bytes": 136895
+    },
+    {
+      "path": "tiles/tile-cavern-water-shore.png",
+      "sha256": "26ee66964211e3a4918e352174cbda98e6cc2f8fda8fb6b0c038d6a7da137562",
+      "bytes": 34748
+    },
+    {
+      "path": "tiles/tile-cavern-water-shore.svg",
+      "sha256": "35ffe157952656fa34a4d47c65590c2280521f33ad94b340ac842df478f8e0c0",
+      "bytes": 74710
+    }
+  ]
+}

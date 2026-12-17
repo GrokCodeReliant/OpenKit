@@ -1,0 +1,532 @@
+{
+ "item_counts": {
+  "PASS": 12,
+  "FAIL": 0,
+  "denominator_items": 12
+ },
+ "atomic_checks": {
+  "total": 172,
+  "global": {
+   "unique_png_hashes": true,
+   "unique_svg_hashes": true,
+   "item_count_12": true,
+   "credits_exact_line": true,
+   "inventory_source_line_exact": true,
+   "license_byte_identical_cc0": true,
+   "running_bond_min_wrap_sep_ge_20px": true,
+   "manifest_lists_every_asset_and_doc_file": true,
+   "manifest_hashes_and_sizes_match": true,
+   "mark_word_grep_word_boundary_zero": true,
+   "no_batch_ids_in_docs_manifest_svgs": true,
+   "readme_first_line_exact": true,
+   "docs_positive_wording_zero_negations": true,
+   "contact_sheet_present_4x3": true,
+   "seam_preview_present": true
+  }
+ },
+ "sheet_sizes_px": {
+  "CONTACT_SHEET": [
+   1158,
+   966
+  ],
+  "SEAM_PREVIEW": [
+   1652,
+   1720
+  ]
+ },
+ "max_seam_ratio_to_interior_p90": 1.05,
+ "results": [
+  {
+   "name": "tile-thermal-ivory-geyserite",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 0.41,
+     "interior_median": 0.79,
+     "interior_p90": 1.32,
+     "ratio_to_p90": 0.31
+    },
+    "y": {
+     "joint": 0.18,
+     "interior_median": 1.29,
+     "interior_p90": 5.54,
+     "ratio_to_p90": 0.03
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "42905343f79e4b15e3ea5f750677cdbbe10c341e167cd8f488e0af463be2ad97",
+   "sha256_png": "087346aaaa8040c54594aa6f38d8c8a517c7b1ea196b55770448e1bc8365b76f"
+  },
+  {
+   "name": "tile-thermal-ochre-runoff",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 1.09,
+     "interior_median": 1.18,
+     "interior_p90": 1.41,
+     "ratio_to_p90": 0.77
+    },
+    "y": {
+     "joint": 6.99,
+     "interior_median": 3.28,
+     "interior_p90": 12.54,
+     "ratio_to_p90": 0.56
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "9898a18950a441c22ccf156e47c856aec2667702928ee9271447f59a2858f4f0",
+   "sha256_png": "5f707ae978fbde50b0f62e04c239216b72664275316df46a9c3cf1fd902e0a8a"
+  },
+  {
+   "name": "tile-thermal-rhyolite-cobbles",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 1.43,
+     "interior_median": 1.49,
+     "interior_p90": 2.8,
+     "ratio_to_p90": 0.51
+    },
+    "y": {
+     "joint": 1.14,
+     "interior_median": 1.5,
+     "interior_p90": 2.65,
+     "ratio_to_p90": 0.43
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "0cb166fb411c29a4b24795ba6bcf9fae81155390e973882aca42aa0ec6fafa1f",
+   "sha256_png": "6e352635b70d5e7da74864e7013befaba326686681f493255ce2c9858d5642e5"
+  },
+  {
+   "name": "tile-thermal-cedarwood-treadway",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 0.24,
+     "interior_median": 0.65,
+     "interior_p90": 3.15,
+     "ratio_to_p90": 0.08
+    },
+    "y": {
+     "joint": 0.0,
+     "interior_median": 2.53,
+     "interior_p90": 23.91,
+     "ratio_to_p90": 0.0
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "b40dff885e1e4f3d1f2f02f0ddb2b5e717a963ee5e86a9aaf213cf13900700f8",
+   "sha256_png": "deb072b8d4c05ce8cdfff274b6d7f6312b06d0f47c82390266f596c660361a50"
+  },
+  {
+   "name": "tile-thermal-scallop-bulkhead",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 0.64,
+     "interior_median": 0.85,
+     "interior_p90": 4.22,
+     "ratio_to_p90": 0.15
+    },
+    "y": {
+     "joint": 16.16,
+     "interior_median": 1.79,
+     "interior_p90": 18.55,
+     "ratio_to_p90": 0.87
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "2c2454a92a4a7eeddba3277d6badd30095924fcf1ab8fc01cf84a03046a91309",
+   "sha256_png": "0b2485228ef620f4208b562487c16e092835f8617f9cf4bc5b7dedee191e113f"
+  },
+  {
+   "name": "tile-thermal-mineral-brim",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_corners": true,
+    "png_bottom_row_opaque": true,
+    "png_bottom_edge_near_milky_springs_colour": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "bbox": [
+    0,
+    40,
+    255,
+    255
+   ],
+   "transparent_fraction": 0.174,
+   "bottom_edge_mean_rgb": [
+    155.0,
+    215.0,
+    211.0
+   ],
+   "seam": {
+    "x": {
+     "joint": 0.82,
+     "interior_median": 0.81,
+     "interior_p90": 1.38,
+     "ratio_to_p90": 0.6
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "c7841e130be685f1bd6b25b48705d7979dc3dc34aef60afaf12714324aa5df9a",
+   "sha256_png": "11bf2bfc0a75a86705ba703fe92b8a6c20216476eda72e78e413ac0516c92dd0"
+  },
+  {
+   "name": "tile-thermal-opal-cascades",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 0.36,
+     "interior_median": 0.79,
+     "interior_p90": 2.64,
+     "ratio_to_p90": 0.14
+    },
+    "y": {
+     "joint": 0.02,
+     "interior_median": 0.44,
+     "interior_p90": 7.12,
+     "ratio_to_p90": 0.0
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "431965ed07f1397d46b27bd0118c983710b8359b976f13de720bafbbe1946d57",
+   "sha256_png": "301eb056ba87a9ada2b10fc31a0637894f374b5de25087490502df96474d9573"
+  },
+  {
+   "name": "tile-thermal-milky-springs",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_fully_opaque": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_y_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "seam": {
+    "x": {
+     "joint": 0.88,
+     "interior_median": 0.67,
+     "interior_p90": 1.29,
+     "ratio_to_p90": 0.69
+    },
+    "y": {
+     "joint": 1.05,
+     "interior_median": 0.73,
+     "interior_p90": 1.16,
+     "ratio_to_p90": 0.91
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "6a6ea97c231b2bab90186434afcbff074e2cf6c448e5b8b2e240f6d842cda049",
+   "sha256_png": "e64b96d5b12d01fa9a7910d4a16214223f010f66cf155188bf4b845d1066c63e"
+  },
+  {
+   "name": "tile-thermal-geyserite-corner",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_left_corner": true,
+    "png_right_and_bottom_edges_opaque": true,
+    "png_right_edge_matches_ivory_geyserite": true,
+    "png_bottom_edge_matches_ivory_geyserite": true
+   },
+   "bbox": [
+    0,
+    0,
+    255,
+    255
+   ],
+   "transparent_fraction": 0.062,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "91df943bada4d299660872d470a8e0b9be28d4f6fcd11266e1dcd44531c228a0",
+   "sha256_png": "d7db68229493c73617a9d8d82603797219ff2ad27545be51c8cfbb73c5add8f2"
+  },
+  {
+   "name": "tile-thermal-mudpot-caldera",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_8": true
+   },
+   "bbox": [
+    20,
+    41,
+    238,
+    221
+   ],
+   "transparent_fraction": 0.541,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "57cc1ef3f0bc3d344d9e565e143718af9e9bae181a5402c67138d1dcdb511a11",
+   "sha256_png": "14274ee08fbe73583041e181a592fa2e18aa94c4afd191b9e9c4ebcfb29fb827"
+  },
+  {
+   "name": "tile-thermal-sulfur-fumarole",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_8": true
+   },
+   "bbox": [
+    35,
+    28,
+    229,
+    229
+   ],
+   "transparent_fraction": 0.61,
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "1a866df571bfcf3b6ee2fdd51cc98df14eb0e9fbefcaf48bb741901ea7b9aaf8",
+   "sha256_png": "fe8037ac8950cc13fcc7aa0feaf9d5057f56cd440d9ac4f83636030cab5a37d4"
+  },
+  {
+   "name": "tile-thermal-steam-plankway",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "svg_rerender_matches_png_maxdiff_0": true,
+    "svg_zero_url_and_text": true,
+    "png_no_text_or_exif_chunks": true,
+    "png_has_transparent_ground": true,
+    "png_transparent_top_and_bottom_rows": true,
+    "seam_x_joint_le_1.15x_interior_p90": true,
+    "seam_rows_cols_exact_wrap_in_svg": true
+   },
+   "bbox": [
+    0,
+    12,
+    255,
+    243
+   ],
+   "transparent_fraction": 0.094,
+   "seam": {
+    "x": {
+     "joint": 6.26,
+     "interior_median": 0.96,
+     "interior_p90": 5.97,
+     "ratio_to_p90": 1.05
+    }
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "b2c9f4ad2bbc3eb2be456005c58683d8304a37c0321d96b22f4ee5269486b6d3",
+   "sha256_png": "abf484a903d5988981d6e87eea1f93e4189fda1374665aeb45b46296c69c3804"
+  }
+ ],
+ "manifest_sha256": "a20240d175688a146b86d75ee64b850abb2fab1f6b1880b27059548ddc4018e8"
+}

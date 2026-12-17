@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-gelato-cornetto-stacktiers">
+  <!-- Open Kit CC0 original geometry: compact wooden counter caddy with three stepped brass tiers holding a stack of golden waffle cones pastel paper gelato cups and upright wooden tasting spoons. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-gelato-cornetto-stacktiers</title>
+  <ellipse cx="128" cy="222" rx="92" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <rect x="56" y="168" width="12" height="38" rx="1" fill="#86582a" stroke="#1c161e" stroke-width="4.2" stroke-linejoin="round"/>
+  <rect x="186" y="168" width="12" height="38" rx="1" fill="#86582a" stroke="#1c161e" stroke-width="4.2" stroke-linejoin="round"/>
+  <polygon points="206,158 214,154 214,166 206,170" fill="#86582a" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round" />
+  <polygon points="46,158 54,154 214,154 206,158" fill="#e0b078" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round" />
+  <rect x="46" y="158" width="160" height="12" rx="0" fill="#c08a50" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round"/>
+  <polygon points="100,140 104,138 104,156 100,158" fill="#9a6e1a" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" />
+  <polygon points="60,140 64,138 104,138 100,140" fill="#f6dc88" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" />
+  <rect x="60" y="140" width="40" height="18" rx="0" fill="#d8aa44" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <polygon points="148,128 152,126 152,156 148,158" fill="#9a6e1a" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" />
+  <polygon points="108,128 112,126 152,126 148,128" fill="#f6dc88" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" />
+  <rect x="108" y="128" width="40" height="30" rx="0" fill="#d8aa44" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <polygon points="196,116 200,114 200,156 196,158" fill="#9a6e1a" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" />
+  <polygon points="156,116 160,114 200,114 196,116" fill="#f6dc88" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" />
+  <rect x="156" y="116" width="40" height="42" rx="0" fill="#d8aa44" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M66 140 L94 140 L84 126 L76 126 Z" fill="#d8a050" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M66 130 L94 130 L84 116 L76 116 Z" fill="#d8a050" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M66 120 L94 120 L84 106 L76 106 Z" fill="#d8a050" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M66 110 L94 110 L84 96 L76 96 Z" fill="#d8a050" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M66 100 L94 100 L84 86 L76 86 Z" fill="#d8a050" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M114 128 L142 128 L138 118 L118 118 Z" fill="#f08aa0" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M114 120 L142 120 L138 110 L118 110 Z" fill="#a8dcc4" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M114 112 L142 112 L138 102 L118 102 Z" fill="#f4dc4a" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M114 104 L142 104 L138 94 L118 94 Z" fill="#f08aa0" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M114 96 L142 96 L138 86 L118 86 Z" fill="#a8dcc4" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M114 88 L142 88 L138 78 L118 78 Z" fill="#f4dc4a" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="164" y="72" width="4" height="44" rx="1" fill="#e0b078" stroke="#1c161e" stroke-width="1.8" stroke-linejoin="round"/>
+  <ellipse cx="166" cy="72" rx="3.4" ry="5" fill="#e0b078" stroke="#1c161e" stroke-width="1.8" />
+  <rect x="172" y="72" width="4" height="44" rx="1" fill="#e0b078" stroke="#1c161e" stroke-width="1.8" stroke-linejoin="round"/>
+  <ellipse cx="174" cy="72" rx="3.4" ry="5" fill="#e0b078" stroke="#1c161e" stroke-width="1.8" />
+  <rect x="180" y="72" width="4" height="44" rx="1" fill="#e0b078" stroke="#1c161e" stroke-width="1.8" stroke-linejoin="round"/>
+  <ellipse cx="182" cy="72" rx="3.4" ry="5" fill="#e0b078" stroke="#1c161e" stroke-width="1.8" />
+  <rect x="188" y="72" width="4" height="44" rx="1" fill="#e0b078" stroke="#1c161e" stroke-width="1.8" stroke-linejoin="round"/>
+  <ellipse cx="190" cy="72" rx="3.4" ry="5" fill="#e0b078" stroke="#1c161e" stroke-width="1.8" />
+  </g>
+</svg>

@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-nordic-knitwear-icons",
+  "family": "nordic-knitwear-icons",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "inventory icon visual-center on an untrimmed 256x256 canvas",
+  "layout": "icons/<name>.svg + icons/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and carry their own listing",
+  "items": [
+    {
+      "id": "icon-knitwear-cable-pullover",
+      "kind": "icon",
+      "function": "oatmeal-cream crewneck sweater laid flat with three vertical cable panels of chained ovals and a ribbed hem",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-knitwear-cable-pullover.svg",
+      "png": "icons/icon-knitwear-cable-pullover.png",
+      "sha256_svg": "89ea3de3825a848b147a6a20018d338b0d0e037afa93f6b6fde54f359c16c078",
+      "bytes_svg": 6718,
+      "sha256_png": "936523ac56c2987259a04252f77b30de2b7b5e4a5c08d23dda1931cc1c07dbe9",
+      "bytes_png": 20266
+    },
+    {
+      "id": "icon-knitwear-cowl-snood",
+      "kind": "icon",
+      "function": "chunky moss-stitch cowl snood in warm mustard ochre standing as a thick round ring around a soft center opening",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-knitwear-cowl-snood.svg",
+      "png": "icons/icon-knitwear-cowl-snood.png",
+      "sha256_svg": "66c46c2e8aa364f1232bab078541594cdce0fa932a161d8c8844a9ce61a838da",
+      "bytes_svg": 6132,
+      "sha256_png": "bc0d34740f73d90cde906e2f7caf5d9ace9ddd37fd513b704fee24a825ac8a0c",
+      "bytes_png": 18283
+    },
+    {
+      "id": "icon-knitwear-earflap",
+      "kind": "icon",
+      "function": "slate-blue knit earflap hat with a cream zig-zag band, a top knot and dangling chained cords with tassels",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-knitwear-earflap.svg",
+      "png": "icons/icon-knitwear-earflap.png",
+      "sha256_svg": "1c748d876e6b6b6e9c24c8e10f1f6a6232d515d8a8acb2faa2b5bd7fe78327d2",
+      "bytes_svg": 3374,
+      "sha256_png": "ef81cfd3498bb2be848339712e24b5f19cda736f5b223a8081ccbe7528468c2f",
+      "bytes_png": 12345
+    },
+    {
+      "id": "icon-knitwear-fringed-scarf",
+      "kind": "icon",
+      "function": "long navy and oatmeal striped scarf draped in a gentle S-curve with tassel fringe at both ends",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-knitwear-fringed-scarf.svg",
+      "png": "icons/icon-knitwear-fringed-scarf.png",
+      "sha256_svg": "b220157b8221a7c58ea0dca9a6d3c7d8a71f5a463c7ae411f0660a2b7de4b5e5",
+      "bytes_svg": 8301,
+      "sha256_png": "f5dfe6f2f6449ed377d4e4acbecaa47997235afd95b446f0f60d1e74e91b7f4d",
+      "bytes_png": 19587
+    },
+    {
+      "id": "icon-knitwear-hotwater-cozy",
+      "kind": "icon",
+      "function": "rust knit hot-water bottle cozy with a cream ribbed collar, a band of small triangles and dots, and a red neck and stopper",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-knitwear-hotwater-cozy.svg",
+      "png": "icons/icon-knitwear-hotwater-cozy.png",
+      "sha256_svg": "f3d0c079627ac905a3a86ddeeb1f699e92108c0dda1e457bb8f964496a049191",
+      "bytes_svg": 3948,
+      "sha256_png": "58a06bf8a15586a4786377015fbeb40e54470090b437666a72f644c7562bcd1a",
+      "bytes_png": 6028
+    },
+    {
+      "id": "icon-knitwear-pompom-beanie",
+      "kind": "icon",
+      "function": "folded-brim cranberry-red ribbed knit beanie topped with a plump cream pompom",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-knitwear-pompom-beanie.svg",
+      "png": "icons/icon-knitwear-pompom-beanie.png",
+      "sha256_svg": "b304067256b0b6f25eaf9281a9283b5160b9b4f2c0650abffaede81ab485d57e",
+      "bytes_svg": 4690,
+      "sha256_png": "0217038e667a562081cb98145a292106514fceb54009ee9636e170dc1e5b47fb",
+      "bytes_png": 14445
+    },
+    {
+      "id": "icon-knitwear-socks",
+      "kind": "icon",
+      "function": "pair of thick heather-grey knit socks with mustard ribbed cuffs, heels and toes",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-knitwear-socks.svg",
+      "png": "icons/icon-knitwear-socks.png",
+      "sha256_svg": "5fda536dad06f3d1d10fe6ba9ee5272d90d677318946a932b296fa2c48cab066",
+      "bytes_svg": 4780,
+      "sha256_png": "e7b17670717accf91b4c4e2b6ecade9679645fecf24ccc2ae1665e99dcf718c9",
+      "bytes_png": 7428
+    },
+    {
+      "id": "icon-knitwear-thumb-mittens",
+      "kind": "icon",
+      "function": "pair of forest-green knit mittens with cream ribbed cuffs, a zig-zag band and dots, thumbs pointing outward",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-knitwear-thumb-mittens.svg",
+      "png": "icons/icon-knitwear-thumb-mittens.png",
+      "sha256_svg": "1fa8fe658d9a4a95cc55ab8a91a5798e65aa73d1c82e3169a96a3b4f3afa7316",
+      "bytes_svg": 5264,
+      "sha256_png": "ee13cc15110b1bc977d59cec8f966e4223101c8b24b04bb100d6d22176556914",
+      "bytes_png": 12437
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "c843bc665580d0f48806567a35ee9e3a7d2299484ddc2096cd27321903fc4bc6",
+      "bytes": 1634
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "a87aae7a64ab87117412cd157fc9fcdcee6ed2b99e7899567fc8bc4ff5dfe31a",
+      "bytes": 993
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "0d8155fa9cca019208ddd381ca5cdc8d871b851189253d46bfa599b3090c57ed",
+      "bytes": 3090
+    },
+    {
+      "path": "icons/icon-knitwear-cable-pullover.png",
+      "sha256": "936523ac56c2987259a04252f77b30de2b7b5e4a5c08d23dda1931cc1c07dbe9",
+      "bytes": 20266
+    },
+    {
+      "path": "icons/icon-knitwear-cable-pullover.svg",
+      "sha256": "89ea3de3825a848b147a6a20018d338b0d0e037afa93f6b6fde54f359c16c078",
+      "bytes": 6718
+    },
+    {
+      "path": "icons/icon-knitwear-cowl-snood.png",
+      "sha256": "bc0d34740f73d90cde906e2f7caf5d9ace9ddd37fd513b704fee24a825ac8a0c",
+      "bytes": 18283
+    },
+    {
+      "path": "icons/icon-knitwear-cowl-snood.svg",
+      "sha256": "66c46c2e8aa364f1232bab078541594cdce0fa932a161d8c8844a9ce61a838da",
+      "bytes": 6132
+    },
+    {
+      "path": "icons/icon-knitwear-earflap.png",
+      "sha256": "ef81cfd3498bb2be848339712e24b5f19cda736f5b223a8081ccbe7528468c2f",
+      "bytes": 12345
+    },
+    {
+      "path": "icons/icon-knitwear-earflap.svg",
+      "sha256": "1c748d876e6b6b6e9c24c8e10f1f6a6232d515d8a8acb2faa2b5bd7fe78327d2",
+      "bytes": 3374
+    },
+    {
+      "path": "icons/icon-knitwear-fringed-scarf.png",
+      "sha256": "f5dfe6f2f6449ed377d4e4acbecaa47997235afd95b446f0f60d1e74e91b7f4d",
+      "bytes": 19587
+    },
+    {
+      "path": "icons/icon-knitwear-fringed-scarf.svg",
+      "sha256": "b220157b8221a7c58ea0dca9a6d3c7d8a71f5a463c7ae411f0660a2b7de4b5e5",
+      "bytes": 8301
+    },
+    {
+      "path": "icons/icon-knitwear-hotwater-cozy.png",
+      "sha256": "58a06bf8a15586a4786377015fbeb40e54470090b437666a72f644c7562bcd1a",
+      "bytes": 6028
+    },
+    {
+      "path": "icons/icon-knitwear-hotwater-cozy.svg",
+      "sha256": "f3d0c079627ac905a3a86ddeeb1f699e92108c0dda1e457bb8f964496a049191",
+      "bytes": 3948
+    },
+    {
+      "path": "icons/icon-knitwear-pompom-beanie.png",
+      "sha256": "0217038e667a562081cb98145a292106514fceb54009ee9636e170dc1e5b47fb",
+      "bytes": 14445
+    },
+    {
+      "path": "icons/icon-knitwear-pompom-beanie.svg",
+      "sha256": "b304067256b0b6f25eaf9281a9283b5160b9b4f2c0650abffaede81ab485d57e",
+      "bytes": 4690
+    },
+    {
+      "path": "icons/icon-knitwear-socks.png",
+      "sha256": "e7b17670717accf91b4c4e2b6ecade9679645fecf24ccc2ae1665e99dcf718c9",
+      "bytes": 7428
+    },
+    {
+      "path": "icons/icon-knitwear-socks.svg",
+      "sha256": "5fda536dad06f3d1d10fe6ba9ee5272d90d677318946a932b296fa2c48cab066",
+      "bytes": 4780
+    },
+    {
+      "path": "icons/icon-knitwear-thumb-mittens.png",
+      "sha256": "ee13cc15110b1bc977d59cec8f966e4223101c8b24b04bb100d6d22176556914",
+      "bytes": 12437
+    },
+    {
+      "path": "icons/icon-knitwear-thumb-mittens.svg",
+      "sha256": "1fa8fe658d9a4a95cc55ab8a91a5798e65aa73d1c82e3169a96a3b4f3afa7316",
+      "bytes": 5264
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "aa38a31bd3eecff894d6ff7afa207fd02c92591cd8a7a19ce2db6990395d60d5",
+      "bytes": 183099
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-gelato-gusti-dotpanel">
+  <!-- Open Kit CC0 original geometry: freestanding mint and cream flavour board on two straight posts under a scalloped terracotta and cream striped awning with two rows of pastel flavour swatches and scoop dots. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-gelato-gusti-dotpanel</title>
+  <ellipse cx="128" cy="222" rx="92" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <rect x="58" y="150" width="12" height="56" rx="1" fill="#6aa88e" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="186" y="150" width="12" height="56" rx="1" fill="#6aa88e" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="46" y="64" width="164" height="92" rx="4" fill="#a8dcc4" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round"/>
+  <rect x="56" y="74" width="144" height="72" rx="3" fill="#f4ecd6" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M66 92 L94 92 L91 104 L69 104 Z" fill="#c4ccd4" stroke="#1c161e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M68 93 Q68 75 80 75 Q92 75 92 93 Q86 96.6 80 93 Q74 96.6 68 93 Z" fill="#a8c86a" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="75.2" cy="82.2" rx="3.4" ry="2.4" fill="#d0e8a0" />
+  <path d="M114 92 L142 92 L139 104 L117 104 Z" fill="#c4ccd4" stroke="#1c161e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M116 93 Q116 75 128 75 Q140 75 140 93 Q134 96.6 128 93 Q122 96.6 116 93 Z" fill="#f08aa0" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="123.2" cy="82.2" rx="3.4" ry="2.4" fill="#ffc0cc" />
+  <path d="M162 92 L190 92 L187 104 L165 104 Z" fill="#c4ccd4" stroke="#1c161e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M164 93 Q164 75 176 75 Q188 75 188 93 Q182 96.6 176 93 Q170 96.6 164 93 Z" fill="#f4dc4a" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="171.2" cy="82.2" rx="3.4" ry="2.4" fill="#fff4a0" />
+  <path d="M66 126 L94 126 L91 138 L69 138 Z" fill="#c4ccd4" stroke="#1c161e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M68 127 Q68 109 80 109 Q92 109 92 127 Q86 130.6 80 127 Q74 130.6 68 127 Z" fill="#f4ecd8" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="75.2" cy="116.2" rx="3.4" ry="2.4" fill="#fffaf0" />
+  <path d="M114 126 L142 126 L139 138 L117 138 Z" fill="#c4ccd4" stroke="#1c161e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M116 127 Q116 109 128 109 Q140 109 140 127 Q134 130.6 128 127 Q122 130.6 116 127 Z" fill="#8a5ac0" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="123.2" cy="116.2" rx="3.4" ry="2.4" fill="#b890e4" />
+  <path d="M162 126 L190 126 L187 138 L165 138 Z" fill="#c4ccd4" stroke="#1c161e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M164 127 Q164 109 176 109 Q188 109 188 127 Q182 130.6 176 127 Q170 130.6 164 127 Z" fill="#c03040" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="171.2" cy="116.2" rx="3.4" ry="2.4" fill="#f07080" />
+  <path d="M40 66 L46 40 L210 40 L216 66 Z" fill="#f4ecd6" stroke="#1c161e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <polygon points="46,40 56.2,40 50.4,66 39.7,66" fill="#d06a48" stroke="#1c161e" stroke-width="0" stroke-linejoin="round" />
+  <polygon points="66.5,40 76.8,40 71.7,66 61,66" fill="#d06a48" stroke="#1c161e" stroke-width="0" stroke-linejoin="round" />
+  <polygon points="87,40 97.2,40 93,66 82.4,66" fill="#d06a48" stroke="#1c161e" stroke-width="0" stroke-linejoin="round" />
+  <polygon points="107.5,40 117.8,40 114.3,66 103.7,66" fill="#d06a48" stroke="#1c161e" stroke-width="0" stroke-linejoin="round" />
+  <polygon points="128,40 138.2,40 135.7,66 125,66" fill="#d06a48" stroke="#1c161e" stroke-width="0" stroke-linejoin="round" />
+  <polygon points="148.5,40 158.8,40 157,66 146.3,66" fill="#d06a48" stroke="#1c161e" stroke-width="0" stroke-linejoin="round" />
+  <polygon points="169,40 179.2,40 178.3,66 167.6,66" fill="#d06a48" stroke="#1c161e" stroke-width="0" stroke-linejoin="round" />
+  <polygon points="189.5,40 199.8,40 199.6,66 189,66" fill="#d06a48" stroke="#1c161e" stroke-width="0" stroke-linejoin="round" />
+  <path d="M40 66 Q51 80 62 66 Q73 80 84 66 Q95 80 106 66 Q117 80 128 66 Q139 80 150 66 Q161 80 172 66 Q183 80 194 66 Q205 80 216 66 Z" fill="#984028" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M40 66 L46 40 L210 40 L216 66" fill="none" stroke="#1c161e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+</svg>

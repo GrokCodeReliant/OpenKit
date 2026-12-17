@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-ciderhouse-pomace-twinpost">
+  <!-- Open Kit CC0 original geometry: sturdy amber oak twin post press with an iron screw a platen and a slatted pomace basket over a drip tray pouring golden cider into a catch tub. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-ciderhouse-pomace-twinpost</title>
+  <ellipse cx="128" cy="222" rx="100" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <rect x="48" y="44" width="14" height="140" rx="1" fill="#7e5222" stroke="#1c161e" stroke-width="4.2" stroke-linejoin="round"/>
+  <rect x="196" y="44" width="14" height="140" rx="1" fill="#7e5222" stroke="#1c161e" stroke-width="4.2" stroke-linejoin="round"/>
+  <polygon points="216,32 224,28 224,44 216,48" fill="#7e5222" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round" />
+  <polygon points="40,32 48,28 224,28 216,32" fill="#e0aa64" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round" />
+  <rect x="40" y="32" width="176" height="16" rx="0" fill="#b8803c" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round"/>
+  <polygon points="220,176 228,172 228,192 220,196" fill="#7e5222" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round" />
+  <polygon points="36,176 44,172 228,172 220,176" fill="#e0aa64" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round" />
+  <rect x="36" y="176" width="184" height="20" rx="0" fill="#b8803c" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round"/>
+  <rect x="120" y="48" width="16" height="34" rx="1" fill="#3e3e46" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round"/>
+  <path d="M122 57 L134 54" fill="none" stroke="#62626e" stroke-width="1.6" stroke-opacity="1" stroke-linecap="round"/>
+  <path d="M122 65 L134 62" fill="none" stroke="#62626e" stroke-width="1.6" stroke-opacity="1" stroke-linecap="round"/>
+  <path d="M122 73 L134 70" fill="none" stroke="#62626e" stroke-width="1.6" stroke-opacity="1" stroke-linecap="round"/>
+  <path d="M122 81 L134 78" fill="none" stroke="#62626e" stroke-width="1.6" stroke-opacity="1" stroke-linecap="round"/>
+  <rect x="84" y="82" width="88" height="10" rx="2" fill="#b8803c" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round"/>
+  <path d="M70 160 L186 160 L180 174 L76 174 Z" fill="#7e5222" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M120 174 L136 174 L132 182 L124 182 Z" fill="#7e5222" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="90" y="94" width="8" height="64" rx="1" fill="#e0aa64" stroke="#1c161e" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="102" y="94" width="8" height="64" rx="1" fill="#b8803c" stroke="#1c161e" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="114" y="94" width="8" height="64" rx="1" fill="#e0aa64" stroke="#1c161e" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="126" y="94" width="8" height="64" rx="1" fill="#b8803c" stroke="#1c161e" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="138" y="94" width="8" height="64" rx="1" fill="#e0aa64" stroke="#1c161e" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="150" y="94" width="8" height="64" rx="1" fill="#b8803c" stroke="#1c161e" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="162" y="94" width="8" height="64" rx="1" fill="#e0aa64" stroke="#1c161e" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="86" y="92" width="88" height="7" rx="1" fill="#24242c" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  <rect x="86" y="152" width="88" height="7" rx="1" fill="#24242c" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  <ellipse cx="128" cy="162" rx="40" ry="3" fill="#b89858" />
+  <path d="M126 182 L126 198 L130 198 L130 182 Z" fill="#e8a830" stroke="0" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M100 206 L96 186 L160 186 L156 206 Z" fill="#b8803c" stroke="#1c161e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="128" cy="186" rx="32" ry="5" fill="#e8a830" stroke="#1c161e" stroke-width="3" />
+  <rect x="97" y="194" width="62" height="4" rx="1" fill="#24242c" stroke="#1c161e" stroke-width="1.6" stroke-linejoin="round"/>
+  </g>
+</svg>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-ciderhouse-flagon-corkerdeck">
+  <!-- Open Kit CC0 original geometry: low open amber oak bottling bench with three cream and ochre glazed stoneware cider flagons with cork stoppers and a wooden hand corker lever beside them. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-ciderhouse-flagon-corkerdeck</title>
+  <ellipse cx="128" cy="222" rx="104" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <rect x="46" y="150" width="12" height="56" rx="1" fill="#7e5222" stroke="#1c161e" stroke-width="4.2" stroke-linejoin="round"/>
+  <rect x="196" y="150" width="12" height="56" rx="1" fill="#7e5222" stroke="#1c161e" stroke-width="4.2" stroke-linejoin="round"/>
+  <polygon points="216,138 226,133 226,147 216,152" fill="#7e5222" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="36,138 46,133 226,133 216,138" fill="#e0aa64" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="36" y="138" width="180" height="14" rx="0" fill="#b8803c" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M50.0 138 Q46.0 108.0 54.0 93.0 L60 78 L72 78 L78.0 93.0 Q86.0 108.0 82.0 138 Z" fill="#efe4c8" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M53.0 100.8 Q66 103.2 79.0 100.8 L78.0 93.0 L72 78 L60 78 L54.0 93.0 Z" fill="#c8902c" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="61" y="70" width="10" height="9" rx="2" fill="#d8945a" stroke="#1c161e" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M72 82 Q88.0 80 80.0 102.0" fill="none" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M55.0 132 Q52.0 117.0 56.0 108.0" fill="none" stroke="#fffaee" stroke-width="2" stroke-opacity="1" stroke-linecap="round"/>
+  <path d="M90.0 138 Q86.0 108.0 94.0 93.0 L100 78 L112 78 L118.0 93.0 Q126.0 108.0 122.0 138 Z" fill="#efe4c8" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M93.0 100.8 Q106 103.2 119.0 100.8 L118.0 93.0 L112 78 L100 78 L94.0 93.0 Z" fill="#c8902c" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="101" y="70" width="10" height="9" rx="2" fill="#d8945a" stroke="#1c161e" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M112 82 Q128.0 80 120.0 102.0" fill="none" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M95.0 132 Q92.0 117.0 96.0 108.0" fill="none" stroke="#fffaee" stroke-width="2" stroke-opacity="1" stroke-linecap="round"/>
+  <path d="M130.0 138 Q126.0 108.0 134.0 93.0 L140 78 L152 78 L158.0 93.0 Q166.0 108.0 162.0 138 Z" fill="#efe4c8" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M133.0 100.8 Q146 103.2 159.0 100.8 L158.0 93.0 L152 78 L140 78 L134.0 93.0 Z" fill="#c8902c" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="141" y="70" width="10" height="9" rx="2" fill="#d8945a" stroke="#1c161e" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M152 82 Q168.0 80 160.0 102.0" fill="none" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M135.0 132 Q132.0 117.0 136.0 108.0" fill="none" stroke="#fffaee" stroke-width="2" stroke-opacity="1" stroke-linecap="round"/>
+  <polygon points="200,128 204,126 204,136 200,138" fill="#7e5222" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" />
+  <polygon points="170,128 174,126 204,126 200,128" fill="#e0aa64" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" />
+  <rect x="170" y="128" width="30" height="10" rx="0" fill="#b8803c" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="180" y="78" width="10" height="50" rx="1" fill="#3e3e46" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M186 82 L210 62" fill="none" stroke="#1c161e" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M186 82 L210 62" fill="none" stroke="#e0aa64" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="185" cy="80" rx="5" ry="5" fill="#d8aa44" stroke="#1c161e" stroke-width="2" />
+  </g>
+</svg>

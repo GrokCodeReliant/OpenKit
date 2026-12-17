@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-herbarium-reindeermoss-terrarium">
+  <!-- Open Kit CC0 original geometry: turned walnut plinth holding a tall pale green glass cloche over a tuft of reindeer lichen cushion moss and tiny bracket fungi. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-herbarium-reindeermoss-terrarium</title>
+  <ellipse cx="128" cy="222" rx="70" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <ellipse cx="128" cy="200" rx="40" ry="7" fill="#442814" stroke="#1c161e" stroke-width="4" />
+  <path d="M104 198 Q106 186 120 184 L136 184 Q150 186 152 198 Z" fill="#6a4228" stroke="#1c161e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="120" y="132" width="16" height="54" rx="2" fill="#6a4228" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <ellipse cx="128" cy="150" rx="12" ry="4" fill="#94643e" stroke="#1c161e" stroke-width="2.2" />
+  <ellipse cx="128" cy="130" rx="50" ry="9" fill="#442814" stroke="#1c161e" stroke-width="4" />
+  <path d="M88 128 Q88 114 100 112 Q104 102 116 104 Q126 96 138 104 Q152 100 158 110 Q168 114 168 128 Z" fill="#8a9a5a" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M93 118 Q98 114 103 118" fill="none" stroke="#b4c486" stroke-width="2" stroke-opacity="1" stroke-linecap="round"/>
+  <path d="M115 110 Q120 106 125 110" fill="none" stroke="#b4c486" stroke-width="2" stroke-opacity="1" stroke-linecap="round"/>
+  <path d="M145 114 Q150 110 155 114" fill="none" stroke="#b4c486" stroke-width="2" stroke-opacity="1" stroke-linecap="round"/>
+  <ellipse cx="102" cy="114" rx="3.2" ry="3.2" fill="#c8dcb0" stroke="#1c161e" stroke-width="1.4" />
+  <ellipse cx="106" cy="108" rx="3.4" ry="3.4" fill="#c8dcb0" stroke="#1c161e" stroke-width="1.4" />
+  <ellipse cx="111" cy="111" rx="3.2" ry="3.2" fill="#c8dcb0" stroke="#1c161e" stroke-width="1.4" />
+  <ellipse cx="115" cy="115" rx="3" ry="3" fill="#c8dcb0" stroke="#1c161e" stroke-width="1.4" />
+  <ellipse cx="108" cy="115" rx="3" ry="3" fill="#c8dcb0" stroke="#1c161e" stroke-width="1.4" />
+  <ellipse cx="107" cy="108" rx="1.4" ry="1.4" fill="#e8f4d8" />
+  <ellipse cx="126" cy="108" rx="3.2" ry="3.2" fill="#c8dcb0" stroke="#1c161e" stroke-width="1.4" />
+  <ellipse cx="130" cy="102" rx="3.4" ry="3.4" fill="#c8dcb0" stroke="#1c161e" stroke-width="1.4" />
+  <ellipse cx="135" cy="105" rx="3.2" ry="3.2" fill="#c8dcb0" stroke="#1c161e" stroke-width="1.4" />
+  <ellipse cx="139" cy="109" rx="3" ry="3" fill="#c8dcb0" stroke="#1c161e" stroke-width="1.4" />
+  <ellipse cx="132" cy="109" rx="3" ry="3" fill="#c8dcb0" stroke="#1c161e" stroke-width="1.4" />
+  <ellipse cx="131" cy="102" rx="1.4" ry="1.4" fill="#e8f4d8" />
+  <path d="M144 124 L146 110 L152 110 L152 124 Z" fill="#8a5a34" stroke="#1c161e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M152 112 Q160 110 162 115 L152 115 Z" fill="#d0a040" stroke="#1c161e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M152 118 Q160 116 162 121 L152 121 Z" fill="#d0a040" stroke="#1c161e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M82 130 L82 72 Q82 34 128 32 Q174 34 174 72 L174 130" fill="#d8ece0" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" fill-opacity="0.35"/>
+  <ellipse cx="128" cy="30" rx="8" ry="5" fill="#98b8a8" stroke="#1c161e" stroke-width="2.4" />
+  <path d="M92 120 L92 74 Q94 52 112 44" fill="none" stroke="#ffffff" stroke-width="3.4" stroke-opacity="0.7" stroke-linecap="round"/>
+  </g>
+</svg>

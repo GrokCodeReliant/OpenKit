@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-herbarium-portfolio-doorcase">
+  <!-- Open Kit CC0 original geometry: tall walnut herbarium case on short feet with one door open on shelves of cream linen specimen portfolios with ribbon pull tabs and an open mounted fern sheet resting on top. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-herbarium-portfolio-doorcase</title>
+  <ellipse cx="120" cy="222" rx="92" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <rect x="52" y="192" width="12" height="14" rx="1" fill="#442814" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="160" y="192" width="12" height="14" rx="1" fill="#442814" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <polygon points="172,48 180,44 180,190 172,194" fill="#442814" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="44,48 52,44 180,44 172,48" fill="#94643e" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="44" y="48" width="128" height="146" rx="0" fill="#6a4228" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="52" y="58" width="56" height="128" rx="2" fill="#94643e" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  <ellipse cx="102" cy="122" rx="3" ry="3" fill="#d8aa44" stroke="#1c161e" stroke-width="1.6" />
+  <rect x="112" y="58" width="52" height="128" rx="1" fill="#3a2418" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  <rect x="116" y="78" width="42" height="6" rx="1" fill="#fffcf2" stroke="#1c161e" stroke-width="1.8" stroke-linejoin="round"/>
+  <rect x="156" y="80" width="5" height="3" rx="0" fill="#d0a040"/>
+  <rect x="118" y="72" width="42" height="6" rx="1" fill="#f4eedc" stroke="#1c161e" stroke-width="1.8" stroke-linejoin="round"/>
+  <rect x="158" y="74" width="5" height="3" rx="0" fill="#8a9a5a"/>
+  <rect x="112" y="88" width="52" height="4" rx="1" fill="#6a4228" stroke="#1c161e" stroke-width="1.8" stroke-linejoin="round"/>
+  <rect x="116" y="110" width="42" height="6" rx="1" fill="#fffcf2" stroke="#1c161e" stroke-width="1.8" stroke-linejoin="round"/>
+  <rect x="156" y="112" width="5" height="3" rx="0" fill="#8a9a5a"/>
+  <rect x="118" y="104" width="42" height="6" rx="1" fill="#f4eedc" stroke="#1c161e" stroke-width="1.8" stroke-linejoin="round"/>
+  <rect x="158" y="106" width="5" height="3" rx="0" fill="#8a5a34"/>
+  <rect x="116" y="98" width="42" height="6" rx="1" fill="#fffcf2" stroke="#1c161e" stroke-width="1.8" stroke-linejoin="round"/>
+  <rect x="156" y="100" width="5" height="3" rx="0" fill="#d0a040"/>
+  <rect x="112" y="120" width="52" height="4" rx="1" fill="#6a4228" stroke="#1c161e" stroke-width="1.8" stroke-linejoin="round"/>
+  <rect x="116" y="142" width="42" height="6" rx="1" fill="#fffcf2" stroke="#1c161e" stroke-width="1.8" stroke-linejoin="round"/>
+  <rect x="156" y="144" width="5" height="3" rx="0" fill="#8a5a34"/>
+  <rect x="118" y="136" width="42" height="6" rx="1" fill="#f4eedc" stroke="#1c161e" stroke-width="1.8" stroke-linejoin="round"/>
+  <rect x="158" y="138" width="5" height="3" rx="0" fill="#d0a040"/>
+  <rect x="112" y="152" width="52" height="4" rx="1" fill="#6a4228" stroke="#1c161e" stroke-width="1.8" stroke-linejoin="round"/>
+  <rect x="116" y="174" width="42" height="6" rx="1" fill="#fffcf2" stroke="#1c161e" stroke-width="1.8" stroke-linejoin="round"/>
+  <rect x="156" y="176" width="5" height="3" rx="0" fill="#d0a040"/>
+  <rect x="118" y="168" width="42" height="6" rx="1" fill="#f4eedc" stroke="#1c161e" stroke-width="1.8" stroke-linejoin="round"/>
+  <rect x="158" y="170" width="5" height="3" rx="0" fill="#d0a040"/>
+  <rect x="116" y="162" width="42" height="6" rx="1" fill="#fffcf2" stroke="#1c161e" stroke-width="1.8" stroke-linejoin="round"/>
+  <rect x="156" y="164" width="5" height="3" rx="0" fill="#8a9a5a"/>
+  <path d="M172 56 L204 66 L204 180 L172 190 Z" fill="#94643e" stroke="#1c161e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="196" cy="124" rx="3" ry="3" fill="#d8aa44" stroke="#1c161e" stroke-width="1.6" />
+  <polygon points="178,38 184,35 184,47 178,50" fill="#442814" stroke="#1c161e" stroke-width="4.2" stroke-linejoin="round" />
+  <polygon points="38,38 44,35 184,35 178,38" fill="#94643e" stroke="#1c161e" stroke-width="4.2" stroke-linejoin="round" />
+  <rect x="38" y="38" width="140" height="12" rx="0" fill="#6a4228" stroke="#1c161e" stroke-width="4.2" stroke-linejoin="round"/>
+  <path d="M66 36 L72 26 L148 26 L142 36 Z" fill="#f4eedc" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M82 32 Q107.0 22 132 30" fill="none" stroke="#5a6a34" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="90.3" cy="24.8" rx="1.4" ry="2.7" fill="#8a9a5a" stroke="#1c161e" stroke-width="1.2" />
+  <ellipse cx="90.3" cy="29.7" rx="1.4" ry="2.7" fill="#8a9a5a" stroke="#1c161e" stroke-width="1.2" />
+  <ellipse cx="98.7" cy="22.1" rx="1.2" ry="2.4" fill="#8a9a5a" stroke="#1c161e" stroke-width="1.2" />
+  <ellipse cx="98.7" cy="26.4" rx="1.2" ry="2.4" fill="#8a9a5a" stroke="#1c161e" stroke-width="1.2" />
+  <ellipse cx="107" cy="21.1" rx="1" ry="2.1" fill="#8a9a5a" stroke="#1c161e" stroke-width="1.2" />
+  <ellipse cx="107" cy="24.9" rx="1" ry="2.1" fill="#8a9a5a" stroke="#1c161e" stroke-width="1.2" />
+  <ellipse cx="115.3" cy="21.9" rx="0.9" ry="1.8" fill="#8a9a5a" stroke="#1c161e" stroke-width="1.2" />
+  <ellipse cx="115.3" cy="25.2" rx="0.9" ry="1.8" fill="#8a9a5a" stroke="#1c161e" stroke-width="1.2" />
+  <ellipse cx="123.7" cy="24.5" rx="0.8" ry="1.5" fill="#8a9a5a" stroke="#1c161e" stroke-width="1.2" />
+  <ellipse cx="123.7" cy="27.2" rx="0.8" ry="1.5" fill="#8a9a5a" stroke="#1c161e" stroke-width="1.2" />
+  </g>
+</svg>

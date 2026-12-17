@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-herbarium-vasculum-outfitter">
+  <!-- Open Kit CC0 original geometry: low honey oak field gear bench holding a cylindrical olive tin vasculum with a hinged front lid brass latches and a leather carry strap a small hand trowel and a coiled linen field roll. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-herbarium-vasculum-outfitter</title>
+  <ellipse cx="128" cy="222" rx="104" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <rect x="46" y="160" width="12" height="46" rx="1" fill="#96702a" stroke="#1c161e" stroke-width="4.2" stroke-linejoin="round"/>
+  <rect x="194" y="160" width="12" height="46" rx="1" fill="#96702a" stroke="#1c161e" stroke-width="4.2" stroke-linejoin="round"/>
+  <polygon points="216,148 226,143 226,157 216,162" fill="#96702a" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="36,148 46,143 226,143 216,148" fill="#ecc880" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="36" y="148" width="180" height="14" rx="0" fill="#d0a050" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M66 88 Q112 40 166 88" fill="none" stroke="#1c161e" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M66 88 Q112 40 166 88" fill="none" stroke="#8a5a34" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="54" y="94" width="124" height="50" rx="22" fill="#6e7a48" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="74" y="100" width="80" height="36" rx="6" fill="#98a46c" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  <ellipse cx="114" cy="136" rx="4" ry="3" fill="#d8aa44" stroke="#1c161e" stroke-width="1.6" />
+  <rect x="84" y="97" width="8" height="4" rx="1" fill="#d8aa44" stroke="#1c161e" stroke-width="1.4" stroke-linejoin="round"/>
+  <rect x="136" y="97" width="8" height="4" rx="1" fill="#d8aa44" stroke="#1c161e" stroke-width="1.4" stroke-linejoin="round"/>
+  <ellipse cx="64" cy="90" rx="4" ry="4" fill="#d8aa44" stroke="#1c161e" stroke-width="1.8" />
+  <ellipse cx="168" cy="90" rx="4" ry="4" fill="#d8aa44" stroke="#1c161e" stroke-width="1.8" />
+  <path d="M60 104 L60 132" fill="none" stroke="#98a46c" stroke-width="2.4" stroke-opacity="1" stroke-linecap="round"/>
+  <path d="M182 146 L196 140 L212 140 L212 146 Z" fill="#b8c0c8" stroke="#1c161e" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="160" y="141" width="24" height="5" rx="2" fill="#ecc880" stroke="#1c161e" stroke-width="1.8" stroke-linejoin="round"/>
+  <ellipse cx="200" cy="132" rx="12" ry="10" fill="#f4eedc" stroke="#1c161e" stroke-width="2.6" />
+  <ellipse cx="200" cy="132" rx="7" ry="6" fill="#cbc2a4" stroke="#1c161e" stroke-width="1.8" />
+  <ellipse cx="200" cy="132" rx="2.6" ry="2.2" fill="#fffcf2" stroke="#1c161e" stroke-width="1.4" />
+  </g>
+</svg>

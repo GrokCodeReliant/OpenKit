@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-herbarium-felts-airingrungs">
+  <!-- Open Kit CC0 original geometry: open honey oak airing stand of two straight posts a top rail and one mid rung with four damp cream blotter sheets hanging side by side from staggered wooden clips. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-herbarium-felts-airingrungs</title>
+  <ellipse cx="128" cy="222" rx="100" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <path d="M28 206 L72 206 L68 196 L32 196 Z" fill="#442814" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M184 206 L228 206 L224 196 L188 196 Z" fill="#442814" stroke="#1c161e" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="44" y="48" width="12" height="150" rx="1" fill="#96702a" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="200" y="48" width="12" height="150" rx="1" fill="#96702a" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="36" y="40" width="184" height="10" rx="2" fill="#d0a050" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <rect x="56" y="118" width="144" height="8" rx="1" fill="#d0a050" stroke="#1c161e" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M64 50 L116 50 L116 104 Q90.0 108 64 104 Z" fill="#f4eedc" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M69 56 L69 98" fill="none" stroke="#cbc2a4" stroke-width="1.6" stroke-opacity="1" stroke-linecap="round"/>
+  <rect x="71" y="44" width="6" height="12" rx="1" fill="#94643e" stroke="#1c161e" stroke-width="1.8" stroke-linejoin="round"/>
+  <rect x="103" y="44" width="6" height="12" rx="1" fill="#94643e" stroke="#1c161e" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M140 50 L192 50 L192 98 Q166.0 102 140 98 Z" fill="#f4eedc" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M145 56 L145 92" fill="none" stroke="#cbc2a4" stroke-width="1.6" stroke-opacity="1" stroke-linecap="round"/>
+  <rect x="147" y="44" width="6" height="12" rx="1" fill="#94643e" stroke="#1c161e" stroke-width="1.8" stroke-linejoin="round"/>
+  <rect x="179" y="44" width="6" height="12" rx="1" fill="#94643e" stroke="#1c161e" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M64 126 L112 126 L112 178 Q88.0 182 64 178 Z" fill="#f4eedc" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M69 132 L69 172" fill="none" stroke="#cbc2a4" stroke-width="1.6" stroke-opacity="1" stroke-linecap="round"/>
+  <rect x="71" y="120" width="6" height="12" rx="1" fill="#94643e" stroke="#1c161e" stroke-width="1.8" stroke-linejoin="round"/>
+  <rect x="99" y="120" width="6" height="12" rx="1" fill="#94643e" stroke="#1c161e" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M136 126 L190 126 L190 172 Q163.0 176 136 172 Z" fill="#f4eedc" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M141 132 L141 166" fill="none" stroke="#cbc2a4" stroke-width="1.6" stroke-opacity="1" stroke-linecap="round"/>
+  <rect x="143" y="120" width="6" height="12" rx="1" fill="#94643e" stroke="#1c161e" stroke-width="1.8" stroke-linejoin="round"/>
+  <rect x="177" y="120" width="6" height="12" rx="1" fill="#94643e" stroke="#1c161e" stroke-width="1.8" stroke-linejoin="round"/>
+  </g>
+</svg>

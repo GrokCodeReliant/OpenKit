@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-library-lectern">
+  <!-- Open Kit CC0 original geometry: slanted oak reading stand on a carved pedestal holding an open illustrated tome. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. No fonts/scripts/external refs. -->
+  <title>prop-library-lectern</title>
+  <ellipse cx="126" cy="219" rx="84" ry="9" fill="#1c161e" fill-opacity="0.32"/>
+  <polygon points="174,202 190,194 190,208 174,216" fill="#3a2412" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="56,202 72,194 190,194 174,202" fill="#8a5e34" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="56" y="202" width="118" height="14" rx="0" fill="#5a3a1e" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <polygon points="160,188 174,180 174,194 160,202" fill="#5a3a1e" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="70,188 84,180 174,180 160,188" fill="#b8854e" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="70" y="188" width="90" height="14" rx="0" fill="#8a5e34" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <polygon points="106,112 134,112 140,188 100,188" fill="#b8854e" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="124,114 133,114 138,186 124,186" fill="#8a5e34" stroke="#1c161e" stroke-width="0" stroke-linejoin="round" />
+  <polygon points="106,112 134,112 140,188 100,188" fill="none" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="98" y="134" width="44" height="9" rx="0" fill="#dcae70" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="98" y="160" width="44" height="9" rx="0" fill="#dcae70" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <line x1="116" y1="118" x2="112" y2="184" stroke="#5a3a1e" stroke-width="2" stroke-linecap="round"/>
+  <line x1="126" y1="118" x2="126" y2="184" stroke="#5a3a1e" stroke-width="2" stroke-linecap="round"/>
+  <rect x="96" y="108" width="48" height="10" rx="0" fill="#dcae70" stroke="#1c161e" stroke-width="4" stroke-linejoin="round"/>
+  <polygon points="64,96 166,96 166,106 64,106" fill="#b8854e" stroke="#1c161e" stroke-width="0" stroke-linejoin="round" />
+  <polygon points="166,96 186,58 186,68 166,106" fill="#8a5e34" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="62,96 166,96 185,58 81,58" fill="#dcae70" stroke="#1c161e" stroke-width="5" stroke-linejoin="round" />
+  <rect x="62" y="96" width="104" height="10" rx="0" fill="#b8854e" stroke="#1c161e" stroke-width="5" stroke-linejoin="round"/>
+  <polygon points="72.5,91 160.5,91 175.5,61 87.5,61" fill="#2f4a38" stroke="#1c161e" stroke-width="4" stroke-linejoin="round" />
+  <polygon points="78,88 118,88 130,64 90,64" fill="#efe0b8" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" />
+  <polygon points="118,88 158,88 170,64 130,64" fill="#f6ebcb" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" />
+  <polygon points="85,82 117,82 124.5,67 92.5,67" fill="#8fb8d0" stroke="#1c161e" stroke-width="2.5" stroke-linejoin="round" />
+  <polygon points="85,82 98.5,75 103.5,79 122,72 117,82" fill="#5a8a4a" stroke="#1c161e" stroke-width="2.5" stroke-linejoin="round" />
+  <ellipse cx="114.5" cy="71" rx="3.5" ry="3.5" fill="#f4d57c" stroke="#1c161e" stroke-width="1.8" />
+  <line x1="125.5" y1="85" x2="153.5" y2="85" stroke="#6a4a2a" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="128" y1="80" x2="156" y2="80" stroke="#6a4a2a" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="130.5" y1="75" x2="158.5" y2="75" stroke="#6a4a2a" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="133" y1="70" x2="161" y2="70" stroke="#6a4a2a" stroke-width="1.8" stroke-linecap="round"/>
+  <polygon points="134,68 140,68 141.2,65.5 135.2,65.5" fill="#d8a93c" stroke="#1c161e" stroke-width="1.5" stroke-linejoin="round" />
+  <line x1="145.5" y1="67" x2="162.5" y2="67" stroke="#6a4a2a" stroke-width="1.8" stroke-linecap="round"/>
+</svg>

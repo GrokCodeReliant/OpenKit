@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-sprites-props-gelateria-parlor",
+  "family": "gelateria-parlor-props",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "world-prop footing: floor-contact centre near x=128, y=216 on the untrimmed 256x256 canvas; pivot (128, 216); the soft contact shadow sits under the footing",
+  "layout": "sprites/<name>.svg + sprites/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and are listed in the checksum file",
+  "items": [
+    {
+      "id": "prop-gelato-pozzetti-marblecase",
+      "kind": "sprite",
+      "function": "pastel mint enamel parlor case with a white marble top and a row of raised steel pozzetti lids with one lid lifted over a swirl of pistachio and strawberry gelato",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-gelato-pozzetti-marblecase.svg",
+      "png": "sprites/prop-gelato-pozzetti-marblecase.png",
+      "sha256_svg": "dfb23c93caffe2ceb3019e3b74e2cdb9dee277cbe645bc84894acd6537422722",
+      "bytes_svg": 4148,
+      "sha256_png": "f5c205c19a62d6c62e0bebcaef95665bf3c0aa1613a580b4a5bb884cd096fe13",
+      "bytes_png": 8252
+    },
+    {
+      "id": "prop-gelato-lemon-squeezestand",
+      "kind": "sprite",
+      "function": "marble topped mint stand with a crate of lemons and strawberries and a steel lever lemon press over a glass of fresh juice",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-gelato-lemon-squeezestand.svg",
+      "png": "sprites/prop-gelato-lemon-squeezestand.png",
+      "sha256_svg": "c339c00831f8b2045d010b0e808039e46780088a63601275118db75a03232626",
+      "bytes_svg": 3930,
+      "sha256_png": "82d5da6374a17cc817140a6e30cbd248948101297f3b317b5d6b4db3a2f4fc21",
+      "bytes_png": 7140
+    },
+    {
+      "id": "prop-gelato-cialda-mandrelslab",
+      "kind": "sprite",
+      "function": "straight legged mint and white marble prep table with an opened round cast iron wafer press with concentric rings a wooden cone mandrel and three standing golden waffle cones",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-gelato-cialda-mandrelslab.svg",
+      "png": "sprites/prop-gelato-cialda-mandrelslab.png",
+      "sha256_svg": "29a45aee78b286e66924e66f374b9e622adf9cbc19ec4740cc89cce80682fb18",
+      "bytes_svg": 4952,
+      "sha256_png": "18cb19beabea047d5b44b9b10db4ebfc6ea0c30785518297e101d421132363f2",
+      "bytes_png": 10243
+    },
+    {
+      "id": "prop-gelato-granita-twindome",
+      "kind": "sprite",
+      "function": "twin clear glass dome bowls of lemon yellow and berry violet shaved sorbetto on a brushed steel and mint enamel chiller base with brass taps",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-gelato-granita-twindome.svg",
+      "png": "sprites/prop-gelato-granita-twindome.png",
+      "sha256_svg": "dd0e5752f34dc28212f4d74ae70ca585747d2b702b4b5a13ed355328cd8e7bee",
+      "bytes_svg": 3686,
+      "sha256_png": "607d5e02dc84dbb5e39f86843db291275cc67e77c0600c9fe104f43bd8b65659",
+      "bytes_png": 7336
+    },
+    {
+      "id": "prop-gelato-gusti-dotpanel",
+      "kind": "sprite",
+      "function": "freestanding mint and cream flavour board on two straight posts under a scalloped terracotta and cream striped awning with two rows of pastel flavour swatches and scoop dots",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-gelato-gusti-dotpanel.svg",
+      "png": "sprites/prop-gelato-gusti-dotpanel.png",
+      "sha256_svg": "fd12df5d80984b9abc7cd8a6e37c2824655458be5b02a4780e4f5b4051bde722",
+      "bytes_svg": 5148,
+      "sha256_png": "17cd24dd74d58a4587e0c5867a866a6ec3456fcdce8bd18c98f2d3aabc4c5cd2",
+      "bytes_png": 9955
+    },
+    {
+      "id": "prop-gelato-cornetto-stacktiers",
+      "kind": "sprite",
+      "function": "compact wooden counter caddy with three stepped brass tiers holding a stack of golden waffle cones pastel paper gelato cups and upright wooden tasting spoons",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-gelato-cornetto-stacktiers.svg",
+      "png": "sprites/prop-gelato-cornetto-stacktiers.png",
+      "sha256_svg": "c4e99a4fac7bd38abf17fad85bf139bd4d4db9c7c4d248b3405d3cc20904caff",
+      "bytes_svg": 5000,
+      "sha256_png": "43c7300eb48ed49979726434d87b3aa4c60d26698f83da660480cff707f755f4",
+      "bytes_png": 5434
+    },
+    {
+      "id": "prop-gelato-topping-jarledge",
+      "kind": "sprite",
+      "function": "low mint and white marble topping counter with four plump glass jars of crushed pistachio roasted hazelnuts ruby cherries and dark cocoa nibs beside a brass sauce pump",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-gelato-topping-jarledge.svg",
+      "png": "sprites/prop-gelato-topping-jarledge.png",
+      "sha256_svg": "b61a04ed77dd735c1534167d78d6da387fe2780ad94564e6fe913e7dbc6b709c",
+      "bytes_svg": 5540,
+      "sha256_png": "d177a83956bfe546177b90286defba7a0953df96f2856c2afdee4a8e60af7e8b",
+      "bytes_png": 6608
+    },
+    {
+      "id": "prop-gelato-dipperwell-servetower",
+      "kind": "sprite",
+      "function": "slim mint enamel serving pedestal with a white marble top a recessed brass dipper rinse well holding two gelato scoops and a tulip glass sundae with three pastel scoops and a wafer fan",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-gelato-dipperwell-servetower.svg",
+      "png": "sprites/prop-gelato-dipperwell-servetower.png",
+      "sha256_svg": "7bf5830cc2c00c0c404caca83c8b86a8fb6cee960288644eae6cb36fa77cd695",
+      "bytes_svg": 4412,
+      "sha256_png": "52a67b9fd188aee558df1c120a0fefa10d2a6ee6359733a7186dce80871fb8fc",
+      "bytes_png": 9462
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "f56023dea24bceba5a5b3bf034f7e4e3473349576fb9db014ae3f17be2f9889f",
+      "bytes": 2398
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "1062c44a5c0d18ab12dc8efbc04def70aaa60219860edd4b60223a3c1a590f03",
+      "bytes": 1041
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "0a9a222cd8025a9e1580e089e0cd780312bf939e9f45a38fdc76eb29b3fffb8b",
+      "bytes": 3880
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "eb15e9ea4a20941f2ca5589b7b68548f27a1acc659aea3ae167cee2050d2ad97",
+      "bytes": 67826
+    },
+    {
+      "path": "sprites/prop-gelato-cialda-mandrelslab.png",
+      "sha256": "18cb19beabea047d5b44b9b10db4ebfc6ea0c30785518297e101d421132363f2",
+      "bytes": 10243
+    },
+    {
+      "path": "sprites/prop-gelato-cialda-mandrelslab.svg",
+      "sha256": "29a45aee78b286e66924e66f374b9e622adf9cbc19ec4740cc89cce80682fb18",
+      "bytes": 4952
+    },
+    {
+      "path": "sprites/prop-gelato-cornetto-stacktiers.png",
+      "sha256": "43c7300eb48ed49979726434d87b3aa4c60d26698f83da660480cff707f755f4",
+      "bytes": 5434
+    },
+    {
+      "path": "sprites/prop-gelato-cornetto-stacktiers.svg",
+      "sha256": "c4e99a4fac7bd38abf17fad85bf139bd4d4db9c7c4d248b3405d3cc20904caff",
+      "bytes": 5000
+    },
+    {
+      "path": "sprites/prop-gelato-dipperwell-servetower.png",
+      "sha256": "52a67b9fd188aee558df1c120a0fefa10d2a6ee6359733a7186dce80871fb8fc",
+      "bytes": 9462
+    },
+    {
+      "path": "sprites/prop-gelato-dipperwell-servetower.svg",
+      "sha256": "7bf5830cc2c00c0c404caca83c8b86a8fb6cee960288644eae6cb36fa77cd695",
+      "bytes": 4412
+    },
+    {
+      "path": "sprites/prop-gelato-granita-twindome.png",
+      "sha256": "607d5e02dc84dbb5e39f86843db291275cc67e77c0600c9fe104f43bd8b65659",
+      "bytes": 7336
+    },
+    {
+      "path": "sprites/prop-gelato-granita-twindome.svg",
+      "sha256": "dd0e5752f34dc28212f4d74ae70ca585747d2b702b4b5a13ed355328cd8e7bee",
+      "bytes": 3686
+    },
+    {
+      "path": "sprites/prop-gelato-gusti-dotpanel.png",
+      "sha256": "17cd24dd74d58a4587e0c5867a866a6ec3456fcdce8bd18c98f2d3aabc4c5cd2",
+      "bytes": 9955
+    },
+    {
+      "path": "sprites/prop-gelato-gusti-dotpanel.svg",
+      "sha256": "fd12df5d80984b9abc7cd8a6e37c2824655458be5b02a4780e4f5b4051bde722",
+      "bytes": 5148
+    },
+    {
+      "path": "sprites/prop-gelato-lemon-squeezestand.png",
+      "sha256": "82d5da6374a17cc817140a6e30cbd248948101297f3b317b5d6b4db3a2f4fc21",
+      "bytes": 7140
+    },
+    {
+      "path": "sprites/prop-gelato-lemon-squeezestand.svg",
+      "sha256": "c339c00831f8b2045d010b0e808039e46780088a63601275118db75a03232626",
+      "bytes": 3930
+    },
+    {
+      "path": "sprites/prop-gelato-pozzetti-marblecase.png",
+      "sha256": "f5c205c19a62d6c62e0bebcaef95665bf3c0aa1613a580b4a5bb884cd096fe13",
+      "bytes": 8252
+    },
+    {
+      "path": "sprites/prop-gelato-pozzetti-marblecase.svg",
+      "sha256": "dfb23c93caffe2ceb3019e3b74e2cdb9dee277cbe645bc84894acd6537422722",
+      "bytes": 4148
+    },
+    {
+      "path": "sprites/prop-gelato-topping-jarledge.png",
+      "sha256": "d177a83956bfe546177b90286defba7a0953df96f2856c2afdee4a8e60af7e8b",
+      "bytes": 6608
+    },
+    {
+      "path": "sprites/prop-gelato-topping-jarledge.svg",
+      "sha256": "b61a04ed77dd735c1534167d78d6da387fe2780ad94564e6fe913e7dbc6b709c",
+      "bytes": 5540
+    }
+  ]
+}

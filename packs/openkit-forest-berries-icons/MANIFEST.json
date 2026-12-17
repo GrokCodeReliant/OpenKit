@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-forest-berries-icons",
+  "family": "forest-berries-icons",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "inventory icon visual-center on an untrimmed 256x256 canvas",
+  "layout": "icons/<name>.svg + icons/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and carry their own listing",
+  "items": [
+    {
+      "id": "icon-wildberry-blackberry",
+      "kind": "icon",
+      "function": "glossy deep purple-black blackberry of round drupelets topped with a five-point green calyx, beside one serrated leaf",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-wildberry-blackberry.svg",
+      "png": "icons/icon-wildberry-blackberry.png",
+      "sha256_svg": "f6503210aef4cd86e35594640d817da03da5f3d649976fa9508a924b4a7a906c",
+      "bytes_svg": 6364,
+      "sha256_png": "6eff8dc3bf0eb5c0af70a87e2cc646885ffa54403616d057666e50a2835bbef5",
+      "bytes_png": 18683
+    },
+    {
+      "id": "icon-wildberry-cloudberry",
+      "kind": "icon",
+      "function": "glowing golden-amber cloudberry of plump lobed drupelets nestled in a five-point olive sepal cup",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-wildberry-cloudberry.svg",
+      "png": "icons/icon-wildberry-cloudberry.png",
+      "sha256_svg": "e6b8f0eef946a6ef57cc0398c47161071786f6f6ff210488307d98d387c9b23c",
+      "bytes_svg": 4517,
+      "sha256_png": "9a28e7e96d5ef73abc6226192c75d8e36e4729d6404aa7024b303c2665e9b2fd",
+      "bytes_png": 19535
+    },
+    {
+      "id": "icon-wildberry-elderberry",
+      "kind": "icon",
+      "function": "drooping umbel of small glossy midnight-indigo elderberries hanging from crimson stalks that fork in clean pairs",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-wildberry-elderberry.svg",
+      "png": "icons/icon-wildberry-elderberry.png",
+      "sha256_svg": "46ea410acf62630de5ef149742f818bfdcd606408109db976ae6227cb0fdc643",
+      "bytes_svg": 9278,
+      "sha256_png": "25aabb0665c6820b74f7e7a0b7f89c75501c97a1192c09c92226da4578e02990",
+      "bytes_png": 26543
+    },
+    {
+      "id": "icon-wildberry-gooseberry",
+      "kind": "icon",
+      "function": "pair of plump translucent chartreuse gooseberries with pale meridian stripes, short stems and tiny dry calyx tufts",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-wildberry-gooseberry.svg",
+      "png": "icons/icon-wildberry-gooseberry.png",
+      "sha256_svg": "83c48002f56966ab01067c4d58228ea98aad553345f854ff3243205640ca6167",
+      "bytes_svg": 4486,
+      "sha256_png": "351eefeb3300f7ff40a94dacf5fcf4bdbbc164910a6ba7c128d1801d9d0b1ba4",
+      "bytes_png": 22228
+    },
+    {
+      "id": "icon-wildberry-huckleberry",
+      "kind": "icon",
+      "function": "curved woody sprig of dusty powder-blue huckleberries with staggered oval green leaves",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-wildberry-huckleberry.svg",
+      "png": "icons/icon-wildberry-huckleberry.png",
+      "sha256_svg": "6917b699d1359104f2d3f905c757e29d1eb86ed853d05a15bc3598ccbcbf96fa",
+      "bytes_svg": 3768,
+      "sha256_png": "ada4af8da16dc41b7bf7eb9938feb59450d7a6ed9a56584af18ef8e7a986e423",
+      "bytes_png": 17628
+    },
+    {
+      "id": "icon-wildberry-lingonberry",
+      "kind": "icon",
+      "function": "bright crimson glossy lingonberry cluster tucked beside two waxy dark-green leaves",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-wildberry-lingonberry.svg",
+      "png": "icons/icon-wildberry-lingonberry.png",
+      "sha256_svg": "69cc862843c3f320b2e69191d8dea7a2d1a1d9c04fbc2f2d7d6c10543577bc88",
+      "bytes_svg": 3230,
+      "sha256_png": "292142ff3eff83b69fdad0dca133cbedd412e5a501259866105ad7e95be8e5ca",
+      "bytes_png": 15935
+    },
+    {
+      "id": "icon-wildberry-mulberry",
+      "kind": "icon",
+      "function": "elongated wine-purple mulberry of tight glossy drupelets with a short curved stem",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-wildberry-mulberry.svg",
+      "png": "icons/icon-wildberry-mulberry.png",
+      "sha256_svg": "e11cc583b969c6cf127800bdbbb088d8a5afd8eb9a6fd3b84ca9a0767a078d61",
+      "bytes_svg": 4867,
+      "sha256_png": "bd1cb05b07a3b90b6916e037e854d1763a5013b20a833f9c0774c1d516e78807",
+      "bytes_png": 15300
+    },
+    {
+      "id": "icon-wildberry-seabuckthorn",
+      "kind": "icon",
+      "function": "narrow silvery-green twig packed with glowing bright-orange oval sea-buckthorn berries and slender leaves fanning from its tip",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-wildberry-seabuckthorn.svg",
+      "png": "icons/icon-wildberry-seabuckthorn.png",
+      "sha256_svg": "456063aa9b87cf5725c293e159400929a7a34929e137a54d255ed20f0e9d9278",
+      "bytes_svg": 5928,
+      "sha256_png": "3c45d95d278f5bbc94c57d30353f00e6b52a7d3bf9e5d5c55b16bfb27dee5b37",
+      "bytes_png": 19132
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "36dabc07bbc36972a3388899e3da448d6698e552088a06dc6bdf6a1cfdfad53c",
+      "bytes": 1676
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "e12a95611b7d7862855bc0dff6ccd13dc6d9e45153d1aff1f415a7a15eb533d9",
+      "bytes": 991
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "9de0ed66bdd176343a0788f5391b0d6e1f43115778b41b75e2e4e4001f2555c9",
+      "bytes": 3156
+    },
+    {
+      "path": "icons/icon-wildberry-blackberry.png",
+      "sha256": "6eff8dc3bf0eb5c0af70a87e2cc646885ffa54403616d057666e50a2835bbef5",
+      "bytes": 18683
+    },
+    {
+      "path": "icons/icon-wildberry-blackberry.svg",
+      "sha256": "f6503210aef4cd86e35594640d817da03da5f3d649976fa9508a924b4a7a906c",
+      "bytes": 6364
+    },
+    {
+      "path": "icons/icon-wildberry-cloudberry.png",
+      "sha256": "9a28e7e96d5ef73abc6226192c75d8e36e4729d6404aa7024b303c2665e9b2fd",
+      "bytes": 19535
+    },
+    {
+      "path": "icons/icon-wildberry-cloudberry.svg",
+      "sha256": "e6b8f0eef946a6ef57cc0398c47161071786f6f6ff210488307d98d387c9b23c",
+      "bytes": 4517
+    },
+    {
+      "path": "icons/icon-wildberry-elderberry.png",
+      "sha256": "25aabb0665c6820b74f7e7a0b7f89c75501c97a1192c09c92226da4578e02990",
+      "bytes": 26543
+    },
+    {
+      "path": "icons/icon-wildberry-elderberry.svg",
+      "sha256": "46ea410acf62630de5ef149742f818bfdcd606408109db976ae6227cb0fdc643",
+      "bytes": 9278
+    },
+    {
+      "path": "icons/icon-wildberry-gooseberry.png",
+      "sha256": "351eefeb3300f7ff40a94dacf5fcf4bdbbc164910a6ba7c128d1801d9d0b1ba4",
+      "bytes": 22228
+    },
+    {
+      "path": "icons/icon-wildberry-gooseberry.svg",
+      "sha256": "83c48002f56966ab01067c4d58228ea98aad553345f854ff3243205640ca6167",
+      "bytes": 4486
+    },
+    {
+      "path": "icons/icon-wildberry-huckleberry.png",
+      "sha256": "ada4af8da16dc41b7bf7eb9938feb59450d7a6ed9a56584af18ef8e7a986e423",
+      "bytes": 17628
+    },
+    {
+      "path": "icons/icon-wildberry-huckleberry.svg",
+      "sha256": "6917b699d1359104f2d3f905c757e29d1eb86ed853d05a15bc3598ccbcbf96fa",
+      "bytes": 3768
+    },
+    {
+      "path": "icons/icon-wildberry-lingonberry.png",
+      "sha256": "292142ff3eff83b69fdad0dca133cbedd412e5a501259866105ad7e95be8e5ca",
+      "bytes": 15935
+    },
+    {
+      "path": "icons/icon-wildberry-lingonberry.svg",
+      "sha256": "69cc862843c3f320b2e69191d8dea7a2d1a1d9c04fbc2f2d7d6c10543577bc88",
+      "bytes": 3230
+    },
+    {
+      "path": "icons/icon-wildberry-mulberry.png",
+      "sha256": "bd1cb05b07a3b90b6916e037e854d1763a5013b20a833f9c0774c1d516e78807",
+      "bytes": 15300
+    },
+    {
+      "path": "icons/icon-wildberry-mulberry.svg",
+      "sha256": "e11cc583b969c6cf127800bdbbb088d8a5afd8eb9a6fd3b84ca9a0767a078d61",
+      "bytes": 4867
+    },
+    {
+      "path": "icons/icon-wildberry-seabuckthorn.png",
+      "sha256": "3c45d95d278f5bbc94c57d30353f00e6b52a7d3bf9e5d5c55b16bfb27dee5b37",
+      "bytes": 19132
+    },
+    {
+      "path": "icons/icon-wildberry-seabuckthorn.svg",
+      "sha256": "456063aa9b87cf5725c293e159400929a7a34929e137a54d255ed20f0e9d9278",
+      "bytes": 5928
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "5b94474847ecbaa44b2ee2a7aa7ce5c9492b40fe20fb7bde14c66a5d95540a79",
+      "bytes": 219052
+    }
+  ]
+}

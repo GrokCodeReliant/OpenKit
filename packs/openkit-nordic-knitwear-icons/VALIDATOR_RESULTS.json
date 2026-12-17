@@ -1,0 +1,394 @@
+{
+ "item_counts": {
+  "PASS": 8,
+  "FAIL": 0,
+  "denominator_items": 8
+ },
+ "atomic_checks": {
+  "per_item": 13,
+  "total": 104,
+  "global": {
+   "unique_png_hashes": true,
+   "unique_svg_hashes": true,
+   "item_count_8": true,
+   "credits_exact_line": true,
+   "readme_line1_exact": true,
+   "negation_words_zero": true,
+   "no_batch_ids_or_internal_names": true,
+   "manifest_lists_every_asset_and_doc_file": true,
+   "manifest_hashes_and_sizes_match": true
+  }
+ },
+ "results": [
+  {
+   "name": "icon-knitwear-cable-pullover",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    20,
+    35,
+    235,
+    218
+   ],
+   "margin_min": 20,
+   "bbox_centre": [
+    127.5,
+    126.5
+   ],
+   "coverage": {
+    "32": 0.465,
+    "48": 0.44,
+    "64": 0.435
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "89ea3de3825a848b147a6a20018d338b0d0e037afa93f6b6fde54f359c16c078",
+   "sha256_png": "936523ac56c2987259a04252f77b30de2b7b5e4a5c08d23dda1931cc1c07dbe9"
+  },
+  {
+   "name": "icon-knitwear-cowl-snood",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    23,
+    29,
+    232,
+    226
+   ],
+   "margin_min": 23,
+   "bbox_centre": [
+    127.5,
+    127.5
+   ],
+   "coverage": {
+    "32": 0.492,
+    "48": 0.49,
+    "64": 0.49
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "66c46c2e8aa364f1232bab078541594cdce0fa932a161d8c8844a9ce61a838da",
+   "sha256_png": "bc0d34740f73d90cde906e2f7caf5d9ace9ddd37fd513b704fee24a825ac8a0c"
+  },
+  {
+   "name": "icon-knitwear-earflap",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    50,
+    26,
+    205,
+    227
+   ],
+   "margin_min": 26,
+   "bbox_centre": [
+    127.5,
+    126.5
+   ],
+   "coverage": {
+    "32": 0.305,
+    "48": 0.291,
+    "64": 0.291
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "1c748d876e6b6b6e9c24c8e10f1f6a6232d515d8a8acb2faa2b5bd7fe78327d2",
+   "sha256_png": "ef81cfd3498bb2be848339712e24b5f19cda736f5b223a8081ccbe7528468c2f"
+  },
+  {
+   "name": "icon-knitwear-fringed-scarf",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    59,
+    20,
+    196,
+    227
+   ],
+   "margin_min": 20,
+   "bbox_centre": [
+    127.5,
+    123.5
+   ],
+   "coverage": {
+    "32": 0.229,
+    "48": 0.221,
+    "64": 0.218
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "b220157b8221a7c58ea0dca9a6d3c7d8a71f5a463c7ae411f0660a2b7de4b5e5",
+   "sha256_png": "f5dfe6f2f6449ed377d4e4acbecaa47997235afd95b446f0f60d1e74e91b7f4d"
+  },
+  {
+   "name": "icon-knitwear-hotwater-cozy",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    69,
+    23,
+    186,
+    226
+   ],
+   "margin_min": 23,
+   "bbox_centre": [
+    127.5,
+    124.5
+   ],
+   "coverage": {
+    "32": 0.32,
+    "48": 0.317,
+    "64": 0.314
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "f3d0c079627ac905a3a86ddeeb1f699e92108c0dda1e457bb8f964496a049191",
+   "sha256_png": "58a06bf8a15586a4786377015fbeb40e54470090b437666a72f644c7562bcd1a"
+  },
+  {
+   "name": "icon-knitwear-pompom-beanie",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    30,
+    21,
+    225,
+    230
+   ],
+   "margin_min": 21,
+   "bbox_centre": [
+    127.5,
+    125.5
+   ],
+   "coverage": {
+    "32": 0.457,
+    "48": 0.46,
+    "64": 0.455
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "b304067256b0b6f25eaf9281a9283b5160b9b4f2c0650abffaede81ab485d57e",
+   "sha256_png": "0217038e667a562081cb98145a292106514fceb54009ee9636e170dc1e5b47fb"
+  },
+  {
+   "name": "icon-knitwear-socks",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    34,
+    28,
+    220,
+    218
+   ],
+   "margin_min": 28,
+   "bbox_centre": [
+    127.0,
+    123.0
+   ],
+   "coverage": {
+    "32": 0.376,
+    "48": 0.352,
+    "64": 0.351
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "5fda536dad06f3d1d10fe6ba9ee5272d90d677318946a932b296fa2c48cab066",
+   "sha256_png": "e7b17670717accf91b4c4e2b6ecade9679645fecf24ccc2ae1665e99dcf718c9"
+  },
+  {
+   "name": "icon-knitwear-thumb-mittens",
+   "status": "PASS",
+   "issues": [],
+   "checks": {
+    "svg_viewbox_0_0_256_256": true,
+    "svg_xmlns": true,
+    "svg_no_script_font_external": true,
+    "svg_dark_outline_1c161e": true,
+    "kebab_name": true,
+    "png_256x256": true,
+    "png_rgba": true,
+    "png_transparent_corners": true,
+    "png_margin_ge_16": true,
+    "png_coverage48_0.08_to_0.60": true,
+    "svg_rerender_matches_png_maxdiff_le_2": true,
+    "png_no_text_or_exif_chunks": true,
+    "visual_centre_within_24px": true
+   },
+   "bbox": [
+    23,
+    58,
+    232,
+    201
+   ],
+   "margin_min": 23,
+   "bbox_centre": [
+    127.5,
+    129.5
+   ],
+   "coverage": {
+    "32": 0.35,
+    "48": 0.349,
+    "64": 0.351
+   },
+   "rerender_maxdiff": 0,
+   "png_chunks": [
+    "IHDR",
+    "bKGD",
+    "IDAT",
+    "IDAT",
+    "IEND"
+   ],
+   "sha256_svg": "1fa8fe658d9a4a95cc55ab8a91a5798e65aa73d1c82e3169a96a3b4f3afa7316",
+   "sha256_png": "ee13cc15110b1bc977d59cec8f966e4223101c8b24b04bb100d6d22176556914"
+  }
+ ],
+ "manifest_sha256": "ae3de036a0758bf549dbbf591597d2bea7b828cb9353e3c082b49927e11f3469"
+}

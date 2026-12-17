@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-ciderhouse-roundhead-tapstand">
+  <!-- Open Kit CC0 original geometry: round headed amber oak cider cask seen end on with iron hoop rims a painted crimson apple and a brass spigot filling an ochre stoneware jug on a low timber stand. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-ciderhouse-roundhead-tapstand</title>
+  <ellipse cx="128" cy="222" rx="92" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <polygon points="204,162 212,158 212,176 204,180" fill="#7e5222" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round" />
+  <polygon points="52,162 60,158 212,158 204,162" fill="#e0aa64" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round" />
+  <rect x="52" y="162" width="152" height="18" rx="0" fill="#b8803c" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round"/>
+  <rect x="60" y="180" width="12" height="26" rx="1" fill="#7e5222" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <rect x="184" y="180" width="12" height="26" rx="1" fill="#7e5222" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round"/>
+  <path d="M70 162 Q80 148 96 146 L160 146 Q176 148 186 162 Z" fill="#7e5222" stroke="#1c161e" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="128" cy="100" rx="60" ry="60" fill="#24242c" stroke="#1c161e" stroke-width="4.4" />
+  <ellipse cx="128" cy="100" rx="53" ry="53" fill="#b8803c" stroke="#1c161e" stroke-width="3" />
+  <ellipse cx="128" cy="100" rx="44" ry="44" fill="#e0aa64" stroke="#1c161e" stroke-width="2.6" />
+  <path d="M100 68.1 L100 131.9" fill="none" stroke="#7e5222" stroke-width="1.6" stroke-opacity="1" stroke-linecap="round"/>
+  <path d="M114 60.3 L114 139.7" fill="none" stroke="#7e5222" stroke-width="1.6" stroke-opacity="1" stroke-linecap="round"/>
+  <path d="M128 58 L128 142" fill="none" stroke="#7e5222" stroke-width="1.6" stroke-opacity="1" stroke-linecap="round"/>
+  <path d="M142 60.3 L142 139.7" fill="none" stroke="#7e5222" stroke-width="1.6" stroke-opacity="1" stroke-linecap="round"/>
+  <path d="M156 68.1 L156 131.9" fill="none" stroke="#7e5222" stroke-width="1.6" stroke-opacity="1" stroke-linecap="round"/>
+  <ellipse cx="128" cy="86" rx="12" ry="11" fill="#c8323a" stroke="#1c161e" stroke-width="2.4" />
+  <ellipse cx="123.8" cy="82.4" rx="3.6" ry="2.6" fill="#f07a7a" />
+  <path d="M128 76.4 L129.5 71" fill="none" stroke="#1c161e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="104" y="128" width="12" height="10" rx="2" fill="#d8aa44" stroke="#1c161e" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M106 138 L114 138 L112 146 L108 146 Z" fill="#9a6e1a" stroke="#1c161e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="109" y="146" width="2" height="8" rx="0" fill="#e8a830"/>
+  <path d="M100 178 Q94 168 98 160 L100 154 L120 154 L122 160 Q126 168 120 178 Z" fill="#c8902c" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M122 160 Q132 162 124 172" fill="none" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+</svg>

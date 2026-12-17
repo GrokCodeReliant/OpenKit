@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-birdwatching-feathers-icons",
+  "family": "birdwatching-feathers-icons",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "inventory icon visual-center on an untrimmed 256x256 canvas",
+  "layout": "icons/<name>.svg + icons/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and carry their own listing",
+  "items": [
+    {
+      "id": "icon-birdplume-bluejay",
+      "kind": "icon",
+      "function": "curved blue jay wing feather in cobalt and sky blue with crisp black bars and a white tip",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-birdplume-bluejay.svg",
+      "png": "icons/icon-birdplume-bluejay.png",
+      "sha256_svg": "2fff0cef88376e892be261622bf388dfc19d7eb20cf4f1820b41934c0c1ce344",
+      "bytes_svg": 21844,
+      "sha256_png": "a3d92a302ff72bb5f909ac6a5b9caee78586b79cd089e42b756e4e224a317335",
+      "bytes_png": 14639
+    },
+    {
+      "id": "icon-birdplume-flamingo",
+      "kind": "icon",
+      "function": "graceful curved coral-pink and salmon-blush flamingo plume with soft ruffled notches along its vanes",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-birdplume-flamingo.svg",
+      "png": "icons/icon-birdplume-flamingo.png",
+      "sha256_svg": "0c0ad5d03960ecaea29dfec2afb309c51c9abdbfe4b1c1084b3d48aafbb7b746",
+      "bytes_svg": 11060,
+      "sha256_png": "efa670f4a3ad6d9511a9a1e70f133b53c9ee0b7d03564e9b29832bf3fe8211b2",
+      "bytes_png": 15971
+    },
+    {
+      "id": "icon-birdplume-goldfinch",
+      "kind": "icon",
+      "function": "bright lemon-yellow goldfinch wing feather with a jet-black tip and a crisp white wing-bar spot",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-birdplume-goldfinch.svg",
+      "png": "icons/icon-birdplume-goldfinch.png",
+      "sha256_svg": "cf89216339c4067c6eeafbdb4c1a0e04b546f30c0fe2406a8e775bdaf28b520e",
+      "bytes_svg": 9888,
+      "sha256_png": "c85b5a6c6bd6b30c0be3e05ab6c37ce71a71827f72a2011c9e789744745e4bef",
+      "bytes_png": 12138
+    },
+    {
+      "id": "icon-birdplume-kingfisher",
+      "kind": "icon",
+      "function": "short rounded kingfisher covert feather in iridescent turquoise with a bright cyan sheen over a warm burnt-orange base",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-birdplume-kingfisher.svg",
+      "png": "icons/icon-birdplume-kingfisher.png",
+      "sha256_svg": "a1f92b303438dd25dad36511e40b12b9334f64f39e81a7e2a61ffcf4698924d4",
+      "bytes_svg": 13795,
+      "sha256_png": "7cda434d053db8f0349e369a943ed7ba6c3fe9070cf79004c2ef2c50db5649e8",
+      "bytes_png": 10826
+    },
+    {
+      "id": "icon-birdplume-mallard",
+      "kind": "icon",
+      "function": "broad mallard speculum feather with a glossy violet-blue and emerald-teal patch framed by crisp black and white tip bands",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-birdplume-mallard.svg",
+      "png": "icons/icon-birdplume-mallard.png",
+      "sha256_svg": "05f4a8ca9e6d2191987a2fafbffdd38a3b40170382d791f4bbd364a7c88dbbe1",
+      "bytes_svg": 14907,
+      "sha256_png": "5995365fe60e6a309e26946d2238a07d4b0d54521d8a411380b2944b2b615e72",
+      "bytes_png": 13318
+    },
+    {
+      "id": "icon-birdplume-pheasant",
+      "kind": "icon",
+      "function": "long slender pheasant tail plume in copper russet with cream-gold and dark bars along a sweeping S-curve",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-birdplume-pheasant.svg",
+      "png": "icons/icon-birdplume-pheasant.png",
+      "sha256_svg": "5fe9259f82246ad414a66c665fc6d18776d31ea32bc0ba345fc1045a50024c83",
+      "bytes_svg": 39226,
+      "sha256_png": "49a6d81f4e80ba2f4141c540426244026fec96efdd709fcbd6289ae6bbb149ee",
+      "bytes_png": 17441
+    },
+    {
+      "id": "icon-birdplume-snowyowl",
+      "kind": "icon",
+      "function": "broad plump snow-white snowy owl flight feather with soft slate barring and a finely toothed outer edge",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-birdplume-snowyowl.svg",
+      "png": "icons/icon-birdplume-snowyowl.png",
+      "sha256_svg": "b75c7957e4a1c770641efa8ac3800b4a219530ca15389efcc786ab22d3d24b92",
+      "bytes_svg": 15985,
+      "sha256_png": "74e835e59de02c2a452bc800b94e420361dbc48b2d46e657c9c1c1ee16a2fdc1",
+      "bytes_png": 16316
+    },
+    {
+      "id": "icon-birdplume-tanager",
+      "kind": "icon",
+      "function": "vivid scarlet tanager primary feather, long and tapered, with a soft charcoal tip and a ruby shaft",
+      "alignment": "visual-center on untrimmed 256x256",
+      "svg": "icons/icon-birdplume-tanager.svg",
+      "png": "icons/icon-birdplume-tanager.png",
+      "sha256_svg": "aabdb8422d3e777005d729051fd8f6e767e5ed093a5ca5cdff83fb2cfd09bdd9",
+      "bytes_svg": 10450,
+      "sha256_png": "5b573b645f317c0017e5df55822237a718d1d20b449cf1fe8f694098080d72f4",
+      "bytes_png": 13944
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "903984cf391a7888925c4705ebeb13dac2f3ed9a9bffc62f3a9078c6553f6060",
+      "bytes": 1652
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "cf13b380dde8b48007dbc390825e471f1ea2543bceedd557abde79b75e05447e",
+      "bytes": 1001
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "00394bc83cf04ea89b97d4e686e12793e8734e83bf66795b407add845e6c4f37",
+      "bytes": 3170
+    },
+    {
+      "path": "icons/icon-birdplume-bluejay.png",
+      "sha256": "a3d92a302ff72bb5f909ac6a5b9caee78586b79cd089e42b756e4e224a317335",
+      "bytes": 14639
+    },
+    {
+      "path": "icons/icon-birdplume-bluejay.svg",
+      "sha256": "2fff0cef88376e892be261622bf388dfc19d7eb20cf4f1820b41934c0c1ce344",
+      "bytes": 21844
+    },
+    {
+      "path": "icons/icon-birdplume-flamingo.png",
+      "sha256": "efa670f4a3ad6d9511a9a1e70f133b53c9ee0b7d03564e9b29832bf3fe8211b2",
+      "bytes": 15971
+    },
+    {
+      "path": "icons/icon-birdplume-flamingo.svg",
+      "sha256": "0c0ad5d03960ecaea29dfec2afb309c51c9abdbfe4b1c1084b3d48aafbb7b746",
+      "bytes": 11060
+    },
+    {
+      "path": "icons/icon-birdplume-goldfinch.png",
+      "sha256": "c85b5a6c6bd6b30c0be3e05ab6c37ce71a71827f72a2011c9e789744745e4bef",
+      "bytes": 12138
+    },
+    {
+      "path": "icons/icon-birdplume-goldfinch.svg",
+      "sha256": "cf89216339c4067c6eeafbdb4c1a0e04b546f30c0fe2406a8e775bdaf28b520e",
+      "bytes": 9888
+    },
+    {
+      "path": "icons/icon-birdplume-kingfisher.png",
+      "sha256": "7cda434d053db8f0349e369a943ed7ba6c3fe9070cf79004c2ef2c50db5649e8",
+      "bytes": 10826
+    },
+    {
+      "path": "icons/icon-birdplume-kingfisher.svg",
+      "sha256": "a1f92b303438dd25dad36511e40b12b9334f64f39e81a7e2a61ffcf4698924d4",
+      "bytes": 13795
+    },
+    {
+      "path": "icons/icon-birdplume-mallard.png",
+      "sha256": "5995365fe60e6a309e26946d2238a07d4b0d54521d8a411380b2944b2b615e72",
+      "bytes": 13318
+    },
+    {
+      "path": "icons/icon-birdplume-mallard.svg",
+      "sha256": "05f4a8ca9e6d2191987a2fafbffdd38a3b40170382d791f4bbd364a7c88dbbe1",
+      "bytes": 14907
+    },
+    {
+      "path": "icons/icon-birdplume-pheasant.png",
+      "sha256": "49a6d81f4e80ba2f4141c540426244026fec96efdd709fcbd6289ae6bbb149ee",
+      "bytes": 17441
+    },
+    {
+      "path": "icons/icon-birdplume-pheasant.svg",
+      "sha256": "5fe9259f82246ad414a66c665fc6d18776d31ea32bc0ba345fc1045a50024c83",
+      "bytes": 39226
+    },
+    {
+      "path": "icons/icon-birdplume-snowyowl.png",
+      "sha256": "74e835e59de02c2a452bc800b94e420361dbc48b2d46e657c9c1c1ee16a2fdc1",
+      "bytes": 16316
+    },
+    {
+      "path": "icons/icon-birdplume-snowyowl.svg",
+      "sha256": "b75c7957e4a1c770641efa8ac3800b4a219530ca15389efcc786ab22d3d24b92",
+      "bytes": 15985
+    },
+    {
+      "path": "icons/icon-birdplume-tanager.png",
+      "sha256": "5b573b645f317c0017e5df55822237a718d1d20b449cf1fe8f694098080d72f4",
+      "bytes": 13944
+    },
+    {
+      "path": "icons/icon-birdplume-tanager.svg",
+      "sha256": "aabdb8422d3e777005d729051fd8f6e767e5ed093a5ca5cdff83fb2cfd09bdd9",
+      "bytes": 10450
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "a8c645e37dec221e874e79880b6057c03b6ffbb06b2f154e81ce311f5ed9f5a0",
+      "bytes": 162715
+    }
+  ]
+}

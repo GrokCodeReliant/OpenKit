@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="prop-ciderhouse-rinse-bobbingtank">
+  <!-- Open Kit CC0 original geometry: straight legged amber oak washing trough of clear water with bobbing red and golden apples a side drain spout dripping and a perforated wooden skimming scoop resting along the rim. World sprite; ground footing at bottom centre of the untrimmed 256 canvas. Plain vector shapes only. -->
+  <title>prop-ciderhouse-rinse-bobbingtank</title>
+  <ellipse cx="128" cy="222" rx="100" ry="8" fill="#1c161e" fill-opacity="0.32"/>
+  <g transform="translate(0 4)">
+  <rect x="58" y="150" width="12" height="56" rx="1" fill="#7e5222" stroke="#1c161e" stroke-width="4.2" stroke-linejoin="round"/>
+  <rect x="186" y="150" width="12" height="56" rx="1" fill="#7e5222" stroke="#1c161e" stroke-width="4.2" stroke-linejoin="round"/>
+  <path d="M44 112 L212 112 L204 152 L52 152 Z" fill="#7e5222" stroke="#1c161e" stroke-width="4.6" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="128" cy="112" rx="84" ry="9" fill="#7e5222" stroke="#1c161e" stroke-width="4" />
+  <ellipse cx="128" cy="113" rx="78" ry="6" fill="#9ccfd8" />
+  <ellipse cx="76" cy="112" rx="9" ry="8.3" fill="#c8323a" stroke="#1c161e" stroke-width="2.4" />
+  <ellipse cx="72.8" cy="109.3" rx="2.7" ry="2" fill="#f07a7a" />
+  <path d="M76 104.8 L77.5 100" fill="none" stroke="#1c161e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="104" cy="112" rx="9" ry="8.3" fill="#a8642c" stroke="#1c161e" stroke-width="2.4" />
+  <ellipse cx="100.8" cy="109.3" rx="2.7" ry="2" fill="#d8945a" />
+  <path d="M104 104.8 L105.5 100" fill="none" stroke="#1c161e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="134" cy="112" rx="9" ry="8.3" fill="#c8323a" stroke="#1c161e" stroke-width="2.4" />
+  <ellipse cx="130.8" cy="109.3" rx="2.7" ry="2" fill="#f07a7a" />
+  <path d="M134 104.8 L135.5 100" fill="none" stroke="#1c161e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="162" cy="112" rx="9" ry="8.3" fill="#d8c040" stroke="#1c161e" stroke-width="2.4" />
+  <ellipse cx="158.8" cy="109.3" rx="2.7" ry="2" fill="#f4e488" />
+  <path d="M162 104.8 L163.5 100" fill="none" stroke="#1c161e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="186" cy="112" rx="9" ry="8.3" fill="#c8323a" stroke="#1c161e" stroke-width="2.4" />
+  <ellipse cx="182.8" cy="109.3" rx="2.7" ry="2" fill="#f07a7a" />
+  <path d="M186 104.8 L187.5 100" fill="none" stroke="#1c161e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M48 116 L208 116 L202 152 L54 152 Z" fill="#b8803c" stroke="#1c161e" stroke-width="4.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M56 128 L200 128" fill="none" stroke="#7e5222" stroke-width="1.6" stroke-opacity="1" stroke-linecap="round"/>
+  <path d="M56 140 L200 140" fill="none" stroke="#7e5222" stroke-width="1.6" stroke-opacity="1" stroke-linecap="round"/>
+  <path d="M60 117 Q100 114 140 117" fill="none" stroke="#d4f0f4" stroke-width="2" stroke-opacity="1" stroke-linecap="round"/>
+  <path d="M48 134 L28 138 L28 146 L50 144 Z" fill="#7e5222" stroke="#1c161e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="30" cy="156" rx="2.2" ry="3" fill="#5e9aa8" stroke="#1c161e" stroke-width="1.2" />
+  <ellipse cx="30" cy="168" rx="2.2" ry="3" fill="#5e9aa8" stroke="#1c161e" stroke-width="1.2" />
+  <path d="M118 104 L168 104" fill="none" stroke="#1c161e" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M118 104 L168 104" fill="none" stroke="#e0aa64" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="104" cy="104" rx="14" ry="5" fill="#b8803c" stroke="#1c161e" stroke-width="2.6" />
+  <ellipse cx="98" cy="104" rx="1.4" ry="1.4" fill="#7e5222" />
+  <ellipse cx="104" cy="104" rx="1.4" ry="1.4" fill="#7e5222" />
+  <ellipse cx="110" cy="104" rx="1.4" ry="1.4" fill="#7e5222" />
+  </g>
+</svg>

@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-sprites-props-botanical-herbarium",
+  "family": "botanical-herbarium-props",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "world-prop footing: floor-contact centre near x=128, y=216 on the untrimmed 256x256 canvas; pivot (128, 216); the soft contact shadow sits under the footing",
+  "layout": "sprites/<name>.svg + sprites/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and are listed in the checksum file",
+  "items": [
+    {
+      "id": "prop-herbarium-fernpress-wingnut",
+      "kind": "sprite",
+      "function": "twin rod walnut plant press of parallel slatted boards squeezing cream blotting felts with fern tips peeking out held by two brass threaded rods with wingnuts on a low stand",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-herbarium-fernpress-wingnut.svg",
+      "png": "sprites/prop-herbarium-fernpress-wingnut.png",
+      "sha256_svg": "26ec856edec17b23551818c3942804047d3cddf4514803449609a43ccc35b7ae",
+      "bytes_svg": 9509,
+      "sha256_png": "1e12184dc0826944974f347e11eb2eccd69e4e2c82c0f0034db823fdfdb92ce2",
+      "bytes_png": 5688
+    },
+    {
+      "id": "prop-herbarium-portfolio-doorcase",
+      "kind": "sprite",
+      "function": "tall walnut herbarium case on short feet with one door open on shelves of cream linen specimen portfolios with ribbon pull tabs and an open mounted fern sheet resting on top",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-herbarium-portfolio-doorcase.svg",
+      "png": "sprites/prop-herbarium-portfolio-doorcase.png",
+      "sha256_svg": "3c1e271acae99fe1e4138540638b9690a8ee543a6961a115d86d660c706f7d29",
+      "bytes_svg": 5978,
+      "sha256_png": "03db077006d0070abebbc8d62af1dcd8976c143a0f6a2cf578927fc46690303c",
+      "bytes_png": 7119
+    },
+    {
+      "id": "prop-herbarium-frond-mountslab",
+      "kind": "sprite",
+      "function": "straight legged honey oak mounting table with a cream rag sheet and pressed fern frond a brass magnifier lens on a vertical pillar and a ceramic paste pot with a fine brush",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-herbarium-frond-mountslab.svg",
+      "png": "sprites/prop-herbarium-frond-mountslab.png",
+      "sha256_svg": "8656ad52c6a4edd14f107e48c29adc20f32bc88e651e0ed84ba09853635110ea",
+      "bytes_svg": 4209,
+      "sha256_png": "ebc3e2cdaff0b85d343ae18a81619051f42d0f3cbbba1df02c5d07cd484380be",
+      "bytes_png": 8554
+    },
+    {
+      "id": "prop-herbarium-felts-airingrungs",
+      "kind": "sprite",
+      "function": "open honey oak airing stand of two straight posts a top rail and one mid rung with four damp cream blotter sheets hanging side by side from staggered wooden clips",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-herbarium-felts-airingrungs.svg",
+      "png": "sprites/prop-herbarium-felts-airingrungs.png",
+      "sha256_svg": "fdd6beec4bbdd82165af43cc3d4c1ae3e4aec0616a89617a94a01672668f2cc8",
+      "bytes_svg": 3629,
+      "sha256_png": "d741fb741ee32605ba0572b17f96d5fda5660d2586365608f89c616c6fdf5f84",
+      "bytes_png": 5095
+    },
+    {
+      "id": "prop-herbarium-reindeermoss-terrarium",
+      "kind": "sprite",
+      "function": "turned walnut plinth holding a tall pale green glass cloche over a tuft of reindeer lichen cushion moss and tiny bracket fungi",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-herbarium-reindeermoss-terrarium.svg",
+      "png": "sprites/prop-herbarium-reindeermoss-terrarium.png",
+      "sha256_svg": "f8e116caf0afa96b962c4df8a7d7189e55a1ae2b3b34d047ae4ff227720c71f7",
+      "bytes_svg": 3805,
+      "sha256_png": "f54987e6969f1e476ffd6e31558a418d30689d189711de2a1c6b1f91edfaa6af",
+      "bytes_png": 10528
+    },
+    {
+      "id": "prop-herbarium-seedpod-sortbox",
+      "kind": "sprite",
+      "function": "low honey oak naturalist sorting box on straight legs with two rows of staggered compartments holding pine cones acorns maple samaras lotus seed pods and loose seeds",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-herbarium-seedpod-sortbox.svg",
+      "png": "sprites/prop-herbarium-seedpod-sortbox.png",
+      "sha256_svg": "46b69f6e2a513582b2fb7925af39e211bcf9bc9e487b452ec4a8ab00f070e6eb",
+      "bytes_svg": 5142,
+      "sha256_png": "b415212e3e08f8ff10fba6d7af30fa18408f355588c8d27517d48902bbaa2d62",
+      "bytes_png": 5805
+    },
+    {
+      "id": "prop-herbarium-ragboard-tapespool",
+      "kind": "sprite",
+      "function": "low walnut archival bench with a stack of cream cotton mounting boards a roll of white linen mounting tape on a brass spool and two cylindrical brass paperweights",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-herbarium-ragboard-tapespool.svg",
+      "png": "sprites/prop-herbarium-ragboard-tapespool.png",
+      "sha256_svg": "319d83c13e912d6671d06ff58797c84efeed35bbf437b477ba5b4d42a94c2519",
+      "bytes_svg": 2981,
+      "sha256_png": "1740a6f985c4fdc0c5be85d1eecf4f0026c0d4e463a36c4723d4f52ea6e4b4d7",
+      "bytes_png": 6820
+    },
+    {
+      "id": "prop-herbarium-vasculum-outfitter",
+      "kind": "sprite",
+      "function": "low honey oak field gear bench holding a cylindrical olive tin vasculum with a hinged front lid brass latches and a leather carry strap a small hand trowel and a coiled linen field roll",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-herbarium-vasculum-outfitter.svg",
+      "png": "sprites/prop-herbarium-vasculum-outfitter.png",
+      "sha256_svg": "7770295c536729ef7c235eca8b94c4ce7e166576394db4c38625cb1653611996",
+      "bytes_svg": 3100,
+      "sha256_png": "f6819d5c6095b4e2764e053b553fcf6f5dfea121c9ae84044323b181396ff2b2",
+      "bytes_png": 10027
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "762e7c4b1130d16610a54484170311150550069c94e25fdd76c9e0b7ec0980da",
+      "bytes": 2478
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "52b1a3df75eee9264841f553df5360b3bedd652aa7cf1ca96f15cadfee2770e2",
+      "bytes": 1076
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "c60ec6ba8c9a0a27106aadc858ea9b24e319868498d46f4bd09f58a0f2049be4",
+      "bytes": 4058
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "c737e5d50cef9b41cd58c318f0c7f9ed1e0cb6701e3298837d59fab0cf2d55f7",
+      "bytes": 60703
+    },
+    {
+      "path": "sprites/prop-herbarium-felts-airingrungs.png",
+      "sha256": "d741fb741ee32605ba0572b17f96d5fda5660d2586365608f89c616c6fdf5f84",
+      "bytes": 5095
+    },
+    {
+      "path": "sprites/prop-herbarium-felts-airingrungs.svg",
+      "sha256": "fdd6beec4bbdd82165af43cc3d4c1ae3e4aec0616a89617a94a01672668f2cc8",
+      "bytes": 3629
+    },
+    {
+      "path": "sprites/prop-herbarium-fernpress-wingnut.png",
+      "sha256": "1e12184dc0826944974f347e11eb2eccd69e4e2c82c0f0034db823fdfdb92ce2",
+      "bytes": 5688
+    },
+    {
+      "path": "sprites/prop-herbarium-fernpress-wingnut.svg",
+      "sha256": "26ec856edec17b23551818c3942804047d3cddf4514803449609a43ccc35b7ae",
+      "bytes": 9509
+    },
+    {
+      "path": "sprites/prop-herbarium-frond-mountslab.png",
+      "sha256": "ebc3e2cdaff0b85d343ae18a81619051f42d0f3cbbba1df02c5d07cd484380be",
+      "bytes": 8554
+    },
+    {
+      "path": "sprites/prop-herbarium-frond-mountslab.svg",
+      "sha256": "8656ad52c6a4edd14f107e48c29adc20f32bc88e651e0ed84ba09853635110ea",
+      "bytes": 4209
+    },
+    {
+      "path": "sprites/prop-herbarium-portfolio-doorcase.png",
+      "sha256": "03db077006d0070abebbc8d62af1dcd8976c143a0f6a2cf578927fc46690303c",
+      "bytes": 7119
+    },
+    {
+      "path": "sprites/prop-herbarium-portfolio-doorcase.svg",
+      "sha256": "3c1e271acae99fe1e4138540638b9690a8ee543a6961a115d86d660c706f7d29",
+      "bytes": 5978
+    },
+    {
+      "path": "sprites/prop-herbarium-ragboard-tapespool.png",
+      "sha256": "1740a6f985c4fdc0c5be85d1eecf4f0026c0d4e463a36c4723d4f52ea6e4b4d7",
+      "bytes": 6820
+    },
+    {
+      "path": "sprites/prop-herbarium-ragboard-tapespool.svg",
+      "sha256": "319d83c13e912d6671d06ff58797c84efeed35bbf437b477ba5b4d42a94c2519",
+      "bytes": 2981
+    },
+    {
+      "path": "sprites/prop-herbarium-reindeermoss-terrarium.png",
+      "sha256": "f54987e6969f1e476ffd6e31558a418d30689d189711de2a1c6b1f91edfaa6af",
+      "bytes": 10528
+    },
+    {
+      "path": "sprites/prop-herbarium-reindeermoss-terrarium.svg",
+      "sha256": "f8e116caf0afa96b962c4df8a7d7189e55a1ae2b3b34d047ae4ff227720c71f7",
+      "bytes": 3805
+    },
+    {
+      "path": "sprites/prop-herbarium-seedpod-sortbox.png",
+      "sha256": "b415212e3e08f8ff10fba6d7af30fa18408f355588c8d27517d48902bbaa2d62",
+      "bytes": 5805
+    },
+    {
+      "path": "sprites/prop-herbarium-seedpod-sortbox.svg",
+      "sha256": "46b69f6e2a513582b2fb7925af39e211bcf9bc9e487b452ec4a8ab00f070e6eb",
+      "bytes": 5142
+    },
+    {
+      "path": "sprites/prop-herbarium-vasculum-outfitter.png",
+      "sha256": "f6819d5c6095b4e2764e053b553fcf6f5dfea121c9ae84044323b181396ff2b2",
+      "bytes": 10027
+    },
+    {
+      "path": "sprites/prop-herbarium-vasculum-outfitter.svg",
+      "sha256": "7770295c536729ef7c235eca8b94c4ce7e166576394db4c38625cb1653611996",
+      "bytes": 3100
+    }
+  ]
+}

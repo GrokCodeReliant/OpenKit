@@ -1,0 +1,311 @@
+{
+  "pack": "openkit-tiles-geothermal-hotsprings",
+  "family": "tiles-geothermal-hotsprings",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "tiling_convention": "basin tiles on a 256x256 grid cell; seamless-xy basin tiles tile in every direction, the mineral brim and steam plankway tile sideways, the mud pot and fumarole overlays sit in alpha for any basin ground",
+  "layout": "tiles/<name>.svg + tiles/<name>.png; sheet/CONTACT_SHEET.png; sheet/SEAM_PREVIEW.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and sit outside in files[]",
+  "items": [
+    {
+      "id": "tile-thermal-ivory-geyserite",
+      "kind": "tile",
+      "function": "seamless pale ivory and chalky cream travertine geyserite crust, finely pitted, with low sinter ridges and warm buff mineral streaks",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-thermal-ivory-geyserite.svg",
+      "png": "tiles/tile-thermal-ivory-geyserite.png",
+      "sha256_svg": "42905343f79e4b15e3ea5f750677cdbbe10c341e167cd8f488e0af463be2ad97",
+      "bytes_svg": 106477,
+      "sha256_png": "087346aaaa8040c54594aa6f38d8c8a517c7b1ea196b55770448e1bc8365b76f",
+      "bytes_png": 37368
+    },
+    {
+      "id": "tile-thermal-ochre-runoff",
+      "kind": "tile",
+      "function": "seamless overflow apron of scalloped mineral crust banded in ochre, amber, and rust-orange, each scallop row catching a pale sunlit lip",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-thermal-ochre-runoff.svg",
+      "png": "tiles/tile-thermal-ochre-runoff.png",
+      "sha256_svg": "9898a18950a441c22ccf156e47c856aec2667702928ee9271447f59a2858f4f0",
+      "bytes_svg": 90179,
+      "sha256_png": "5f707ae978fbde50b0f62e04c239216b72664275316df46a9c3cf1fd902e0a8a",
+      "bytes_png": 40493
+    },
+    {
+      "id": "tile-thermal-rhyolite-cobbles",
+      "kind": "tile",
+      "function": "seamless dry pale-taupe volcanic gravel scattered with smooth weathered rhyolite stones in warm charcoal and taupe",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-thermal-rhyolite-cobbles.svg",
+      "png": "tiles/tile-thermal-rhyolite-cobbles.png",
+      "sha256_svg": "0cb166fb411c29a4b24795ba6bcf9fae81155390e973882aca42aa0ec6fafa1f",
+      "bytes_svg": 104676,
+      "sha256_png": "6e352635b70d5e7da74864e7013befaba326686681f493255ce2c9858d5642e5",
+      "bytes_png": 37891
+    },
+    {
+      "id": "tile-thermal-cedarwood-treadway",
+      "kind": "tile",
+      "function": "seamless warm weathered cedar trail boards of mixed lengths laid brick-fashion in offset rows, each showing grain streaks and nail dots",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-thermal-cedarwood-treadway.svg",
+      "png": "tiles/tile-thermal-cedarwood-treadway.png",
+      "sha256_svg": "b40dff885e1e4f3d1f2f02f0ddb2b5e717a963ee5e86a9aaf213cf13900700f8",
+      "bytes_svg": 48776,
+      "sha256_png": "deb072b8d4c05ce8cdfff274b6d7f6312b06d0f47c82390266f596c660361a50",
+      "bytes_png": 18199
+    },
+    {
+      "id": "tile-thermal-scallop-bulkhead",
+      "kind": "tile",
+      "function": "seamless tiered travertine shelf blocks in staggered running bond, cream faces striped with amber mineral bands and finished with a scalloped rust drip lip",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-thermal-scallop-bulkhead.svg",
+      "png": "tiles/tile-thermal-scallop-bulkhead.png",
+      "sha256_svg": "2c2454a92a4a7eeddba3277d6badd30095924fcf1ab8fc01cf84a03046a91309",
+      "bytes_svg": 22199,
+      "sha256_png": "0b2485228ef620f4208b562487c16e092835f8617f9cf4bc5b7dedee191e113f",
+      "bytes_png": 16543
+    },
+    {
+      "id": "tile-thermal-mineral-brim",
+      "kind": "tile",
+      "function": "chalky travertine rim with buff streaks and pitting, banded amber, ochre, and rust along a scalloped lip above milky turquoise thermal water fading into the milky-springs colour at the bottom edge; transparent top edge; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-thermal-mineral-brim.svg",
+      "png": "tiles/tile-thermal-mineral-brim.png",
+      "sha256_svg": "c7841e130be685f1bd6b25b48705d7979dc3dc34aef60afaf12714324aa5df9a",
+      "bytes_svg": 41305,
+      "sha256_png": "11bf2bfc0a75a86705ba703fe92b8a6c20216476eda72e78e413ac0516c92dd0",
+      "bytes_png": 15895
+    },
+    {
+      "id": "tile-thermal-opal-cascades",
+      "kind": "tile",
+      "function": "seamless two-tier travertine rimstone terraces: cream upper shelves holding shallow pale turquoise pools above scalloped lips and ochre riser faces streaked with mineral drips",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-thermal-opal-cascades.svg",
+      "png": "tiles/tile-thermal-opal-cascades.png",
+      "sha256_svg": "431965ed07f1397d46b27bd0118c983710b8359b976f13de720bafbbe1946d57",
+      "bytes_svg": 31873,
+      "sha256_png": "301eb056ba87a9ada2b10fc31a0637894f374b5de25087490502df96474d9573",
+      "bytes_png": 17764
+    },
+    {
+      "id": "tile-thermal-milky-springs",
+      "kind": "tile",
+      "function": "seamless luminous opalescent turquoise-cyan hot spring water with soft glowing pockets, gentle concentric ripple rings, translucent steam wisps, and glints",
+      "tiling": "seamless-xy",
+      "svg": "tiles/tile-thermal-milky-springs.svg",
+      "png": "tiles/tile-thermal-milky-springs.png",
+      "sha256_svg": "6a6ea97c231b2bab90186434afcbff074e2cf6c448e5b8b2e240f6d842cda049",
+      "bytes_svg": 61189,
+      "sha256_png": "e64b96d5b12d01fa9a7910d4a16214223f010f66cf155188bf4b845d1066c63e",
+      "bytes_png": 39192
+    },
+    {
+      "id": "tile-thermal-geyserite-corner",
+      "kind": "tile",
+      "function": "rounded transparent top-left ivory-geyserite corner with an amber, ochre, and rust stained rim and an ivory bead; the right and bottom edges carry the ivory-geyserite pattern",
+      "tiling": "edge-piece",
+      "svg": "tiles/tile-thermal-geyserite-corner.svg",
+      "png": "tiles/tile-thermal-geyserite-corner.png",
+      "sha256_svg": "91df943bada4d299660872d470a8e0b9be28d4f6fcd11266e1dcd44531c228a0",
+      "bytes_svg": 107205,
+      "sha256_png": "d7db68229493c73617a9d8d82603797219ff2ad27545be51c8cfbb73c5add8f2",
+      "bytes_png": 39864
+    },
+    {
+      "id": "tile-thermal-mudpot-caldera",
+      "kind": "tile",
+      "function": "top-down bubbling geothermal mud pot of warm pale clay with concentric mud rings, framed by staggered plates of cracked ivory sinter, set on alpha; a basin overlay",
+      "tiling": "overlay",
+      "svg": "tiles/tile-thermal-mudpot-caldera.svg",
+      "png": "tiles/tile-thermal-mudpot-caldera.png",
+      "sha256_svg": "57cc1ef3f0bc3d344d9e565e143718af9e9bae181a5402c67138d1dcdb511a11",
+      "bytes_svg": 15772,
+      "sha256_png": "14274ee08fbe73583041e181a592fa2e18aa94c4afd191b9e9c4ebcfb29fb827",
+      "bytes_png": 35966
+    },
+    {
+      "id": "tile-thermal-sulfur-fumarole",
+      "kind": "tile",
+      "function": "top-down rocky rhyolite mound around a dark steam vent collared in pale sulfur-yellow mineral crust, with soft translucent steam puffs rising, set on alpha; a basin overlay",
+      "tiling": "overlay",
+      "svg": "tiles/tile-thermal-sulfur-fumarole.svg",
+      "png": "tiles/tile-thermal-sulfur-fumarole.png",
+      "sha256_svg": "1a866df571bfcf3b6ee2fdd51cc98df14eb0e9fbefcaf48bb741901ea7b9aaf8",
+      "bytes_svg": 53823,
+      "sha256_png": "fe8037ac8950cc13fcc7aa0feaf9d5057f56cd440d9ac4f83636030cab5a37d4",
+      "bytes_png": 24209
+    },
+    {
+      "id": "tile-thermal-steam-plankway",
+      "kind": "tile",
+      "function": "weathered cedar boardwalk bridge of short boards resting on a pair of cedar stringers over milky turquoise thermal water, between ochre-stained travertine rims, with drifting steam; transparent top and bottom rows; repeats along the horizontal axis",
+      "tiling": "seamless-x",
+      "svg": "tiles/tile-thermal-steam-plankway.svg",
+      "png": "tiles/tile-thermal-steam-plankway.png",
+      "sha256_svg": "b2c9f4ad2bbc3eb2be456005c58683d8304a37c0321d96b22f4ee5269486b6d3",
+      "bytes_svg": 46123,
+      "sha256_png": "abf484a903d5988981d6e87eea1f93e4189fda1374665aeb45b46296c69c3804",
+      "bytes_png": 18368
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "2c76c62a254fef29d1bb51cfca8a0b3b5c4d6989025f4cab19ace27229511d82",
+      "bytes": 77
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "f6db73a672860bc27eb855c3ae62379d090007f2c29b0a00ef2e13a7846c1f36",
+      "bytes": 2617
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "503d7ed968ce4d9e600a2e58d50f9635e3b0f86b67a5cfb719994fdf39698377",
+      "bytes": 1392
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "f592268b89c4c992e99bca4fb57a83f9ba80c4838c419787cd51b536cd89ebf3",
+      "bytes": 5877
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "aafa7d853ccf1d7a8e1774ce8130099702625ab67402ec041f28d46409c0e1f7",
+      "bytes": 351998
+    },
+    {
+      "path": "sheet/SEAM_PREVIEW.png",
+      "sha256": "f40522d85b9bb3badb069e4504dbfaf13bdf4d83c09bb1805e6d9e17af9a9c82",
+      "bytes": 457692
+    },
+    {
+      "path": "tiles/tile-thermal-cedarwood-treadway.png",
+      "sha256": "deb072b8d4c05ce8cdfff274b6d7f6312b06d0f47c82390266f596c660361a50",
+      "bytes": 18199
+    },
+    {
+      "path": "tiles/tile-thermal-cedarwood-treadway.svg",
+      "sha256": "b40dff885e1e4f3d1f2f02f0ddb2b5e717a963ee5e86a9aaf213cf13900700f8",
+      "bytes": 48776
+    },
+    {
+      "path": "tiles/tile-thermal-geyserite-corner.png",
+      "sha256": "d7db68229493c73617a9d8d82603797219ff2ad27545be51c8cfbb73c5add8f2",
+      "bytes": 39864
+    },
+    {
+      "path": "tiles/tile-thermal-geyserite-corner.svg",
+      "sha256": "91df943bada4d299660872d470a8e0b9be28d4f6fcd11266e1dcd44531c228a0",
+      "bytes": 107205
+    },
+    {
+      "path": "tiles/tile-thermal-ivory-geyserite.png",
+      "sha256": "087346aaaa8040c54594aa6f38d8c8a517c7b1ea196b55770448e1bc8365b76f",
+      "bytes": 37368
+    },
+    {
+      "path": "tiles/tile-thermal-ivory-geyserite.svg",
+      "sha256": "42905343f79e4b15e3ea5f750677cdbbe10c341e167cd8f488e0af463be2ad97",
+      "bytes": 106477
+    },
+    {
+      "path": "tiles/tile-thermal-milky-springs.png",
+      "sha256": "e64b96d5b12d01fa9a7910d4a16214223f010f66cf155188bf4b845d1066c63e",
+      "bytes": 39192
+    },
+    {
+      "path": "tiles/tile-thermal-milky-springs.svg",
+      "sha256": "6a6ea97c231b2bab90186434afcbff074e2cf6c448e5b8b2e240f6d842cda049",
+      "bytes": 61189
+    },
+    {
+      "path": "tiles/tile-thermal-mineral-brim.png",
+      "sha256": "11bf2bfc0a75a86705ba703fe92b8a6c20216476eda72e78e413ac0516c92dd0",
+      "bytes": 15895
+    },
+    {
+      "path": "tiles/tile-thermal-mineral-brim.svg",
+      "sha256": "c7841e130be685f1bd6b25b48705d7979dc3dc34aef60afaf12714324aa5df9a",
+      "bytes": 41305
+    },
+    {
+      "path": "tiles/tile-thermal-mudpot-caldera.png",
+      "sha256": "14274ee08fbe73583041e181a592fa2e18aa94c4afd191b9e9c4ebcfb29fb827",
+      "bytes": 35966
+    },
+    {
+      "path": "tiles/tile-thermal-mudpot-caldera.svg",
+      "sha256": "57cc1ef3f0bc3d344d9e565e143718af9e9bae181a5402c67138d1dcdb511a11",
+      "bytes": 15772
+    },
+    {
+      "path": "tiles/tile-thermal-ochre-runoff.png",
+      "sha256": "5f707ae978fbde50b0f62e04c239216b72664275316df46a9c3cf1fd902e0a8a",
+      "bytes": 40493
+    },
+    {
+      "path": "tiles/tile-thermal-ochre-runoff.svg",
+      "sha256": "9898a18950a441c22ccf156e47c856aec2667702928ee9271447f59a2858f4f0",
+      "bytes": 90179
+    },
+    {
+      "path": "tiles/tile-thermal-opal-cascades.png",
+      "sha256": "301eb056ba87a9ada2b10fc31a0637894f374b5de25087490502df96474d9573",
+      "bytes": 17764
+    },
+    {
+      "path": "tiles/tile-thermal-opal-cascades.svg",
+      "sha256": "431965ed07f1397d46b27bd0118c983710b8359b976f13de720bafbbe1946d57",
+      "bytes": 31873
+    },
+    {
+      "path": "tiles/tile-thermal-rhyolite-cobbles.png",
+      "sha256": "6e352635b70d5e7da74864e7013befaba326686681f493255ce2c9858d5642e5",
+      "bytes": 37891
+    },
+    {
+      "path": "tiles/tile-thermal-rhyolite-cobbles.svg",
+      "sha256": "0cb166fb411c29a4b24795ba6bcf9fae81155390e973882aca42aa0ec6fafa1f",
+      "bytes": 104676
+    },
+    {
+      "path": "tiles/tile-thermal-scallop-bulkhead.png",
+      "sha256": "0b2485228ef620f4208b562487c16e092835f8617f9cf4bc5b7dedee191e113f",
+      "bytes": 16543
+    },
+    {
+      "path": "tiles/tile-thermal-scallop-bulkhead.svg",
+      "sha256": "2c2454a92a4a7eeddba3277d6badd30095924fcf1ab8fc01cf84a03046a91309",
+      "bytes": 22199
+    },
+    {
+      "path": "tiles/tile-thermal-steam-plankway.png",
+      "sha256": "abf484a903d5988981d6e87eea1f93e4189fda1374665aeb45b46296c69c3804",
+      "bytes": 18368
+    },
+    {
+      "path": "tiles/tile-thermal-steam-plankway.svg",
+      "sha256": "b2c9f4ad2bbc3eb2be456005c58683d8304a37c0321d96b22f4ee5269486b6d3",
+      "bytes": 46123
+    },
+    {
+      "path": "tiles/tile-thermal-sulfur-fumarole.png",
+      "sha256": "fe8037ac8950cc13fcc7aa0feaf9d5057f56cd440d9ac4f83636030cab5a37d4",
+      "bytes": 24209
+    },
+    {
+      "path": "tiles/tile-thermal-sulfur-fumarole.svg",
+      "sha256": "1a866df571bfcf3b6ee2fdd51cc98df14eb0e9fbefcaf48bb741901ea7b9aaf8",
+      "bytes": 53823
+    }
+  ]
+}

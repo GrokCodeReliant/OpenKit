@@ -1,0 +1,218 @@
+{
+  "pack": "openkit-sprites-props-cider-orchardhouse",
+  "family": "cider-orchardhouse-props",
+  "license": "CC0-1.0",
+  "export_resolution_px": 256,
+  "alignment_convention": "world-prop footing: floor-contact centre near x=128, y=216 on the untrimmed 256x256 canvas; pivot (128, 216); the soft contact shadow sits under the footing",
+  "layout": "sprites/<name>.svg + sprites/<name>.png; sheet/CONTACT_SHEET.png; README.md; CREDITS.md; LICENSE; INVENTORY.md; HONEST_LOOK.md; MANIFEST.json; SHA256SUMS and VALIDATOR_RESULTS.json sit beside the manifest and are listed in the checksum file",
+  "items": [
+    {
+      "id": "prop-ciderhouse-pomace-twinpost",
+      "kind": "sprite",
+      "function": "sturdy amber oak twin post press with an iron screw a platen and a slatted pomace basket over a drip tray pouring golden cider into a catch tub",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-ciderhouse-pomace-twinpost.svg",
+      "png": "sprites/prop-ciderhouse-pomace-twinpost.png",
+      "sha256_svg": "0c9621983d38383d3b8e53fb8fa1a7818cfa3ca359532949ccb9e2ef7e050966",
+      "bytes_svg": 4442,
+      "sha256_png": "478543651dfd5fc812da2a7293a813b08d123d66960fd19d99198c8ef27389bd",
+      "bytes_png": 6367
+    },
+    {
+      "id": "prop-ciderhouse-scratter-crankhopper",
+      "kind": "sprite",
+      "function": "tapered amber oak scratter hopper heaped with crimson golden and russet apples on a straight legged stand with a six spoke cast iron flywheel crank and a pulp chute",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-ciderhouse-scratter-crankhopper.svg",
+      "png": "sprites/prop-ciderhouse-scratter-crankhopper.png",
+      "sha256_svg": "5c8a470af9efcc4af913aa6577af3780a23bb6b0739379951f9a7754548710af",
+      "bytes_svg": 7205,
+      "sha256_png": "c677764bc06e8d29606e02d718623e7fabee6f0b4f8ddcf3f5e08b1c9992b28c",
+      "bytes_png": 14883
+    },
+    {
+      "id": "prop-ciderhouse-pippin-slatbins",
+      "kind": "sprite",
+      "function": "staggered pair of slatted amber oak harvest bins one wide and low and one taller beside it heaped with crimson russet green and golden apples",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-ciderhouse-pippin-slatbins.svg",
+      "png": "sprites/prop-ciderhouse-pippin-slatbins.png",
+      "sha256_svg": "59ae7058d8598dffee07f3381c152436f9d531093d8fc354e2317ed586ee9e6d",
+      "bytes_svg": 10466,
+      "sha256_png": "1a0cfa68446f4a64ac097293690a8dc4534702dbe6c2029b77b06f4d6b9db8fa",
+      "bytes_png": 6424
+    },
+    {
+      "id": "prop-ciderhouse-rinse-bobbingtank",
+      "kind": "sprite",
+      "function": "straight legged amber oak washing trough of clear water with bobbing red and golden apples a side drain spout dripping and a perforated wooden skimming scoop resting along the rim",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-ciderhouse-rinse-bobbingtank.svg",
+      "png": "sprites/prop-ciderhouse-rinse-bobbingtank.png",
+      "sha256_svg": "25a01fc97abcb18576cc4207114d262eadeb1824f972ca5b87733392d26e7dcd",
+      "bytes_svg": 4137,
+      "sha256_png": "80ae7178c56764b86fe3117d9d761b967cd19e1a2cd7c7a6d9cf167f3d6a995a",
+      "bytes_png": 6441
+    },
+    {
+      "id": "prop-ciderhouse-roundhead-tapstand",
+      "kind": "sprite",
+      "function": "round headed amber oak cider cask seen end on with iron hoop rims a painted crimson apple and a brass spigot filling an ochre stoneware jug on a low timber stand",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-ciderhouse-roundhead-tapstand.svg",
+      "png": "sprites/prop-ciderhouse-roundhead-tapstand.png",
+      "sha256_svg": "db576311070080bd8fa82f71daf31447a04c02932c2901dacae146c62533b03c",
+      "bytes_svg": 3363,
+      "sha256_png": "08429bdb3f967610789ceac241b99982c7fd507e5681d569aa201d89201248ad",
+      "bytes_png": 15647
+    },
+    {
+      "id": "prop-ciderhouse-flagon-corkerdeck",
+      "kind": "sprite",
+      "function": "low open amber oak bottling bench with three cream and ochre glazed stoneware cider flagons with cork stoppers and a wooden hand corker lever beside them",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-ciderhouse-flagon-corkerdeck.svg",
+      "png": "sprites/prop-ciderhouse-flagon-corkerdeck.png",
+      "sha256_svg": "0d213720448caa519d497c6099d8b3e65bb5dbcb45ae20d7cbbb185325b5f0c3",
+      "bytes_svg": 4518,
+      "sha256_png": "cea1bec8ddca7fc3f1396a3bda7fddd076edbb9624c9cd36ee79a940856dc266",
+      "bytes_png": 6478
+    },
+    {
+      "id": "prop-ciderhouse-picker-gearhorse",
+      "kind": "sprite",
+      "function": "low amber oak orchard gear stand with a woven willow picking hod of apples folded burlap sacks and a long fruit picker pole with a wire cup standing upright at one end",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-ciderhouse-picker-gearhorse.svg",
+      "png": "sprites/prop-ciderhouse-picker-gearhorse.png",
+      "sha256_svg": "ee7f7ce1e2b40dbff5539610b08cd22b452e42510119967c7212db426c40e337",
+      "bytes_svg": 4344,
+      "sha256_png": "3c8a208c0a802c0da932b81f4b5d91982f7cd0137217498c5768e17a11854ac8",
+      "bytes_png": 7557
+    },
+    {
+      "id": "prop-ciderhouse-sampling-oakserver",
+      "kind": "sprite",
+      "function": "rustic amber oak sideboard with an ochre glazed stoneware cider pitcher three stubby oak tasting tumblers of cider a plate of sliced russet apples and a small brass spigot key",
+      "alignment": "pivot (128, 216) floor-contact centre on untrimmed 256x256",
+      "svg": "sprites/prop-ciderhouse-sampling-oakserver.svg",
+      "png": "sprites/prop-ciderhouse-sampling-oakserver.png",
+      "sha256_svg": "794513bdb8dc703b502e21969c96caaf0ad233833470b17e935e4d6e0b5ee3f0",
+      "bytes_svg": 4077,
+      "sha256_png": "ba114eb2f6bf8031500e9ceaf80655d5f1c723d388b0b6216d968ab766487fc1",
+      "bytes_png": 6876
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "b086239517fd48f5fcaa2302643f8768a0d636f5bc89cc18e5d7b12416911d5e",
+      "bytes": 78
+    },
+    {
+      "path": "HONEST_LOOK.md",
+      "sha256": "d70d9a200f6b7654e54125907ec0b0746c0608d9b7badfc3a1fed1653a632d14",
+      "bytes": 2383
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "068a69d3c11a51772b54e5335cb21b4fd5b647bfe7f5d0278247921765da92c8",
+      "bytes": 1076
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "path": "README.md",
+      "sha256": "02abebab031bde24c763042d4d640ff12df2f0e23d186917171ad14339031b40",
+      "bytes": 3864
+    },
+    {
+      "path": "sheet/CONTACT_SHEET.png",
+      "sha256": "425ab87ad46abfc706a36805bdca4e8ee9118d38303a085a3aabb9cb0acccff9",
+      "bytes": 75493
+    },
+    {
+      "path": "sprites/prop-ciderhouse-flagon-corkerdeck.png",
+      "sha256": "cea1bec8ddca7fc3f1396a3bda7fddd076edbb9624c9cd36ee79a940856dc266",
+      "bytes": 6478
+    },
+    {
+      "path": "sprites/prop-ciderhouse-flagon-corkerdeck.svg",
+      "sha256": "0d213720448caa519d497c6099d8b3e65bb5dbcb45ae20d7cbbb185325b5f0c3",
+      "bytes": 4518
+    },
+    {
+      "path": "sprites/prop-ciderhouse-picker-gearhorse.png",
+      "sha256": "3c8a208c0a802c0da932b81f4b5d91982f7cd0137217498c5768e17a11854ac8",
+      "bytes": 7557
+    },
+    {
+      "path": "sprites/prop-ciderhouse-picker-gearhorse.svg",
+      "sha256": "ee7f7ce1e2b40dbff5539610b08cd22b452e42510119967c7212db426c40e337",
+      "bytes": 4344
+    },
+    {
+      "path": "sprites/prop-ciderhouse-pippin-slatbins.png",
+      "sha256": "1a0cfa68446f4a64ac097293690a8dc4534702dbe6c2029b77b06f4d6b9db8fa",
+      "bytes": 6424
+    },
+    {
+      "path": "sprites/prop-ciderhouse-pippin-slatbins.svg",
+      "sha256": "59ae7058d8598dffee07f3381c152436f9d531093d8fc354e2317ed586ee9e6d",
+      "bytes": 10466
+    },
+    {
+      "path": "sprites/prop-ciderhouse-pomace-twinpost.png",
+      "sha256": "478543651dfd5fc812da2a7293a813b08d123d66960fd19d99198c8ef27389bd",
+      "bytes": 6367
+    },
+    {
+      "path": "sprites/prop-ciderhouse-pomace-twinpost.svg",
+      "sha256": "0c9621983d38383d3b8e53fb8fa1a7818cfa3ca359532949ccb9e2ef7e050966",
+      "bytes": 4442
+    },
+    {
+      "path": "sprites/prop-ciderhouse-rinse-bobbingtank.png",
+      "sha256": "80ae7178c56764b86fe3117d9d761b967cd19e1a2cd7c7a6d9cf167f3d6a995a",
+      "bytes": 6441
+    },
+    {
+      "path": "sprites/prop-ciderhouse-rinse-bobbingtank.svg",
+      "sha256": "25a01fc97abcb18576cc4207114d262eadeb1824f972ca5b87733392d26e7dcd",
+      "bytes": 4137
+    },
+    {
+      "path": "sprites/prop-ciderhouse-roundhead-tapstand.png",
+      "sha256": "08429bdb3f967610789ceac241b99982c7fd507e5681d569aa201d89201248ad",
+      "bytes": 15647
+    },
+    {
+      "path": "sprites/prop-ciderhouse-roundhead-tapstand.svg",
+      "sha256": "db576311070080bd8fa82f71daf31447a04c02932c2901dacae146c62533b03c",
+      "bytes": 3363
+    },
+    {
+      "path": "sprites/prop-ciderhouse-sampling-oakserver.png",
+      "sha256": "ba114eb2f6bf8031500e9ceaf80655d5f1c723d388b0b6216d968ab766487fc1",
+      "bytes": 6876
+    },
+    {
+      "path": "sprites/prop-ciderhouse-sampling-oakserver.svg",
+      "sha256": "794513bdb8dc703b502e21969c96caaf0ad233833470b17e935e4d6e0b5ee3f0",
+      "bytes": 4077
+    },
+    {
+      "path": "sprites/prop-ciderhouse-scratter-crankhopper.png",
+      "sha256": "c677764bc06e8d29606e02d718623e7fabee6f0b4f8ddcf3f5e08b1c9992b28c",
+      "bytes": 14883
+    },
+    {
+      "path": "sprites/prop-ciderhouse-scratter-crankhopper.svg",
+      "sha256": "5c8a470af9efcc4af913aa6577af3780a23bb6b0739379951f9a7754548710af",
+      "bytes": 7205
+    }
+  ]
+}
