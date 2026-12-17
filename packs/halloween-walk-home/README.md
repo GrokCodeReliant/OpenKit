@@ -11,7 +11,7 @@ CC0 1.0 Universal (public domain). Use it for anything, including commercial wor
 - `challenges/`: challenge scene composites
 - `styleframe/parts/`: SVG source for every sprite
 - `batch1/`, `batch2/`, `batch3/`, `batch4/`: contact sheets for each batch (batch1 also has a composite scene, batch3 a sprite preview)
-- `batch4/*.glb`: low-poly 3D props (pumpkin, lantern, gravestone, scarecrow)
+- `batch4/`: preview renders and a contact sheet of the four low-poly 3D props (pumpkin, lantern, gravestone, scarecrow); the `.glb` models are in [Open Kit 3D](https://github.com/GrokCodeReliant/OpenKit3D)
 - `OPEN_KIT_INVENTORY.md`: every file with its size and hash
 
 ## Rebuild

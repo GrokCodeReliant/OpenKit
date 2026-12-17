@@ -1296,7 +1296,7 @@ CC0 1.0 (see each pack `LICENSE` and root `LICENSE.txt`). Ordinary 2D assets, pu
 - `packs/openkit-cloister-walk-icons/` — 8 cloister walk icons (PNG + SVG)
 - `packs/openkit-chapel-furnishings-icons/` — 8 chapel furnishings icons (PNG + SVG)
 - `packs/openkit-keep-stable-icons/` — 8 keep stable icons (PNG + SVG)
-- `packs/halloween-walk-home/` — 360 files, Halloween Walk Home art pack (CC0; game in development)
+- `packs/halloween-walk-home/` — 356 files, Halloween Walk Home art pack (CC0; game in development)
 - `packs/openkit-alpine-mountaineering-icons/` — 8 alpine mountaineering icons (PNG + SVG)
 - `packs/openkit-alpine-wildflowers-icons/` — 8 alpine wildflowers icons (PNG + SVG)
 - `packs/openkit-apothecary-alchemist-icons/` — 8 apothecary alchemist icons (PNG + SVG)
